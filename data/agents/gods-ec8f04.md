@@ -40,9 +40,12 @@ _Read from the strategy by the linked AI on 2026-11-28._
 
 ## Track record
 
-- Runs: 2 as the tested deck, 4 as an opponent
+- Runs: 2 as the tested deck, 5 as an opponent
+- Fast model: 1330 wins in 20000 games (7%)
 - AI pilot: 2 wins in 30 games (7%)
 - Most impactful cards (real games): Mana Vault (+14 pts), The Prismatic Bridge (+14 pts), Heliod, God of the Sun (+12 pts)
 - Worst cards (real games): Esika, God of the Tree (-22 pts), Jorn, God of Winter (-17 pts), Purphoros, God of the Forge (-4 pts)
+- Most impactful cards (fast model): Maja, Bretagard Protector (+11 pts), Hansk, Slayer Zealot (+9 pts), Gregor, Shrewd Magistrate (+6 pts), The Scarab God (+5 pts), Keranos, God of Storms (+5 pts)
+- Worst cards (fast model): Damnation (-8 pts), Darksteel Ingot (-5 pts), Rings of Brighthearth (-4 pts), Chromatic Lantern (-4 pts), Plasm Capture (-4 pts)
 
-_Updated 2026-11-28 03:18._
+_Updated 2026-11-28 03:54._

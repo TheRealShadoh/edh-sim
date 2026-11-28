@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 58 wins in 334 games (17%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 1120 wins in 20334 games (6%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Ferrafor, Young Yew (+27 pts), Glissa Sunslayer (+12 pts), Skinrender (+10 pts), Chimil, the Inner Sun (+13 pts), Hoarder's Greed (+13 pts)
-- Worst cards (fast model): Chain Reaction (-13 pts), Necroskitter (-12 pts), Oft-Nabbed Goat (-8 pts), Dusk Urchins (-8 pts), Blowfly Infestation (-7 pts)
+- Most impactful cards (fast model): Ferrafor, Young Yew (+19 pts), Hoarder's Greed (+13 pts), Archfiend of Ifnir (+9 pts), Harmonize (+12 pts), Grave Titan (+8 pts)
+- Worst cards (fast model): Chain Reaction (-7 pts), Commander's Sphere (-4 pts), Contagion Clasp (-3 pts), Blowfly Infestation (-3 pts), Infernal Grasp (-3 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-11-28 03:54._
