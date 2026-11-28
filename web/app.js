@@ -573,7 +573,7 @@ function agentCard(a, id, readOnly) {
         <label>Theme</label><input id="aTheme" value="${esc(a.theme)}" placeholder="e.g. dragons, tokens, lifegain" ${readOnly ? "readonly" : ""}>
         <label>Lessons learned from playing <span class="mute">(added by post-game reviews; edit freely)</span></label><textarea id="aLessons" class="prose" style="min-height:150px" placeholder="Reviews of AI-pilot games add lessons here." ${readOnly ? "readonly" : ""}>${esc(a.lessons)}</textarea>
         ${readOnly ? `<p class="small"><a href="#deck=${encodeURIComponent(id)}">Edit on the deck page</a></p>` : `<div class="row" style="margin-top:.6rem"><button class="primary sm" id="aSave">Save strategy, theme and lessons</button><button class="sm" id="aTidy" title="Have the linked AI merge and shorten the lessons">Tidy lessons</button><span class="mute small" id="aMsg"></span></div>
-          <p class="mute small">Lessons are kept short on their own: past about 14 of them, the AI merges them down to the 10 that matter most.</p>`}</div>
+          <p class="mute small">Each deck keeps up to the number of lessons set under Settings (100 by default); past that, the AI merges duplicates and trims back down.</p>`}</div>
       <div><h3 style="margin-top:.6rem">Plan</h3>${mdBlock(a.plan)}<h3>Track record</h3>${mdBlock(a.record)}</div>
     </div></div>`;
 }
@@ -1021,6 +1021,8 @@ views.settings = async () => {
   app.innerHTML = pagehead("Settings", "The AI link, the rules engine, and this machine.") + `
   <div class="grid g2">
     <div class="card"><h2>Deck strategies and themes</h2><div id="fillBox"><p class="mute">Checking…</p></div></div>
+    <div class="card"><h2>Lessons per deck</h2><p class="small mute">How many lessons each deck keeps from its game reviews. The AI pilot reads all of them before every decision. Past about 15% over this number, the linked AI merges duplicates and trims back down to it.</p>
+      <div class="row"><input id="lKeep" type="number" min="5" max="400" value="${s.lessons_keep || 100}" style="width:8rem"><button class="primary" id="saveL">Save</button></div></div>
     <div class="card"><h2>AI analyst</h2><p class="mute small">Any OpenAI-compatible chat endpoint works: Grok, Ollama, vLLM, LM Studio, OpenRouter. The AI reads the simulation data and writes the analysis; it doesn't play the games.</p>
       <label>Preset</label><select id="preset"><option value="">Custom</option><option value="grok">xAI Grok (cloud)</option><option value="ollama">Ollama (local)</option><option value="vllm">vLLM (local)</option><option value="lmstudio">LM Studio (local)</option><option value="openrouter">OpenRouter (cloud)</option><option value="openai">OpenAI (cloud)</option></select>
       <label>Base URL</label><input id="aiUrl" value="${esc(s.ai_base_url)}" placeholder="https://api.x.ai/v1">
@@ -1064,6 +1066,7 @@ views.settings = async () => {
   };
   $("#listModels").onclick = async () => { await save(); try { const r = await api("/api/settings/models"); $("#modelList").innerHTML = r.models.map(x => `<option value="${esc(x)}">`).join(""); $("#aiMsg").textContent = "Models: " + r.models.join(", "); } catch (e) { $("#aiMsg").textContent = "Couldn't list models: " + e.message; } };
   $("#saveF").onclick = async () => { await api("/api/settings", { method: "PUT", body: { forge_dir: $("#fDir").value.trim(), forge_heap_mb: +$("#fHeap").value, forge_game_timeout: +$("#fTime").value } }); toast("Saved."); route(); };
+  if ($("#saveL")) $("#saveL").onclick = async () => { await api("/api/settings", { method: "PUT", body: { lessons_keep: +$("#lKeep").value || 100 } }); toast("Saved."); route(); };
 };
 
 route();

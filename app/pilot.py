@@ -111,7 +111,7 @@ def _condense(text: str, header: str) -> str:
 def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None) -> dict:
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
-         "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-2500:], "games": {}, "game": 0,
+         "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
     with _lock:
         SESSIONS[session_id] = s

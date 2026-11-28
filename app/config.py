@@ -27,6 +27,7 @@ DEFAULT_SETTINGS = {
     "forge_heap_mb": int(os.environ.get("FORGE_HEAP_MB", "3072")),
     "forge_game_timeout": int(os.environ.get("FORGE_GAME_TIMEOUT", "300")),
     "pilot_game_timeout": int(os.environ.get("PILOT_GAME_TIMEOUT", "5400")),
+    "lessons_keep": int(os.environ.get("LESSONS_KEEP", "100")),      # lessons kept per deck
 }
 
 

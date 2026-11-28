@@ -23,9 +23,12 @@ from . import config
 
 DIR = config.DATA_DIR / "agents"
 SECTIONS = ["Strategy", "Theme", "Plan", "Lessons learned", "Track record"]
-LESSONS_CAP = 2400        # characters of lessons kept per deck before the AI condenses them
-LESSONS_MAX = 14          # ... or this many bullets
-LESSONS_KEEP = 10         # bullets left after condensing
+def lessons_keep() -> int:
+    """How many lessons a deck keeps (Settings). Past about 15% over, the AI merges them back down to this."""
+    try:
+        return max(5, min(400, int(config.load_settings().get("lessons_keep") or 100)))
+    except Exception:
+        return 100
 _lock = threading.RLock()
 
 
@@ -146,7 +149,8 @@ def add_lessons(deck_id: str, name: str, lessons: list[str]) -> None:
         if not new:
             return
         text = (sec["Lessons learned"].rstrip() + "\n" + "\n".join(f"- {l}" for l in new)).strip()
-        if len(text) > LESSONS_CAP or sum(1 for l in text.splitlines() if l.startswith("- ")) > LESSONS_MAX:
+        keep = lessons_keep()
+        if sum(1 for l in text.splitlines() if l.startswith("- ")) > keep + max(4, keep * 15 // 100) or len(text) > keep * 300:
             text = _condense(text)
         sec["Lessons learned"] = text
         _write(deck_id, name, sec)
@@ -166,12 +170,13 @@ def condense_now(deck_id: str, name: str) -> dict:
 
 def _condense(text: str) -> str:
     from . import llm
+    LESSONS_KEEP = lessons_keep()
     try:
         out = llm.chat([{"role": "system", "content": "You maintain the lessons file a pilot reads before playing one Magic: The Gathering Commander "
                          f"deck. Rewrite the notes below as at most {LESSONS_KEEP} bullet points of at most 22 words each. Merge lessons that say "
                          "the same thing, keep the most specific and most often repeated ones (name the cards), put the most important "
                          "first, and drop generic advice and anything contradicted by later lines. Output only the bullets, each starting with '- '."},
-                        {"role": "user", "content": text}], max_tokens=700, timeout=150, temperature=0.2)
+                        {"role": "user", "content": text}], max_tokens=300 + LESSONS_KEEP * 45, timeout=300, temperature=0.2)
         bullets = [l for l in out.splitlines() if l.strip().startswith(("-", "*", "•"))]
         if len(bullets) >= 3:
             return "\n".join("- " + b.strip().lstrip("-*• ").strip() for b in bullets[:LESSONS_KEEP])
