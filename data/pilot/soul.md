@@ -6,17 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the deck owner's stated strategy and primary win condition as the guiding principle.
-- Ramp, draw, and play a land each turn; prioritize early resource acquisition.
-- Identify and protect the single most critical engine or combo piece; focus resources on it.
-- When a game‑winning threat is available, deploy it immediately; never wait for perfection.
-- Calculate the opportunity cost of every action; ensure it advances the win, not just reaction.
-- Maintain offensive pressure and dictate tempo; force the opponent to react.
-- If the primary combo stalls, pivot to a reliable secondary threat or board presence.
-- Use token generators before combat; prioritize them when multiple are available.
-- Be wary of board wipes; keep a resilient backup plan for critical engines.
-- Assess the opponent’s win condition; adapt strategy, using board control if they rely on volume.
-- Spend resources on defense only when necessary; avoid if behind on primary combo setup.
-- Focus all resources on advancing the main plan; ignore generic board presence.
-- Activate abilities before casting spells when the ability costs no mana.
-- Create token fodder early to fuel sacrifice loops.
+- Early ramp, mana fixing, and land placement are essential before casting high‑cost spells.
+- Follow the deck’s stated strategy and primary win condition; let it guide all decisions.
+- Play cheap artifact creatures and token generators early for board presence and sacrifice fodder.
+- Use token makers with anthem effects to boost damage while providing fodder for combos.
+- Identify, protect, and safely deploy critical combo or engine pieces when ready.
+- Use cheap removal and board control promptly; adapt before casting expensive spells.
+- Attack whenever possible; prioritize abilities that deal damage or give utility.
+- Draw cards before using powerful abilities; maintain sufficient hand size for options.
+- Keep token sources in hand to ensure sacrifice fodder later.
+- Maintain a balanced mana base, avoiding color gaps for efficient casting.
+- Prioritize resource‑generating abilities over nonessential spells each turn.
+- Keep a turn open for token generation before spending mana on big spells.

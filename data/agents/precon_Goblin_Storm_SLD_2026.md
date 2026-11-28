@@ -23,9 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
+- Runs: 0 as the tested deck, 3 as an opponent
 - Fast model: 6 wins in 38 games (16%)
+- AI pilot: 0 wins in 10 games (0%)
 - Most impactful cards (fast model): Rundvelt Hordemaster (+40 pts), Witch's Mark (+32 pts), Skirk Prospector (+17 pts), Impulsive Pilferer (+16 pts), Sol Ring (+16 pts)
 - Worst cards (fast model): Goblin Matron (-33 pts), Haze of Rage (-32 pts), Roaming Throne (-23 pts), Conspicuous Snoop (-23 pts), Skullclamp (-18 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-11-28 04:44._
