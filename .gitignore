@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+
+# Local settings hold the AI endpoint and any API key: never commit them
+data/settings.json
+
+# Caches the app rebuilds on its own
+data/forge_cards.json
+data/art_cache.json
+data/scryfall_cache.json
+data/*.tmp
+data/tmp/
+
+# Local backups and exports
+data/*-before-*.db
+data/*.pdf
+build.log

@@ -1,0 +1,18 @@
+services:
+  mtgsim:
+    build: .
+    container_name: mtgsim
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/data
+    environment:
+      # Optional: link an AI here instead of in the Settings page.
+      # AI_BASE_URL: http://host.docker.internal:11434/v1   # Ollama on this PC
+      # AI_MODEL: your-model-name
+      # AI_API_KEY: ""
+      FORGE_HEAP_MB: "3072"        # memory per Forge worker
+      FORGE_GAME_TIMEOUT: "300"    # seconds before a game is called a draw
+    extra_hosts:
+      - "host.docker.internal:host-gateway"   # lets the container reach Ollama/vLLM on the host
+    restart: unless-stopped

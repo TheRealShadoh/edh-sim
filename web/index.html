@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EDH Deck Simulator</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">◆◆◆◆◆</span>Deck Simulator<small>Commander playtest table</small></div>
+  <nav id="nav">
+    <a href="#decks" data-v="decks">Decks</a>
+    <a href="#simulate" data-v="simulate">Simulate</a>
+    <a href="#gather" data-v="gather">Data gather</a>
+    <a href="#results" data-v="results">Results</a>
+    <a href="#dresults" data-v="dresults">Deck results</a>
+    <a href="#history" data-v="history">History</a>
+    <a href="#settings" data-v="settings">Settings</a>
+  </nav>
+  <div id="engineBadge" class="badges"></div>
+</header>
+<main id="app"></main>
+<div id="toast" class="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

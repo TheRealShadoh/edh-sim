@@ -1,0 +1,353 @@
+{
+ "name": "Gods",
+ "commanders": [
+  "Esika, God of the Tree // The Prismatic Bridge"
+ ],
+ "cards": [
+  {
+   "name": "Esika, God of the Tree // The Prismatic Bridge",
+   "qty": 1
+  },
+  {
+   "name": "Island",
+   "qty": 4
+  },
+  {
+   "name": "Mountain",
+   "qty": 4
+  },
+  {
+   "name": "Forest",
+   "qty": 4
+  },
+  {
+   "name": "Plains",
+   "qty": 4
+  },
+  {
+   "name": "Swamp",
+   "qty": 5
+  },
+  {
+   "name": "Purphoros, Bronze-Blooded",
+   "qty": 1
+  },
+  {
+   "name": "Mana Vault",
+   "qty": 1
+  },
+  {
+   "name": "Basalt Monolith",
+   "qty": 1
+  },
+  {
+   "name": "Artifact Mutation",
+   "qty": 1
+  },
+  {
+   "name": "Unexpected Results",
+   "qty": 1
+  },
+  {
+   "name": "Thraximundar",
+   "qty": 1
+  },
+  {
+   "name": "Anguished Unmaking",
+   "qty": 1
+  },
+  {
+   "name": "Assassin's Trophy",
+   "qty": 1
+  },
+  {
+   "name": "The Scarab God",
+   "qty": 1
+  },
+  {
+   "name": "Grim Monolith",
+   "qty": 1
+  },
+  {
+   "name": "Dreadbore",
+   "qty": 1
+  },
+  {
+   "name": "Decimate",
+   "qty": 1
+  },
+  {
+   "name": "Rings of Brighthearth",
+   "qty": 1
+  },
+  {
+   "name": "Plasm Capture",
+   "qty": 1
+  },
+  {
+   "name": "Clearwater Pathway // Murkwater Pathway",
+   "qty": 1
+  },
+  {
+   "name": "Riverglide Pathway // Lavaglide Pathway",
+   "qty": 1
+  },
+  {
+   "name": "Alrund, God of the Cosmos // Hakka, Whispering Raven",
+   "qty": 1
+  },
+  {
+   "name": "Arctic Treeline",
+   "qty": 1
+  },
+  {
+   "name": "Rimewood Falls",
+   "qty": 1
+  },
+  {
+   "name": "Glacial Floodplain",
+   "qty": 1
+  },
+  {
+   "name": "Highland Forest",
+   "qty": 1
+  },
+  {
+   "name": "Sulfurous Mire",
+   "qty": 1
+  },
+  {
+   "name": "Woodland Chasm",
+   "qty": 1
+  },
+  {
+   "name": "Volatile Fjord",
+   "qty": 1
+  },
+  {
+   "name": "Alpine Meadow",
+   "qty": 1
+  },
+  {
+   "name": "Ice Tunnel",
+   "qty": 1
+  },
+  {
+   "name": "Snowfield Sinkhole",
+   "qty": 1
+  },
+  {
+   "name": "The World Tree",
+   "qty": 1
+  },
+  {
+   "name": "Tergrid, God of Fright // Tergrid's Lantern",
+   "qty": 1
+  },
+  {
+   "name": "Toralf, God of Fury // Toralf's Hammer",
+   "qty": 1
+  },
+  {
+   "name": "Jorn, God of Winter // Kaldring, the Rimestaff",
+   "qty": 1
+  },
+  {
+   "name": "Reidane, God of the Worthy // Valkmira, Protector's Shield",
+   "qty": 1
+  },
+  {
+   "name": "Maja, Bretagard Protector",
+   "qty": 1
+  },
+  {
+   "name": "Svella, Ice Shaper",
+   "qty": 1
+  },
+  {
+   "name": "Birgi, God of Storytelling // Harnfel, Horn of Bounty",
+   "qty": 1
+  },
+  {
+   "name": "Pact of the Serpent",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1
+  },
+  {
+   "name": "Chromatic Lantern",
+   "qty": 1
+  },
+  {
+   "name": "Evolving Wilds",
+   "qty": 1
+  },
+  {
+   "name": "Kruphix, God of Horizons",
+   "qty": 1
+  },
+  {
+   "name": "Purphoros, God of the Forge",
+   "qty": 1
+  },
+  {
+   "name": "Domri Rade",
+   "qty": 1
+  },
+  {
+   "name": "Erebos, God of the Dead",
+   "qty": 1
+  },
+  {
+   "name": "Heliod, God of the Sun",
+   "qty": 1
+  },
+  {
+   "name": "Iroas, God of Victory",
+   "qty": 1
+  },
+  {
+   "name": "Keranos, God of Storms",
+   "qty": 1
+  },
+  {
+   "name": "Mogis, God of Slaughter",
+   "qty": 1
+  },
+  {
+   "name": "Nylea, God of the Hunt",
+   "qty": 1
+  },
+  {
+   "name": "Phenax, God of Deception",
+   "qty": 1
+  },
+  {
+   "name": "Tamiyo, Field Researcher",
+   "qty": 1
+  },
+  {
+   "name": "Thassa, God of the Sea",
+   "qty": 1
+  },
+  {
+   "name": "Xenagos, God of Revels",
+   "qty": 1
+  },
+  {
+   "name": "Commander's Sphere",
+   "qty": 1
+  },
+  {
+   "name": "Darksteel Ingot",
+   "qty": 1
+  },
+  {
+   "name": "Tymna the Weaver",
+   "qty": 1
+  },
+  {
+   "name": "Nicol Bolas, Planeswalker",
+   "qty": 1
+  },
+  {
+   "name": "Gilded Lotus",
+   "qty": 1
+  },
+  {
+   "name": "Bountiful Promenade",
+   "qty": 1
+  },
+  {
+   "name": "Luxury Suite",
+   "qty": 1
+  },
+  {
+   "name": "Sower of Temptation",
+   "qty": 1
+  },
+  {
+   "name": "Tezzeret, Master of Metal",
+   "qty": 1
+  },
+  {
+   "name": "Damnation",
+   "qty": 1
+  },
+  {
+   "name": "Ajani, the Greathearted",
+   "qty": 1
+  },
+  {
+   "name": "Gideon Blackblade",
+   "qty": 1
+  },
+  {
+   "name": "Training Center",
+   "qty": 1
+  },
+  {
+   "name": "Vault of Champions",
+   "qty": 1
+  },
+  {
+   "name": "Gregor, Shrewd Magistrate",
+   "qty": 1
+  },
+  {
+   "name": "Hansk, Slayer Zealot",
+   "qty": 1
+  },
+  {
+   "name": "Gisa's Favorite Shovel",
+   "qty": 1
+  },
+  {
+   "name": "Barkchannel Pathway // Tidechannel Pathway",
+   "qty": 1
+  },
+  {
+   "name": "Kaya the Inexorable",
+   "qty": 1
+  },
+  {
+   "name": "Valki, God of Lies // Tibalt, Cosmic Impostor",
+   "qty": 1
+  },
+  {
+   "name": "Glittering Frost",
+   "qty": 1
+  },
+  {
+   "name": "Kolvori, God of Kinship // The Ringhart Crest",
+   "qty": 1
+  },
+  {
+   "name": "Path to the World Tree",
+   "qty": 1
+  },
+  {
+   "name": "Ravenform",
+   "qty": 1
+  },
+  {
+   "name": "Search for Glory",
+   "qty": 1
+  },
+  {
+   "name": "Feed the Serpent",
+   "qty": 1
+  },
+  {
+   "name": "Crippling Fear",
+   "qty": 1
+  }
+ ],
+ "source": "https://moxfield.com/decks/dcuo5kC1kUqk_5gkUpNnCg",
+ "theme": "",
+ "strategy": "Get your commander out \"The Prismatic Bridge\" as quickly as possible, start flipping on upkeep to get threats out, use planewalker abilities and spells to try and keep the threats to you from killing you. If possible use \"The World Tree\"''s ability to get all your Gods out and win.",
+ "id": "gods-ec8f04",
+ "created": 1795822617
+}

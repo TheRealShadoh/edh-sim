@@ -1,0 +1,326 @@
+"""AI pilot: an LLM makes the deck's decisions while Forge enforces the rules.
+
+The Java side (pilot/forge-pilot.jar) asks this module what to do at each decision point:
+keep or mulligan, and which legal spell or ability to play in the pilot's main phases.
+Every decision is logged. After each game a reviewer pass reads the log, lists mistakes and
+writes lessons into plain-text notes the pilot reads before its next game:
+    data/pilot/soul.md            what it has learned about playing Commander in general
+    data/pilot/decks/<deck>.md    what it has learned about one deck
+"""
+from __future__ import annotations
+
+import json
+import re
+import threading
+import time
+from pathlib import Path
+
+from . import agent, cards, config, llm
+
+PILOT_DIR = config.DATA_DIR / "pilot"
+DECK_NOTES = PILOT_DIR / "decks"
+NOTES_CAP = 2800            # characters kept in soul.md before the AI condenses it
+SESSIONS: dict[str, dict] = {}
+_lock = threading.Lock()
+
+SOUL_SEED = """# Pilot notes (general)
+
+Lessons the AI pilot has written for itself after reviewing its games. Edit freely: the pilot
+reads this file before every game.
+
+- Follow the deck owner's stated strategy before generic "good stuff" plays.
+- Ramp and card draw early; hold nothing that advances the plan when the mana is there.
+"""
+
+
+def jar_path() -> Path | None:
+    for p in (config.ROOT / "pilot" / "forge-pilot.jar",):
+        if p.exists():
+            return p
+    return None
+
+
+def available() -> bool:
+    return bool(config.forge_available() and jar_path() and llm.configured())
+
+
+# ---------------------------------------------------------------- notes
+def _slug(deck_id: str) -> str:
+    return re.sub(r"[^a-zA-Z0-9_-]+", "_", deck_id)[:80]
+
+
+def soul_path() -> Path:
+    PILOT_DIR.mkdir(parents=True, exist_ok=True)
+    p = PILOT_DIR / "soul.md"
+    if not p.exists():
+        p.write_text(SOUL_SEED, "utf-8")
+    return p
+
+
+def deck_notes_path(deck_id: str) -> Path:
+    DECK_NOTES.mkdir(parents=True, exist_ok=True)
+    return DECK_NOTES / f"{_slug(deck_id)}.md"
+
+
+def read_notes(deck_id: str | None = None) -> dict:
+    out = {"soul": soul_path().read_text("utf-8")}
+    if deck_id:
+        out["deck"] = agent.load(deck_id)["Lessons learned"]     # per-deck lessons live in the deck's agent file
+    return out
+
+
+def write_notes(kind: str, text: str, deck_id: str | None = None):
+    p = soul_path() if kind == "soul" else deck_notes_path(deck_id or "")
+    p.write_text(text, "utf-8")
+
+
+def _append_lessons(path: Path, header: str, lessons: list[str]):
+    lessons = [l.strip().lstrip("-• ").strip() for l in lessons if l and l.strip()]
+    if not lessons:
+        return
+    text = path.read_text("utf-8") if path.exists() else header
+    have = text.lower()
+    new = [l for l in lessons if l.lower()[:60] not in have]
+    if not new:
+        return
+    text = text.rstrip() + "\n" + "\n".join(f"- {l}" for l in new) + "\n"
+    if len(text) > NOTES_CAP or sum(1 for l in text.splitlines() if l.startswith("- ")) > 16:
+        text = _condense(text, header)
+    path.write_text(text, "utf-8")
+
+
+def _condense(text: str, header: str) -> str:
+    """Notes grew past the cap: have the model merge duplicates; fall back to dropping the oldest lines."""
+    try:
+        out = llm.chat([{"role": "system", "content": "You maintain a pilot's lessons file for Magic: The Gathering Commander. "
+                         "Rewrite the notes below as at most 12 bullet points of at most 22 words each: merge duplicates, keep the most specific and "
+                         "most often repeated lessons, most important first, drop anything contradicted by later lines. Output only the bullets."},
+                        {"role": "user", "content": text}], max_tokens=900, timeout=150)
+        bullets = [l for l in out.splitlines() if l.strip().startswith(("-", "*", "•"))]
+        if len(bullets) >= 3:
+            return header.rstrip() + "\n\n" + "\n".join("- " + b.strip().lstrip("-*• ").strip() for b in bullets[:12]) + "\n"
+    except Exception:
+        pass
+    lines = text.splitlines()
+    head = [l for l in lines if not l.startswith("- ")]
+    bullets = [l for l in lines if l.startswith("- ")]
+    return "\n".join(head).rstrip() + "\n" + "\n".join(bullets[-12:]) + "\n"
+
+
+# ---------------------------------------------------------------- sessions and decisions
+def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None) -> dict:
+    notes = read_notes(deck["id"])
+    s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
+         "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-2500:], "games": {}, "game": 0,
+         "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
+    with _lock:
+        SESSIONS[session_id] = s
+    return s
+
+
+def close_session(session_id: str):
+    SESSIONS.pop(session_id, None)
+
+
+def _card_text(name: str) -> str:
+    found, _ = cards.lookup([name], allow_network=False)
+    c = found.get(name)
+    if not c:
+        return name
+    cost = "".join("{" + x + "}" for x in c["cost"])
+    text = c["oracle"].split("\n//\n")[0].replace("\n", " ")
+    return f"{name} {cost} [{c['type_line']}{' ' + c['pt'] if c.get('pt') else ''}] {text[:230]}"
+
+
+def _system(s: dict) -> str:
+    plan = s.get("plan") or {}
+    plan_txt = ""
+    if plan:
+        plan_txt = (f"\nPlan cards in this deck. Win cards: {', '.join(plan.get('win') or []) or 'none named'}. "
+                    f"Key pieces: {', '.join(plan.get('key') or []) or 'none'}. "
+                    f"Enablers: {', '.join((plan.get('enablers') or [])[:25]) or 'none'}.")
+    return ("You are piloting a Commander (EDH) deck in a real four-player game. A rules engine enforces the rules and only "
+            "offers you legal plays; it also handles land drops, targets, payments, combat and responses. Your job is to pick "
+            "the play that best follows the deck owner's strategy.\n"
+            f"Deck: {s['deck_name']}.\nOwner's strategy: {s['strategy'] or 'none given: play to win sensibly.'}{plan_txt}\n"
+            f"\nYour own lessons from earlier games (general):\n{s['soul'] or '(none yet)'}\n"
+            f"\nYour lessons for this deck:\n{s['deck_notes'] or '(none yet)'}\n"
+            '\nReply with JSON only: {"choice": <option number, or "pass">, "why": "<one short sentence>"}. '
+            "Pass only when holding everything is better than every option. You are asked again after each play, "
+            "so choose the single best next play.")
+
+
+def _state_text(d: dict) -> str:
+    me = d["me"]
+    hand = "\n".join("  - " + _card_text(n) for n in me["hand"]) or "  (empty)"
+    opp = "\n".join(f"  - {re.sub(r'^Ai.[0-9]+.-', '', o['name'])}: life {o['life']}, {o['hand']} cards in hand, {o['lands']} lands, board: "
+                    f"{', '.join(o['board'][:14]) or 'empty'}" for o in d["opponents"])
+    return (f"Round {d.get('round') or d['turn']}, {d['phase']}. Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
+            f"Cards in library: {me['library']}, graveyard: {me['graveyard']}.\n"
+            f"Commander still in the command zone: {', '.join(me['command']) or 'none (already out or unavailable)'}.\n"
+            f"Your board (non-land): {', '.join(me['board'][:24]) or 'empty'}.\nYour hand:\n{hand}\nOpponents:\n{opp}")
+
+
+def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
+    t = time.time()
+    try:
+        raw = llm.chat([{"role": "system", "content": _system(s)}, {"role": "user", "content": user}],
+                       max_tokens=max_tokens, timeout=200, temperature=0.2, think=False)
+    except Exception:
+        s["fallbacks"] += 1
+        return None
+    finally:
+        s["calls"] += 1
+        s["secs"] += time.time() - t
+    m = re.search(r"\{.*?\}", raw, re.S)
+    if not m:
+        s["fallbacks"] += 1
+        return None
+    try:
+        return json.loads(m.group(0))
+    except Exception:
+        mm = re.search(r'"choice"\s*:\s*"?(\w+)', raw)
+        if mm:
+            return {"choice": mm.group(1), "why": ""}
+        s["fallbacks"] += 1
+        return None
+
+
+def decide(d: dict) -> str:
+    """Called by the Forge pilot hook. Returns plain text: an option number, 'pass', 'keep', 'mull' or 'ai'."""
+    s = SESSIONS.get(d.get("session", ""))
+    if not s:
+        return "ai"
+    kind = d.get("type")
+    if kind == "start":
+        s["game"] = int(d.get("game", 0))
+        s["games"][s["game"]] = []
+        return "ok"
+    log = s["games"].setdefault(int(d.get("game", s["game"])), [])
+    if kind == "mulligan":
+        me = d["me"]
+        size = len(me["hand"])
+        user = (f"Opening hand decision ({size} cards; a mulligan draws a new 7 and puts {d.get('cards_to_return', 0) + 1} on the bottom).\n"
+                "Hand:\n" + "\n".join("  - " + _card_text(n) for n in me["hand"]) +
+                '\nReply with JSON only: {"choice": "keep" or "mulligan", "why": "<one short sentence>"}')
+        ans = _ask(s, user)
+        ai = "keep" if d.get("ai_keep") else "mull"
+        choice = str((ans or {}).get("choice", "")).lower()
+        out = "keep" if choice.startswith("keep") else "mull" if choice.startswith("mull") else ai
+        log.append({"type": "mulligan", "turn": 0, "hand": me["hand"], "pick": out, "why": (ans or {}).get("why", ""),
+                    "engine": ai, "by": "pilot" if ans else "engine"})
+        return out
+    if kind == "play":
+        opts = d["options"]
+        lines = []
+        for o in opts:
+            label = "Cast" if o["kind"] == "cast" else "Activate an ability of"
+            extra = "" if o["kind"] == "cast" else f" ({o['text'][:140]})"
+            lines.append(f"  {o['i']}: {label} {_card_text(o['card'])}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]"))
+        ai_pick = d.get("ai_pick", -1)
+        hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
+        user = _state_text(d) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
+        ans = _ask(s, user)
+        out, why = "ai", ""
+        if ans is not None:
+            choice = str(ans.get("choice", "")).strip().lower()
+            why = str(ans.get("why", ""))[:240]
+            if choice.startswith("pass"):
+                out = "pass"
+            elif choice.lstrip("-").isdigit() and 0 <= int(choice) < len(opts):
+                out = str(int(choice))
+        picked = opts[int(out)]["card"] if out.isdigit() else ("(pass)" if out == "pass" else (opts[ai_pick]["card"] if ai_pick >= 0 else "(pass)"))
+        engine_card = opts[ai_pick]["card"] if ai_pick >= 0 else "(pass)"
+        if out != "ai" and picked != engine_card:
+            s["overrides"] += 1
+        log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
+                    "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [o["card"] for o in opts],
+                    "pick": picked, "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
+        return out
+    return "ai"
+
+
+# ---------------------------------------------------------------- post-game review
+REVIEW_SYS = (
+    "You are a strict Magic: The Gathering Commander coach reviewing one finished game for the deck named below. "
+    "The game was run by a rules engine, so illegal plays cannot have happened; under rules_flags list only things in the log "
+    "that look like the engine mishandled a card. Identify real mistakes in the deck's play and say what the better play was. "
+    "Judge the play against the owner's strategy. Be specific: name cards and rounds. If the log does not show hands, do not "
+    "guess at cards that were never played. Reply with JSON only:\n"
+    '{"summary": "<two sentences on how the game went for this deck>", '
+    '"mistakes": [{"round": <number>, "what": "<the play>", "better": "<what should have happened>"}], '
+    '"rules_flags": ["<anything that looked wrong with the rules handling>"], '
+    '"lessons_deck": ["<lesson specific to piloting this deck>"], "lessons_general": ["<lesson that applies to any deck>"]}\n'
+    "At most 5 mistakes, 3 deck lessons and 2 general lessons. Each lesson is one sentence of at most 20 words that names the "
+    "cards involved; skip any lesson that is generic advice. Use empty lists when there is nothing worth saying."
+)
+
+
+def _transcript(replay: dict, max_lines: int = 220) -> str:
+    seats = replay["seats"]
+    hero = replay["hero_seat"]
+    name = lambda k: ("YOU" if k == hero else seats[k - 1]["name"]) if 0 < k <= len(seats) else "?"
+    lines, rnd = [], 0
+    for e in replay["events"]:
+        t = e[0]
+        if t == "t":
+            if e[2] != rnd and e[1] == hero or e[2] > rnd:
+                rnd = max(rnd, e[2])
+            lines.append(f"R{e[2]} {name(e[1])}'s turn")
+        elif t == "l" and e[1] == hero:
+            lines.append(f"  YOU play land {e[2]}")
+        elif t == "c":
+            lines.append(f"  {name(e[1])} casts {e[2]}")
+        elif t == "g" and (e[1] == hero or e[3]):
+            lines.append(f"  {name(e[1])}'s {e[2]} {'triggers' if e[3] else 'is activated'}" + (f" (target: {e[4]})" if len(e) > 4 and e[4] else ""))
+        elif t == "e":
+            lines.append(f"  {name(e[1])} gets {e[2]} onto the battlefield without casting it" + (f" (taken from {name(e[3])})" if e[3] else ""))
+        elif t == "a":
+            lines.append(f"  {name(e[1])} attacks {name(e[3]) if e[3] else 'a planeswalker'} with {', '.join(e[2][:5])}")
+        elif t == "h" and abs(e[3] - e[2]) >= 3:
+            lines.append(f"  {name(e[1])} life {e[2]} -> {e[3]}")
+        elif t == "z":
+            lines.append(f"  {e[1]} leaves the battlefield")
+        elif t == "x":
+            lines.append(f"  {name(e[1])} is out ({e[2]})")
+        elif t == "w":
+            lines.append(f"  {name(e[1])} wins")
+    if len(lines) > max_lines:
+        lines = lines[:max_lines // 2] + ["  ... (middle of the game omitted) ..."] + lines[-max_lines // 2:]
+    return "\n".join(lines)
+
+
+def review_game(replay: dict, deck: dict, strategy: str, decisions: list[dict] | None, learn: bool) -> dict:
+    """One reviewer pass over a finished game. With `learn`, lessons are appended to the notes files."""
+    parts = [f"Deck under review: {deck['name']} (commander: {', '.join(deck.get('commanders') or [])}).",
+             f"Owner's strategy: {strategy or 'none given'}.",
+             f"Result: the deck {'WON' if replay.get('won') else 'LOST'} in round {replay.get('rounds')}. Pilot: "
+             + ("an AI pilot (its decisions and hands are listed below)." if decisions else "the engine's built-in AI (hands are not visible in the log)."),
+             "\nGame log (R = round):\n" + _transcript(replay)]
+    if decisions:
+        dl = []
+        for x in decisions[-70:]:
+            if x["type"] == "mulligan":
+                dl.append(f"Opening hand {x['hand']} -> {x['pick']} ({x['why']})")
+            else:
+                dl.append(f"R{x['turn']} hand {x['hand']} | options {x['options']} | chose {x['pick']}"
+                          + (f" (engine AI preferred {x['engine']})" if x["engine"] != x["pick"] else "") + (f" because {x['why']}" if x["why"] else ""))
+        parts.append("\nThe pilot's decisions:\n" + "\n".join(dl))
+    try:
+        raw = llm.chat([{"role": "system", "content": REVIEW_SYS}, {"role": "user", "content": "\n".join(parts)}],
+                       max_tokens=900, timeout=240, temperature=0.2)
+        m = re.search(r"\{.*\}", raw, re.S)
+        data = json.loads(m.group(0)) if m else {}
+    except Exception as ex:
+        return {"error": str(ex)[:200]}
+    out = {"summary": str(data.get("summary", ""))[:500],
+           "mistakes": [{"round": x.get("round"), "what": str(x.get("what", ""))[:240], "better": str(x.get("better", ""))[:240]}
+                        for x in (data.get("mistakes") or [])[:5] if isinstance(x, dict)],
+           "rules_flags": [str(x)[:240] for x in (data.get("rules_flags") or [])[:4] if x],
+           "lessons_deck": [str(x)[:240] for x in (data.get("lessons_deck") or [])[:3] if x],
+           "lessons_general": [str(x)[:240] for x in (data.get("lessons_general") or [])[:2] if x]}
+    if learn:
+        with _lock:
+            agent.add_lessons(deck["id"], deck["name"], out["lessons_deck"])
+            _append_lessons(soul_path(), SOUL_SEED, out["lessons_general"])
+    return out

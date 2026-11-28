@@ -1,0 +1,376 @@
+{
+ "name": "Nates Borg Deck",
+ "commanders": [
+  "The Borg Queen"
+ ],
+ "cards": [
+  {
+   "name": "The Borg Queen",
+   "qty": 1
+  },
+  {
+   "name": "Academy Ruins",
+   "qty": 1
+  },
+  {
+   "name": "Ambulatory Reactor",
+   "qty": 1
+  },
+  {
+   "name": "Ancient Den",
+   "qty": 1
+  },
+  {
+   "name": "Anguished Unmaking",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Sanctum",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1
+  },
+  {
+   "name": "Auton Soldier",
+   "qty": 1
+  },
+  {
+   "name": "Basalt Monolith",
+   "qty": 1
+  },
+  {
+   "name": "Battle of Wolf 359",
+   "qty": 1
+  },
+  {
+   "name": "Bitter Triumph",
+   "qty": 1
+  },
+  {
+   "name": "Borg Incursion",
+   "qty": 1
+  },
+  {
+   "name": "Borg Scout Sphere",
+   "qty": 1
+  },
+  {
+   "name": "Caves of Koilos",
+   "qty": 1
+  },
+  {
+   "name": "Choked Estuary",
+   "qty": 1
+  },
+  {
+   "name": "Clever Concealment",
+   "qty": 1
+  },
+  {
+   "name": "Co-Option Adjutant",
+   "qty": 1
+  },
+  {
+   "name": "Command Subadjunct",
+   "qty": 1
+  },
+  {
+   "name": "Command Tower",
+   "qty": 1
+  },
+  {
+   "name": "Conquest Mission",
+   "qty": 1
+  },
+  {
+   "name": "Contaminated Landscape",
+   "qty": 1
+  },
+  {
+   "name": "Cyberdrive Awakener",
+   "qty": 1
+  },
+  {
+   "name": "Cybermen Squadron",
+   "qty": 1
+  },
+  {
+   "name": "Darksteel Citadel",
+   "qty": 1
+  },
+  {
+   "name": "Death Is Irrelevant",
+   "qty": 1
+  },
+  {
+   "name": "Disallow",
+   "qty": 1
+  },
+  {
+   "name": "Dispatch",
+   "qty": 1
+  },
+  {
+   "name": "Drowned Catacomb",
+   "qty": 1
+  },
+  {
+   "name": "Eclipsed Steppe",
+   "qty": 1
+  },
+  {
+   "name": "Emergency Regeneration",
+   "qty": 1
+  },
+  {
+   "name": "Ephemerate",
+   "qty": 1
+  },
+  {
+   "name": "Etherium Sculptor",
+   "qty": 1
+  },
+  {
+   "name": "Everflowing Chalice",
+   "qty": 1
+  },
+  {
+   "name": "Exotic Orchard",
+   "qty": 1
+  },
+  {
+   "name": "Extraction Integrant",
+   "qty": 1
+  },
+  {
+   "name": "Fateful Discovery",
+   "qty": 1
+  },
+  {
+   "name": "Forsaken Monument",
+   "qty": 1
+  },
+  {
+   "name": "Glacial Fortress",
+   "qty": 1
+  },
+  {
+   "name": "Goldmire Bridge",
+   "qty": 1
+  },
+  {
+   "name": "Island",
+   "qty": 4
+  },
+  {
+   "name": "Isolated Chapel",
+   "qty": 1
+  },
+  {
+   "name": "Jurati, Cordial Queen",
+   "qty": 1
+  },
+  {
+   "name": "Kappa Cannoneer",
+   "qty": 1
+  },
+  {
+   "name": "Locutus of Borg",
+   "qty": 1
+  },
+  {
+   "name": "Locutus, the One Who Speaks",
+   "qty": 1
+  },
+  {
+   "name": "Master of Etherium",
+   "qty": 1
+  },
+  {
+   "name": "Morphic Pool",
+   "qty": 1
+  },
+  {
+   "name": "One, Borg Evolved",
+   "qty": 1
+  },
+  {
+   "name": "Organic Extinction",
+   "qty": 1
+  },
+  {
+   "name": "Padeem, Consul of Innovation",
+   "qty": 1
+  },
+  {
+   "name": "Path of Ancestry",
+   "qty": 1
+  },
+  {
+   "name": "Plains",
+   "qty": 4
+  },
+  {
+   "name": "Port Town",
+   "qty": 1
+  },
+  {
+   "name": "Prairie Stream",
+   "qty": 1
+  },
+  {
+   "name": "Primary Unimatrix Adjunct",
+   "qty": 1
+  },
+  {
+   "name": "Razortide Bridge",
+   "qty": 1
+  },
+  {
+   "name": "Reclamation Specialist",
+   "qty": 1
+  },
+  {
+   "name": "Rogue's Passage",
+   "qty": 1
+  },
+  {
+   "name": "Seat of the Synod",
+   "qty": 1
+  },
+  {
+   "name": "Shineshadow Snarl",
+   "qty": 1
+  },
+  {
+   "name": "Shuri, Wakandan Inventor",
+   "qty": 1
+  },
+  {
+   "name": "Simulacrum Synthesizer",
+   "qty": 1
+  },
+  {
+   "name": "Skullclamp",
+   "qty": 1
+  },
+  {
+   "name": "Skycloud Expanse",
+   "qty": 1
+  },
+  {
+   "name": "Sol Ring",
+   "qty": 1
+  },
+  {
+   "name": "Spire of Industry",
+   "qty": 1
+  },
+  {
+   "name": "Springleaf Drum",
+   "qty": 1
+  },
+  {
+   "name": "Stoic Rebuttal",
+   "qty": 1
+  },
+  {
+   "name": "Stroke of Midnight",
+   "qty": 1
+  },
+  {
+   "name": "Sunken Hollow",
+   "qty": 1
+  },
+  {
+   "name": "Supplementation Node",
+   "qty": 1
+  },
+  {
+   "name": "Swamp",
+   "qty": 4
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Dominance",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Progress",
+   "qty": 1
+  },
+  {
+   "name": "Tempered Steel",
+   "qty": 1
+  },
+  {
+   "name": "Tezzeret, Master of the Bridge",
+   "qty": 1
+  },
+  {
+   "name": "The Immortal Sun",
+   "qty": 1
+  },
+  {
+   "name": "Thirst for Knowledge",
+   "qty": 1
+  },
+  {
+   "name": "Thought Monitor",
+   "qty": 1
+  },
+  {
+   "name": "Thoughtcast",
+   "qty": 1
+  },
+  {
+   "name": "Toxic Deluge",
+   "qty": 1
+  },
+  {
+   "name": "Transwarp Hub",
+   "qty": 1
+  },
+  {
+   "name": "Type-03 Borg Vessel",
+   "qty": 1
+  },
+  {
+   "name": "Underground River",
+   "qty": 1
+  },
+  {
+   "name": "Unwinding Clock",
+   "qty": 1
+  },
+  {
+   "name": "Urza, Chief Artificer",
+   "qty": 1
+  },
+  {
+   "name": "Urza, Prince of Kroog",
+   "qty": 1
+  },
+  {
+   "name": "V\u00f5x, Child of the Collective",
+   "qty": 1
+  },
+  {
+   "name": "Wayfarer's Bauble",
+   "qty": 1
+  }
+ ],
+ "theme": "Borg creature type / Artifacts / Steal opponents creatures with Assimilate",
+ "strategy": "The deck is the We Are the Borg precon (Esper: white-blue-black); Assimilate is its signature mechanic. The plan is to go wide with artifact creatures, land The Borg Queen, and steal your opponents' creatures.\n\nHow the engine works\n\nThe Queen is an anthem and a thief. Her static ability hands every artifact creature on your side +2/+2, and each time she enters or attacks, one opponent digs through their library to the first creature card, which you assimilate. \nplaygroup\naetherhub\nAssimilated creatures arrive pre-buffed. A stolen creature lands on your side with a +1/+1 counter as a Borg artifact creature, which means the Queen's +2/+2 applies to it too. \nmtgoracle\nBorg tokens fill the board. Alongside the library theft, the list floods the table with 1/1 Borg tokens, each a 3/3 once the Queen is out. \nmtgoracle\n\nGame plan\n\nEarly game: ramp. At seven mana, the Queen is awkward, and an opening hand with her but no acceleration isn't a keep. Your bridge to her is Queen's Diamond, Everflowing Chalice, Astral Cornucopia, and the Talismans. \nelderdecks\nMid game: build the board. Deploy cheap artifact creatures and token makers so the anthem has bodies to pump the moment she lands. Skullclamp, which is in the list, turns 1/1 tokens into cards.\nLate game: cast the Queen and attack every turn. Each attack is another free creature. Aim the trigger at whoever runs the biggest creatures.\n\nThings to watch\n\nProtect the Queen. Commander tax on a seven-drop is hard to recover from, so hold Disallow or similar for removal aimed at her.\nDon't overextend into board wipes. Your whole army is artifact creatures, so mass artifact removal hits you twice as hard.\nAssimilation is random. You get the first creature off the top, which may be a mana dork. Treat it as value, not a targeted answer.",
+ "id": "nates-borg-deck-9d37bf",
+ "created": 1795819750
+}
