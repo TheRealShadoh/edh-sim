@@ -145,7 +145,7 @@ def _system(s: dict) -> str:
             f"Deck: {s['deck_name']}.\nOwner's strategy: {s['strategy'] or 'none given: play to win sensibly.'}{plan_txt}\n"
             f"\nYour own lessons from earlier games (general):\n{s['soul'] or '(none yet)'}\n"
             f"\nYour lessons for this deck:\n{s['deck_notes'] or '(none yet)'}\n"
-            '\nReply with JSON only: {"choice": <option number, or "pass">, "why": "<one short sentence>"}. '
+            '\nReply with JSON only: {"choice": <option number, or "pass">, "why": "<reason in at most 8 words>"}. '
             "Pass only when holding everything is better than every option. You are asked again after each play, "
             "so choose the single best next play.")
 
@@ -202,7 +202,7 @@ def decide(d: dict) -> str:
         size = len(me["hand"])
         user = (f"Opening hand decision ({size} cards; a mulligan draws a new 7 and puts {d.get('cards_to_return', 0) + 1} on the bottom).\n"
                 "Hand:\n" + "\n".join("  - " + _card_text(n) for n in me["hand"]) +
-                '\nReply with JSON only: {"choice": "keep" or "mulligan", "why": "<one short sentence>"}')
+                '\nReply with JSON only: {"choice": "keep" or "mulligan", "why": "<reason in at most 8 words>"}')
         ans = _ask(s, user)
         ai = "keep" if d.get("ai_keep") else "mull"
         choice = str((ans or {}).get("choice", "")).lower()

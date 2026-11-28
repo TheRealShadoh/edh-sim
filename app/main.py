@@ -14,7 +14,7 @@ app = FastAPI(title="EDH Deck Simulator")
 def status():
     s = config.load_settings()
     return {"forge": forge.info(), "cpus": jobs.cpu_count(),
-            "default_parallel": {"fast": jobs.default_parallel("fast"), "forge": jobs.default_parallel("forge")},
+            "default_parallel": {"fast": jobs.default_parallel("fast"), "forge": jobs.default_parallel("forge"), "pilot": jobs.default_parallel("pilot")},
             "ai": {"configured": llm.configured(), "model": s["ai_model"], "base_url": s["ai_base_url"]},
             "online": config.ALLOW_NETWORK, "precons": len(decks.list_precons()),
             "pilot": {"available": pilot.available(), "jar": bool(pilot.jar_path())}}

@@ -43,6 +43,9 @@ def default_parallel(engine: str) -> int:
         except Exception:
             pass
         return max(1, min(cap, n // 2))
+    if engine == "pilot":
+        # each table waits on the model between plays, so several tables keep the model server busy; one game per table
+        return max(1, min(4, default_parallel("forge")))
     return max(1, n - 1)
 
 
@@ -281,25 +284,35 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                                                              else f"Forge engine: about {avg:.0f}s per game"))
             want = run["params"].get("review_games")
             want = (games if pilot_ctx else 3) if want in (None, "") else int(want)
+            # Reviews for every one of your decks at this table run side by side: the model server handles them together.
+            jobs_ = []
             if llm.configured() and run["params"].get("use_ai", True) and len(run["_reviews"]) < want and not run.get("cancel"):
-                if pilot_ctx:
-                    _progress(run, engine_name, n_done, games, f"Reviewing game {n_done} and writing lessons")
-                rv = pilot.review_game(rep, dict(info[hero_id], id=hero_id), run.get("_strategy", ""), decisions, learn=bool(pilot_ctx))
-                rv.update(game=n_done, replay=idx, won=game["won"], rounds=game["turns"], engine=engine_name)
-                with lock:
-                    run["_reviews"].append(rv)
-            # the same review, from the seat of each of your other decks at the table: their lessons are saved too
+                def hero_review():
+                    rv = pilot.review_game(rep, dict(info[hero_id], id=hero_id), run.get("_strategy", ""), decisions, learn=bool(pilot_ctx))
+                    rv.update(game=n_done, replay=idx, won=game["won"], rounds=game["turns"], engine=engine_name)
+                    with lock:
+                        run["_reviews"].append(rv)
+                jobs_.append(hero_review)
             if others and llm.configured() and run["params"].get("use_ai", True) and not run.get("cancel"):
                 for seat, osess in others.items():
-                    dk = res_by_id[osess["deck_id"]]["deck"]
-                    _progress(run, engine_name, n_done, games, f"Reviewing game {n_done} for {dk['name']}")
-                    odec = list(osess["games"].get(osess["game"], []))
-                    orep = dict(rep, hero_seat=seat, won=g["winner"] == seat, decisions=odec)
-                    rv = pilot.review_game(orep, dict(info[osess["deck_id"]], id=osess["deck_id"]), osess["strategy"], odec, learn=True)
-                    rv.update(game=n_done, replay=idx, won=g["winner"] == seat, rounds=game["turns"], engine=engine_name,
-                              deck_id=osess["deck_id"], deck=dk["name"])
-                    with lock:
-                        run["_opp_reviews"].append(rv)
+                    def opp_review(seat=seat, osess=osess):
+                        dk = res_by_id[osess["deck_id"]]["deck"]
+                        odec = list(osess["games"].get(osess["game"], []))
+                        orep = dict(rep, hero_seat=seat, won=g["winner"] == seat, decisions=odec)
+                        rv = pilot.review_game(orep, dict(info[osess["deck_id"]], id=osess["deck_id"]), osess["strategy"], odec, learn=True)
+                        rv.update(game=n_done, replay=idx, won=g["winner"] == seat, rounds=game["turns"], engine=engine_name,
+                                  deck_id=osess["deck_id"], deck=dk["name"])
+                        with lock:
+                            run["_opp_reviews"].append(rv)
+                    jobs_.append(opp_review)
+            if jobs_:
+                if pilot_ctx:
+                    _progress(run, engine_name, n_done, games, f"Reviewing game {n_done} and writing lessons")
+                ths = [threading.Thread(target=j, daemon=True) for j in jobs_]
+                for t_ in ths:
+                    t_.start()
+                for t_ in ths:
+                    t_.join()
         got = b.run(on_game, should_stop=lambda: bool(run.get("cancel")))
         # Forge occasionally crashes mid-batch on a card interaction; play the missing games in a fresh JVM
         retries = 0
@@ -491,7 +504,7 @@ def _execute(run: dict):
             notes.append("The AI pilot was skipped: it needs a linked AI model (Settings) and the pilot add-on.")
         if (engine == "pilot" or (engine == "all" and pilot.available())) and not run.get("cancel"):
             pilot_games = games if engine == "pilot" else eng_param("pilot", "games", 5)
-            par = (eng_param("pilot", "parallel", 0) if engine == "all" else int(p.get("parallel") or 0)) or 1
+            par = (eng_param("pilot", "parallel", 0) if engine == "all" else int(p.get("parallel") or 0)) or default_parallel("pilot")
             agg = _run_forge(run, hero_res, opp_res, pilot_games, pod, par, notes, pilot_ctx={"strategy": strategy, "plan": plan, "plans": plans})
             if agg["games"]:
                 sims["pilot"] = summarize(agg, names, "pilot")
