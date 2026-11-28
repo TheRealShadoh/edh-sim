@@ -364,9 +364,10 @@ views.gather = async () => {
     const g = await api("/api/gather"); if (location.hash.slice(1).split("=")[0] !== "gather") return;
     const runs = g.log.filter(x => x.kind === "run");
     const sig = [g.running, g.phase, g.stop, g.log.length, g.current && g.current.run].join("|");
-    const liveOnly = draw.sig === sig && g.running;
+    const same = draw.sig === sig && $("#gLive");
     draw.sig = sig;
-    if (liveOnly) { $("#gLive").innerHTML = live(g); bind(g); return; }
+    if (same && !g.running) return;                 // idle: leave the form alone so choices aren't reset
+    if (same) { $("#gLive").innerHTML = live(g); bind(g); return; }
     app.innerHTML = pagehead("Data gather", "Keep your decks playing each other so their records, lessons and recommendations keep growing.") + `
     <div id="gLive">${g.running ? live(g) : form(g)}</div>
     ${g.started ? `<div class="card" style="margin-top:1rem"><h2>${g.running ? "So far" : "Last gather"}</h2>
