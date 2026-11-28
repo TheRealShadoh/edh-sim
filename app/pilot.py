@@ -308,7 +308,7 @@ def review_game(replay: dict, deck: dict, strategy: str, decisions: list[dict] |
         parts.append("\nThe pilot's decisions:\n" + "\n".join(dl))
     try:
         raw = llm.chat([{"role": "system", "content": REVIEW_SYS}, {"role": "user", "content": "\n".join(parts)}],
-                       max_tokens=900, timeout=240, temperature=0.2)
+                       max_tokens=900, timeout=240, temperature=0.2, think=False)     # light reasoning: a review per deck per game adds up
         m = re.search(r"\{.*\}", raw, re.S)
         data = json.loads(m.group(0)) if m else {}
     except Exception as ex:
