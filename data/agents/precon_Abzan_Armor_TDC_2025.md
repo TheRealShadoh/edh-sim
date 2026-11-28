@@ -24,10 +24,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 177 wins in 337 games (53%)
-- Forge engine: 2 wins in 3 games (67%)
-- AI pilot: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Felothar the Steadfast (+40 pts), Blight Pile (+16 pts), Indulging Patrician (+14 pts), Carven Caryatid (+12 pts), Zetalpa, Primal Dawn (+15 pts)
-- Worst cards (fast model): Tip the Scales (-43 pts), Expel the Interlopers (-46 pts), Wall of Reverence (-11 pts), Feed the Swarm (-10 pts), Wall of Omens (-10 pts)
+- Fast model: 5 wins in 37 games (14%)
+- Forge engine: 4 wins in 25 games (16%)
+- Most impactful cards (real games): Weathered Sentinels (+32 pts)
+- Worst cards (real games): Swords to Plowshares (-18 pts), Crashing Drawbridge (-5 pts), Indulging Patrician (-2 pts)
+- Most impactful cards (fast model): Walking Bulwark (+27 pts), Reunion of the House (+26 pts), Staff of Compleation (+22 pts), Welcoming Vampire (+18 pts), Indulging Patrician (+15 pts)
+- Worst cards (fast model): Anguished Unmaking (-33 pts), Slaughter the Strong (-32 pts), Wall of Blossoms (-24 pts), Wall of Roots (-21 pts), Wall of Limbs (-20 pts)
 
-_Updated 2026-11-28 03:37._
+_Updated 2026-11-28 03:49._

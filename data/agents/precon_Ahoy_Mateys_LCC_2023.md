@@ -23,9 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
+- Runs: 0 as the tested deck, 3 as an opponent
 - Fast model: 1 wins in 21 games (5%)
-- Forge engine: 0 wins in 1 games (0%)
+- Forge engine: 3 wins in 25 games (12%)
+- Most impactful cards (real games): Hostage Taker (+29 pts), Don Andres, the Renegade (+22 pts), Dimir Signet (+18 pts), Prismari Command (+13 pts)
+- Worst cards (real games): Departed Deckhand (-18 pts), Captivating Crew (-18 pts), Zara, Renegade Recruiter (-6 pts), Breeches, Brazen Plunderer (-2 pts)
 - Worst cards (fast model): Prismari Command (-1 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-11-28 03:49._
