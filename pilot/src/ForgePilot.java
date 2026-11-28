@@ -23,7 +23,9 @@ import forge.game.GameRules;
 import forge.game.GameType;
 import forge.game.Match;
 import forge.game.card.Card;
+import forge.card.CardStateName;
 import forge.game.card.CardCollection;
+import forge.game.card.CardState;
 import forge.game.phase.PhaseHandler;
 import forge.game.phase.PhaseType;
 import forge.game.player.Player;
@@ -168,6 +170,21 @@ public class ForgePilot {
         private final String session;
         private int lastTurn = -1, asksThisTurn = 0, myTurns = 0, lastOwnTurn = -1;
         private final Set<String> triedThisTurn = new HashSet<>();
+        private final Set<Integer> heldLands = new HashSet<>();
+
+        /** The non-land side of a two-sided spell/land card, or null if the card isn't one. */
+        private CardState spellSide(Card c) {
+            if (c == null || !c.isModal()) return null;
+            try {
+                CardState a = c.getState(CardStateName.Original), b = c.getState(CardStateName.Backside);
+                if (a == null || b == null) return null;
+                boolean al = a.getType().isLand(), bl = b.getType().isLand();
+                if (al == bl) return null;
+                return al ? b : a;
+            } catch (RuntimeException e) {
+                return null;
+            }
+        }
 
         PilotController(Game game, Player p, LobbyPlayer lp, String sess) {
             super(game, p, lp);
@@ -253,11 +270,41 @@ public class ForgePilot {
                 boolean myMain = ph.isPlayerTurn(me) && (ph.is(PhaseType.MAIN1) || ph.is(PhaseType.MAIN2)) && game.getStack().isEmpty();
                 if (!myMain) return aiChoice;
                 SpellAbility aiSa = (aiChoice == null || aiChoice.isEmpty()) ? null : aiChoice.get(0);
-                if (aiSa != null && aiSa.isLandAbility()) return aiChoice;       // land drops stay with Forge
                 if (ph.getTurn() != lastTurn) {
                     lastTurn = ph.getTurn();
                     asksThisTurn = 0;
                     triedThisTurn.clear();
+                    heldLands.clear();
+                }
+                if (aiSa != null && aiSa.isLandAbility()) {
+                    // Land drops stay with Forge, except a spell/land card: the pilot says whether to spend it as a land.
+                    Card h = aiSa.getHostCard();
+                    CardState spell = spellSide(h);
+                    if (spell == null) return aiChoice;
+                    boolean hold = heldLands.contains(h.getId());
+                    if (!hold) {
+                        int otherLands = 0;
+                        for (Card c : me.getCardsIn(ZoneType.Hand)) { if (c != h && c.isLand() && spellSide(c) == null) otherLands++; }
+                        String r = post("{\"type\":\"land\"," + state() + ",\"card\":" + q(h.getName())
+                                + ",\"spell_side\":" + q(spell.getName()) + ",\"spell_cost\":" + q(String.valueOf(spell.getManaCost()))
+                                + ",\"spell_text\":" + q(String.valueOf(spell.getOracleText())) + ",\"other_lands_in_hand\":" + otherLands + "}", 240);
+                        hold = r != null && r.startsWith("hold");
+                        if (hold) heldLands.add(h.getId());
+                    }
+                    if (!hold) return aiChoice;
+                    // Held for its spell: play an ordinary land from hand instead if there is one, else go on to spells.
+                    for (SpellAbility sa : ComputerUtilAbility.getSpellAbilities(ComputerUtilAbility.getAvailableCards(game, me), me)) {
+                        if (sa == null || !sa.isLandAbility() || sa.getHostCard() == null) continue;
+                        Card c = sa.getHostCard();
+                        if (c == h || heldLands.contains(c.getId()) || spellSide(c) != null || !c.isInZone(ZoneType.Hand)) continue;
+                        sa.setActivatingPlayer(me);
+                        try { if (!sa.canPlay()) continue; } catch (RuntimeException e) { continue; }
+                        List<SpellAbility> land = new ArrayList<>();
+                        land.add(sa);
+                        return land;
+                    }
+                    aiChoice = null;
+                    aiSa = null;
                 }
                 if (asksThisTurn >= 12) return aiChoice;
 

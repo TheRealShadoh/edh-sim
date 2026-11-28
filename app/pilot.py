@@ -231,6 +231,27 @@ def decide(d: dict) -> str:
         s["games"][s["game"]] = []
         return "ok"
     log = s["games"].setdefault(int(d.get("game", s["game"])), [])
+    if kind == "land" and s.get("rules_only"):
+        return "land"
+    if kind == "land":
+        # The engine wants to spend a spell/land card as its land drop: the pilot decides whether the spell is worth more.
+        me = d["me"]
+        user = (_state_text(d) + f"\n\nThe engine wants to play {d['card']} as your land for this turn. Its other side is the spell "
+                f"{d.get('spell_side')} {d.get('spell_cost') or ''}: {str(d.get('spell_text') or '').replace(chr(10), ' ')[:260]}\n"
+                f"Other land cards in your hand: {d.get('other_lands_in_hand', 0)}. If you hold it, "
+                + ("another land from your hand is played instead." if d.get("other_lands_in_hand") else "you make no land drop from this card this turn.")
+                + '\nReply with JSON only: {"choice": "land" or "hold", "why": "<reason in at most 8 words>"}')
+        ans = _ask(s, user)
+        choice = str((ans or {}).get("choice", "")).lower()
+        out = "hold" if choice.startswith("hold") else "land"
+        as_land, as_spell = f"{d['card']} (as a land)", f"{d.get('spell_side')} (keep for the spell)"
+        if ans is not None and out == "hold":
+            s["overrides"] += 1
+        log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": me["life"], "hand": me["hand"],
+                    "board": me["board"][:20], "lands": me["lands"], "options": [as_land, as_spell],
+                    "pick": as_spell if out == "hold" else as_land, "engine": as_land, "why": str((ans or {}).get("why", ""))[:240],
+                    "by": "pilot" if ans is not None else "engine"})
+        return out
     if s.get("rules_only"):
         # no model involved: the engine's AI plays, except it may only cast the commander side the owner chose
         if kind != "play":
