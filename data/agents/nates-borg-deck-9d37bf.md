@@ -36,10 +36,10 @@ Borg creature type / Artifacts / Steal opponents creatures with Assimilate
 
 ## Plan
 
-Ramp to The Borg Queen, flood the board with artifact creatures and Borg tokens, then use the Queen’s anthem and assimilation to dominate and win.
-- Win cards: The Borg Queen, Borg Incursion, Primary Unimatrix Adjunct, Thoughtcast
-- Key pieces: Command Subadjunct, Locutus of Borg, Jurati, Cordial Queen, Master of Etherium, Urza, Chief Artificer, Death Is Irrelevant, Disallow, Everflowing Chalice, Skullclamp
-- Enablers: Sol Ring, Arcane Signet, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Ambulatory Reactor, Auton Soldier, Reclamation Specialist, Swiftfoot Boots, Borg Scout Sphere, Conquest Mission, Tempered Steel, Thought Monitor, Thirst for Knowledge, Stoic Rebuttal, Ephemerate, Etherium Sculptor, Kappa Cannoneer, Supplementation Node
+Ramp to The Borg Queen, flood the board with artifact creatures and Borg tokens, then use the Queen’s anthem and assimilation to power‑up the army and steal opponents’ creatures.
+- Win cards: The Borg Queen, Borg Incursion, Skullclamp, Auton Soldier
+- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Co-Option Adjutant, Locutus of Borg, Urza, Chief Artificer, Master of Etherium, Everflowing Chalice, Disallow
+- Enablers: Arcane Signet, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Sol Ring, Springleaf Drum, Basalt Monolith, Ambulatory Reactor, Thoughtcast, Thirst for Knowledge, Borg Scout Sphere, Battle of Wolf 359, Cyberdrive Awakener, One, Borg Evolved, Supplementation Node, Fateful Discovery, Thought Monitor, Etherium Sculptor, Kappa Cannoneer
 
 _Read from the strategy by the linked AI on 2026-11-28._
 
@@ -55,6 +55,9 @@ _Read from the strategy by the linked AI on 2026-11-28._
 - Hold removal spells like Disallow to protect the Queen and key artifacts.
 - Use Cyberdrive Awakener when artifact synergy is high to maximize board presence.
 - Favor artifact creatures over utility lands to maximize the Queen's anthem effect.
+- Always attack with the Borg Token to leverage the queen's anthem.
+- Play a land before casting The Borg Queen to avoid wasting mana.
+- Use Jurati's token ability immediately to increase damage output.
 
 ## Track record
 
