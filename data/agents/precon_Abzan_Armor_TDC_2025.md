@@ -24,10 +24,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 50 wins in 237 games (21%)
-- Forge engine: 0 wins in 2 games (0%)
+- Fast model: 177 wins in 337 games (53%)
+- Forge engine: 2 wins in 3 games (67%)
 - AI pilot: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Behind the Scenes (+29 pts), Blight Pile (+20 pts), Dragonlord Dromoka (+29 pts), Seedborn Muse (+17 pts), Indulging Patrician (+19 pts)
-- Worst cards (fast model): Axebane Guardian (-24 pts), Swiftfoot Boots (-22 pts), Anguished Unmaking (-26 pts), Tip the Scales (-31 pts), Wall of Reverence (-19 pts)
+- Most impactful cards (fast model): Felothar the Steadfast (+40 pts), Blight Pile (+16 pts), Indulging Patrician (+14 pts), Carven Caryatid (+12 pts), Zetalpa, Primal Dawn (+15 pts)
+- Worst cards (fast model): Tip the Scales (-43 pts), Expel the Interlopers (-46 pts), Wall of Reverence (-11 pts), Feed the Swarm (-10 pts), Wall of Omens (-10 pts)
 
-_Updated 2026-11-27 23:36._
+_Updated 2026-11-28 03:37._

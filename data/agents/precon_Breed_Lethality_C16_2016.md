@@ -15,12 +15,12 @@ Swarm and Recursion
 
 ## Plan
 
-The strategy revolves around generating massive amounts of +1/+1 counters and tokens using synergistic engines, then leveraging recursion and massive board presence to overwhelm opponents.
-- Win cards: Atraxa, Praetors' Voice, Kalonian Hydra, Inspiring Call, Solidarity of Heroes
-- Key pieces: Master Biomancer, Cathars' Crusade, Reveillark, Cauldron of Souls, Custodi Soulbinders, Juniper Order Ranger
-- Enablers: Hardened Scales, Fathom Mage, Vorel of the Hull Clade, Ghave, Guru of Spores, Thrummingbird, Scavenging Ooze, Deepglow Skate, Tuskguard Captain
+Build an overwhelming board of creatures with +1/+1 counter synergies, then crush opponents with massive combat or token recursion.
+- Win cards: Master Biomancer, Cathars' Crusade, Cauldron of Souls, Reveillark
+- Key pieces: Hardened Scales, Vorel of the Hull Clade, Fathom Mage, Corpsejack Menace, Atraxa, Praetors' Voice
+- Enablers: Thrummingbird, Festercreep, Scavenging Ooze, Abzan Falconer, Tuskguard Captain, Necroplasm, Champion of Lambholt, Custodi Soulbinders, Elite Scaleguard, Kalonian Hydra, Vulturous Zombie, Juniper Order Ranger, Ghave, Guru of Spores, Enduring Scalelord, Tezzeret's Gambit, Merciless Eviction, Spitting Image, Duneblast, Treasure Cruise, Solidarity of Heroes, Inspiring Call, Mortify, Putrefy, Sol Ring, Fellwar Stone, Golgari Signet, Simic Signet, Commander's Sphere, Astral Cornucopia
 
-_Read from the strategy by the linked AI on 2026-11-27._
+_Read from the strategy by the linked AI on 2026-11-28._
 
 ## Lessons learned
 
@@ -29,10 +29,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 1 as the tested deck, 3 as an opponent
-- Fast model: 155 wins in 222 games (70%)
-- Forge engine: 1 wins in 1 games (100%)
+- Fast model: 128 wins in 322 games (40%)
+- Forge engine: 0 wins in 2 games (0%)
 - AI pilot: 0 wins in 3 games (0%)
-- Most impactful cards (fast model): Atraxa, Praetors' Voice (+96 pts), Putrefy (+30 pts), Master Biomancer (+24 pts), Vorel of the Hull Clade (+25 pts), Commander's Sphere (+19 pts)
-- Worst cards (fast model): Festercreep (-50 pts), Ancient Excavation (-35 pts), Treasure Cruise (-51 pts), Spitting Image (-33 pts), Citadel Siege (-25 pts)
+- Most impactful cards (fast model): Reveillark (+53 pts), Master Biomancer (+37 pts), Atraxa, Praetors' Voice (+36 pts), Cathars' Crusade (+35 pts), Commander's Sphere (+34 pts)
+- Worst cards (fast model): Disdainful Stroke (-34 pts), Elite Scaleguard (-24 pts), Darksteel Ingot (-16 pts), Bane of the Living (-22 pts), Merciless Eviction (-20 pts)
 
-_Updated 2026-11-27 23:36._
+_Updated 2026-11-28 03:37._
