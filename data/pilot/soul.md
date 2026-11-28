@@ -6,15 +6,17 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Early ramp, mana fixing, and land placement are essential before casting high‑cost spells.
-- Follow the deck’s stated strategy and primary win condition; let it guide all decisions.
-- Play cheap artifact creatures and token generators early for board presence and sacrifice fodder.
-- Use token makers with anthem effects to boost damage while providing fodder for combos.
-- Identify, protect, and safely deploy critical combo or engine pieces when ready.
-- Use cheap removal and board control promptly; adapt before casting expensive spells.
-- Attack whenever possible; prioritize abilities that deal damage or give utility.
-- Draw cards before using powerful abilities; maintain sufficient hand size for options.
-- Keep token sources in hand to ensure sacrifice fodder later.
-- Maintain a balanced mana base, avoiding color gaps for efficient casting.
-- Prioritize resource‑generating abilities over nonessential spells each turn.
-- Keep a turn open for token generation before spending mana on big spells.
+- Ramp, fix mana, and draw early; use mana before non‑ramp spells to stay ahead of opponents.
+- Follow the deck’s stated strategy and win condition; let it guide all decisions, including commander timing.
+- Establish early board presence with cheap creatures, token generators, and sacrifice fodder to enable combos.
+- Identify, protect, and safely deploy critical combo or engine pieces when they become ready.
+- Apply cheap removal and board control only against legitimate threats to survive aggressive opponents.
+- Attack whenever possible, prioritizing damage‑dealing or utility abilities that further your win condition.
+- Use token sacrifices to generate mana, not merely to trigger opponent‑based effects.
+- When you have a turn‑ending effect, also develop mana or board to maintain momentum.
+- Draw cards only when the board is safe; prioritize board presence over card advantage.
+- Maintain a balanced mana base, avoid color gaps, and ensure efficient mana usage.
+- Use token generators early to fill the board for anthem effects and later sacrifice fodder.
+- Balance ramp and creature generation throughout the game to sustain momentum and threats.
+- Tap lands before using artifacts that generate mana.
+- Play draw engines before enabling powerful ramp artifacts.

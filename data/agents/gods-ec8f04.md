@@ -15,55 +15,30 @@ God tribal, mana acceleration
 
 ## Plan
 
-Rush The Prismatic Bridge, flip to unleash gods, then use The World Tree to bring all your gods onto the battlefield and win.
-- Win cards: The World Tree, Esika, God of the Tree, The Scarab God
-- Key pieces: Mana Vault, Basalt Monolith, Grim Monolith, Arcane Signet, Chromatic Lantern, Gilded Lotus
-- Enablers: Purphoros, Bronze-Blooded, Artifact Mutation, Unexpected Results, Thraximundar, Anguished Unmaking, Assassin's Trophy, Dreadbore, Decimate, Plasm Capture, Alrund, God of the Cosmos, Tergrid, God of Fright, Toralf, God of Fury, Jorn, God of Winter, Reidane, God of the Worthy, Maja, Bretagard Protector, Svella, Ice Shaper, Birgi, God of Storytelling, Pact of the Serpent, Kruphix, God of Horizons, Domri Rade, Commander's Sphere
+Rush The Prismatic Bridge, flip it each upkeep to unleash threats, then use The World Tree to deploy your gods before finishing the game.
+- Win cards: The World Tree
+- Key pieces: Arcane Signet, Chromatic Lantern, Darksteel Ingot, Gilded Lotus, Mana Vault, Basalt Monolith, Grim Monolith, Rings of Brighthearth, Esika, God of the Tree
+- Enablers: Purphoros, Bronze-Blooded, Unexpected Results, Thraximundar, Assassin's Trophy, Dreadbore, Decimate, Plasm Capture, Alrund, God of the Cosmos, Tergrid, God of Fright, Toralf, God of Fury, Jorn, God of Winter, Reidane, God of the Worthy, Maja, Bretagard Protector, Svella, Ice Shaper, Birgi, God of Storytelling, Kruphix, God of Horizons, Domri Rade, Erebos, God of the Dead, Heliod, God of the Sun, Iroas, God of Victory, Keranos, God of Storms, Mogis, God of Slaughter, Nylea, God of the Hunt, Phenax, God of Deception, Tamiyo, Field Researcher, Thassa, God of the Sea, Xenagos, God of Revels, Commander's Sphere, Tymna the Weaver, Ravenform, Feed the Serpent
 
 _Read from the strategy by the linked AI on 2026-11-28._
 
 ## Lessons learned
 
-- Prioritize casting Esika, God of the Tree, as the primary engine for generating threats.
-- Maximize board presence by deploying multiple Gods; The World Tree requires mass deployment.
-- Use Purphoros, God of the Forge when the board is full to maximize damage output.
-- Always protect key Gods (Esika, etc.) using artifacts like Swiftfoot Boots or Lightning Greaves.
-- Use ramp (Mana Vault, Monoliths) and Domri Rade to ensure you can cast multiple Gods.
-- Focus on synergies: maximize Planewalker abilities and mass effects when deploying Gods.
-- Generate resources using card advantage engines like Birgi, God of Storytelling.
-- Only use board wipes if they directly enable the deployment of a critical threat.
-- Keep protection spells ready to safeguard your Gods from removal or theft.
-- When multiple Gods are out, look for value engines rather than just relying on combat damage.
-- When facing aggressive removal, always prioritize protecting your commander, Esika, God of the Tree, over simply casting her again.
-- Path to the World Tree is not just a win condition; it can also be used defensively to stabilize the board or clear overwhelming threats.
-- When the board state is highly volatile, pivot from adding threats (like Mogis, God of Slaughter) to board wipes or defensive measures.
-- Play The Prismatic Bridge as early as possible to start flipping.
-- Use Alrund, God of the Cosmos early to boost hand size and card draw.
-- Cast Kruphix, God of Horizons only after establishing board presence.
-- Activate Esika's ability early; it unlocks god synergy.
-- Use The World Tree only when you can immediately deploy multiple gods.
-- Tap Gilded Lotus for extra mana before casting high‑cost gods.
-- Play Path to the World Tree early; it provides both mana and a land.
-- Prioritize ramp spells over mid‑game gods when behind on mana.
-- Use lands like Volatile Fjord and Ice Tunnel to build colored mana quickly.
-- Use early low‑cost removal like Crippling Fear to control threats.
-- Prioritize ramp (Mana Vault, Birgi) before dropping Esika.
-- Play Birgi after you have a solid mana base, not early.
-- Play more ramp (Basalt Monolith, Evolving Wilds) before casting Esika.
-- Use Dreadbore wisely; target active threats only.
-- Activate Path to the World Tree early for card advantage.
-- Play Mana Vault early but always spend its stored mana before ending the turn.
-- Use Birgi, God of Storytelling to generate mana and draw before casting expensive spells.
-- Cast Esika, God of the Tree only once; duplicate casts waste resources.
-- Play lands that give immediate mana for early threats; avoid land choices that stall.
-- Use ramp artifacts (Grim Monolith, Gilded Lotus) before casting high‑cost commanders.
-- Cast low‑cost token generators early to build a board before playing big threats.
-- Play more green mana sources early to support Esika's abilities.
-- Use Toralf, God of Fury's ability before combat to maximize damage.
-- Activate Ajani, the Greathearted before attacks to gain life and buffs.
-- Play Wayfarer's Bauble early to boost mana for Esika.
-- Use Toralf, God of Fury only after establishing a creature base.
-- Cast Evolving Wilds before any high‑cost spells.
+- Play The Prismatic Bridge as soon as you have enough mana; it is the core win condition.
+- Use Mana Vault and Grim Monolith together early to accelerate mana quickly.
+- Tap all ramp artifacts each turn; never let them sit idle.
+- Play The Prismatic Bridge before any other permanent.
+- Always drop a land each turn; the deck cannot afford mana gaps.
+- Use Bridge's mana to cast larger threats like Thraximundar safely.
+- Play Valki, God of Lies early to establish board presence.
+- Use Domri Rade’s +1/+0 ability on creatures you can sacrifice safely.
+- Activate Mana Vault only when you need the extra mana for a big play.
+- Play a land each turn; the log shows missed land drops in rounds 4 and 5.
+- Cast The Prismatic Bridge as soon as you have mana; delaying it wastes the flipping mechanic.
+- Use Purphoros only for mana or damage, never to waste a turn without tapping for mana.
+- Cast Domri Rade early to boost ramp and creature power.
+- Use The Prismatic Bridge only after you have threats to protect.
+- Activate Basalt Monolith only when you need extra mana, not before casting spells.
 
 ## Track record
 

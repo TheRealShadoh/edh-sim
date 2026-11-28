@@ -88,6 +88,21 @@ _Read from the strategy by the linked AI on 2026-11-28._
 - Play The Borg Queen only after establishing a solid artifact base for maximum anthem value.
 - Use Transwarp Hub primarily for mana generation before exploiting its free‑artifact ability.
 - Cast token generators before mana‑boosting artifacts like Ambulatory Reactor.
+- Mirror Entity should be used before The Borg Queen to maximize anthem effects.
+- Skullclamp works best on tokens before combat to draw cards safely.
+- Casting Urza, Prince of Kroog pre‑combat greatly boosts token damage.
+- Play artifact lands early; they provide safe ramp for the Queen.
+- Cast token generators after the Queen is on board to benefit from her +2/+2.
+- Use Rogue's Passage only when you can sacrifice a creature for a larger gain.
+- Never let The Borg Queen be the first artifact on the board without a token to boost.
+- Use Kappa Cannoneer early to generate mana for artifact spells.
+- Play Everflowing Chalice before any creature to maximize ramp.
+- Never let The Borg Queen attack before her anthem buffs are applied.
+- Use Monolith and other mana rocks only when you have enough artifacts to justify them.
+- Play lands before casting high‑cost artifacts to maintain mana stability.
+- Prioritize Borg Incursion over mana artifacts to build the Borg token army early.
+- Cast The Borg Queen as soon as you have seven mana to maximize anthem and assimilation.
+- Use Skullclamp only on token creatures that you control, not on opponent‑controlled artifacts.
 
 ## Track record
 
