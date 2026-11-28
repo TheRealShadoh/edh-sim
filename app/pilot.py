@@ -108,9 +108,43 @@ def _condense(text: str, header: str) -> str:
 
 
 # ---------------------------------------------------------------- sessions and decisions
-def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None) -> dict:
+def face_rule(deck: dict) -> dict | None:
+    """A deck can say which side of a two-sided commander to cast (Esika, God of the Tree // The Prismatic Bridge)."""
+    want = (deck.get("commander_face") or "").strip().lower()
+    if want not in ("front", "back"):
+        return None
+    fronts = [c.split(" // ")[0].strip() for c in deck.get("commanders") or []]
+    return {"want": want, "fronts": fronts} if fronts else None
+
+
+def _face_of(o: dict, rule: dict) -> str | None:
+    """'front' or 'back' when this option casts a ruled commander, else None."""
+    if o.get("kind") != "cast" or o.get("card") not in rule["fronts"]:
+        return None
+    text = (o.get("text") or "").strip()          # front: "Esika, God of the Tree - Creature 1 / 4"; back: "The Prismatic Bridge"
+    return "front" if not text or text.startswith(o["card"]) else "back"
+
+
+def apply_face(rule: dict | None, opts: list[dict], ai_pick: int) -> tuple[list[dict], int, int]:
+    """Drop the commander side the owner doesn't want. Returns (allowed options, the engine's pick or -1 if it
+    was dropped, index of the wanted side if it is castable now else -1)."""
+    if not rule:
+        return opts, ai_pick, -1
+    allowed, wanted = [], -1
+    for o in opts:
+        f = _face_of(o, rule)
+        if f and f != rule["want"]:
+            continue
+        if f:
+            wanted = o["i"]
+        allowed.append(o)
+    return allowed, (ai_pick if any(o["i"] == ai_pick for o in allowed) else -1), wanted
+
+
+def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False) -> dict:
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
+         "face": face_rule(deck), "rules_only": rules_only,
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
     with _lock:
@@ -197,6 +231,15 @@ def decide(d: dict) -> str:
         s["games"][s["game"]] = []
         return "ok"
     log = s["games"].setdefault(int(d.get("game", s["game"])), [])
+    if s.get("rules_only"):
+        # no model involved: the engine's AI plays, except it may only cast the commander side the owner chose
+        if kind != "play":
+            return "ai"
+        raw_pick = d.get("ai_pick", -1)
+        _, pick, wanted = apply_face(s.get("face"), d["options"], raw_pick)
+        if raw_pick >= 0 and pick < 0:
+            return str(wanted) if wanted >= 0 else "pass"
+        return "ai"
     if kind == "mulligan":
         me = d["me"]
         size = len(me["hand"])
@@ -211,13 +254,23 @@ def decide(d: dict) -> str:
                     "engine": ai, "by": "pilot" if ans else "engine"})
         return out
     if kind == "play":
-        opts = d["options"]
+        all_opts = d["options"]
+        raw_pick = d.get("ai_pick", -1)
+        opts, ai_pick, wanted = apply_face(s.get("face"), all_opts, raw_pick)
+        if not opts:
+            return "pass"
         lines = []
         for o in opts:
             label = "Cast" if o["kind"] == "cast" else "Activate an ability of"
             extra = "" if o["kind"] == "cast" else f" ({o['text'][:140]})"
-            lines.append(f"  {o['i']}: {label} {_card_text(o['card'])}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]"))
-        ai_pick = d.get("ai_pick", -1)
+            body = _card_text(o["card"])
+            side = (o.get("text") or "").strip()
+            if o["kind"] == "cast" and side and not side.startswith(o["card"]) and len(side) < 60:
+                # the other side of a two-sided card: say which side this casts and what it does
+                found, _ = cards.lookup([o["card"]], allow_network=False)
+                back = ((found.get(o["card"]) or {}).get("oracle") or "").split("\n//\n")
+                body = f"{side} (the other side of {o['card']}; cost {o.get('cost') or 'as printed'}) " + (back[1].replace("\n", " ")[:230] if len(back) > 1 else "")
+            lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]"))
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
         user = _state_text(d) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
         ans = _ask(s, user)
@@ -227,14 +280,18 @@ def decide(d: dict) -> str:
             why = str(ans.get("why", ""))[:240]
             if choice.startswith("pass"):
                 out = "pass"
-            elif choice.lstrip("-").isdigit() and 0 <= int(choice) < len(opts):
+            elif choice.lstrip("-").isdigit() and any(o["i"] == int(choice) for o in opts):
                 out = str(int(choice))
-        picked = opts[int(out)]["card"] if out.isdigit() else ("(pass)" if out == "pass" else (opts[ai_pick]["card"] if ai_pick >= 0 else "(pass)"))
-        engine_card = opts[ai_pick]["card"] if ai_pick >= 0 else "(pass)"
+        if out == "ai" and raw_pick >= 0 and ai_pick < 0:
+            out = str(wanted) if wanted >= 0 else "pass"       # the engine wanted the side the owner ruled out
+        by_i = {o["i"]: o for o in all_opts}
+        name_of = lambda o: (o.get("text") or "").strip() if (s.get("face") and _face_of(o, s["face"]) == "back") else o["card"]
+        picked = name_of(by_i[int(out)]) if out.isdigit() else ("(pass)" if out == "pass" else (name_of(by_i[ai_pick]) if ai_pick >= 0 else "(pass)"))
+        engine_card = name_of(by_i[raw_pick]) if raw_pick >= 0 else "(pass)"
         if out != "ai" and picked != engine_card:
             s["overrides"] += 1
         log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
-                    "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [o["card"] for o in opts],
+                    "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [name_of(o) for o in opts],
                     "pick": picked, "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
         return out
     return "ai"

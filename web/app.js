@@ -209,6 +209,7 @@ views.deck = async id => {
     ${own ? `<div class="cols2"><div><label>Commander</label><select id="cmdSel"><option value="">— choose —</option>${d.legends.map(n => `<option ${st.commanders.includes(n) ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>
       <div><label>Partner / second commander</label><select id="cmdSel2"><option value="">— none —</option>${d.legends.map(n => `<option ${st.commanders[1] === n ? "selected" : ""}>${esc(n)}</option>`).join("")}</select></div>
       <div><label>Name</label><input id="eName" value="${esc(d.deck.name)}"></div>
+      ${d.two_sided && d.two_sided.length ? `<div><label>Two-sided commander: which side to cast</label><select id="cmdFace"><option value="">Either side (the pilot decides)</option><option value="front" ${d.deck.commander_face === "front" ? "selected" : ""}>Front side only: ${esc(d.two_sided[0])}</option><option value="back" ${d.deck.commander_face === "back" ? "selected" : ""}>Back side only</option></select></div>` : ""}
       </div>
       <details style="margin-top:.7rem"><summary class="mute">Edit decklist</summary><textarea id="eText">${esc(d.text)}</textarea></details>
       <div class="row" style="margin-top:.7rem"><button id="saveBtn">Save changes</button></div>` : ""}
@@ -227,6 +228,7 @@ views.deck = async id => {
   if (!own) $("#copyBtn").onclick = async () => { const c = await api("/api/deck/copy?id=" + encodeURIComponent(id), { method: "POST" }); location.hash = "deck=" + encodeURIComponent(c.deck.id); };
   if (own) $("#saveBtn").onclick = async () => {
     const body = { name: $("#eName").value.trim(), commanders: [$("#cmdSel").value, $("#cmdSel2").value].filter(Boolean) };
+    if ($("#cmdFace")) body.commander_face = $("#cmdFace").value;
     if ($("#eText").value.trim() !== d.text.trim()) body.text = $("#eText").value;
     try { await api("/api/deck?id=" + encodeURIComponent(id), { method: "PUT", body }); toast("Saved."); route(); } catch (e) { toast(e.message, 6000); }
   };

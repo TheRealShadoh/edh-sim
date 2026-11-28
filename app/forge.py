@@ -58,7 +58,8 @@ class ForgeBatch:
 
     def __init__(self, deck_files: list[str], deck_dir: Path, games: int, hero_seat: int, seats: list[dict] | None = None,
                  pilot_session: str | None = None, pilot_jar: Path | None = None, deck_cards: list[set] | None = None,
-                 pilot_seats: list[int] | None = None):
+                 pilot_seats: list[int] | None = None, rules_only: bool = False):
+        self.rules_only = rules_only              # the add-on only enforces deck rules; no model, normal game clock
         self.pilot_session, self.pilot_jar = pilot_session, pilot_jar
         self.pilot_seats = pilot_seats or []      # other seats the AI pilots (the hero seat always is)
         self.deck_cards = deck_cards or []     # card names in each seat's deck, to tell "cheated in" from "taken"
@@ -79,7 +80,7 @@ class ForgeBatch:
             return [config.java_bin(), f"-Xmx{int(s['forge_heap_mb'])}m", "-Djava.awt.headless=true",
                     "-Dio.netty.tryReflectionSetAccessible=true", "-Dfile.encoding=UTF-8", "-cp", cp, "ForgePilot",
                     "--dir", str(self.deck_dir), "--decks", *self.deck_files, "--hero", str(self.hero_seat),
-                    "--games", str(self.games), "--clock", str(int(s["pilot_game_timeout"])),
+                    "--games", str(self.games), "--clock", str(int(s["forge_game_timeout" if self.rules_only else "pilot_game_timeout"])),
                     "--url", config.SELF_URL + "/api/pilot/decide", "--session", self.pilot_session,
                     *(["--pilots", ",".join(str(x) for x in self.pilot_seats)] if self.pilot_seats else [])]
         return [config.java_bin(), f"-Xmx{int(s['forge_heap_mb'])}m", "-Djava.awt.headless=true",

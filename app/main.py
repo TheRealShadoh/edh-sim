@@ -65,7 +65,8 @@ def deck_detail(id: str, theme: str | None = None):
     stats = analysis.deck_stats(res, theme if theme is not None else d.get("theme", ""))
     legends = [e["name"] for e in res["entries"]
                if "Legendary" in e["card"]["supertypes"] and ("Creature" in e["card"]["types"] or "can be your commander" in e["card"]["oracle"].lower())]
-    return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon")},
+    return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon", "commander_face")},
+            "two_sided": [e["name"] for e in res["entries"] if e["commander"] and "\n//\n" in (e["card"].get("oracle") or "")],
             "stats": stats, "legends": legends, "agent": _agent_view(id, d),
             "insights": analysis.insights(stats, None),
             "text": "\n".join(f"{c['qty']} {c['name']}" for c in d["cards"])}
@@ -118,7 +119,7 @@ def update_deck(id: str, body: dict = Body(...)):
         d["cards"] = parsed["cards"]
         if parsed["commanders"]:
             d["commanders"] = parsed["commanders"]
-    for k in ("name", "theme", "strategy"):
+    for k in ("name", "theme", "strategy", "commander_face"):
         if k in body:
             d[k] = body[k]
     if "commanders" in body:

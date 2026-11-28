@@ -249,9 +249,25 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                 others[i + 1] = pilot.open_session(f"{session}/s{i + 1}", dk, (dk.get("strategy") or "").strip(),
                                                    (pilot_ctx.get("plans") or {}).get(did))
                 run["_opp_sessions"].append(others[i + 1])
+        ruled: list[int] = []
+        if not pilot_ctx and pilot.jar_path():
+            # Engine-only games: a deck that names which side of its two-sided commander to cast still gets that enforced.
+            for i, st_ in enumerate(seats):
+                dk = hero_res["deck"] if i + 1 == hero_seat else (res_by_id.get(st_[1]) or {}).get("deck")
+                if dk and pilot.face_rule(dk):
+                    ruled.append(i + 1)
+            if ruled:
+                with lock:
+                    counter["n"] += 1
+                    session = f"{run['id']}:r{counter['n']}"
+                for seat in ruled:
+                    dk = hero_res["deck"] if seat == hero_seat else res_by_id[seats[seat - 1][1]]["deck"]
+                    pilot.open_session(session if seat == hero_seat else f"{session}/s{seat}", dk, "", None, rules_only=True)
+        jar = pilot.jar_path() if (pilot_ctx or ruled) else None
+        extra_seats = sorted(others) if pilot_ctx else [x for x in ruled if x != hero_seat]
         b = forge.ForgeBatch([s[0] for s in seats], tmp, k, hero_seat, [info[s[1]] for s in seats],
-                             pilot_session=session, pilot_jar=pilot.jar_path() if pilot_ctx else None,
-                             deck_cards=[deck_names.get(s[1], set()) for s in seats], pilot_seats=sorted(others))
+                             pilot_session=session, pilot_jar=jar,
+                             deck_cards=[deck_names.get(s[1], set()) for s in seats], pilot_seats=extra_seats, rules_only=bool(ruled))
         live.append(b)
 
         def on_game(g):
@@ -320,8 +336,8 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
             retries += 1
             crash = next((l for l in reversed(b.tail) if "Exception" in l or "Error" in l), "")
             b = forge.ForgeBatch([s[0] for s in seats], tmp, k - got, hero_seat, [info[s[1]] for s in seats],
-                                 pilot_session=session, pilot_jar=pilot.jar_path() if pilot_ctx else None,
-                                 deck_cards=[deck_names.get(s[1], set()) for s in seats], pilot_seats=sorted(others))
+                                 pilot_session=session, pilot_jar=jar,
+                                 deck_cards=[deck_names.get(s[1], set()) for s in seats], pilot_seats=extra_seats, rules_only=bool(ruled))
             live.append(b)
             more = b.run(on_game, should_stop=lambda: bool(run.get("cancel")))
             with lock:
@@ -330,7 +346,7 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
             got += more
         if session:
             pilot.close_session(session)
-            for seat in others:
+            for seat in list(others) + ruled:
                 pilot.close_session(f"{session}/s{seat}")
         if got < k and not run.get("cancel"):
             with lock:
