@@ -1,4 +1,5 @@
-"""Write a strategy and theme for decks that don't have one yet, and store them in the deck's
+"""Write a strategy for decks that don't have one yet (never a theme: a theme is the owner's choice and
+drives cut and add suggestions, so an empty theme means "no theme"), and store them in the deck's
 agent file. With an AI linked, the model reads the commander and the list; otherwise a
 rule-based description is built from the commander's text and what the deck is made of."""
 from __future__ import annotations
@@ -109,19 +110,19 @@ def describe(resolved: dict, use_ai: bool = True) -> dict:
 
 
 def fill_deck(deck_id: str, use_ai: bool = True) -> dict | None:
-    """Fill whichever of strategy/theme is empty. Returns what was written, or None if nothing was missing."""
+    """Fill an empty strategy. The theme is never written here: it steers what gets suggested for cutting,
+    so a guessed one would flag good cards as off-theme. Returns what was written, or None."""
     d = decks.get_deck(deck_id)
     if not d:
         return None
     sec = agent.load(deck_id, d)
-    need_s, need_t = not sec["Strategy"].strip(), not sec["Theme"].strip()
-    if not (need_s or need_t):
+    if sec["Strategy"].strip():
         return None
     res = decks.resolve(d)
     if not res["entries"]:
         return None
     out = describe(res, use_ai)
-    agent.save(deck_id, d["name"], strategy=out["strategy"] if need_s else None, theme=out["theme"] if need_t else None,
+    agent.save(deck_id, d["name"], strategy=out["strategy"],
                auto=f"{'the linked AI' if out['source'] == 'ai' else 'the app'} on {time.strftime('%Y-%m-%d')}")
     return out
 
@@ -129,16 +130,16 @@ def fill_deck(deck_id: str, use_ai: bool = True) -> dict | None:
 def missing(scope: str = "all") -> list[str]:
     ids = []
     if scope in ("all", "mine"):
-        ids += [x["id"] for x in decks.list_decks() if not (x.get("strategy") and x.get("theme"))]
+        ids += [x["id"] for x in decks.list_decks() if not x.get("strategy")]
     if scope in ("all", "precons"):
-        ids += [x["id"] for x in decks.list_precons() if not (x.get("strategy") and x.get("theme"))]
+        ids += [x["id"] for x in decks.list_precons() if not x.get("strategy")]
     return ids
 
 
 def counts() -> dict:
     mine, pre = decks.list_decks(), decks.list_precons()
-    return {"mine": len(mine), "mine_missing": sum(1 for x in mine if not (x.get("strategy") and x.get("theme"))),
-            "precons": len(pre), "precons_missing": sum(1 for x in pre if not (x.get("strategy") and x.get("theme"))),
+    return {"mine": len(mine), "mine_missing": sum(1 for x in mine if not x.get("strategy")),
+            "precons": len(pre), "precons_missing": sum(1 for x in pre if not x.get("strategy")),
             "ai": llm.configured()}
 
 

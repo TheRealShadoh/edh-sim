@@ -70,7 +70,7 @@ def _render(name: str, sec: dict) -> str:
              "This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app",
              "rewrites Plan and Track record after each run.", ""]
     if sec.get("auto"):
-        parts += [f"_The strategy and theme below were written automatically from the decklist by {sec['auto']}. Edit them freely._", ""]
+        parts += [f"_The strategy below was written automatically from the decklist by {sec['auto']}. Edit them freely._", ""]
     for s in SECTIONS:
         parts += [f"## {s}", "", sec.get(s) or hint[s], ""]
     return "\n".join(parts)

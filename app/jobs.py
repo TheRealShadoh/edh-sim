@@ -216,7 +216,7 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
         if run.get("cancel"):
             return
         if run["params"].get("random_opponents"):
-            # opponents drawn at random get a strategy and theme written the first time they sit down, if they have none
+            # opponents drawn at random get a strategy written the first time they sit down, if they have none
             for _, did in seats:
                 if did == hero_id:
                     continue
@@ -225,7 +225,7 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                         continue
                     filled.add(did)
                     dk = decks.get_deck(did) or {}
-                    if (dk.get("strategy") or "").strip() and (dk.get("theme") or "").strip():
+                    if (dk.get("strategy") or "").strip():
                         continue
                     try:
                         if autofill.fill_deck(did, bool(run["params"].get("use_ai", True))):
@@ -447,7 +447,7 @@ def _execute(run: dict):
         if engine in ("forge", "all", "pilot") and not have_forge:
             notes.append("Forge isn't available on this machine (needs Java 17+ and a Forge install), so the fast model was used instead.")
             engine = "fast"
-        # Decks at the table with no saved strategy or theme get one written now and stored in their agent file.
+        # Decks at the table with no saved strategy get one written now (themes are only ever set by the owner) and stored in their agent file.
         # (With random opponents the pool is every deck: those are filled as they are drawn, see _run_forge.)
         use_ai = bool(p.get("use_ai", True))
         fill = [hero_res] if random_opps else [hero_res] + opp_res
@@ -458,7 +458,7 @@ def _execute(run: dict):
             is_hero = r is hero_res
             if is_hero and (p.get("strategy") or "").strip():
                 continue
-            if (dk.get("strategy") or "").strip() and (dk.get("theme") or "").strip():
+            if (dk.get("strategy") or "").strip():
                 continue
             _progress(run, "prepare", i, len(fill), f"Writing a strategy for {dk['name']}")
             try:
