@@ -1,0 +1,105 @@
+{
+ "t": 1795992410.7677088,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "a5d50669da1a",
+ "deck_id": "gods-ec8f04",
+ "archetype": "God tribal ramp",
+ "overview": "The deck is built around Esika, God of the Tree and a suite of God creatures. It accelerates mana with artifacts (Mana Vault, Grim Monolith, Basalt Monolith, Chromatic Lantern, etc.) and lands that become powerful mana sources (The World Tree, The World Tree, The World Tree). Once enough mana is online, the deck drops high\u2011cost Gods and other threats, then uses their abilities to generate additional mana, creatures, or combat damage. The game plan is to establish a mana engine by turn 2\u20113, play Esika and other Gods by turn 4\u20115, and finish with a swarm of token Gods or a big spell cascade.",
+ "core_strategy": [
+  "Ramp aggressively using Mana Vault, Grim Monolith, Basalt Monolith, Chromatic Lantern, and mana dorks; tap them for colorless mana and later convert to any color.",
+  "Play Esika, God of the Tree early (turn 2\u20113) to grant vigilance and mana\u2011add abilities to all legendary creatures you control.",
+  "Drop additional Gods (Purphoros, The Scarab God, etc.) and token generators (Maja, Bretagard Protector; Svella, Ice Shaper) to flood the board.",
+  "Use token generators and landfall effects (The World Tree, The World Tree) to keep mana flowing while you cast more threats.",
+  "Finish the opponent with a large swarm of creatures or a big spell that you can cast for free using your mana base."
+ ],
+ "mulligan": {
+  "keep": "A hand containing at least two mana acceleration cards (e.g., Mana Vault, Basalt Monolith, Chromatic Lantern) and a low\u2011cost God or token generator.",
+  "avoid": "Hands with only basic lands, high\u2011cost spells, or no mana sources."
+ },
+ "key_tips": [
+  "Pair Mana Vault with Basalt Monolith or Grim Monolith and tap them together to generate large amounts of colorless mana quickly.",
+  "Use Rings of Brighthearth to copy any activated ability (e.g., Esika's mana ability) for extra mana.",
+  "Play The World Tree after you control six lands; it then makes all your lands free mana sources, dramatically increasing acceleration.",
+  "Use Svella, Ice Shaper's token (Icy Manalith) to add any color of mana, helping you meet color requirements for your Gods."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Turn\u20111 or early mana acceleration is essential; without Vault/Monolith the deck falls behind."
+  ],
+  "moderate": [
+   "Limited card draw; only 7 draw spells and 1 tutor, so running out of resources is a risk.",
+   "Few removal options beyond a single wipe (Decimate) and some spot removals."
+  ],
+  "minor": [
+   "Heavy reliance on token generation; opponents can target tokens with board wipes."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Mana Vault",
+   "why": "Provides massive mana acceleration when paired with a turn\u2011based untap source."
+  },
+  {
+   "card": "Basalt Monolith",
+   "why": "Generates three colorless mana per tap, essential for early acceleration."
+  },
+  {
+   "card": "Rings of Brighthearth",
+   "why": "Allows copying of mana\u2011adding abilities, effectively multiplying your mana output."
+  },
+  {
+   "card": "The World Tree",
+   "why": "Turns all lands into free mana sources once you control six lands, cementing your engine."
+  },
+  {
+   "card": "Maja, Bretagard Protector",
+   "why": "Creates a token on every landfall, helping you maintain board presence and mana flow."
+  },
+  {
+   "card": "Esika, God of the Tree",
+   "why": "Grants vigilance and mana\u2011add ability to all legendary creatures, synergizing with the God tribal theme."
+  }
+ ],
+ "speed": {
+  "engine_turn": 3,
+  "threat_turn": 5,
+  "win_turn": 7
+ },
+ "pilot_strategy": "Prioritize getting Mana Vault and a Monolith online by turn 2, then cast Esika to unlock legendary creature mana abilities. Drop additional Gods and token generators as soon as you have enough mana, and use Rings of Brighthearth to duplicate any mana ability. Finish with a swarm of tokens or a big God spell, but keep an eye on your mana sources and protect them from removal.",
+ "bracket": {
+  "bracket": 3,
+  "label": "Upgraded",
+  "reasons": [
+   "2 Game Changers: Mana Vault, Grim Monolith",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [
+   "Mana Vault",
+   "Grim Monolith"
+  ],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": {
+  "games": 647,
+  "win_rate": 0.1267,
+  "avg_win_round": 11.9,
+  "avg_game_rounds": 11.6,
+  "covers": "real engine games",
+  "commander_dependence": null,
+  "loses_most_to": {
+   "Easter": 94,
+   "Nates Borg Deck": 81,
+   "Goblin Storm": 17
+  }
+ },
+ "checked": {
+  "removed": [
+   {
+    "statement": "Drop a token\u2011creating God (Maja, Bretagard Protector) early to create 1/1 Human Warrior tokens whenever a land enters.",
+    "why": "Maja is not a God; statement mislabels her.",
+    "card": "Maja, Bretagard Protector"
+   }
+  ],
+  "statements": 20
+ }
+}

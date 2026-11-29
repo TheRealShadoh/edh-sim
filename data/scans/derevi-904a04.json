@@ -1,0 +1,86 @@
+{
+ "t": 1795991521.342514,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "f7d3f9973856",
+ "deck_id": "derevi-904a04",
+ "archetype": "Green-Blue-White Ramp Control",
+ "overview": "The deck uses Derevi, Empyrial Tactician and a suite of ramp, tutoring, and low-cost creatures to accelerate into powerful midrange threats like Archon of Emeria, Seedborn Muse, and The Queen of Dale. Early turns focus on mana acceleration with cards such as Bloom Tender, Birds of Paradise, and Utopia Sprawl, while Derevi's tap/untap ability and Seedborn Muse keep your permanents active. Once you have enough mana, you drop your key creatures, generate card advantage with Rhystic Study and Mystic Remora, and then develop a board that can be protected with counterspells. The win condition is a combination of combat damage from your creatures and a late-game finisher like Walking Ballista or a well\u2011timed buff from cards like Nature's Will.",
+ "core_strategy": [
+  "Ramp aggressively using mana dorks (Bloom Tender, Birds of Paradise, Utopia Sprawl, Wild Growth) and cheap mana rocks (Arcane Signet, Sol Ring).",
+  "Stabilize with early draw and counter tools (Esper Sentinel, Mystic Remora, Force of Will) while setting up your engine with Seedborn Muse and Derevi.",
+  "Tutor for key threats (Ranger\u2011Captain of Eos, Recruiter of the Guard, The Queen of Dale) and assemble a board of low\u2011cost creatures that gain value from colors present.",
+  "Play your midrange threats (Archon of Emeria, Faeburrow Elder, Walking Ballista) and protect them with counterspells, then use combat damage triggers to finish opponents.",
+  "Finish with a burst of damage from Walking Ballista or a well\u2011timed combat swing, then repeat the ramp\u2011tutor loop for additional threats."
+ ],
+ "mulligan": {
+  "keep": "A hand with at least two sources of mana (any combination of lands, mana dorks, or artifacts) and one low\u2011cost creature or tutor.",
+  "avoid": "Hands that contain only lands, only high\u2011cost spells, or no mana sources at all."
+ },
+ "key_tips": [
+  "Use Derevi's ability to untap Seedborn Muse or your mana dorks if they become tapped by opponent actions.",
+  "Tap Bloom Tender only after you have permanents of all three colors to maximize its mana output.",
+  "When playing Archon of Emeria, ensure you have enough lands of each color to keep your own mana flowing.",
+  "Tap Utopia Sprawl or Wild Growth only when you need the extra mana, preserving them for later turns.",
+  "Play your tutors (Ranger\u2011Captain of Eos, Recruiter of the Guard) early to fetch low\u2011cost creatures that can be used as fodder for later combos."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Untap effects are nullified if you lose Seedborn Muse or Derevi early."
+  ],
+  "moderate": [
+   "Heavy reliance on low\u2011mana creatures means the deck can be pressured by early aggression.",
+   "If the opponent can lock you out of colors (e.g., with Stasis or a color\u2011specific lock), your ramp stalls."
+  ],
+  "minor": [
+   "The deck has no dedicated board wipe; multiple threats can be removed by a single strong removal spell."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Seedborn Muse",
+   "why": "Allows you to untap all permanents on every other player's turn, maximizing value."
+  },
+  {
+   "card": "Faeburrow Elder",
+   "why": "Grows stronger with each color you control and can add mana for each color."
+  },
+  {
+   "card": "Noble Hierarch",
+   "why": "Provides free mana and exalted protection for solo attackers."
+  }
+ ],
+ "speed": {
+  "engine_turn": 3,
+  "threat_turn": 5,
+  "win_turn": 7
+ },
+ "pilot_strategy": "Prioritize ramp and mana acceleration while keeping the board safe with early counters. Get Seedborn Muse and Derevi online by turn 3, then use tutors to fetch your key threats. Build a midrange board, protect it with counterspells, and aim to finish by turn 7 with Walking Ballista or a combat swing.",
+ "bracket": {
+  "bracket": 4,
+  "label": "Optimized",
+  "reasons": [
+   "5 Game Changers: Seedborn Muse, Rhystic Study, Enlightened Tutor, Fierce Guardianship, Force of Will",
+   "mass land destruction: Static Orb, Winter Orb, Back to Basics",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [
+   "Seedborn Muse",
+   "Rhystic Study",
+   "Enlightened Tutor",
+   "Fierce Guardianship",
+   "Force of Will"
+  ],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": null,
+ "checked": {
+  "removed": [
+   {
+    "statement": "Bloom Tender: Provides mana of any color for each permanent you control, fueling the three\u2011color engine.",
+    "why": "doesn't say 'any color', only each color you control",
+    "card": "Bloom Tender"
+   }
+  ],
+  "statements": 18
+ }
+}

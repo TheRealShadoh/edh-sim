@@ -7,7 +7,7 @@ _The strategy and theme below were written automatically from the decklist by th
 
 ## Strategy
 
-Prioritize ramp and early Saga casting to reach four lore counters by turn 4, then drop Tom Bombadil to lock in protection. Keep the lore counter count high with Satsuki and replayed Sagas, while building a token army and anthem effects. When the board is solid, cast your finisher (Clash of the Eikons or Rise of the Witch‑king) and finish the opponent before they can mount a serious threat.
+Prioritize ramp and get a Saga on the battlefield by turn 2. Keep adding lore counters with Satsuki and early Sagas, then drop Tom Bombadil as soon as you have four counters. Build a token army while maintaining anthem effects, and finish with Clash of the Eikons or Rise of the Witch‑king before the opponent can mount a serious threat.
 
 ## Theme
 
@@ -15,7 +15,12 @@ Saga tribal
 
 ## Plan
 
-_Filled in after the first run with a strategy._
+Ramp early, stack Sagas to generate lore counters, use Satsuki to add counters, then drop Tom Bombadil and build a token army with anthem effects before finishing with Clash of the Eikons or Rise of the Witch‑king.
+- Win cards: Satsuki, the Living Lore, Tom Bombadil, Clash of the Eikons
+- Key pieces: Ascent of the Worthy, Battle for Bretagard, Binding the Old Gods, Arcane Signet, Chromatic Lantern, Strength of the Harvest
+- Enablers: Sol Ring, Faeburrow Elder, Fertile Ground, Wild Growth, Abundant Growth, Ashiok's Reaper, Elvish Archivist, Ghostly Dancers, Historian's Boon, Nessian Wanderer, O'aka, Traveling Merchant, Revival of the Ancestors
+
+_Read from the strategy by the linked AI on 2026-11-29._
 
 ## Lessons learned
 
@@ -34,7 +39,10 @@ _Filled in after the first run with a strategy._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
+- Runs: 1 as the tested deck, 2 as an opponent
+- Fast model: 7550 wins in 40000 games (19%)
 - AI pilot: 2 wins in 4 games (50%)
+- Most impactful cards (fast model): Satsuki, the Living Lore (+12 pts), Tom Bombadil (+12 pts), Clash of the Eikons (+10 pts), Revival of the Ancestors (+12 pts), Angel of the Ruins (+19 pts)
+- Worst cards (fast model): The Weatherseed Treaty (-6 pts), The Binding of the Titans (-6 pts), Tangled Florahedron (-5 pts), Summon: Fenrir (-6 pts), What Must Be Done (-6 pts)
 
-_Updated 2026-11-29 22:29._
+_Updated 2026-11-29 23:43._

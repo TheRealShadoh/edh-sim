@@ -1,0 +1,400 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "3831f800c459",
+   "created": 1795991440.594475,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Tom Bombadil",
+     "qty": 1
+    },
+    {
+     "name": "Abundant Growth",
+     "qty": 1
+    },
+    {
+     "name": "Angel of the Ruins",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Ascent of the Worthy",
+     "qty": 1
+    },
+    {
+     "name": "Ash Barrens",
+     "qty": 1
+    },
+    {
+     "name": "Ashiok's Reaper",
+     "qty": 1
+    },
+    {
+     "name": "Battle for Bretagard",
+     "qty": 1
+    },
+    {
+     "name": "Binding the Old Gods",
+     "qty": 1
+    },
+    {
+     "name": "Bountiful Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Breathstealer's Crypt",
+     "qty": 1
+    },
+    {
+     "name": "Canopy Vista",
+     "qty": 1
+    },
+    {
+     "name": "Chromatic Lantern",
+     "qty": 1
+    },
+    {
+     "name": "Clash of the Eikons",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Doomwake Giant",
+     "qty": 1
+    },
+    {
+     "name": "Elvish Archivist",
+     "qty": 1
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1
+    },
+    {
+     "name": "Faeburrow Elder",
+     "qty": 1
+    },
+    {
+     "name": "Fertile Ground",
+     "qty": 1
+    },
+    {
+     "name": "Flicker of Fate",
+     "qty": 1
+    },
+    {
+     "name": "Font of Fertility",
+     "qty": 1
+    },
+    {
+     "name": "Forest",
+     "qty": 8
+    },
+    {
+     "name": "Ghostly Dancers",
+     "qty": 1
+    },
+    {
+     "name": "Historian's Boon",
+     "qty": 1
+    },
+    {
+     "name": "Inventive Iteration // Living Breakthrough",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 3
+    },
+    {
+     "name": "Jukai Naturalist",
+     "qty": 1
+    },
+    {
+     "name": "King Narfi's Betrayal",
+     "qty": 1
+    },
+    {
+     "name": "Maximum Carnage",
+     "qty": 1
+    },
+    {
+     "name": "Mesa Enchantress",
+     "qty": 1
+    },
+    {
+     "name": "Michiko's Reign of Truth // Portrait of Michiko",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 3
+    },
+    {
+     "name": "Murmuring Bosk",
+     "qty": 1
+    },
+    {
+     "name": "Myriad Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Nessian Wanderer",
+     "qty": 1
+    },
+    {
+     "name": "Nesting Grounds",
+     "qty": 1
+    },
+    {
+     "name": "Nomad Outpost",
+     "qty": 1
+    },
+    {
+     "name": "O'aka, Traveling Merchant",
+     "qty": 1
+    },
+    {
+     "name": "Opulent Palace",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Perilous Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 3
+    },
+    {
+     "name": "Restricted Office // Lecture Hall",
+     "qty": 1
+    },
+    {
+     "name": "Revival of the Ancestors",
+     "qty": 1
+    },
+    {
+     "name": "Rise of the Witch-king",
+     "qty": 1
+    },
+    {
+     "name": "Satsuki, the Living Lore",
+     "qty": 1
+    },
+    {
+     "name": "Scholar of New Horizons",
+     "qty": 1
+    },
+    {
+     "name": "Seal of Primordium",
+     "qty": 1
+    },
+    {
+     "name": "Sevinne's Reclamation",
+     "qty": 1
+    },
+    {
+     "name": "Shivan Reef",
+     "qty": 1
+    },
+    {
+     "name": "Showdown of the Skalds",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Song of E\u00e4rendil",
+     "qty": 1
+    },
+    {
+     "name": "Starnheim Courser",
+     "qty": 1
+    },
+    {
+     "name": "Strength of the Harvest // Haven of the Harvest",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Anima",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Fenrir",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Good King Mog XII",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Kujata",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Primal Garuda",
+     "qty": 1
+    },
+    {
+     "name": "Summon: Shiva",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 3
+    },
+    {
+     "name": "Tangled Florahedron // Tangled Vale",
+     "qty": 1
+    },
+    {
+     "name": "The Bath Song",
+     "qty": 1
+    },
+    {
+     "name": "The Binding of the Titans",
+     "qty": 1
+    },
+    {
+     "name": "The Birth of Meletis",
+     "qty": 1
+    },
+    {
+     "name": "The Elder Dragon War",
+     "qty": 1
+    },
+    {
+     "name": "The Eldest Reborn",
+     "qty": 1
+    },
+    {
+     "name": "The Flux",
+     "qty": 1
+    },
+    {
+     "name": "The Huntsman's Redemption",
+     "qty": 1
+    },
+    {
+     "name": "The Long Reach of Night // Animus of Night's Reach",
+     "qty": 1
+    },
+    {
+     "name": "The Mending of Dominaria",
+     "qty": 1
+    },
+    {
+     "name": "The Modern Age // Vector Glider",
+     "qty": 1
+    },
+    {
+     "name": "The Restoration of Eiganjo // Architect of Restoration",
+     "qty": 1
+    },
+    {
+     "name": "The Weatherseed Treaty",
+     "qty": 1
+    },
+    {
+     "name": "There and Back Again",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Grove",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Heath",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Moor",
+     "qty": 1
+    },
+    {
+     "name": "Undying Malice",
+     "qty": 1
+    },
+    {
+     "name": "Vault 75: Middle School",
+     "qty": 1
+    },
+    {
+     "name": "What Must Be Done",
+     "qty": 1
+    },
+    {
+     "name": "Wild Growth",
+     "qty": 1
+    },
+    {
+     "name": "Witch-king of Angmar",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 36,
+    "flex_lands": 2,
+    "avg_cmc": 3.45,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 0,
+      "other": 6
+     },
+     "2": {
+      "creature": 7,
+      "other": 8
+     },
+     "3": {
+      "creature": 4,
+      "other": 9
+     },
+     "4": {
+      "creature": 2,
+      "other": 12
+     },
+     "5": {
+      "creature": 6,
+      "other": 6
+     },
+     "6": {
+      "creature": 2,
+      "other": 0
+     },
+     "7": {
+      "creature": 1,
+      "other": 1
+     }
+    },
+    "roles": {
+     "ramp": 17,
+     "draw": 11,
+     "removal": 7,
+     "wipe": 4
+    }
+   }
+  }
+ ]
+}

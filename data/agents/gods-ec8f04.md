@@ -3,11 +3,11 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-28. Edit them freely._
+_The strategy and theme below were written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
 
 ## Strategy
 
-Get your commander out "The Prismatic Bridge" as quickly as possible, start flipping on upkeep to get threats out, use planewalker abilities and spells to try and keep the threats to you from killing you. If possible use "The World Tree"''s ability to get all your Gods out and win.
+Prioritize getting Mana Vault and a Monolith online by turn 2, then cast Esika to unlock legendary creature mana abilities. Drop additional Gods and token generators as soon as you have enough mana, and use Rings of Brighthearth to duplicate any mana ability. Finish with a swarm of tokens or a big God spell, but keep an eye on your mana sources and protect them from removal.
 
 ## Theme
 
@@ -15,10 +15,10 @@ God tribal, mana acceleration
 
 ## Plan
 
-Ramp fast to cast The Prismatic Bridge, flip on each upkeep to draw and deploy your gods, then use Path to the World Tree to bring all your gods onto the battlefield before finishing with token generators.
-- Win cards: Path to the World Tree, Maja, Bretagard Protector, Svella, Ice Shaper
-- Key pieces: Kruphix, God of Horizons, Chromatic Lantern, Arcane Signet, Domri Rade, Purphoros, Bronze-Blooded, Birgi, God of Storytelling, Esika, God of the Tree
-- Enablers: Mana Vault, Basalt Monolith, Grim Monolith, Darksteel Ingot, Commander's Sphere, Gilded Lotus, Rings of Brighthearth, Alrund, God of the Cosmos, Toralf, God of Fury, Jorn, God of Winter, Nylea, God of the Hunt, Mogis, God of Slaughter, Assassin's Trophy, Plasm Capture, Artifact Mutation, Unexpected Results, Dreadbore, Decimate, Tymna the Weaver
+Get Mana Vault and a Monolith online by turn 2, cast Esika to unlock legendary mana abilities, then flood the board with tokens or a big God using Rings of Brighthearth to duplicate mana abilities.
+- Win cards: Mana Vault, Basalt Monolith, Maja, Bretagard Protector, Birgi, God of Storytelling
+- Key pieces: Esika, God of the Tree, Rings of Brighthearth, Chromatic Lantern, Arcane Signet, Commander's Sphere, Darksteel Ingot
+- Enablers: Kruphix, God of Horizons, Unexpected Results, Artifact Mutation, Plasm Capture, Gilded Lotus, Domri Rade, Jorn, God of Winter, Alrund, God of the Cosmos, Purphoros, Bronze-Blooded, Purphoros, God of the Forge
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
@@ -127,9 +127,12 @@ _Read from the strategy by the linked AI on 2026-11-29._
 
 ## Track record
 
-- Runs: 44 as the tested deck, 86 as an opponent
+- Runs: 45 as the tested deck, 89 as an opponent
+- Fast model: 9967 wins in 80000 games (12%)
 - AI pilot: 82 wins in 647 games (13%)
 - Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Thraximundar (+15 pts), Keranos, God of Storms (+14 pts), Kaya the Inexorable (+13 pts)
 - Worst cards (real games): The Ringhart Crest (-15 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Rings of Brighthearth (-8 pts)
+- Most impactful cards (fast model): Maja, Bretagard Protector (+19 pts), Hansk, Slayer Zealot (+10 pts), The Scarab God (+9 pts), Tymna the Weaver (+8 pts), Gregor, Shrewd Magistrate (+7 pts)
+- Worst cards (fast model): Plasm Capture (-7 pts), Damnation (-9 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts), Darksteel Ingot (-6 pts)
 
-_Updated 2026-11-29 22:04._
+_Updated 2026-11-29 23:43._

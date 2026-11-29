@@ -1,68 +1,62 @@
 {
- "t": 1795990665.7691317,
+ "t": 1795991733.1673055,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "6e35e8c75c9f",
  "deck_id": "untitled-deck-1aed80",
  "archetype": "Vampire Tribal Aggro",
- "overview": "The deck revolves around Edgar Markov and a suite of vampire tribal synergies that flood the board with 1/1 vampire tokens, then pump them with anthem effects, equipment, and +1/+1 counters. Early turns focus on casting multiple vampires to trigger Edgar's eminence and token generators, while mid\u2011game turns build a swarm that attacks for life\u2011gain and damage. The plan is to overwhelm opponents before they can stabilize, using token\u2011based card draw and cheap removal to keep the board clear.",
+ "overview": "The deck centers on Edgar Markov and a swarm of low\u2011cost vampires. By turn 2 you aim to have Edgar and at least two other vampires on the battlefield, triggering his eminence and token\u2011creation abilities. Subsequent turns focus on flooding the board with token generators, anthem effects, and Blade of the Bloodchief to grow the swarm, then attacking aggressively while using token\u2011based draw engines. The plan is to overwhelm opponents before they can establish a non\u2011vampire board.",
  "core_strategy": [
-  "Cast Edgar Markov and other low\u2011cost vampires (e.g., Anje, Maid of Dishonor, Blood Seeker) to trigger token creation.",
-  "Play token generators and anthem effects (e.g., Baron Bertram Graywater, Legion Lieutenant, Indulgent Aristocrat) to flood the board and boost token power.",
-  "Deploy cheap ramp/artifacts (Arcane Signet, Orzhov Signet, Talisman of Conviction) to accelerate mana and enable early plays.",
-  "Use equipment and counters (Blade of the Bloodchief, Dark Impostor) to turn the swarm into a lethal force.",
-  "Attack with the swarm, using token\u2011based draw engines (Glass\u2011Cast Heart, Gluttonous Guest) to maintain card advantage.",
-  "Finish with a mid\u2011turn board wipe or mass damage (Olivia's Wrath, Deadly Tempest) if needed, then continue attacking."
+  "Cast Edgar Markov on turn 1 (or turn 2 if mana is insufficient) and follow with a cheap vampire or token generator.",
+  "Play additional vampire token generators (Anje, Maid of Dishonor; Baron Bertram Graywater; Mavren Fein, Dusk Apostle; etc.) to hit the token threshold by turn 2.",
+  "Equip Blade of the Bloodchief on a vampire and use anthem effects (Legion Lieutenant, Stromkirk Captain, etc.) to boost the swarm.",
+  "Attack each combat with the full swarm, using token triggers for card draw and life gain.",
+  "Play draw and ramp cards (Arcane Signet, Orzhov Signet, Commander's Sphere) to keep mana flowing for token spells."
  ],
  "mulligan": {
-  "keep": "Hands containing at least two low\u2011cost vampires or token generators and a reliable mana source (e.g., a signet or land that produces both colors).",
-  "avoid": "Hands with only high\u2011cost spells, no creatures, or insufficient mana fixing."
+  "keep": "A hand with at least one mana source, Edgar Markov (or a way to cast him next turn), and a low\u2011cost vampire or token generator.",
+  "avoid": "Hands lacking any red, white, or black mana, or without a cheap vampire to start the swarm."
  },
  "key_tips": [
-  "Cast Edgar Markov as early as possible; his eminence creates a token on every vampire spell, even before he hits the battlefield.",
-  "Prioritize token generators that trigger once per turn (e.g., Anje, Maid of Dishonor, Baron Bertram Graywater) before playing equipment to maximize token count.",
-  "Use Blade of the Bloodchief on a vampire to gain two +1/+1 counters per death, then equip other vampires to spread counters quickly.",
-  "When you have five or more vampires, transform Bloodline Keeper for a 2/2 token and extra mana.",
-  "Play Anthem effects (Legion Lieutenant, Indulgent Aristocrat) before attacking to ensure each token hits hard."
+  "Use Blade of the Bloodchief on any vampire; each death will add two +1/+1 counters, quickly making a creature huge.",
+  "When you have five or more vampires, transform Bloodline Keeper to generate extra tokens and increase board presence.",
+  "Combine anthem effects (Legion Lieutenant, Stromkirk Captain) with Blade of the Bloodchief for exponential growth.",
+  "Use token\u2011based draw cards (Glass\u2011Cast Heart, Gluttonous Guest) to keep your hand stocked while the swarm attacks."
  ],
  "weaknesses": {
   "critical": [
-   "Only two wipe cards (Deadly Tempest, Olivia's Wrath) \u2013 insufficient against large, entrenched boards."
+   "turn 1 or 2 mana starvation that prevents Edgar from being cast"
   ],
   "moderate": [
-   "Limited card draw beyond token\u2011based engines; the deck can run dry if token creation stalls."
+   "over\u2011reliance on tokens; if opponents wipe non\u2011vampire creatures early you lose board presence"
   ],
   "minor": [
-   "Reliance on token generators means the deck is weaker against decks that ban token creation or heavily punish early aggression."
+   "slow draw when token triggers are not active; can be mitigated with extra draw spells"
   ]
  },
  "key_cards": [
   {
    "card": "Edgar Markov",
-   "why": "Provides constant token creation via eminence on every vampire spell."
+   "why": "His eminence creates a 1/1 vampire token whenever any vampire is cast, seeding the swarm."
   },
   {
    "card": "Anje, Maid of Dishonor",
-   "why": "Creates a Blood token on vampire entry, adding both board presence and life\u2011gain."
+   "why": "Creates a blood token on vampire entry, adding to the token engine and providing life."
   },
   {
    "card": "Baron Bertram Graywater",
-   "why": "Generates additional vampire tokens when any token enters, amplifying the swarm."
+   "why": "Generates additional vampire tokens with lifelink whenever any token enters, amplifying the swarm."
   },
   {
-   "card": "Blade of the Bloodchief",
-   "why": "Pumps the swarm heavily with +1/+1 counters on each death, scaling damage quickly."
-  },
-  {
-   "card": "Arcane Signet",
-   "why": "Essential mana acceleration to cast multiple vampires early."
+   "card": "Bontu's Monument",
+   "why": "Reduces black creature costs and gives each opponent life loss on creature casts, accelerating token play."
   }
  ],
  "speed": {
   "engine_turn": 2,
-  "threat_turn": 4,
+  "threat_turn": 3,
   "win_turn": 5
  },
- "pilot_strategy": "Prioritize getting Edgar Markov and at least two other vampires onto the battlefield by turn 2, then flood the board with token generators. Use anthem effects and Blade of the Bloodchief to pump the swarm, and attack aggressively while maintaining card draw through token triggers. Only cast your removal and wipe cards when the opponent attempts to build a non\u2011vampire board that threatens your swarm.",
+ "pilot_strategy": "Prioritize casting Edgar Markov and a cheap vampire token generator by turn 2. Immediately follow with anthem effects and Blade of the Bloodchief to grow the swarm. Use token\u2011based draw cards to stay stocked, then attack each turn with the full swarm. Only cast removal or wipes when an opponent builds a threatening non\u2011vampire board.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -73,5 +67,20 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null
+ "record": null,
+ "checked": {
+  "removed": [
+   {
+    "statement": "Play Bontu's Monument early; it reduces the cost of black creature spells and punishes opponents for any creature they cast.",
+    "why": "punishes opponents for any creature they cast, not just yours",
+    "card": "Bontu's Monument"
+   },
+   {
+    "statement": "Blade of the Bloodchief: Provides massive +1/+1 counters on each vampire death, turning the swarm into a lethal force.",
+    "why": "counters on any creature death, not just vampire deaths",
+    "card": "Blade of the Bloodchief"
+   }
+  ],
+  "statements": 18
+ }
 }

@@ -3,11 +3,11 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-29. Edit them freely._
+_The strategy and theme below were written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
 
 ## Strategy
 
-Focus on establishing the token engine as quickly as possible, using early lands and mana rocks to cast Bard's Company or Battle Screech. Keep drawing cards to trigger Bard the Bowman and Emrakul's Messenger, then layer anthem effects like Intangible Virtue and Kinbinding. Once you have a sizable token army, boost them with a single spell and attack; use your mid‑range threats only if the board is safe enough to avoid a wipe.
+Prioritize getting Bard, King of Dale and a mana rock on the table by turn 2, then unleash token generators and draw‑trigger cards to flood the board. Layer anthem effects as soon as you have a respectable token count, and use a single large boost spell to finish the opponent. Keep the board safe before playing mid‑range threats, and always be ready to accelerate with your cheap artifacts.
 
 ## Theme
 
@@ -15,10 +15,10 @@ token swarm, archery
 
 ## Plan
 
-Rapidly build a token army, draw cards to trigger Bard the Bowman and Emrakul's Messenger, then anthem the tokens before a single boost spell ends the game.
-- Win cards: Bard's Company, Battle Screech, Bard the Bowman, Emrakul's Messenger
-- Key pieces: Bard, King of Dale, Intangible Virtue, Kinbinding, Defenders of Humanity, Arcane Signet, Sol Ring
-- Enablers: Commander's Sphere, Talisman of Progress, Bident of Thassa, Bilbo's Gambit, Bilbo, Luckwearer, Esgaroth Garrison, Knowledge Is Power, Kíli the Resourceful, Goldberry, River-Daughter, Horn of Gondor, Lake-town Toymaker, Lakeshore Apothecary, Mischievous Mystic, Nadir Kraken, Patient Instructor, Rangers of Ithilien, Retreat to Emeria, Wizard's Staff
+Get Bard and King of Dale plus a mana rock by turn 2, then flood the board with token generators and draw‑trigger cards, layer anthem effects, and finish with a big boost spell.
+- Win cards: Battle Screech, Intangible Virtue, Kinbinding, Knowledge Is Power
+- Key pieces: Bard, King of Dale, Bard the Bowman, Bard's Company, Lakeshore Apothecary
+- Enablers: Arcane Signet, Commander's Sphere, Sol Ring, Talisman of Progress, The Arkenstone, Thrór's Map, Bilbo's Gambit, Plunder the Trollshaws, Smothering Tithe, Esgaroth Garrison, Welcoming Vampire, Bident of Thassa, Mischievous Mystic, Nadir Kraken, Ravenhill Flock, Retreat to Emeria, Patient Instructor, Kíli the Resourceful, Fíli the Pathfinder, Goldberry, River-Daughter, Horn of Gondor, Bilbo, Luckwearer, Knowledge Pool, Defenders of Humanity
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
@@ -39,7 +39,10 @@ _Read from the strategy by the linked AI on 2026-11-29._
 
 ## Track record
 
-- Runs: 1 as the tested deck, 0 as an opponent
+- Runs: 2 as the tested deck, 4 as an opponent
+- Fast model: 24988 wins in 100000 games (25%)
 - AI pilot: 1 wins in 4 games (25%)
+- Most impactful cards (fast model): Kinbinding (+13 pts), Knowledge Is Power (+13 pts), Fíli the Pathfinder (+12 pts), The Arkenstone (+14 pts), Retreat to Emeria (+9 pts)
+- Worst cards (fast model): Farewell (-22 pts), Austere Command (-22 pts), Troop of Ponies (-9 pts), Arcane Signet (-8 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-11-29 22:29._
+_Updated 2026-11-29 23:47._

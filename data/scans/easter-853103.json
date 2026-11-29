@@ -1,74 +1,74 @@
 {
- "t": 1795991241.853832,
+ "t": 1795992603.7143147,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "f52f7e8d702b",
  "deck_id": "easter-853103",
  "archetype": "Egg Swarm Midrange",
- "overview": "The deck revolves around Atla Palani, Nest Tender, who creates 0/1 Egg tokens that can be sacrificed or killed to trigger her ability, turning them into powerful creatures. Early game you ramp and drop Atla, then flood the board with Eggs and other token creatures (e.g., Goblin Bombardment, Mirror Entity, Changeling creatures). Once you have a swarm, you sacrifice or let them die to generate value and then cast big threats like Primal Surge, Zetalpa, or your own dinosaurs to close the game. The deck also uses token\u2011doublers and card draw engines (e.g., Skullclamp, Atla's Egg reveals) to keep momentum.",
+ "overview": "The deck revolves around Atla Palani, Nest Tender creating Egg tokens and flipping them into creatures. Early turns focus on ramp and token generation, then the deck uses cheap creatures, changelings, and token synergies to build a board. Once a sizable army is present, the deck drops Primal Surge or other big spells to finish the game, while the eggs provide free creatures and mana acceleration.",
  "core_strategy": [
-  "1. Play Atla Palani as early as possible (turn 3\u20114) and begin creating Egg tokens with her activated ability.",
-  "2. Ramp safely using mana acceleration (Sol Ring, Arcane Signet, Cultivate, Rampant Growth) and land fetches to hit your mana curve.",
-  "3. Populate the board with Eggs and other cheap creatures (Changeling tokens, Goblin Bombardment) to create sacrifice fodder.",
-  "4. Use the Egg swarm to cast or sacrifice into big threats (Primal Surge, Zetalpa, or your dinosaurs) and then draw cards with Skullclamp or Atla's reveal ability.",
-  "5. Finish the game by playing a large creature or by dealing damage with your tokens before the opponent can wipe you."
+  "Cast Atla Palani and generate Egg tokens while ramping with cards like Cultivate, Rampant Growth, and mana artifacts.",
+  "Play cheap creatures, changelings, and token generators (e.g., Mirror Entity, Chomping Changeling) to build a board and trigger Atla Palani's flip ability.",
+  "Use ramp and card draw (e.g., Return of the Wildspeaker, Rishkar's Expertise) to accelerate into midrange threats such as Verdant Sun's Avatar, Zetalpa, Primal Dawn, or Apex Altisaur.",
+  "Cast Primal Surge or other big spells to flood the board with permanents and then finish with creatures or combat.",
+  "Play a few lands and token generators to maintain mana flow and protect the board.",
+  "Finish with a turn of combat using your swarm and large creatures."
  ],
  "mulligan": {
-  "keep": "A hand containing Atla Palani, a mana accelerator (Sol Ring, Arcane Signet, or a ramp spell), and at least one cheap creature or token generator.",
-  "avoid": "Hands lacking any ramp or token sources, or those with only high\u2011cost spells that can't be cast before turn 5."
+  "keep": "A hand with at least two lands, Atla Palani or a token generator, and a ramp card (e.g., Cultivate, Rampant Growth).",
+  "avoid": "Hands lacking any lands, ramp, or token creation, or those with only high\u2011cost spells without early mana sources."
  },
  "key_tips": [
-  "Use Atla's {2}, {T} ability early; the Egg token is cheap and fuels both your sacrifice engine and card\u2011draw trigger.",
-  "Play Skullclamp on any token that will die; you gain two cards each time, turning a 0/1 Egg into massive card advantage.",
-  "When you have a handful of Eggs, cast Primal Surge; the repeated exile\u2011and\u2011play loop can end the game quickly.",
-  "Combine Mirror Entity's changeling ability with your token swarm to give all your creatures a uniform, high power/toughness for a turn.",
-  "Use Goblin Bombardment to sacrifice Eggs at any time, dealing 1 damage to any target and keeping the board clear of your own fodder.",
-  "Ramp with Cultivate, Farseek, and Rampant Growth to ensure you can cast Atla and your big spells on schedule."
+  "Use Atla Palani's ability to create Egg tokens and sacrifice them for value; the flip effect can generate powerful creatures for free.",
+  "Prioritize mana acceleration (Cultivate, Rampant Growth, Sol Ring, Arcane Signet) to get Atla Palani online by turn 5.",
+  "Play changelings like Mirror Entity and Chomping Changeling early to benefit from their universal creature type and token synergies.",
+  "When you have a few lands, cast Primal Surge to cascade a wave of permanents and overwhelm opponents.",
+  "Use cheap removal (Path to Exile, Goblin Bombardment) to keep the board safe while you build your swarm.",
+  "Draw cards with Skullclamp on token creatures and with Return of the Wildspeaker when you have non\u2011Human creatures."
  ],
  "weaknesses": {
   "critical": [
-   "Turn 1\u20112 aggression from opponents (e.g., Goblin Storm, Nates Borg) can kill Atla before she creates enough Eggs."
+   "When you fall behind on mana, you cannot generate enough Eggs to sustain the board."
   ],
   "moderate": [
-   "Heavy reliance on token generation means board\u2011clearing wipes (mass removal) can cripple your engine.",
-   "If you fall behind on ramp, you may never reach the mana needed for Primal Surge or big dinosaurs."
+   "Opponents with board wipes (e.g., mass removal) can destroy your token swarm.",
+   "High\u2011cost threats like Zetalpa or Apex Altisaur may be hard to cast without sufficient ramp."
   ],
   "minor": [
-   "Cards that punish sacrifice (e.g., creatures with death triggers that benefit the opponent) reduce your value.",
-   "Low\u2011impact spells that don't advance the Egg engine (e.g., single\u2011target removal) waste resources."
+   "Cards that target tokens specifically can hinder your Egg strategy."
   ]
  },
  "key_cards": [
   {
    "card": "Atla Palani, Nest Tender",
-   "why": "Core token generator and the only way to create Eggs for the engine."
-  },
-  {
-   "card": "Sol Ring",
-   "why": "Provides fast mana to cast Atla and early ramp spells."
-  },
-  {
-   "card": "Skullclamp",
-   "why": "Turns dying tokens into huge card draw, fueling the deck."
-  },
-  {
-   "card": "Primal Surge",
-   "why": "Potential instant win by repeatedly exiling and playing permanents."
-  },
-  {
-   "card": "Mirror Entity",
-   "why": "Allows you to set a high uniform power/toughness for all your creatures, making Eggs threatening."
+   "why": "Core token generator and flip mechanic for free creatures."
   },
   {
    "card": "Cultivate",
-   "why": "Ensures you have the lands needed for early ramp and token creation."
+   "why": "Provides essential ramp and land fixing."
+  },
+  {
+   "card": "Mirror Entity",
+   "why": "Allows you to set creature power/toughness and gain universal creature type."
+  },
+  {
+   "card": "Primal Surge",
+   "why": "Potential win\u2011condition by flooding the board with permanents."
+  },
+  {
+   "card": "Ashnod's Altar",
+   "why": "Enables cheap sacrifice for mana to accelerate token play."
+  },
+  {
+   "card": "Skullclamp",
+   "why": "Turns token deaths into card draws, keeping you fed."
   }
  ],
  "speed": {
-  "engine_turn": 3,
-  "threat_turn": 5,
-  "win_turn": 6
+  "engine_turn": 5,
+  "threat_turn": 7,
+  "win_turn": 9
  },
- "pilot_strategy": "Prioritize getting Atla Palani onto the battlefield and start creating Eggs by turn three. Ramp aggressively with Sol Ring, Arcane Signet, and land\u2011fetch spells, then flood the board with Eggs and other cheap creatures. Use those tokens to fuel Skullclamp draws and sacrifice fodder for Goblin Bombardment, then drop a game\u2011ending threat like Primal Surge or a big dinosaur. Keep an eye on opponent aggression and be ready to play your own removal if they try to disrupt your engine.",
+ "pilot_strategy": "Get Atla Palani onto the battlefield by turn 5 using ramp and mana artifacts, then flood the board with Egg tokens and cheap creatures. Use those tokens to fuel your early game and trigger Atla Palani's flip for free threats. Once you have a solid board, drop Primal Surge or a big creature to close out the game, and keep the momentum with draw engines like Skullclamp.",
  "bracket": {
   "bracket": 4,
   "label": "Optimized",
@@ -102,5 +102,9 @@
    "Goblin Storm": 13,
    "Enduring Enchantments": 7
   }
+ },
+ "checked": {
+  "removed": [],
+  "statements": 22
  }
 }

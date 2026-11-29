@@ -1,65 +1,60 @@
 {
- "t": 1795990980.0375154,
+ "t": 1795992246.4134333,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "8745491e8a86",
  "deck_id": "untitled-deck-492e26",
- "archetype": "Life Gain Counter Tribal",
- "overview": "The deck is built around Lathiel, the Bounteous Dawn, using her ability to turn any life gained into +1/+1 counters on your creatures. Early game focuses on ramp, life\u2011gain spells, and token generators to build a board of creatures that quickly become massive threats. Once the counters accumulate, the deck wins by overwhelming opponents with boosted creatures and a few well\u2011timed attacks.",
+ "archetype": "Life\u2011gain token tribal",
+ "overview": "The deck seeks to get Lathiel, the Bounteous Dawn onto the battlefield by turn three using safe ramp and early mana acceleration. Once Lathiel is present, the crew fuels her with life\u2011gain spells and token generators, allowing her to place +1/+1 counters on allies. Counter\u2011doubling effects, equipment, and additional token creation amplify the growing army, which is then pressed with trample and lifelink to close out the game.",
  "core_strategy": [
-  "Ramp safely with Arcane Signet, Sol Ring, and mana lands to cast Lathiel and early life\u2011gain spells.",
-  "Cast life\u2011gain spells (Camaraderie, Harmonize, Dawn of Hope, etc.) and token generators (Dawn of Hope, Griffin Aerie, etc.) to gain life and create creatures.",
-  "Let Lathiel distribute +1/+1 counters on your creatures each turn you gain life, amplifying the tokens and existing creatures.",
-  "Equip creatures with Behemoth Sledge or Field\u2011Tested Frying Pan and use counter\u2011doubling effects (Evolution Witness, Fangs of Kalonia) to accelerate growth.",
-  "Maintain card draw (Armorcraft Judge, Inspiring Overseer, etc.) and finish with a big creature or a swarm of counters before the opponent can stabilize."
+  "Ramp safely to cast Lathiel by turn three (e.g., Arcane Signet, lands, Rampant Growth).",
+  "Play life\u2011gain spells and token creators (e.g., Dawn of Hope, Dawnbringer Cleric, Griffin Aerie) to trigger Lathiel's counter engine.",
+  "Use the enlarged creatures and token swarm to apply pressure and finish the opponent."
  ],
  "mulligan": {
-  "keep": "A hand containing at least one ramp source (Arcane Signet, Sol Ring, or a mana land) and a life\u2011gain or token spell.",
-  "avoid": "Hands with only high\u2011cost spells and no mana sources, or those lacking any life\u2011gain or creature\u2011support cards."
+  "keep": "A hand containing any ramp (Arcane Signet, basic lands, Rampant Growth) plus at least one low\u2011cost life\u2011gain or token spell.",
+  "avoid": "Hands lacking ramp or containing only high\u2011cost cards without early life\u2011gain effects."
  },
  "key_tips": [
-  "Cast Lathiel as early as possible; her lifelink and counter distribution make every life\u2011gain spell a direct power boost.",
-  "Combine life\u2011gain spells with counter\u2011doubling cards like Evolution Witness and Fangs of Kalonia to maximize efficiency.",
-  "Use token generators (Griffin Aerie, Dawn of Hope) to create multiple targets for Lathiel's counters, then equip them for extra damage.",
-  "Play draw engines (Armorcraft Judge, Inspiring Overseer) after you have a board, not before, to avoid wasting mana on cards you can't cast.",
-  "When you have several creatures with counters, drop a cheap mass\u2011damage spell (like a creature with trample) to capitalize on the inflated stats."
+  "Cast Lathiel as soon as you can; her ability fuels the entire deck.",
+  "Prioritize spells that grant life and create tokens, as each life gain fuels Lathiel's counter distribution.",
+  "Use counter\u2011doubling cards like Evolution Witness and Fangs of Kalonia to accelerate the engine.",
+  "Equip creatures with Behemoth Sledge or Field\u2011Tested Frying Pan to add trample and lifelink, making them hard to block.",
+  "Play low\u2011cost token generators (e.g., Griffin Aerie, Dawn of Hope) early to give Lathiel more targets for counters.",
+  "When you have multiple +1/+1 counters, consider using Stocking the Pantry to gain extra resources."
  ],
  "weaknesses": {
   "critical": [
-   "Only one creature (Lathiel) provides the main engine; losing her early ends the deck's core plan."
+   "self\u2011damage is prohibited; the deck lacks a strong early board presence if ramp fails."
   ],
   "moderate": [
-   "Limited removal; the deck relies on a single wipe (Fumigate) which may be insufficient against large threats.",
-   "Few direct damage or finishers beyond boosted creatures."
+   "limited removal; only a few artifact/enchantment destroyers (e.g., Invoke the Divine, Sanctify).",
+   "few ways to handle large creature wipes (only Fumigate)."
   ],
   "minor": [
-   "Heavy reliance on life\u2011gain; opponents can avoid providing life or use life\u2011gain denial tactics.",
-   "Token generation can be slowed by board\u2011clear effects."
+   "counter\u2011doubling is limited to a few cards; excessive reliance on +1/+1 counters can be mitigated by opponents.",
+   "equipment is vulnerable to removal."
   ]
  },
  "key_cards": [
   {
    "card": "Lathiel, the Bounteous Dawn",
-   "why": "Engine core that converts any life gain into +1/+1 counters on your creatures."
+   "why": "Central engine; distributes +1/+1 counters based on life gained."
   },
   {
-   "card": "Camaraderie",
-   "why": "Massive life gain and card draw while giving a temporary +1/+1 boost."
+   "card": "Arcane Signet",
+   "why": "Provides reliable early mana to cast Lathiel."
   },
   {
-   "card": "Evolution Witness",
-   "why": "Provides free +1/+1 counters and amplifies any counters placed on it."
+   "card": "Dawn of Hope",
+   "why": "Creates lifelink tokens and allows card draw on life gain."
+  },
+  {
+   "card": "Fangs of Kalonia",
+   "why": "Doubles counters on creatures that received a counter, accelerating the engine."
   },
   {
    "card": "Behemoth Sledge",
-   "why": "Gives equipped creature +2/+2, trample, and lifelink, scaling with counters."
-  },
-  {
-   "card": "Armorcraft Judge",
-   "why": "Draws cards based on the number of creatures with counters, keeping the hand full."
-  },
-  {
-   "card": "Harmonize",
-   "why": "Reliable card draw to maintain momentum."
+   "why": "Grants trample and lifelink, making boosted creatures effective finishers."
   }
  ],
  "speed": {
@@ -67,7 +62,7 @@
   "threat_turn": 5,
   "win_turn": 7
  },
- "pilot_strategy": "Prioritize getting Lathiel onto the battlefield by turn three using safe ramp. Immediately follow with life\u2011gain spells and token creation to feed Lathiel's engine. Keep the board growing with counter\u2011doubling and equipment, then use your boosted creatures to apply pressure. Finish the game once you have a few large, counter\u2011laden creatures or a swarm of tokens that can be trampled through.",
+ "pilot_strategy": "Prioritize safe ramp to get Lathiel on the battlefield by turn three, then flood the board with life\u2011gain spells and token generators to feed her engine. Use counter\u2011doubling and equipment to turn the growing army into a lethal force, and finish with trample\u2011enabled creatures. Keep an eye on your mana pool and avoid over\u2011committing to high\u2011cost spells before Lathiel is secured.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -78,5 +73,28 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null
+ "record": {
+  "games": 4,
+  "win_rate": 0.25,
+  "avg_win_round": null,
+  "avg_game_rounds": null,
+  "covers": "every engine, including a rough statistical model",
+  "commander_dependence": null,
+  "loses_most_to": {}
+ },
+ "checked": {
+  "removed": [
+   {
+    "statement": "Add counter\u2011doubling and protective effects (e.g., Evolution Witness, Fangs of Kalonia, equipment like Behemoth Sledge).",
+    "why": "Claimed counter\u2011doubling, which it doesn't do",
+    "card": "Evolution Witness"
+   },
+   {
+    "statement": "Evolution Witness: Adapt ability and counter\u2011doubling on life\u2011gain triggers.",
+    "why": "Claimed counter\u2011doubling on life\u2011gain, not present",
+    "card": "Evolution Witness"
+   }
+  ],
+  "statements": 21
+ }
 }

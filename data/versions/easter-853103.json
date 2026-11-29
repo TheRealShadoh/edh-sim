@@ -1,0 +1,432 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "f52f7e8d702b",
+   "created": 1795991440.537274,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Atla Palani, Nest Tender",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 2
+    },
+    {
+     "name": "Verdant Sun's Avatar",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 2
+    },
+    {
+     "name": "Forest",
+     "qty": 6
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Return of the Wildspeaker",
+     "qty": 1
+    },
+    {
+     "name": "Ashnod's Altar",
+     "qty": 1
+    },
+    {
+     "name": "Belbe's Portal",
+     "qty": 1
+    },
+    {
+     "name": "Cultivate",
+     "qty": 1
+    },
+    {
+     "name": "Elesh Norn, Grand Cenobite",
+     "qty": 1
+    },
+    {
+     "name": "Farseek",
+     "qty": 1
+    },
+    {
+     "name": "Goblin Bombardment",
+     "qty": 1
+    },
+    {
+     "name": "Jungle Shrine",
+     "qty": 1
+    },
+    {
+     "name": "Mirror Entity",
+     "qty": 1
+    },
+    {
+     "name": "Path to Exile",
+     "qty": 1
+    },
+    {
+     "name": "Purphoros, God of the Forge",
+     "qty": 1
+    },
+    {
+     "name": "Rampant Growth",
+     "qty": 1
+    },
+    {
+     "name": "Rogue's Passage",
+     "qty": 1
+    },
+    {
+     "name": "Selvala, Heart of the Wilds",
+     "qty": 1
+    },
+    {
+     "name": "Skullclamp",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Swords to Plowshares",
+     "qty": 1
+    },
+    {
+     "name": "Unclaimed Territory",
+     "qty": 1
+    },
+    {
+     "name": "Garruk's Uprising",
+     "qty": 1
+    },
+    {
+     "name": "Zetalpa, Primal Dawn",
+     "qty": 1
+    },
+    {
+     "name": "Domri Rade",
+     "qty": 1
+    },
+    {
+     "name": "Xenagos, God of Revels",
+     "qty": 1
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1
+    },
+    {
+     "name": "Gisela, Blade of Goldnight",
+     "qty": 1
+    },
+    {
+     "name": "Victory's Herald",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Treasure Nabber",
+     "qty": 1
+    },
+    {
+     "name": "Apex Altisaur",
+     "qty": 1
+    },
+    {
+     "name": "Cinder Glade",
+     "qty": 1
+    },
+    {
+     "name": "Naya Panorama",
+     "qty": 1
+    },
+    {
+     "name": "Horizon Canopy",
+     "qty": 1
+    },
+    {
+     "name": "Stomping Ground",
+     "qty": 1
+    },
+    {
+     "name": "Kessig Wolf Run",
+     "qty": 1
+    },
+    {
+     "name": "Mosswort Bridge",
+     "qty": 1
+    },
+    {
+     "name": "Canopy Vista",
+     "qty": 1
+    },
+    {
+     "name": "Chandra's Ignition",
+     "qty": 1
+    },
+    {
+     "name": "Command Beacon",
+     "qty": 1
+    },
+    {
+     "name": "Archangel Avacyn // Avacyn, the Purifier",
+     "qty": 1
+    },
+    {
+     "name": "Game Trail",
+     "qty": 1
+    },
+    {
+     "name": "Emrakul, the Promised End",
+     "qty": 1
+    },
+    {
+     "name": "Abundance",
+     "qty": 1
+    },
+    {
+     "name": "Temple Garden",
+     "qty": 1
+    },
+    {
+     "name": "Rishkar's Expertise",
+     "qty": 1
+    },
+    {
+     "name": "Tooth and Nail",
+     "qty": 1
+    },
+    {
+     "name": "Sunpetal Grove",
+     "qty": 1
+    },
+    {
+     "name": "Etali, Primal Storm",
+     "qty": 1
+    },
+    {
+     "name": "Bearer of the Heavens",
+     "qty": 1
+    },
+    {
+     "name": "Vandalblast",
+     "qty": 1
+    },
+    {
+     "name": "Urabrask the Hidden",
+     "qty": 1
+    },
+    {
+     "name": "Vorinclex, Voice of Hunger",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Heath",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Bluff",
+     "qty": 1
+    },
+    {
+     "name": "Mysterious Egg",
+     "qty": 1
+    },
+    {
+     "name": "Migration Path",
+     "qty": 1
+    },
+    {
+     "name": "Insurrection",
+     "qty": 1
+    },
+    {
+     "name": "Primal Surge",
+     "qty": 1
+    },
+    {
+     "name": "Bonds of Mortality",
+     "qty": 1
+    },
+    {
+     "name": "Wayward Swordtooth",
+     "qty": 1
+    },
+    {
+     "name": "Zacama, Primal Calamity",
+     "qty": 1
+    },
+    {
+     "name": "Clifftop Retreat",
+     "qty": 1
+    },
+    {
+     "name": "Runic Armasaur",
+     "qty": 1
+    },
+    {
+     "name": "Kinjalli's Sunwing",
+     "qty": 1
+    },
+    {
+     "name": "Nykthos, Shrine to Nyx",
+     "qty": 1
+    },
+    {
+     "name": "Needleverge Pathway // Pillarverge Pathway",
+     "qty": 1
+    },
+    {
+     "name": "Shatterskull Smashing // Shatterskull, the Hammer Pass",
+     "qty": 1
+    },
+    {
+     "name": "Turntimber Symbiosis // Turntimber, Serpentine Wood",
+     "qty": 1
+    },
+    {
+     "name": "Hansk, Slayer Zealot",
+     "qty": 1
+    },
+    {
+     "name": "Akroma's Will",
+     "qty": 1
+    },
+    {
+     "name": "Maskwood Nexus",
+     "qty": 1
+    },
+    {
+     "name": "Furycalm Snarl",
+     "qty": 1
+    },
+    {
+     "name": "Ulvenwald Oddity // Ulvenwald Behemoth",
+     "qty": 1
+    },
+    {
+     "name": "Farewell",
+     "qty": 1
+    },
+    {
+     "name": "Botanical Plaza",
+     "qty": 1
+    },
+    {
+     "name": "Plargg and Nassari",
+     "qty": 1
+    },
+    {
+     "name": "Tranquil Frillback",
+     "qty": 1
+    },
+    {
+     "name": "Virtue of Strength // Garenbrig Growth",
+     "qty": 1
+    },
+    {
+     "name": "Galadriel's Dismissal",
+     "qty": 1
+    },
+    {
+     "name": "Ravenous Tyrannosaurus",
+     "qty": 1
+    },
+    {
+     "name": "Progenitor's Icon",
+     "qty": 1
+    },
+    {
+     "name": "Dinosaur Egg",
+     "qty": 1
+    },
+    {
+     "name": "Chomping Changeling",
+     "qty": 1
+    },
+    {
+     "name": "Gangly Stompling",
+     "qty": 1
+    },
+    {
+     "name": "Baxter Building",
+     "qty": 1
+    },
+    {
+     "name": "Galactus, Devourer of Worlds",
+     "qty": 1
+    },
+    {
+     "name": "Roiling Canopy",
+     "qty": 1
+    },
+    {
+     "name": "Shuttlecraft Galileo",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 36,
+    "flex_lands": 2,
+    "avg_cmc": 4.52,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 1,
+      "other": 6
+     },
+     "2": {
+      "creature": 1,
+      "other": 6
+     },
+     "3": {
+      "creature": 9,
+      "other": 5
+     },
+     "4": {
+      "creature": 4,
+      "other": 5
+     },
+     "5": {
+      "creature": 4,
+      "other": 3
+     },
+     "6": {
+      "creature": 3,
+      "other": 2
+     },
+     "7": {
+      "creature": 10,
+      "other": 5
+     }
+    },
+    "roles": {
+     "ramp": 11,
+     "draw": 7,
+     "removal": 11,
+     "wipe": 3
+    }
+   }
+  }
+ ]
+}

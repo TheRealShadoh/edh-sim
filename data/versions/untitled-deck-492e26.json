@@ -1,0 +1,360 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "8745491e8a86",
+   "created": 1795991440.588117,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Lathiel, the Bounteous Dawn",
+     "qty": 1
+    },
+    {
+     "name": "Adventurer's Inn",
+     "qty": 1
+    },
+    {
+     "name": "Aerial Responder",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Armorcraft Judge",
+     "qty": 1
+    },
+    {
+     "name": "Behemoth Sledge",
+     "qty": 1
+    },
+    {
+     "name": "Blossoming Sands",
+     "qty": 1
+    },
+    {
+     "name": "Cabaretti Courtyard",
+     "qty": 1
+    },
+    {
+     "name": "Camaraderie",
+     "qty": 1
+    },
+    {
+     "name": "Canopy Vista",
+     "qty": 1
+    },
+    {
+     "name": "Collective Effort",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Cosmic Rebirth",
+     "qty": 1
+    },
+    {
+     "name": "Dawn of Hope",
+     "qty": 1
+    },
+    {
+     "name": "Dawnbringer Cleric",
+     "qty": 1
+    },
+    {
+     "name": "Distinguished Conjurer",
+     "qty": 1
+    },
+    {
+     "name": "Duskshell Crawler",
+     "qty": 1
+    },
+    {
+     "name": "Evolution Witness",
+     "qty": 1
+    },
+    {
+     "name": "Fangs of Kalonia",
+     "qty": 1
+    },
+    {
+     "name": "Field-Tested Frying Pan",
+     "qty": 1
+    },
+    {
+     "name": "Forest",
+     "qty": 13
+    },
+    {
+     "name": "Forge of Heroes",
+     "qty": 1
+    },
+    {
+     "name": "Fortified Village",
+     "qty": 1
+    },
+    {
+     "name": "Fumigate",
+     "qty": 1
+    },
+    {
+     "name": "Gift of Paradise",
+     "qty": 1
+    },
+    {
+     "name": "Graypelt Refuge",
+     "qty": 1
+    },
+    {
+     "name": "Griffin Aerie",
+     "qty": 1
+    },
+    {
+     "name": "Gwaihir, Greatest of the Eagles",
+     "qty": 1
+    },
+    {
+     "name": "Harmonize",
+     "qty": 1
+    },
+    {
+     "name": "Healer's Hawk",
+     "qty": 1
+    },
+    {
+     "name": "Inscription of Abundance",
+     "qty": 1
+    },
+    {
+     "name": "Inspiring Call",
+     "qty": 1
+    },
+    {
+     "name": "Inspiring Overseer",
+     "qty": 1
+    },
+    {
+     "name": "Invoke the Divine",
+     "qty": 1
+    },
+    {
+     "name": "Jolrael, Mwonvuli Recluse",
+     "qty": 1
+    },
+    {
+     "name": "Knight of Autumn",
+     "qty": 1
+    },
+    {
+     "name": "Lifecreed Duo",
+     "qty": 1
+    },
+    {
+     "name": "Love Song of Night and Day",
+     "qty": 1
+    },
+    {
+     "name": "Lunarch Veteran // Luminous Phantom",
+     "qty": 1
+    },
+    {
+     "name": "Mouth // Feed",
+     "qty": 1
+    },
+    {
+     "name": "Nykthos Paragon",
+     "qty": 1
+    },
+    {
+     "name": "Nyx-Fleece Ram",
+     "qty": 1
+    },
+    {
+     "name": "Park Heights Maverick",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 14
+    },
+    {
+     "name": "Pledge of Unity",
+     "qty": 1
+    },
+    {
+     "name": "Potion of Healing",
+     "qty": 1
+    },
+    {
+     "name": "Pridemalkin",
+     "qty": 1
+    },
+    {
+     "name": "Priest of Ancient Lore",
+     "qty": 1
+    },
+    {
+     "name": "Pristine Talisman",
+     "qty": 1
+    },
+    {
+     "name": "Prize Pig",
+     "qty": 1
+    },
+    {
+     "name": "Promise of Loyalty",
+     "qty": 1
+    },
+    {
+     "name": "Prosperous Innkeeper",
+     "qty": 1
+    },
+    {
+     "name": "Pulse of Murasa",
+     "qty": 1
+    },
+    {
+     "name": "Radiant Fountain",
+     "qty": 1
+    },
+    {
+     "name": "Rampant Growth",
+     "qty": 1
+    },
+    {
+     "name": "Razorverge Thicket",
+     "qty": 1
+    },
+    {
+     "name": "Requisition Raid",
+     "qty": 1
+    },
+    {
+     "name": "Righteous Confluence",
+     "qty": 1
+    },
+    {
+     "name": "Ruin-Lurker Bat",
+     "qty": 1
+    },
+    {
+     "name": "Sakura-Tribe Elder",
+     "qty": 1
+    },
+    {
+     "name": "Sami's Curiosity",
+     "qty": 1
+    },
+    {
+     "name": "Sanctify",
+     "qty": 1
+    },
+    {
+     "name": "Scattered Groves",
+     "qty": 1
+    },
+    {
+     "name": "Scavenging Ooze",
+     "qty": 1
+    },
+    {
+     "name": "Shamanic Revelation",
+     "qty": 1
+    },
+    {
+     "name": "Sky Crier",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Stocking the Pantry",
+     "qty": 1
+    },
+    {
+     "name": "Sunscorch Regent",
+     "qty": 1
+    },
+    {
+     "name": "Thickest in the Thicket",
+     "qty": 1
+    },
+    {
+     "name": "Together Forever",
+     "qty": 1
+    },
+    {
+     "name": "Trelasarra, Moon Dancer",
+     "qty": 1
+    },
+    {
+     "name": "Veloheart Bike",
+     "qty": 1
+    },
+    {
+     "name": "Virulent Emissary",
+     "qty": 1
+    },
+    {
+     "name": "White Auracite",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 38,
+    "flex_lands": 0,
+    "avg_cmc": 2.85,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 4,
+      "other": 4
+     },
+     "2": {
+      "creature": 12,
+      "other": 9
+     },
+     "3": {
+      "creature": 7,
+      "other": 12
+     },
+     "4": {
+      "creature": 2,
+      "other": 2
+     },
+     "5": {
+      "creature": 2,
+      "other": 5
+     },
+     "6": {
+      "creature": 1,
+      "other": 1
+     },
+     "7": {
+      "creature": 0,
+      "other": 1
+     }
+    },
+    "roles": {
+     "ramp": 11,
+     "draw": 7,
+     "removal": 10,
+     "wipe": 1
+    }
+   }
+  }
+ ]
+}

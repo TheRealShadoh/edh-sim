@@ -1,66 +1,73 @@
 {
- "t": 1795991047.9479098,
+ "t": 1795992327.9763162,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "8ebce8e641b5",
  "deck_id": "untitled-deck-1d396c",
- "archetype": "Green Ramp Creature Midrange",
- "overview": "The deck is built around Goreclaw, Terror of Qal Sisma, leveraging cheap ramp, big green creatures, and combat tricks to dominate the board. Early turns focus on accelerating mana with ramp spells and landfall effects, then deploying high\u2011power creatures that benefit from Goreclaw's cost reduction and combat triggers. The deck wins by overwhelming opponents with trample and reach, then finishing with a few big creatures or a well\u2011timed combat damage boost.",
+ "archetype": "Green Ramp Trample",
+ "overview": "The deck focuses on fast, sustainable ramp to establish a solid mana base, then drops Goreclaw, Terror of Qal Sisma as a cheap, powerful attacker. It follows up with a 4+ power creature that triggers Goreclaw's discount, using Audacity or Trash the Town to boost that creature and gain card advantage. Trample creatures and draw engines like Elemental Bond keep the board safe and the hand full, while big threats such as Ghalta, Primal Hunger or Rampaging Brontodon close the game.",
  "core_strategy": [
-  "Ramp: Play lands, use Cultivate, Explore, Utopia Sprawl, and other ramp spells to hit a solid mana base by turn 3.",
-  "Deploy mid\u2011range threats: Bring out creatures with power 4+ (e.g., Goreclaw, Rampaging Brontodon, Ghalta) to trigger Goreclaw's cost reduction and gain board presence.",
-  "Combat enhancement: Use Audacity, Trash the Town, Fanatical Strength, and similar spells to boost your creatures and gain trample/hexproof before attacks.",
-  "Finish: Attack with multiple trample creatures, then use a turn\u2011based draw engine (e.g., Elemental Bond, Overwhelming Instinct) to keep pressure while you close out the game."
+  "Ramp early with land\u2011search spells (Cultivate, Kodama's Reach, Explore, etc.) and mana\u2011generating permanents.",
+  "Cast Goreclaw as soon as you have a reliable mana base; its discount makes it cheap.",
+  "Play a creature with power 4 or greater, then buff it with Audacity or Trash the Town to maximize damage.",
+  "Use trample creatures and draw engines (Elemental Bond, Overwhelming Instinct) to maintain board control and card advantage.",
+  "Finish with a big creature (Ghalta, Rampaging Brontodon) or a token swarm, then attack."
  ],
  "mulligan": {
-  "keep": "A hand containing at least one ramp spell (Cultivate, Explore, Utopia Sprawl) and a creature with power 4 or greater, or a card that can protect early threats (e.g., Audacity).",
-  "avoid": "Hands with only low\u2011value spells, no lands, or only high\u2011cost creatures without ramp support."
+  "keep": "A hand containing at least two ramp spells or land\u2011search effects and a creature or two that can later trigger Goreclaw's discount.",
+  "avoid": "Hands with only high\u2011cost spells, no ramp, or lacking any creature that can reach power 4."
  },
  "key_tips": [
-  "Cast Goreclaw early; its cost reduction applies to all subsequent high\u2011power creature spells, making them cheaper.",
-  "Prioritize landfall triggers (e.g., Elfsworn Giant) to generate token allies and extra draws.",
-  "Use Audacity and Trash the Town on your biggest attacker to maximize damage before combat.",
-  "Play Utopia Sprawl on a Forest to gain extra mana for casting big creatures faster.",
-  "When you have ten or more lands, Crash of Rhino Beetles becomes a massive threat; protect it with your own creatures."
+  "Play Goreclaw before any 4+ power creature; its discount applies to the creature, not the commander.",
+  "Use Audacity's draw trigger by sacrificing it after it buffs a creature, then recast if you have mana.",
+  "Cast Trash the Town on a creature you intend to attack with, then use the extra counters to push through damage.",
+  "Play Elemental Bond early; any creature with power 3+ entering the battlefield draws a card, keeping you ahead.",
+  "Use lands like Baxter Building to generate extra mana once you have a 4\u2011toughness creature, accelerating the ramp."
  ],
  "weaknesses": {
   "critical": [
-   "Only two explicit removal cards (Beast Within, Barroom Brawl) limit your ability to deal with dangerous non\u2011creature threats."
+   "Tighten the early game: without enough ramp the deck cannot hit its engine turn."
   ],
   "moderate": [
-   "Ramp is limited to 11 cards; aggressive opponents may outpace you before your big threats land."
+   "Limited removal: only two removal spells (Beast Within, Barroom Brawl) leave the deck vulnerable to aggressive decks.",
+   "Few ways to answer board wipes: the engine can be disrupted by a single wipe."
   ],
   "minor": [
-   "Few direct counters or board wipes; reliance on combat may be risky against decks with strong removal."
+   "Reliance on creature power for discounts can be mitigated by cheap threats from opponents.",
+   "Audacity and Trash the Town require a creature to survive combat to be effective."
   ]
  },
  "key_cards": [
   {
    "card": "Goreclaw, Terror of Qal Sisma",
-   "why": "Reduces the cost of all power\u20114+ creature spells and punishes opponents for attacking."
-  },
-  {
-   "card": "Ghalta, Primal Hunger",
-   "why": "Can be cast for effectively zero mana when you have enough creature power, providing a massive trample threat."
-  },
-  {
-   "card": "Rampaging Brontodon",
-   "why": "Gains +1/+1 per land, scaling safely with your ramped board."
+   "why": "Provides a cheap, powerful attacker and discounts 4+ power creatures."
   },
   {
    "card": "Cultivate",
-   "why": "Provides reliable ramp and card safety while accelerating your land count."
+   "why": "Essential ramp spell that accelerates land acquisition."
   },
   {
    "card": "Elemental Bond",
-   "why": "Creates a draw engine whenever a large creature enters, keeping you fed."
+   "why": "Draw engine that triggers on any 3+ power creature entering."
+  },
+  {
+   "card": "Audacity",
+   "why": "Buffs a creature and gives a card draw when it leaves play."
+  },
+  {
+   "card": "Trash the Town",
+   "why": "Allows multiple boosts to a creature before combat."
+  },
+  {
+   "card": "Ghalta, Primal Hunger",
+   "why": "Massive threat that becomes cheaper due to the deck's creature power."
   }
  ],
  "speed": {
   "engine_turn": 3,
-  "threat_turn": 4,
-  "win_turn": 5
+  "threat_turn": 5,
+  "win_turn": 7
  },
- "pilot_strategy": "Get the ramp spells and land drops early, then play Goreclaw as soon as you have a reliable mana base. Follow with a power\u20114+ creature to trigger Goreclaw's discount, and use Audacity or Trash the Town to boost that creature before attacking. Keep the board safe with your own trample creatures and use draw engines like Elemental Bond to stay ahead, then finish with a big creature such as Ghalta or Rampaging Brontodon.",
+ "pilot_strategy": "Prioritize ramp and land drops above all else; get Goreclaw onto the battlefield by turn three. Follow with a 4+ power creature, buff it with Audacity or Trash the Town, and then attack. Keep the board safe with trample creatures and use draw engines to stay ahead. Endgame: drop a massive creature like Ghalta or Rampaging Brontodon and swing for lethal.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -71,5 +78,15 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null
+ "record": null,
+ "checked": {
+  "removed": [
+   {
+    "statement": "Tap out lands with landfall effects (Elfsworn Giant) to generate token allies and extra card draw.",
+    "why": "does not mention card draw",
+    "card": "Elfsworn Giant"
+   }
+  ],
+  "statements": 22
+ }
 }

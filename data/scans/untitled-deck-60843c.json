@@ -1,79 +1,78 @@
 {
- "t": 1795990233.182861,
+ "t": 1795991854.5599952,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "3a0fe085ec79",
  "deck_id": "untitled-deck-60843c",
- "archetype": "Human Tribal Token Engine",
- "overview": "The deck revolves around Bard, King of Dale's double-draw mechanic and a suite of token generators. Early turns focus on establishing a board of Human creatures and token generators, while the constant drawing of extra cards fuels token creation, counters, and card advantage. The deck wins by overwhelming opponents with a swarm of tokens that are continuously buffed, then finishing with a few high\u2011value threats or combat tricks.",
+ "archetype": "Blue\u2011White Token Swarm",
+ "overview": "The deck rapidly builds a massive army of creature tokens using Bard, King of Dale's draw engine, Bard's Company, Battle Screech, and other token generators. Early mana acceleration from Arcane Signet, Sol Ring, and other rocks lets you cast the token engine on turn 2\u20113, while draw\u2011triggered cards like Bard the Bowman and Emrakul's Messenger add counters and extra tokens. Anthem effects such as Intangible Virtue, Kinbinding, and Knowledge Is Power boost the swarm, and a single big boost spell finishes the opponent off. The plan is to flood the board, then attack with a token horde before the opponent can wipe.",
  "core_strategy": [
-  "Play early mana accelerators (Arcane Signet, Talisman of Progress, lands) and a few low\u2011cost Humans to enable Bard's double\u2011draw.",
-  "Use token generators (Bard's Company, Battle Screech, Intangible Virtue, etc.) and draw\u2011triggered cards (Bard the Bowman, Emrakul's Messenger) to flood the board.",
-  "Buff your tokens and Humans with anthem effects (Intangible Virtue, Kinbinding, Knowledge Is Power) and +1/+1 counters from draw triggers.",
-  "Play mid\u2011range threats or finishers (Eagle of the Great Shelf, Nadir Kraken) that benefit from the large creature count.",
-  "Use draw spells and tutors to keep the engine running and refill your hand.",
-  "Finish the game by attacking with a massive token army or a single buffed creature."
+  "Accelerate mana with Arcane Signet, Sol Ring, and other cheap artifacts to cast Bard, King of Dale and token spells by turn 2.",
+  "Cast token generators (Bard's Company, Battle Screech, Belladonna Took, etc.) and draw\u2011trigger cards to flood the board and grow tokens.",
+  "Layer anthem effects (Intangible Virtue, Kinbinding, Knowledge Is Power) as soon as you have a sizable token count.",
+  "Play a single large pump or anthem spell to finish the opponent, then attack with the boosted token army.",
+  "Use mid\u2011range threats only when the board is safe and you have enough mana to protect against wipes."
  ],
  "mulligan": {
-  "keep": "A hand with at least two lands, a mana accelerator (Arcane Signet, Talisman of Progress, or similar), and a low\u2011cost Human or token generator.",
-  "avoid": "Hands lacking any lands or any way to accelerate mana, and those with only high\u2011cost spells that can't be cast early."
+  "keep": "At least two mana rocks (e.g., Arcane Signet, Sol Ring) and one token generator or draw engine card.",
+  "avoid": "Hands lacking any low\u2011cost mana acceleration or token\u2011creating spells, as they delay the engine."
  },
  "key_tips": [
-  "Never let Bard, King of Dale draw his first card of the turn; the double\u2011draw only applies to subsequent draws, so keep the engine active.",
-  "Prioritize casting token generators on turns when you have drawn two cards, as many cards (Bard the Bowman, Emrakul's Messenger) reward the second draw with counters or tokens.",
-  "Use Anthem effects (Intangible Virtue, Kinbinding, Knowledge Is Power) after a turn where multiple creatures entered to maximize the +X/+X boost.",
-  "When you have a large token army, cast a single combat\u2011boosting spell (e.g., Kinbinding) to turn the swarm into a lethal force.",
-  "Play your draw spells (Confusticate and Bebother, Plunder the Trollshaws) early to keep the card advantage flowing.",
-  "Use your mana rocks (Arcane Signet, Commander's Sphere) to smooth out color requirements for Human and token spells."
+  "Play Bard, King of Dale early; his draw\u2011doubling triggers Bard the Bowman and Emrakul's Messenger, creating extra tokens and counters.",
+  "Use Belladonna Took's first\u2011time life gain and second\u2011time card draw to stay ahead on resources.",
+  "Cast Intangible Virtue before your tokens attack; the vigilance prevents them from being blocked.",
+  "When you have a token surge, drop Kinbinding or Knowledge Is Power to give a massive temporary boost.",
+  "Use your draw spells (e.g., Plunder the Trollshaws) to trigger the second\u2011card draw engine without spending mana."
  ],
  "weaknesses": {
   "critical": [
-   "No dedicated ramp beyond mana rocks; the deck can stall if early mana is insufficient."
+   "turn 2\u20113 token engine delay allows opponents to set up early removal or control",
+   "lack of early removal means you cannot stop early aggressive decks"
   ],
   "moderate": [
-   "Limited removal (only three removal cards) makes it vulnerable to aggressive decks.",
-   "Few board wipes; a single wipe can cripple the token swarm."
+   "the deck relies on card draw; decks with heavy discard or hand\u2011size limits can hinder the engine",
+   "mid\u2011range threats are weak; you must wait for a safe board before using them"
   ],
   "minor": [
-   "Heavy reliance on drawing cards; decks with anti\u2011draw or heavy hand\u2011size limits can hinder the engine.",
-   "Some token generators are limited by flashback or require specific conditions."
+   "few direct answers to board wipes; a wipe ends the token army",
+   "limited counter\u2011magic; only two counters are available"
   ]
  },
  "key_cards": [
   {
    "card": "Bard, King of Dale",
-   "why": "Provides the core double\u2011draw engine and a source of counters on second draws."
-  },
-  {
-   "card": "Intangible Virtue",
-   "why": "Gives all tokens vigilance and a +1/+1 boost, making the token swarm both safe and threatening."
+   "why": "Enables the draw\u2011engine that fuels token creation and counters."
   },
   {
    "card": "Bard's Company",
-   "why": "Creates a token and buffs all your creatures, jump\u2011starting the anthem synergy."
+   "why": "Creates tokens and gives a permanent +1/+1 boost to all your creatures."
+  },
+  {
+   "card": "Battle Screech",
+   "why": "Provides two flying tokens and can be flashbacked using three untapped white creatures."
+  },
+  {
+   "card": "Intangible Virtue",
+   "why": "Gives all tokens vigilance and a +1/+1 boost, strengthening the swarm."
   },
   {
    "card": "Arcane Signet",
-   "why": "Essential mana accelerator that works in any color identity."
+   "why": "Fast, flexible mana acceleration for early game acceleration."
   },
   {
    "card": "Bard the Bowman",
-   "why": "Rewards the second draw each turn with a +1/+1 counter and lifelink."
+   "why": "Adds +1/+1 counters on the second card draw each turn, growing tokens."
   },
   {
-   "card": "Kinbinding",
-   "why": "Turns a turn with many creature entries into a massive +X/+X boost."
-  },
-  {
-   "card": "Mischievous Mystic",
-   "why": "Creates a flying Faerie token on the second draw, adding pressure."
+   "card": "Emrakul's Messenger",
+   "why": "Creates Eldrazi Spawn tokens on the second card draw, adding to the token count."
   }
  ],
  "speed": {
-  "engine_turn": 3,
+  "engine_turn": 2,
   "threat_turn": 5,
   "win_turn": 7
  },
- "pilot_strategy": "Focus on establishing the token engine as quickly as possible, using early lands and mana rocks to cast Bard's Company or Battle Screech. Keep drawing cards to trigger Bard the Bowman and Emrakul's Messenger, then layer anthem effects like Intangible Virtue and Kinbinding. Once you have a sizable token army, boost them with a single spell and attack; use your mid\u2011range threats only if the board is safe enough to avoid a wipe.",
+ "pilot_strategy": "Prioritize getting Bard, King of Dale and a mana rock on the table by turn 2, then unleash token generators and draw\u2011trigger cards to flood the board. Layer anthem effects as soon as you have a respectable token count, and use a single large boost spell to finish the opponent. Keep the board safe before playing mid\u2011range threats, and always be ready to accelerate with your cheap artifacts.",
  "bracket": {
   "bracket": 3,
   "label": "Upgraded",
@@ -87,5 +86,26 @@
   ],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null
+ "record": {
+  "games": 4,
+  "win_rate": 0.25,
+  "avg_win_round": 17.0,
+  "avg_game_rounds": 17.2,
+  "covers": "every engine, including a rough statistical model",
+  "commander_dependence": null,
+  "loses_most_to": {
+   "Bombadil": 2,
+   "Lathiel": 1
+  }
+ },
+ "checked": {
+  "removed": [
+   {
+    "statement": "Kinbinding: Massively boosts all your creatures based on the number of tokens that entered that turn.",
+    "why": "Boost based on creatures, not tokens",
+    "card": "Kinbinding"
+   }
+  ],
+  "statements": 24
+ }
 }

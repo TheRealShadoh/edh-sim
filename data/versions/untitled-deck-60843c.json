@@ -1,0 +1,364 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "3a0fe085ec79",
+   "created": 1795991440.591288,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Bard, King of Dale",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Austere Command",
+     "qty": 1
+    },
+    {
+     "name": "Bard the Bowman",
+     "qty": 1
+    },
+    {
+     "name": "Bard's Company",
+     "qty": 1
+    },
+    {
+     "name": "Battle Screech",
+     "qty": 1
+    },
+    {
+     "name": "Belladonna Took",
+     "qty": 1
+    },
+    {
+     "name": "Bident of Thassa",
+     "qty": 1
+    },
+    {
+     "name": "Bilbo's Gambit",
+     "qty": 1
+    },
+    {
+     "name": "Bilbo, Luckwearer // Burglar's Plot",
+     "qty": 1
+    },
+    {
+     "name": "Boromir, Warden of the Tower",
+     "qty": 1
+    },
+    {
+     "name": "Castle Ardenvale",
+     "qty": 1
+    },
+    {
+     "name": "Celebrate the Mountain-king",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Commander's Sphere",
+     "qty": 1
+    },
+    {
+     "name": "Confusticate and Bebother",
+     "qty": 1
+    },
+    {
+     "name": "Defenders of Humanity",
+     "qty": 1
+    },
+    {
+     "name": "D\u00e1in, Lord of the Iron Hills",
+     "qty": 1
+    },
+    {
+     "name": "Eagle of the Great Shelf",
+     "qty": 1
+    },
+    {
+     "name": "Eagle's Rescue",
+     "qty": 1
+    },
+    {
+     "name": "Elrond, Moon-Reader",
+     "qty": 1
+    },
+    {
+     "name": "Elven Passage",
+     "qty": 1
+    },
+    {
+     "name": "Emrakul's Messenger",
+     "qty": 1
+    },
+    {
+     "name": "Enchanted River's Grasp",
+     "qty": 1
+    },
+    {
+     "name": "Esgaroth Garrison",
+     "qty": 1
+    },
+    {
+     "name": "Evolving Wilds",
+     "qty": 1
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1
+    },
+    {
+     "name": "Faramir, Prince of Ithilien",
+     "qty": 1
+    },
+    {
+     "name": "Farewell",
+     "qty": 1
+    },
+    {
+     "name": "F\u00edli the Pathfinder",
+     "qty": 1
+    },
+    {
+     "name": "Gleaming Splendor",
+     "qty": 1
+    },
+    {
+     "name": "Goldberry, River-Daughter",
+     "qty": 1
+    },
+    {
+     "name": "Hobbit Hole",
+     "qty": 1
+    },
+    {
+     "name": "Horn of Gondor",
+     "qty": 1
+    },
+    {
+     "name": "Idol of Oblivion",
+     "qty": 1
+    },
+    {
+     "name": "Intangible Virtue",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 13
+    },
+    {
+     "name": "Kabira Crossroads",
+     "qty": 1
+    },
+    {
+     "name": "Kinbinding",
+     "qty": 1
+    },
+    {
+     "name": "Knowledge Is Power",
+     "qty": 1
+    },
+    {
+     "name": "Knowledge Pool",
+     "qty": 1
+    },
+    {
+     "name": "K\u00edli the Resourceful",
+     "qty": 1
+    },
+    {
+     "name": "Lake-town",
+     "qty": 1
+    },
+    {
+     "name": "Lake-town Toymaker",
+     "qty": 1
+    },
+    {
+     "name": "Lakeshore Apothecary",
+     "qty": 1
+    },
+    {
+     "name": "Mirage Mesa",
+     "qty": 1
+    },
+    {
+     "name": "Mischievous Mystic",
+     "qty": 1
+    },
+    {
+     "name": "Monument to Endurance",
+     "qty": 1
+    },
+    {
+     "name": "Nadir Kraken",
+     "qty": 1
+    },
+    {
+     "name": "Old Fat Spider Can't See Me",
+     "qty": 1
+    },
+    {
+     "name": "Orcrist, Goblin-cleaver",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Patient Instructor",
+     "qty": 1
+    },
+    {
+     "name": "Pippin, Guard of the Citadel",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 13
+    },
+    {
+     "name": "Plunder the Trollshaws",
+     "qty": 1
+    },
+    {
+     "name": "Rangers of Ithilien",
+     "qty": 1
+    },
+    {
+     "name": "Ravenhill Flock",
+     "qty": 1
+    },
+    {
+     "name": "Retreat to Emeria",
+     "qty": 1
+    },
+    {
+     "name": "Rivendell",
+     "qty": 1
+    },
+    {
+     "name": "Rosie Cotton of South Lane",
+     "qty": 1
+    },
+    {
+     "name": "Saving Grasp",
+     "qty": 1
+    },
+    {
+     "name": "Scene of the Crime",
+     "qty": 1
+    },
+    {
+     "name": "Smothering Tithe",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Sting, Bilbo's Sword",
+     "qty": 1
+    },
+    {
+     "name": "Stone by Sunlight",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Progress",
+     "qty": 1
+    },
+    {
+     "name": "The Arkenstone // Seek the Heart",
+     "qty": 1
+    },
+    {
+     "name": "The Mountain-king's Return",
+     "qty": 1
+    },
+    {
+     "name": "Thranduil's Decree",
+     "qty": 1
+    },
+    {
+     "name": "Thr\u00f3r's Map",
+     "qty": 1
+    },
+    {
+     "name": "Troop of Ponies",
+     "qty": 1
+    },
+    {
+     "name": "War of the Last Alliance",
+     "qty": 1
+    },
+    {
+     "name": "Welcoming Vampire",
+     "qty": 1
+    },
+    {
+     "name": "Wizard's Staff",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 38,
+    "flex_lands": 0,
+    "avg_cmc": 3.21,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 0,
+      "other": 2
+     },
+     "2": {
+      "creature": 10,
+      "other": 11
+     },
+     "3": {
+      "creature": 7,
+      "other": 9
+     },
+     "4": {
+      "creature": 6,
+      "other": 7
+     },
+     "5": {
+      "creature": 2,
+      "other": 3
+     },
+     "6": {
+      "creature": 1,
+      "other": 4
+     },
+     "7": {
+      "creature": 0,
+      "other": 0
+     }
+    },
+    "roles": {
+     "ramp": 10,
+     "draw": 17,
+     "removal": 3,
+     "wipe": 2
+    }
+   }
+  }
+ ]
+}

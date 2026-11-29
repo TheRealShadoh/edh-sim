@@ -1,0 +1,376 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "6e35e8c75c9f",
+   "created": 1795991512.5987122,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Edgar Markov",
+     "qty": 1
+    },
+    {
+     "name": "Alpine Meadow",
+     "qty": 1
+    },
+    {
+     "name": "Anje, Maid of Dishonor",
+     "qty": 1
+    },
+    {
+     "name": "Anowon, the Ruin Sage",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Baron Bertram Graywater",
+     "qty": 1
+    },
+    {
+     "name": "Blade of the Bloodchief",
+     "qty": 1
+    },
+    {
+     "name": "Blood Seeker",
+     "qty": 1
+    },
+    {
+     "name": "Bloodline Keeper // Lord of Lineage",
+     "qty": 1
+    },
+    {
+     "name": "Bontu's Monument",
+     "qty": 1
+    },
+    {
+     "name": "Captivating Vampire",
+     "qty": 1
+    },
+    {
+     "name": "Champion of Dusk",
+     "qty": 1
+    },
+    {
+     "name": "Clavile\u00f1o, First of the Blessed",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Commander's Sphere",
+     "qty": 1
+    },
+    {
+     "name": "Crib Swap",
+     "qty": 1
+    },
+    {
+     "name": "Dark Impostor",
+     "qty": 1
+    },
+    {
+     "name": "Deadly Tempest",
+     "qty": 1
+    },
+    {
+     "name": "Drana, Liberator of Malakir",
+     "qty": 1
+    },
+    {
+     "name": "Dusk Legion Zealot",
+     "qty": 1
+    },
+    {
+     "name": "Etchings of the Chosen",
+     "qty": 1
+    },
+    {
+     "name": "Feed the Swarm",
+     "qty": 1
+    },
+    {
+     "name": "Final Act",
+     "qty": 1
+    },
+    {
+     "name": "Furycalm Snarl",
+     "qty": 1
+    },
+    {
+     "name": "Gatekeeper of Malakir",
+     "qty": 1
+    },
+    {
+     "name": "Glass-Cast Heart",
+     "qty": 1
+    },
+    {
+     "name": "Gluttonous Guest",
+     "qty": 1
+    },
+    {
+     "name": "Idol of Oblivion",
+     "qty": 1
+    },
+    {
+     "name": "Immersturm Predator",
+     "qty": 1
+    },
+    {
+     "name": "Indulgent Aristocrat",
+     "qty": 1
+    },
+    {
+     "name": "Kalastria Highborn",
+     "qty": 1
+    },
+    {
+     "name": "Legion Lieutenant",
+     "qty": 1
+    },
+    {
+     "name": "Malakir Bloodwitch",
+     "qty": 1
+    },
+    {
+     "name": "March of the Canonized",
+     "qty": 1
+    },
+    {
+     "name": "Markov Baron",
+     "qty": 1
+    },
+    {
+     "name": "Mavren Fein, Dusk Apostle",
+     "qty": 1
+    },
+    {
+     "name": "Morlun, Devourer of Spiders",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 7
+    },
+    {
+     "name": "New Blood",
+     "qty": 1
+    },
+    {
+     "name": "Night's Whisper",
+     "qty": 1
+    },
+    {
+     "name": "Nighthawk Scavenger",
+     "qty": 1
+    },
+    {
+     "name": "Nirkana Revenant",
+     "qty": 1
+    },
+    {
+     "name": "Nomad Outpost",
+     "qty": 1
+    },
+    {
+     "name": "Olivia's Wrath",
+     "qty": 1
+    },
+    {
+     "name": "Ominous Asylum",
+     "qty": 1
+    },
+    {
+     "name": "Orzhov Signet",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 8
+    },
+    {
+     "name": "Rakish Heir",
+     "qty": 1
+    },
+    {
+     "name": "Redemption Choir",
+     "qty": 1
+    },
+    {
+     "name": "Replicating Ring",
+     "qty": 1
+    },
+    {
+     "name": "Return from Extinction",
+     "qty": 1
+    },
+    {
+     "name": "Ruthless Lawbringer",
+     "qty": 1
+    },
+    {
+     "name": "Sanctum Seeker",
+     "qty": 1
+    },
+    {
+     "name": "Sangromancer",
+     "qty": 1
+    },
+    {
+     "name": "Shared Animosity",
+     "qty": 1
+    },
+    {
+     "name": "Shattered Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Smoldering Marsh",
+     "qty": 1
+    },
+    {
+     "name": "Snowfield Sinkhole",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Stromkirk Captain",
+     "qty": 1
+    },
+    {
+     "name": "Susurian Voidborn",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 9
+    },
+    {
+     "name": "Tainted Field",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Conviction",
+     "qty": 1
+    },
+    {
+     "name": "Terminate",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Bluff",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Heath",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Moor",
+     "qty": 1
+    },
+    {
+     "name": "Unbury",
+     "qty": 1
+    },
+    {
+     "name": "Vampire Nighthawk",
+     "qty": 1
+    },
+    {
+     "name": "Vampire Socialite",
+     "qty": 1
+    },
+    {
+     "name": "Vengeful Bloodwitch",
+     "qty": 1
+    },
+    {
+     "name": "Vindictive Vampire",
+     "qty": 1
+    },
+    {
+     "name": "Voldaren Ambusher",
+     "qty": 1
+    },
+    {
+     "name": "Voldaren Bloodcaster // Bloodbat Summoner",
+     "qty": 1
+    },
+    {
+     "name": "Voldaren Estate",
+     "qty": 1
+    },
+    {
+     "name": "Welcoming Vampire",
+     "qty": 1
+    },
+    {
+     "name": "Yahenni, Undying Partisan",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 38,
+    "flex_lands": 0,
+    "avg_cmc": 3.06,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 1,
+      "other": 2
+     },
+     "2": {
+      "creature": 9,
+      "other": 10
+     },
+     "3": {
+      "creature": 16,
+      "other": 7
+     },
+     "4": {
+      "creature": 8,
+      "other": 1
+     },
+     "5": {
+      "creature": 3,
+      "other": 1
+     },
+     "6": {
+      "creature": 2,
+      "other": 2
+     },
+     "7": {
+      "creature": 0,
+      "other": 0
+     }
+    },
+    "roles": {
+     "ramp": 8,
+     "draw": 7,
+     "removal": 9,
+     "wipe": 2
+    }
+   }
+  }
+ ]
+}

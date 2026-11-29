@@ -1,0 +1,376 @@
+{
+ "versions": [
+  {
+   "n": 1,
+   "hash": "d124e8a0ee15",
+   "created": 1795991512.6050358,
+   "count": 100,
+   "cards": [
+    {
+     "name": "Marneus Calgar",
+     "qty": 1
+    },
+    {
+     "name": "Amphin Mutineer",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Sanctum",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1
+    },
+    {
+     "name": "Baron Bertram Graywater",
+     "qty": 1
+    },
+    {
+     "name": "Battle Screech",
+     "qty": 1
+    },
+    {
+     "name": "Bident of Thassa",
+     "qty": 1
+    },
+    {
+     "name": "Big Apple, 3 a.m.",
+     "qty": 1
+    },
+    {
+     "name": "Burnished Hart",
+     "qty": 1
+    },
+    {
+     "name": "Castle Ardenvale",
+     "qty": 1
+    },
+    {
+     "name": "Circle of Power",
+     "qty": 1
+    },
+    {
+     "name": "Citizen's Crowbar",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1
+    },
+    {
+     "name": "Commander's Insignia",
+     "qty": 1
+    },
+    {
+     "name": "Commander's Sphere",
+     "qty": 1
+    },
+    {
+     "name": "Contaminated Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Dauntless Scrapbot",
+     "qty": 1
+    },
+    {
+     "name": "Defenders of Humanity",
+     "qty": 1
+    },
+    {
+     "name": "Denethor, Ruling Steward",
+     "qty": 1
+    },
+    {
+     "name": "Detective of the Month",
+     "qty": 1
+    },
+    {
+     "name": "Doomsday Confluence",
+     "qty": 1
+    },
+    {
+     "name": "Elder Arthur Maxson",
+     "qty": 1
+    },
+    {
+     "name": "Emrakul's Messenger",
+     "qty": 1
+    },
+    {
+     "name": "Ethereal Investigator",
+     "qty": 1
+    },
+    {
+     "name": "For the Emperor!",
+     "qty": 1
+    },
+    {
+     "name": "Goldnight Commander",
+     "qty": 1
+    },
+    {
+     "name": "Gothmog, Morgul Lieutenant",
+     "qty": 1
+    },
+    {
+     "name": "Hanged Executioner",
+     "qty": 1
+    },
+    {
+     "name": "Hardened Tactician",
+     "qty": 1
+    },
+    {
+     "name": "Hop to It",
+     "qty": 1
+    },
+    {
+     "name": "Hot Dog Cart",
+     "qty": 1
+    },
+    {
+     "name": "Idol of Oblivion",
+     "qty": 1
+    },
+    {
+     "name": "Infernal Grasp",
+     "qty": 1
+    },
+    {
+     "name": "Intangible Virtue",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 8
+    },
+    {
+     "name": "Isolated Chapel",
+     "qty": 1
+    },
+    {
+     "name": "Kinbinding",
+     "qty": 1
+    },
+    {
+     "name": "Knowledge Is Power",
+     "qty": 1
+    },
+    {
+     "name": "Lingering Souls",
+     "qty": 1
+    },
+    {
+     "name": "Lita, Little Orphan Amphibian",
+     "qty": 1
+    },
+    {
+     "name": "Martial Coup",
+     "qty": 1
+    },
+    {
+     "name": "Migratory Route",
+     "qty": 1
+    },
+    {
+     "name": "Mischievous Mystic",
+     "qty": 1
+    },
+    {
+     "name": "Mortify",
+     "qty": 1
+    },
+    {
+     "name": "Nadier's Nightblade",
+     "qty": 1
+    },
+    {
+     "name": "Nadir Kraken",
+     "qty": 1
+    },
+    {
+     "name": "Negate",
+     "qty": 1
+    },
+    {
+     "name": "Obscura Storefront",
+     "qty": 1
+    },
+    {
+     "name": "Ooze Spill",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1
+    },
+    {
+     "name": "Perplexing Test",
+     "qty": 1
+    },
+    {
+     "name": "Plains",
+     "qty": 9
+    },
+    {
+     "name": "Pointed Discussion",
+     "qty": 1
+    },
+    {
+     "name": "Prairie Stream",
+     "qty": 1
+    },
+    {
+     "name": "Pull from Tomorrow",
+     "qty": 1
+    },
+    {
+     "name": "Retreat to Emeria",
+     "qty": 1
+    },
+    {
+     "name": "Rosie Cotton of South Lane",
+     "qty": 1
+    },
+    {
+     "name": "SOLDIER Military Program",
+     "qty": 1
+    },
+    {
+     "name": "Secret Rendezvous",
+     "qty": 1
+    },
+    {
+     "name": "Shilgengar, Sire of Famine",
+     "qty": 1
+    },
+    {
+     "name": "Sinkhole Surveyor",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1
+    },
+    {
+     "name": "Solemn Simulacrum",
+     "qty": 1
+    },
+    {
+     "name": "Study",
+     "qty": 1
+    },
+    {
+     "name": "Sunder the Gateway",
+     "qty": 1
+    },
+    {
+     "name": "Sunken Hollow",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 7
+    },
+    {
+     "name": "Syphon Mind",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Hierarchy",
+     "qty": 1
+    },
+    {
+     "name": "Talisman of Progress",
+     "qty": 1
+    },
+    {
+     "name": "Thalisse, Reverent Medium",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Heath",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Isle",
+     "qty": 1
+    },
+    {
+     "name": "Thriving Moor",
+     "qty": 1
+    },
+    {
+     "name": "Tolls of War",
+     "qty": 1
+    },
+    {
+     "name": "Valor in Akros",
+     "qty": 1
+    },
+    {
+     "name": "Welcoming Vampire",
+     "qty": 1
+    },
+    {
+     "name": "Within Range",
+     "qty": 1
+    },
+    {
+     "name": "Worn Powerstone",
+     "qty": 1
+    }
+   ],
+   "added": [],
+   "removed": [],
+   "same_as": null,
+   "stats": {
+    "lands": 38,
+    "flex_lands": 0,
+    "avg_cmc": 3.15,
+    "curve": {
+     "0": {
+      "creature": 0,
+      "other": 0
+     },
+     "1": {
+      "creature": 0,
+      "other": 2
+     },
+     "2": {
+      "creature": 4,
+      "other": 12
+     },
+     "3": {
+      "creature": 11,
+      "other": 11
+     },
+     "4": {
+      "creature": 6,
+      "other": 9
+     },
+     "5": {
+      "creature": 3,
+      "other": 4
+     },
+     "6": {
+      "creature": 0,
+      "other": 0
+     },
+     "7": {
+      "creature": 0,
+      "other": 0
+     }
+    },
+    "roles": {
+     "ramp": 11,
+     "draw": 11,
+     "removal": 6,
+     "wipe": 1
+    }
+   }
+  }
+ ]
+}

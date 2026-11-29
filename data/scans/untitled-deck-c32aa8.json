@@ -1,68 +1,60 @@
 {
- "t": 1795990836.5402331,
+ "t": 1795992070.3682022,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "db6d027aed94",
  "deck_id": "untitled-deck-c32aa8",
- "archetype": "Zombie Tribal Control",
- "overview": "The deck is built around Temtem, Naktamun's Will, using a swarm of Zombies, token generators, and amass effects to overwhelm opponents. Early turns focus on ramp, card draw, and creating Zombie tokens. Mid\u2011game the deck amasses a powerful Zombie army and buffs it with +1/+1 counters, then attacks with multiple threats. The engine is the combination of token creation (e.g., Grave Titan, God\u2011Eternal Oketta, Dreadhorde Invasion) and amass (e.g., Dreadhorde Invasion, Eternal Skylord, The Scarab God) that fuels the win condition. The engine typically becomes active by turn 3\u20114, and the deck looks for a turn\u20114\u20115 threat to press the advantage, aiming to finish by turn 6\u20117.",
+ "archetype": "Zombie Token Aggro",
+ "overview": "The deck revolves around Temmet, Naktamun's Will, using its draw\u2011then\u2011discard ability to fuel a steady stream of Zombie tokens and amass counters. Early turns focus on establishing a reliable mana base and getting a token generator online by turn 2. As the board fills with Zombies, the deck drops larger threats like Grave Titan or God\u2011Eternal Oketra to surge the board, then attacks with menace\u2011granted tokens while drawing to maintain momentum. The plan is to keep the board growing each turn and finish the opponent before they can stabilize.",
  "core_strategy": [
-  "Ramp and stabilize: play cheap mana sources, signets, and lands to hit 3\u2011mana early.",
-  "Generate Zombies: cast token creators (Grave Titan, God\u2011Eternal Oketta, Dreadhorde Invasion, etc.) and use discard/amp abilities to flood the board.",
-  "Amass and buff: use amass cards (Dreadhorde Invasion, Eternal Skylord, The Scarab God) and Zombie\u2011centric auras (Lord of the Accursed, Dreadhorde Invasion) to grow a single Army and all Zombies.",
-  "Attack with menace and draw: attack with your Zombies, drawing cards via Temtem and other draw effects, then use the draw to discard for extra token generation.",
-  "Finish with a token surge or a big creature: drop a high\u2011value Zombie (e.g., Rot Hulk, Grave Titan) or a token\u2011heavy turn to press the win.",
-  "Play the board: use removal (Damn, Swords to Plowshares) sparingly to protect your engine and clear dangerous non\u2011Zombie threats."
+  "Play lands and early mana acceleration (signets, sol ring) to cast Temmet on turn 1.",
+  "Bring a token\u2011generating creature (Grave Titan, God\u2011Eternal Oketra, The Scarab God) online by turn 2\u20113 to multiply the Zombie army.",
+  "Attack with menace\u2011granted Zombies, using the draw triggers to refill hand and keep pressure."
  ],
  "mulligan": {
-  "keep": "At least two early\u2011game mana sources (lands or signets) and one Zombie token generator or amass card.",
-  "avoid": "Hands with only high\u2011cost spells, no lands, or only draw cards without a way to generate Zombies."
+  "keep": "A hand containing at least two lands, a mana accelerator (e.g., Sol Ring, Arcane Signet), a discard outlet (Cryptbreaker, Undead Augur, Hashaton) and a token generator or amass enabler (Grave Titan, Dreadhorde Invasion, The Scarab God).",
+  "avoid": "Hands lacking sufficient lands, no discard source, or only high\u2011cost threats without early board presence."
  },
  "key_tips": [
-  "Use Temtem's draw\u2011then\u2011discard trigger to cycle discard\u2011based cards (e.g., Archfiend of Ifnir, Hashaton) and generate extra Zombies.",
-  "Prioritize casting Dreadhorde Invasion early; its amass 1 each turn builds a growing Zombie army while you lose only 1 life per upkeep.",
-  "When you have a Zombie token on the battlefield, discard a creature card to Hashaton or Archfiend of Ifnir to create additional tokens or counters.",
-  "Play Grave Titan or God\u2011Eternal Oketta before attacking; their token creation on entry/attack gives you a surge of Zombies for free.",
-  "Use low\u2011cost draw cards (Cryptbreaker, Undead Augur) to keep your hand full while discarding for token generation.",
-  "Tap your signets and mana rocks before casting spells to ensure you have enough mana for early token generators."
+  "Use Temmet's draw\u2011then\u2011discard each combat to both refill your hand and generate Zombie tokens via discard outlets.",
+  "Play signets and Sol Ring immediately; they provide the mana needed for early token generators and amass effects.",
+  "When you have multiple Zombies, cast God\u2011Eternal Oketra to create extra 4/4 Zombie tokens that also have vigilance.",
+  "Discarding cards is safe because you gain tokens; prioritize discarding low\u2011value cards or cards you can afford to lose."
  ],
  "weaknesses": {
   "critical": [
-   "Low early pressure: without a token generator by turn 2 the deck can fall behind.",
-   "Limited removal: only a few cheap removal spells (Damn, Swords to Plowshares) exist."
+   "Own removal is limited to five cards; use them only on clear, game\u2011breaking threats."
   ],
   "moderate": [
-   "Life loss from amass and token generators (Dreadhorde Invasion, Talisman of Hierarchy) can be exploited by aggressive decks.",
-   "Reliance on discard mechanics; if opponents force you to keep cards, token generation slows."
+   "The deck relies heavily on Zombies; if the opponent can exile or destroy many Zombies, the engine stalls."
   ],
   "minor": [
-   "Heavy card draw can lead to hand\u2011size limits; discard wisely.",
-   "Some cards (e.g., Arcane Sanctum) are situational and can be replaced with more efficient mana."
+   "High\u2011cost threats (Grave Titan, Dreadhorde Invasion) may be hard to cast if the opponent applies early pressure."
   ]
  },
  "key_cards": [
   {
-   "card": "Dreadhorde Invasion",
-   "why": "Core amass engine that steadily grows a Zombie army while costing only 1 life per turn."
-  },
-  {
-   "card": "Grave Titan",
-   "why": "Creates two 2/2 Zombie tokens on entry and attack, jump\u2011starting the swarm."
+   "card": "Temmet, Naktamun's Will",
+   "why": "Core engine; provides draw, discard, and combat buffs."
   },
   {
    "card": "Cryptbreaker",
-   "why": "Allows token creation from discarding and draws a card when three Zombies are tapped."
+   "why": "Creates Zombie tokens from discard and prevents hand depletion."
   },
   {
-   "card": "Arcane Signet",
-   "why": "Fast, flexible mana for early game ramp."
+   "card": "Grave Titan",
+   "why": "Generates two 2/2 Zombie tokens on entry or attack, boosting board quickly."
+  },
+  {
+   "card": "Dreadhorde Invasion",
+   "why": "Amasses Zombies each turn, turning counters into additional Zombies."
   }
  ],
  "speed": {
-  "engine_turn": 3,
-  "threat_turn": 5,
-  "win_turn": 7
+  "engine_turn": 2,
+  "threat_turn": 4,
+  "win_turn": 5
  },
- "pilot_strategy": "Focus on establishing your mana base and getting a token generator online by turn 2. Use Temtem's draw\u2011then\u2011discard to fuel discard\u2011based token creation and amass effects, keeping the board filled with Zombies. Once you have a handful of tokens, cast Grave Titan or God\u2011Eternal Oketra to surge the board, then attack with menace and draw to maintain momentum. Use your limited removal only against clear, game\u2011breaking threats.",
+ "pilot_strategy": "Prioritize casting Temmet immediately and establishing a solid mana base with signets and Sol Ring. Use every combat round to draw and discard, feeding token generators and amass effects. Bring a major Zombie producer (Grave Titan, God\u2011Eternal Oketra, or The Scarab God) online by turn 2\u20113, then swing with menace\u2011granted Zombies while maintaining card flow. Endgames should focus on overwhelming the opponent with a flood of Zombies and a few high\u2011impact threats.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -73,5 +65,30 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null
+ "record": null,
+ "checked": {
+  "removed": [
+   {
+    "statement": "Use Temmet's draw\u2011then\u2011discard loop, together with discard outlets (Cryptbreaker, Undead Augur, Hashaton) to create Zombie tokens and amass counters.",
+    "why": "doesn't create Zombie tokens",
+    "card": "Undead Augur"
+   },
+   {
+    "statement": "Play supporting cards (e.g., Dreadhorde Invasion, Plague Belcher) to boost Zombie stats and maintain board control.",
+    "why": "doesn't boost Zombie stats",
+    "card": "Plague Belcher"
+   },
+   {
+    "statement": "Amass counters with Dreadhorde Invasion, The Scarab God, or Hashaton; each +1/+1 counter on an Army becomes an additional Zombie.",
+    "why": "amass not mentioned",
+    "card": "The Scarab God"
+   },
+   {
+    "statement": "Tap Zombies with abilities like Binding Mummy or Wayward Servant to control opponent's artifacts or creatures.",
+    "why": "tap zombies? not correct",
+    "card": "Binding Mummy"
+   }
+  ],
+  "statements": 18
+ }
 }

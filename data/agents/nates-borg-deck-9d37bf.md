@@ -36,10 +36,10 @@ Borg creature type / Artifacts / Steal opponents creatures with Assimilate
 
 ## Plan
 
-Flood the board with artifact creatures, boost them with The Borg Queen's anthem, and assimilate opponents' creatures to win.
-- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Primary Unimatrix Adjunct
-- Key pieces: Command Subadjunct, Co-Option Adjutant, Locutus of Borg, Ambulatory Reactor, Everflowing Chalice, Arcane Signet, Disallow, Skullclamp
-- Enablers: Sol Ring, Springleaf Drum, Etherium Sculptor, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Thoughtcast, Thought Monitor, Urza, Chief Artificer, Urza, Prince of Kroog, Tempered Steel, Borg Scout Sphere, Death Is Irrelevant, Clever Concealment
+Ramp to the Borg Queen, flood the board with artifact creatures and Borg tokens, then use the Queen’s anthem and assimilation to dominate and win.
+- Win cards: The Borg Queen, Borg Incursion, Primary Unimatrix Adjunct, Skullclamp
+- Key pieces: Everflowing Chalice, Sol Ring, Arcane Signet, Talisman of Dominance, Talisman of Hierarchy, Disallow
+- Enablers: Ambulatory Reactor, Talisman of Progress, Command Subadjunct, Death Is Irrelevant, Master of Etherium, One, Borg Evolved, Locutus of Borg, Locutus, the One Who Speaks, Kappa Cannoneer, Borg Scout Sphere, Supplementation Node, Reclamation Specialist, Swiftfoot Boots, Thoughtcast, Thought Monitor, Urza, Chief Artificer, Urza, Prince of Kroog, Transwarp Hub, Type-03 Borg Vessel, Unwinding Clock, Clever Concealment, Stoic Rebuttal, Ephemerate, Toxic Deluge, Bitter Triumph, Battle of Wolf 359
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
@@ -148,13 +148,13 @@ _Read from the strategy by the linked AI on 2026-11-29._
 
 ## Track record
 
-- Runs: 46 as the tested deck, 87 as an opponent
-- Fast model: 1524 wins in 2000 games (76%)
-- Forge engine: 22 wins in 40 games (55%)
+- Runs: 47 as the tested deck, 90 as an opponent
+- Fast model: 23455 wins in 62000 games (38%)
+- Forge engine: 40 wins in 80 games (50%)
 - AI pilot: 242 wins in 652 games (37%)
-- Most impactful cards (real games): The Borg Queen (+29 pts), One, Borg Evolved (+33 pts), Death Is Irrelevant (+28 pts), Cyberdrive Awakener (+27 pts), Organic Extinction (+28 pts)
-- Worst cards (real games): Swiftfoot Boots (-11 pts), Skullclamp (-10 pts), Toxic Deluge (-12 pts), Ambulatory Reactor (-10 pts), Locutus, the One Who Speaks (-10 pts)
-- Most impactful cards (fast model): The Borg Queen (+67 pts), Type-03 Borg Vessel (+13 pts), Simulacrum Synthesizer (+12 pts), Conquest Mission (+11 pts), Jurati, Cordial Queen (+10 pts)
-- Worst cards (fast model): Toxic Deluge (-14 pts), Organic Extinction (-18 pts), Borg Scout Sphere (-6 pts), Stoic Rebuttal (-6 pts), Bitter Triumph (-5 pts)
+- Most impactful cards (real games): The Borg Queen (+31 pts), One, Borg Evolved (+33 pts), Death Is Irrelevant (+28 pts), Cyberdrive Awakener (+27 pts), Kappa Cannoneer (+20 pts)
+- Worst cards (real games): Toxic Deluge (-11 pts), Stoic Rebuttal (-13 pts), Ambulatory Reactor (-10 pts), Swiftfoot Boots (-9 pts), Talisman of Hierarchy (-8 pts)
+- Most impactful cards (fast model): The Borg Queen (+32 pts), Thought Monitor (+20 pts), One, Borg Evolved (+16 pts), Urza, Chief Artificer (+13 pts), Locutus of Borg (+10 pts)
+- Worst cards (fast model): Toxic Deluge (-16 pts), Ephemerate (-6 pts), Swiftfoot Boots (-6 pts), Dispatch (-6 pts), Organic Extinction (-13 pts)
 
-_Updated 2026-11-29 22:04._
+_Updated 2026-11-29 23:56._
