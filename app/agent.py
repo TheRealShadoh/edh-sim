@@ -138,51 +138,94 @@ def save_raw(deck_id: str, name: str, text: str):
         _write(deck_id, name, sec)
 
 
+def _bullets(text: str) -> list[str]:
+    return [l for l in (text or "").splitlines() if l.startswith("- ")]
+
+
+_condensing: set[str] = set()
+
+
 def add_lessons(deck_id: str, name: str, lessons: list[str]) -> None:
+    """Append lessons. When the list has grown past the kept number, the AI trims it, but never while the
+    file lock is held: a slow model call must not freeze every page that reads this deck."""
     lessons = [l.strip().lstrip("-• ").strip() for l in lessons if l and l.strip()]
     if not lessons:
         return
     with _lock:
         sec = load(deck_id)
-        have = sec["Lessons learned"].lower()
-        new = [l for l in lessons if l.lower()[:60] not in have]
+        have = _bullets(sec.get("Lessons learned", ""))
+        seen = {h[2:].strip().lower()[:60] for h in have}
+        new = [l for l in lessons if l.lower()[:60] not in seen]
         if not new:
             return
-        text = (sec["Lessons learned"].rstrip() + "\n" + "\n".join(f"- {l}" for l in new)).strip()
+        have += ["- " + l for l in new]
+        sec["Lessons learned"] = "\n".join(have)
+        _write(deck_id, name, sec)
         keep = lessons_keep()
-        if sum(1 for l in text.splitlines() if l.startswith("- ")) > keep + max(4, keep * 15 // 100) or len(text) > keep * 300:
-            text = _condense(text)
-        sec["Lessons learned"] = text
+        over = len(have) > keep + max(4, keep * 15 // 100)
+        if not over or deck_id in _condensing:
+            return
+        _condensing.add(deck_id)
+    try:
+        _trim(deck_id, name, have)
+    finally:
+        _condensing.discard(deck_id)
+
+
+def _trim(deck_id: str, name: str, snapshot: list[str], force: bool = False) -> None:
+    kept = _condense("\n".join(snapshot), force).splitlines()    # the slow part, outside the lock
+    with _lock:
+        sec = load(deck_id)
+        now = _bullets(sec.get("Lessons learned", ""))
+        was = set(snapshot)
+        sec["Lessons learned"] = "\n".join(kept + [l for l in now if l not in was])     # keep anything added meanwhile
         _write(deck_id, name, sec)
 
 
 def condense_now(deck_id: str, name: str) -> dict:
-    """Have the AI tidy a deck's lessons on request."""
+    """Tidy the lessons on request (the button on the deck page)."""
     with _lock:
-        sec = load(deck_id)
-        before = sum(1 for l in sec["Lessons learned"].splitlines() if l.strip())
-        if before:
-            sec["Lessons learned"] = _condense(sec["Lessons learned"])
-            _write(deck_id, name, sec)
-        after = sum(1 for l in sec["Lessons learned"].splitlines() if l.strip())
-        return {"before": before, "after": after}
+        have = _bullets(load(deck_id).get("Lessons learned", ""))
+    if len(have) >= 4:
+        _trim(deck_id, name, have, force=True)
+    return {"before": len(have), "after": len(_bullets(load(deck_id).get("Lessons learned", "")))}
 
 
-def _condense(text: str) -> str:
+def _condense(text: str, force: bool = False) -> str:
+    """Trim a lessons list to the kept number. Short lists are rewritten and merged by the AI. Long ones are
+    trimmed by asking only for the numbers of the lines to drop, which takes a model seconds instead of minutes."""
     from . import llm
-    LESSONS_KEEP = lessons_keep()
+    keep = lessons_keep()
+    lines = _bullets(text)
+    if len(lines) <= keep and not (force and len(lines) <= 24):
+        return "\n".join(lines)
     try:
-        out = llm.chat([{"role": "system", "content": "You maintain the lessons file a pilot reads before playing one Magic: The Gathering Commander "
-                         f"deck. Rewrite the notes below as at most {LESSONS_KEEP} bullet points of at most 22 words each. Merge lessons that say "
-                         "the same thing, keep the most specific and most often repeated ones (name the cards), put the most important "
-                         "first, and drop generic advice and anything contradicted by later lines. Output only the bullets, each starting with '- '."},
-                        {"role": "user", "content": text}], max_tokens=300 + LESSONS_KEEP * 45, timeout=300, temperature=0.2)
-        bullets = [l for l in out.splitlines() if l.strip().startswith(("-", "*", "•"))]
-        if len(bullets) >= 3:
-            return "\n".join("- " + b.strip().lstrip("-*• ").strip() for b in bullets[:LESSONS_KEEP])
+        if len(lines) <= 24:
+            out = llm.chat([{"role": "system", "content": "You maintain the lessons file a pilot reads before playing one Magic: The Gathering Commander "
+                             f"deck. Rewrite the notes below as at most {keep} bullet points of at most 22 words each. Merge lessons that say "
+                             "the same thing, keep the most specific and most often repeated ones (name the cards), put the most important "
+                             "first, and drop generic advice and anything contradicted by later lines. Output only the bullets, each starting with '- '."},
+                            {"role": "user", "content": text}], max_tokens=300 + keep * 45, timeout=240, temperature=0.2, think=False)
+            bullets = [l for l in out.splitlines() if l.strip().startswith(("-", "*", "•"))]
+            if len(bullets) >= 3:
+                return "\n".join("- " + b.strip().lstrip("-*• ").strip() for b in bullets[:keep])
+        else:
+            drop_n = len(lines) - keep
+            numbered = "\n".join(f"{i + 1}. {l[2:]}" for i, l in enumerate(lines))
+            out = llm.chat([{"role": "system", "content": "You maintain the lessons file a pilot reads before playing one Magic: The Gathering Commander "
+                             f"deck. The numbered list below has too many lessons. Choose exactly {drop_n} to delete: duplicates of another line "
+                             "(keep the more specific one), generic advice that names no card, and lessons contradicted by later lines. "
+                             'Reply with JSON only: {"drop": [line numbers]}'},
+                            {"role": "user", "content": numbered}], max_tokens=200 + drop_n * 6, timeout=240, temperature=0.1, think=False)
+            m = re.search(r"\{.*\}", out, re.S)
+            drop = {int(x) for x in (json.loads(m.group(0)).get("drop") or []) if str(x).lstrip("-").isdigit()} if m else set()
+            drop = {x for x in drop if 1 <= x <= len(lines)}
+            if drop:
+                left = [l for i, l in enumerate(lines) if i + 1 not in drop]
+                return "\n".join(left[-keep:] if len(left) > keep else left)
     except Exception:
         pass
-    return "\n".join([l for l in text.splitlines() if l.startswith("- ")][-LESSONS_KEEP:])
+    return "\n".join(lines[-keep:])
 
 
 def plan_text(plan: dict | None) -> str | None:
