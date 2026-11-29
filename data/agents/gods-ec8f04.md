@@ -15,123 +15,121 @@ God tribal, mana acceleration
 
 ## Plan
 
-Accelerate to cast The Prismatic Bridge, flip it each upkeep for free threats, then use planewalkers and mana engines to build a board and finish with a big God or token swing.
+Accelerate mana to cast The Prismatic Bridge early, flip on upkeep to draw threats, then use planeswalkers and mana generators to protect and eventually win with The World Tree.
 - Win cards: The World Tree
-- Key pieces: Esika, God of the Tree, Mana Vault, Basalt Monolith, Arcane Signet, Chromatic Lantern, Rings of Brighthearth, Plasm Capture
-- Enablers: Purphoros, Bronze-Blooded, Birgi, God of Storytelling, Kruphix, God of Horizons, Domri Rade, Tamiyo, Field Researcher, Xenagos, God of Revels, Maja, Bretagard Protector, Svella, Ice Shaper, Gilded Lotus, Darksteel Ingot, Grim Monolith, Unexpected Results, Assassin's Trophy, Commander's Sphere, Tymna the Weaver, Thassa, God of the Sea
+- Key pieces: Arcane Signet, Chromatic Lantern, Mana Vault, Basalt Monolith, Grim Monolith, Rings of Brighthearth, Domri Rade, Tamiyo, Field Researcher, Esika, God of the Tree
+- Enablers: Commander's Sphere, Darksteel Ingot, Gilded Lotus, Kruphix, God of Horizons, Purphoros, Bronze-Blooded, Maja, Bretagard Protector, Jorn, God of Winter, Birgi, God of Storytelling, Nicol Bolas, Planeswalker, Assassin's Trophy, Plasm Capture, Dreadbore, Decimate, Artifact Mutation
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
 ## Lessons learned
 
-- Play land each turn; never skip a land drop to avoid mana starvation.
-- Never let mana rocks like Sol Ring, Mana Vault, Grim Monolith, Darksteel Ingot, Basalt Monolith idle.
-- Cast The Prismatic Bridge by turn 5‑7; it flips, spawning free tokens and enabling win conditions.
-- Only activate Bridge when you have at least one creature or token to protect the mana.
-- Prioritize early ramp artifacts: Sol Ring, Mana Vault, Grim Monolith, Darksteel Ingot, Basalt Monolith, Gilded Lotus, Arcane Signet.
-- Use Chromatic Lantern after establishing a stable mana base to safely fix colors.
-- Deploy early token generators: Birgi, God of Storytelling; Domri Rade; Xenagos, God of Revels; Tergrid, God of Fright.
-- Cast Birgi, God of Storytelling, then immediately cast a spell to trigger her card‑draw.
-- Play early devotion gods—Heliod, Erebos, Nylea, Toralf, Keranos—to boost devotion and token output.
-- Kruphix, God of Horizons grants extra mana; cast early and use his ability for exponential growth.
-- The World Tree must be played early to fetch your god cards and increase ramp.
-- Tezzeret, Master of Metal early draws artifacts and enhances Bridge token output.
-- Combine Basalt Monolith with Artifact Mutation for safe mana doubling before big spells.
-- Use mana artifacts immediately; never let them sit idle before casting spells or creating tokens.
-- Purphoros, God of the Forge deals damage whenever you attack with tokens; swarm to maximize damage.
-- Early removal: Dreadbore on aggressive threats, Decimate against opponent token swarms.
-- Card draw sources: Thassa, God of the Sea; Valki, God of Lies; Tymna, Weaver; Alrund, God of the Cosmos.
-- Pathway and Riverglide lands provide safe color fixing for Bridge and devotion gods.
-- Rings of Brighthearth may be used to copy beneficial spells, but only after threats are identified.
-- Use early token generators before casting devotion‑based spells to ensure mana and devotion are sufficient.
-- Play a land each turn; missing land drops on turns 5‑6 often leads to mana shortage.
-- Domri Rade should be cast after clearing immediate threats; he is not for self‑buff.
-- Use early ramp spells before casting other artifacts; prioritize Mana Vault and Grim Monolith.
-- Tap your ramp artifacts before opponent's damage spells; stay ahead in mana.
-- Use token‑generating spells like Hakka, Whispering Raven for extra mana and draw before big plays.
-- Play The World Tree on turn 1 if possible; it accelerates god mana and ramp.
-- Use Everflowing Chalice, Feed the Serpent, Wayfarer’s Bauble early for flexible mana.
-- Tap Basalt Monolith for mana before casting spells; do not idle it.
-- Use Kruphix and Keranos together for exponential mana growth; cast both early.
-- Maintain a steady flow of creatures to protect against opponent swarms and enable token damage.
-- Prioritize early ramp to hit Prismatic Bridge quickly; without it you lack win condition.
-- Use dual lands (Pathway, Riverglide) to smooth color requirements for Bridge and devotion gods.
-- Use early planeswalkers like Gideon Blackblade only after clearing threats; they establish board presence.
-- Use mana sources like Everflowing Chalice, Feed the Serpent, Wayfarer’s Bauble early for flexible mana.
-- Prioritize early mana sources like Mana Vault before casting expensive spells.
-- Play creatures before board wipes; use Toralf, God of Fury for early damage.
-- Tap lands before activating mana artifacts to avoid wasted turns.
-- Play lands before non‑land cards; early ramp is essential.
-- Use Evolving Wilds responsibly: always sacrifice a creature.
-- Copy dangerous activations with Rings of Brighthearth.
-- Play lands consistently; early land drops are crucial for ramp decks.
-- Cast The Prismatic Bridge only after you have enough mana sources.
-- Use Kruphix, God of Horizons to boost mana before activating Bridge.
-- Use The Prismatic Bridge early to generate tokens quickly.
-- Prioritize ramp spells over extra gods when behind.
-- Play lands that fix colors needed for your early spells.
-- Activate both monoliths early; they provide essential mana for Bridge.
-- Cast Chromatic Lantern only after using all available mana sources.
-- Use Xenagos' token aggressively; it can swing the game.
-- Play Domri Rade’s draw ability early; it fuels ramp.
-- Activate Basalt Monolith whenever you have excess mana.
-- Cast The Prismatic Bridge as soon as you have two lands.
-- Play dual lands or mana fixing early to avoid mana lock.
-- Use Gilded Lotus only for ramp, never to cast a god directly.
-- Activate Basalt Monolith only after you have a clear target for the mana.
-- Play Mana Vault early and tap it for extra mana.
-- Use Birgi to draw cards and generate mana before casting big spells.
-- Cast Xenagos only on creatures that can attack right away.
-- Play Path to the World Tree early to gain land and card draw.
-- Prioritize early God cards like Heliod and Jorn before opponent's big threats.
-- Use your own token generators to keep board presence against aggressive decks.
-- Play Valki, God of Lies early and protect it with counterspells.
-- Use targeted board wipes (Damnation) instead of Decimate to keep your own permanents.
-- Delay Prismatic Bridge activation until you have a safe board state.
-- Play Prismatic Bridge early to start ramp.
-- Prioritize land drops (Path to the World Tree) to boost devotion.
-- Use Domri Rade’s draw ability instead of casting when possible.
-- Prioritize playing a land each turn; the AI missed land drops on turns 8 and 9.
-- Use Birgi, God of Storytelling's triggers to draw cards before casting big spells.
-- Fetch key artifacts with Tezzeret, Master of Metal early to accelerate Esika's plan.
-- Play Path to the World Tree early to accelerate mana and card draw.
-- Use Artifact Mutation to protect against early aggressive decks.
-- Target high‑value tokens with Xenagos to boost your board.
-- Play Search for Glory early to ramp into Bridge.
-- Cast The Prismatic Bridge as soon as possible for flip effects.
-- Use The World Tree's ability only after Bridge is active.
-- Cast Tymna early to draw cards and stabilize.
-- Play a land each turn; the deck relies on consistent mana.
-- Use Domri Rade to protect your creatures, not to enable early aggression.
-- Play The Prismatic Bridge early; it is the core win condition.
-- Use Gilded Lotus before casting expensive gods to avoid mana issues.
-- Ramp spells should precede combat actions to maintain board control.
-- Play lands early: The World Tree, Vault of Champions, and Plains should be dropped before ramp spells.
-- Prioritize token generation: Svella, Ice Shaper and Gideon Blackblade can create board presence quickly.
-- Use bridge triggers wisely: Cast The Prismatic Bridge only when you can follow with a token or artifact.
-- Play Search for Glory early to secure snow mana.
-- Use Arcane Signet before activating Grim Monolith.
-- Delay Iroas, God of Victory until the board is safer.
-- Play lands before using mana accelerators like Arcane Signet.
-- Cast Birgi, God of Storytelling early for card draw.
-- Use Basalt Monolith only when you have two artifacts to tap.
-- Avoid early reliance on The Scarab God; prioritize Heliod or Alrund for ramp.
-- Use foretell abilities like Ravenform to gain card advantage safely.
-- Play a God early; Keranos, God of Storms accelerates mana for the Bridge.
-- Use Chromatic Lantern early to fix mana before casting expensive spells.
-- Cast The Prismatic Bridge only after you have three lands and a ramp God.
-- Bridge must be cast early; prioritize it over non‑essential gods.
-- Use Decimate strategically to remove opponent's key threats.
-- Activate Domri Rade only after you have a creature to cast.
-- Play lands each turn to avoid mana starvation.
-- Use Domri Rade's draw ability early to keep options open.
-- Cast your devotion‑based gods before opponents can establish board control.
+- Use your early ramp cards (Domri Rade, Gilded Lotus) to accelerate token creation, not just mana.
+- Cast Tergrid early for menace and board control.
+- Cast Toralf early; it provides board presence and mana.
+- Use Rings of Brighthearth to copy Bridge triggers and multiply token creation.
+- Cast Decimate early to clear aggressive token decks before they can swarm.
+- Use The World Tree as soon as possible for accelerated God deployment.
+- Use Erebos, God of the Dead activations only when you can afford the mana.
+- Cast ramp spells (e.g., Commander's Sphere) on turn 1 when possible.
+- Play lands before casting expensive spells like The Prismatic Bridge.
+- Play Path to the World Tree as soon as possible for early ramp.
+- Use Xenagos, God of Revels early to accelerate creature threats.
+- Cast The Prismatic Bridge before opponents can build token armies.
+- Use early low‑cost planeswalkers like Ajani to protect your creatures before they become targets.
+- Cast land drops each turn; missing a land quickly limits your ability to ramp.
+- Play lands before casting spells to avoid wasting mana.
+- Play land drops each turn; the log shows no missed land plays.
+- Play a land each turn; the deck’s early ramp is crucial.
+- Prioritize casting Kaldring, the Rimestaff before using Valki.
+- Use Valki’s ability only after securing enough mana.
+- Keep a mana artifact like Arcane Signet for consistent ramp.
+- Play your Gods early; they are the core win condition.
+- Play Chromatic Lantern only after you have enough mana sources.
+- Use Birgi only when you can discard a non‑creature spell.
+- Prioritize mana rocks over creatures to reach Bridge faster.
+- Use Tamiyo, Field Researcher early to control opponent's board.
+- Prioritize early land drops over static mana rocks like Chromatic Lantern.
+- Use Toralf, God of Fury’s ability immediately to gain combat advantage.
+- Deploy The Prismatic Bridge before round 6 to accelerate threats.
+- Bridge must be cast early; delay gives opponents time to kill you.
+- Play early ramp spells like Feed the Serpent to accelerate mana.
+- Use your Gods' abilities promptly to generate board advantage.
+- Cast Alrund early for card draw and Bridge synergy.
+- Activate Basalt Monolith only when you can spend the mana.
+- Play a land each turn to avoid mana shortages.
+- Play early ramp cards like Cultivate instead of casting low-impact creatures.
+- Use The Prismatic Bridge only when you have a creature to protect.
+- Cast gods when you have board control to avoid being overwhelmed.
+- Play The World Tree early to unlock its god‑ramping ability.
+- Use token generators before activating Prismatic Bridge.
+- Cast ramp artifacts (e.g., Arcane Signet) only when no immediate board impact is possible.
+- Play early ramp (Jorn, God of Winter) before high‑cost threats.
+- Use land drops strategically to enable immediate casting of key spells.
+- Cast removal (Assassin's Trophy) when a dangerous creature is on the battlefield.
+- Ramp to The Prismatic Bridge ASAP; early Gilded Lotus or similar should fund it.
+- Use Bridge each upkeep; never skip a trigger.
+- Maintain a balanced mana base to avoid land flooding.
+- Play basic lands early to protect dual lands.
+- Use low-cost removal (Dreadbore) before sorcery removal (Crippling Fear).
+- Target permanent threats with control spells, not temporary tokens.
+- Play lands before any mana artifacts to avoid early mana starvation.
+- Cast The Prismatic Bridge early; it is the core win condition.
+- Use Valki, God of Lies' exile ability on a powerful opponent creature.
+- Play Kolvori early to secure mana for The Prismatic Bridge.
+- Use Basalt Monolith responsibly; charge it before casting big spells.
+- Cast The Prismatic Bridge at the first safe opportunity.
+- Play lands before casting creatures to avoid early mana starvation.
+- Use Gilded Lotus only after you have a solid mana base.
+- Cast The Prismatic Bridge as soon as you can afford it.
+- Ramp early: The World Tree, Toralf's Hammer, and mana rocks should be prioritized.
+- Use The Prismatic Bridge only after you have enough mana to cast the threats it produces.
+- Play your own tokens before equipping them; equip only on creatures that will stay on the battlefield.
+- Play early lands that match your mana colors to enable Birgi and Heliod.
+- Use Tergrid's Lantern only after you have a creature to sacrifice.
+- Cast The Prismatic Bridge before opponents can build large boards.
+- Play Path to the World Tree’s land‑fetch ability early to accelerate mana.
+- Prioritize casting The Prismatic Bridge before turn 5 to start flipping.
+- Use Gilded Lotus only when you can cast a high‑cost spell immediately.
+- Prioritize early ramp (Grim Monolith) to enable Bridge.
+- Cast The Prismatic Bridge as soon as possible.
+- Use god abilities (e.g., Xenagos, Birgi) to amplify board presence.
+- Play Mana Vault responsibly; use its charge ability before casting big spells.
+- Use Hakka, Whispering Raven only when you can gain card advantage.
+- Cast The Prismatic Bridge only after you have enough mana to sustain its upkeep.
+- Play Toralf early; his power spikes quickly.
+- Use Heliod to boost devotion and enable token damage.
+- Cast Xenagos only when a valid target exists.
+- Use Svella, Ice Shaper early for safe ramp token creation.
+- Cast Grim Monolith only after you have a turn to develop mana.
+- Play The Prismatic Bridge before any other permanent.
+- Play The Prismatic Bridge early; it is the win condition.
+- Use snow‑untap effects only when a protected creature is present.
+- Cast ramp artifacts only after the bridge is online.
+- Play The Prismatic Bridge before any non‑essential spells like Purphoros.
+- Use Rings of Brighthearth only with high‑impact abilities, not on your own triggers.
+- Cast Gods that provide board advantage before defensive artifacts.
+- Use Basalt Monolith early but tap it only after casting a creature to avoid wasting mana.
+- Tap Thassa, God of the Sea for card draw before using Bridge to keep hand full.
+- Play Selvala, Heart of the Wilds early to generate extra mana for Bridge activation.
+- Ramp early with lands and artifacts; The Prismatic Bridge needs mana fast.
+- Tap your mana generators (Grim Monolith, Mana Vault) as soon as possible.
+- Use your commander’s abilities (Vorinclex, Xenagos) to control board.
+- Play lands before casting expensive spells to ensure you have enough mana.
+- Prioritize permanent mana sources over temporary ones when aiming for early Bridge.
+- Use your turn 7 Bridge cast as soon as possible; otherwise opponents will outpace you.
+- Play Arcane Signet early; it’s essential for ramp to The Prismatic Bridge.
+- Prioritize mana rocks over lands when behind on resources.
+- Use devotion‑based gods (Erebos, Heliod) to boost Bridge activation.
+- Play Chromatic Lantern before any Bridge activation to secure mana fixing.
+- Cast The Prismatic Bridge before any combat to maximize its early impact.
+- Use early ramp spells (e.g., Arcane Signet, Darksteel Ingot) to accelerate Bridge deployment.
 
 ## Track record
 
-- Runs: 23 as the tested deck, 48 as an opponent
-- AI pilot: 46 wins in 355 games (13%)
-- Most impactful cards (real games): The Scarab God (+20 pts), Nicol Bolas, Planeswalker (+22 pts), Kaya the Inexorable (+14 pts), Thraximundar (+12 pts), Tamiyo, Field Researcher (+12 pts)
-- Worst cards (real games): Artifact Mutation (-15 pts), Rings of Brighthearth (-13 pts), The Ringhart Crest (-18 pts), Mana Vault (-11 pts), Glittering Frost (-11 pts)
+- Runs: 42 as the tested deck, 84 as an opponent
+- AI pilot: 81 wins in 630 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Thraximundar (+15 pts), Keranos, God of Storms (+13 pts), Kaya the Inexorable (+13 pts)
+- Worst cards (real games): The Ringhart Crest (-16 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Hakka, Whispering Raven (-11 pts)
 
-_Updated 2026-11-29 06:19._
+_Updated 2026-11-29 20:58._

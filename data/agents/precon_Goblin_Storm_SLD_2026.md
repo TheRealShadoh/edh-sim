@@ -23,12 +23,12 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 72 as an opponent
+- Runs: 0 as the tested deck, 127 as an opponent
 - Fast model: 6 wins in 38 games (16%)
-- AI pilot: 25 wins in 355 games (7%)
-- Most impactful cards (real games): Goblin Chieftain (+12 pts), Haze of Rage (+19 pts), Wild Ride (+9 pts), Howlsquad Heavy (+7 pts), Impact Tremors (+7 pts)
-- Worst cards (real games): Mana Geyser (-8 pts), Gempalm Incinerator (-7 pts), Skullclamp (-6 pts), Sol Ring (-6 pts), Idol of Oblivion (-6 pts)
+- AI pilot: 43 wins in 630 games (7%)
+- Most impactful cards (real games): Haze of Rage (+21 pts), Goblin Chieftain (+7 pts), Howlsquad Heavy (+7 pts), Renegade Tactics (+6 pts), Wild Ride (+6 pts)
+- Worst cards (real games): Gempalm Incinerator (-5 pts), Battle Hymn (-5 pts), Boggart Shenanigans (-5 pts), Sol Ring (-5 pts), Quest for the Goblin Lord (-5 pts)
 - Most impactful cards (fast model): Rundvelt Hordemaster (+40 pts), Witch's Mark (+32 pts), Skirk Prospector (+17 pts), Impulsive Pilferer (+16 pts), Sol Ring (+16 pts)
 - Worst cards (fast model): Goblin Matron (-33 pts), Haze of Rage (-32 pts), Roaming Throne (-23 pts), Conspicuous Snoop (-23 pts), Skullclamp (-18 pts)
 
-_Updated 2026-11-29 06:19._
+_Updated 2026-11-29 20:58._

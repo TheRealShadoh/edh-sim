@@ -6,17 +6,17 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the deck owner's strategy; generic cards only if they support that plan.
-- Early game: ramp, draw, mana rocks, then cheap creatures or token generators.
-- Generate tokens early when anthem/board‑boost effects are present to fuel draws.
-- Attack each turn, maintaining pressure and timing lethal based on opponents' life.
-- Use mana‑fixing (e.g., Chromatic Lantern) before casting aggressive spells.
-- Play mana artifacts to avoid idle mana; cast high‑cost spells after sufficient ramp.
-- Ensure enough mana for responses; never let resources sit idle.
-- Use counters only on genuine threats; resume aggression immediately after.
-- Activate Monolith only by tapping two artifacts simultaneously.
-- Use turn‑based land effects (e.g., Turntimber Symbiosis) only when necessary.
-- Activate draw abilities only when you can afford a spell that turn.
-- Prioritize board development over token creation when not supporting anthem effects.
-- Use token‑generating gods before opponents can target them.
-- Activate damage‑dealing gods after you have declared attackers.
+- Follow the deck owner's stated strategy before using generic “good stuff” plays.
+- Ramp and draw early; maintain a smooth mana curve, then use low‑cost accelerators responsibly.
+- Play a land each turn, respecting color identity and a stable mana curve.
+- Prioritize cheap early creatures, flyers, or token generators to establish board presence.
+- Use token generators with sacrifice outlets and Skullclamp for draw; ensure anthem/damage effects are safe.
+- Cast draw spells when behind or facing threats, before playing non‑essential cards.
+- Deploy board control—removal and disruption—before playing large finishers to secure advantage.
+- Time ETB‑triggered creatures for maximum impact; use mana doublers before casting expensive spells.
+- Attack with tokens only after opponent’s board is weakened; monitor token counts for anthem activation.
+- Use equipment only when a legal creature is present to attach.
+- Maintain board presence; retaliate against token clears to avoid losing advantage.
+- Keep at least one mana accelerator active for consistent ramp throughout the game.
+- Cast low‑cost removal before high‑cost threats to keep opponents in check.
+- Maintain mana flexibility; avoid spending on cards that don’t advance your win condition.
