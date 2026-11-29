@@ -215,14 +215,30 @@ function swList(ins) {
   return `<div class="grid g2"><div class="card"><h2>Strengths</h2>${f(ins.strengths, "s")}</div><div class="card"><h2>Weaknesses</h2>${f(ins.weaknesses, "w")}</div></div>`;
 }
 function md(text) {
-  const out = []; let list = false;
+  const out = []; let list = false, table = null;
+  const inline = t => esc(t).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|\s)\*(.+?)\*/g, "$1<i>$2</i>").replace(/`([^`]+)`/g, "<code>$1</code>");
+  const cells = l => l.trim().replace(/^\||\|$/g, "").split("|").map(c => c.trim());
+  const flushTable = () => {
+    if (!table) return;
+    const [head, ...rows] = table;
+    out.push('<div class="scroll"><table><thead><tr>' + head.map(c => "<th>" + inline(c) + "</th>").join("") + "</tr></thead><tbody>"
+      + rows.map(r => "<tr>" + head.map((_, i) => "<td>" + inline(r[i] || "") + "</td>").join("") + "</tr>").join("") + "</tbody></table></div>");
+    table = null;
+  };
   for (const raw of String(text).split("\n")) {
-    let l = esc(raw).replace(/\*\*(.+?)\*\*/g, "<b>$1</b>").replace(/(^|\s)\*(.+?)\*/g, "$1<i>$2</i>");
+    if (/^\s*\|.*\|\s*$/.test(raw)) {                       // a Markdown table row
+      if (list) { out.push("</ul>"); list = false; }
+      if (/^\s*\|[\s:|-]+\|\s*$/.test(raw)) continue;      // the |---|---| divider
+      (table = table || []).push(cells(raw)); continue;
+    }
+    flushTable();
+    const l = inline(raw);
     const h = l.match(/^#{1,4}\s+(.*)/), li = l.match(/^\s*(?:[-*•]|\d+\.)\s+(.*)/);
     if (li) { if (!list) { out.push("<ul>"); list = true; } out.push("<li>" + li[1] + "</li>"); continue; }
     if (list) { out.push("</ul>"); list = false; }
-    if (h) out.push("<h4>" + h[1] + "</h4>"); else if (l.trim()) out.push("<p>" + l + "</p>");
+    if (h) out.push("<h4>" + h[1] + "</h4>"); else if (/^\s*-{3,}\s*$/.test(raw)) out.push("<hr>"); else if (l.trim()) out.push("<p>" + l + "</p>");
   }
+  flushTable();
   if (list) out.push("</ul>");
   return out.join("");
 }
