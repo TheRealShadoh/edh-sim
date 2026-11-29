@@ -7,7 +7,7 @@ from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from . import agent, analysis, art, autofill, brackets, cards, compiled, config, deckcheck, decks, forge, gather, history, ignored, jobs, llm, pilot, scan
+from . import agent, analysis, art, autofill, brackets, cards, compiled, config, deckcheck, decks, forge, gather, history, ignored, jobs, llm, pilot, scan, versions
 
 app = FastAPI(title="EDH Deck Simulator")
 
@@ -97,7 +97,7 @@ def deck_detail(id: str, theme: str | None = None):
                if "Legendary" in e["card"]["supertypes"] and ("Creature" in e["card"]["types"] or "can be your commander" in e["card"]["oracle"].lower())]
     return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon", "commander_face", "deckcheck_url")},
             "deckcheck": deckcheck.view(d), "bracket": brackets.estimate(res, allow_network=config.ALLOW_NETWORK),
-            "scan": scan.view(d), "ignored": ignored.load(id),
+            "scan": scan.view(d), "ignored": ignored.load(id), "versions": versions.history(id),
             "two_sided": [e["name"] for e in res["entries"] if e["commander"] and "\n//\n" in (e["card"].get("oracle") or "")],
             "stats": stats, "legends": legends, "agent": _agent_view(id, d),
             "insights": analysis.insights(stats, None),
@@ -146,6 +146,7 @@ def update_deck(id: str, body: dict = Body(...)):
     d = decks._get_deck(id)
     if not d or d.get("precon"):
         raise HTTPException(404, "Deck not found (precons are read-only; save a copy first)")
+    versions.ensure(d)                      # make sure the list as it stands is on record before it changes
     if body.get("text"):
         parsed = decks.parse_text(body["text"])
         d["cards"] = parsed["cards"]
@@ -161,7 +162,23 @@ def update_deck(id: str, body: dict = Body(...)):
     decks.save_deck(d)
     if "theme" in body or "strategy" in body or "lessons" in body:
         agent.save(id, d["name"], strategy=body.get("strategy"), theme=body.get("theme"), lessons=body.get("lessons"))
-    return deck_detail(id)
+    changed = _list_changed(id)
+    out = deck_detail(id)
+    out["list_change"] = changed
+    return out
+
+
+def _list_changed(deck_id: str) -> dict | None:
+    """After a save: if the card list is different, start a new version (old results are archived under the old one),
+    drop what referred to removed cards, rescan and play a quick test."""
+    d = decks.get_deck(deck_id)
+    if not d:
+        return None
+    cur, prev = versions.ensure(d)
+    if not prev:
+        return None
+    info = versions.on_change(deck_id, prev, cur)
+    return dict(info, version=cur["n"], previous=prev["n"])
 
 
 @app.post("/api/deck/copy")
@@ -258,14 +275,15 @@ def pilot_notes_save(body: dict = Body(...)):
 
 
 @app.get("/api/compiled")
-def compiled_deck(id: str, engines: str = "real", role: str = "all"):
-    d = compiled.compile_deck(id, engines, role)
+def compiled_deck(id: str, engines: str = "real", role: str = "all", ver: str = "current"):
+    d = compiled.compile_deck(id, engines, role, ver=ver)
     if not d:
         raise HTTPException(404, "No runs for that deck yet")
     dk = decks.get_deck(id)
     d["agent"] = _agent_view(id, dk) if dk else None
     d["deckcheck"] = deckcheck.view(dk) if dk else None
     d["scan"] = scan.view(dk) if dk else None
+    d["versions"] = [{k: v.get(k) for k in ("n", "created", "count", "added", "removed")} for v in versions.load(id)][::-1]
     d["ignored"] = ignored.load(id)
     try:
         res = decks.resolve(dk) if dk else None
@@ -344,11 +362,15 @@ def deckcheck_sync(id: str):
     if not dc.get("cards"):
         raise HTTPException(400, "DeckCheck returned an empty list.")
     raw = decks._get_deck(id)
+    versions.ensure(raw)
     raw["cards"] = dc["cards"]
     if dc.get("commanders"):
         raw["commanders"] = dc["commanders"]
     decks.save_deck(raw)
-    return deck_detail(id)
+    changed = _list_changed(id)
+    out = deck_detail(id)
+    out["list_change"] = changed
+    return out
 
 
 @app.get("/api/gather")

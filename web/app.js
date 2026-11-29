@@ -80,6 +80,38 @@ function meter(label, n, lo, hi) {
 function hbar(label, value, max, text, color = "var(--accent)") {
   return `<div class="hbar"><span>${label}</span><div class="track"><div class="fill" style="width:${Math.min(100, value / (max || 1) * 100)}%;background:${color}"></div></div><span class="right">${text}</span></div>`;
 }
+/* Decklist versions: each distinct list is a version with its own results */
+function changeNote(c) {
+  if (!c) return "";
+  return `The list changed, so this is now version ${c.version}. Results from version ${c.previous} are archived, not mixed in.`
+    + (c.removed.length ? ` Out: ${c.removed.slice(0, 6).join(", ")}${c.removed.length > 6 ? "…" : ""}.` : "") + (c.added.length ? ` In: ${c.added.slice(0, 6).join(", ")}${c.added.length > 6 ? "…" : ""}.` : "")
+    + (c.lessons_dropped ? ` ${c.lessons_dropped} lesson${c.lessons_dropped === 1 ? "" : "s"} about removed cards dropped.` : "") + (c.scan ? " Rescanning." : "") + (c.test_run ? " A quick 3,000-game test is running for hand and mana numbers." : "");
+}
+function versionsCard(vs, id) {
+  const cur = vs[0], prev = vs[1];
+  const f = (v, k) => v && v.fast && v.fast[k] != null ? v.fast[k] : null;
+  const delta = (a, b, fmt, goodDown) => a == null || b == null ? "" : (() => { const d = a - b; if (Math.abs(d) < 1e-9) return ' <span class="mute small">no change</span>'; const good = goodDown ? d < 0 : d > 0; return ` <span class="small" style="color:${good ? "var(--good)" : "var(--bad)"}">${d > 0 ? "+" : ""}${fmt(d)}</span>`; })();
+  const pp = d => (d * 100).toFixed(1) + " pts";
+  const cmp = prev ? `<h3>Version ${cur.n} against version ${prev.n}</h3>
+    <div class="kpis">
+      <div class="kpi"><b>${cur.stats.lands ?? "–"}${delta(cur.stats.lands, prev.stats.lands, d => d, false).replace(/color:[^"]+/, "color:var(--mute)")}</b><span>lands (was ${prev.stats.lands ?? "–"})</span></div>
+      <div class="kpi"><b>${cur.stats.avg_cmc ?? "–"}${delta(cur.stats.avg_cmc, prev.stats.avg_cmc, d => d.toFixed(2), true)}</b><span>average mana value (was ${prev.stats.avg_cmc ?? "–"})</span></div>
+      <div class="kpi"><b>${f(cur, "screw_rate") != null ? pct(f(cur, "screw_rate")) : "–"}${delta(f(cur, "screw_rate"), f(prev, "screw_rate"), pp, true)}</b><span>under 3 lands on turn 4${f(prev, "screw_rate") != null ? ` (was ${pct(f(prev, "screw_rate"))})` : ""}</span></div>
+      <div class="kpi"><b>${f(cur, "color_screw_rate") != null ? pct(f(cur, "color_screw_rate")) : "–"}${delta(f(cur, "color_screw_rate"), f(prev, "color_screw_rate"), pp, true)}</b><span>colour-screwed${f(prev, "color_screw_rate") != null ? ` (was ${pct(f(prev, "color_screw_rate"))})` : ""}</span></div>
+      <div class="kpi"><b>${f(cur, "flood_rate") != null ? pct(f(cur, "flood_rate")) : "–"}${delta(f(cur, "flood_rate"), f(prev, "flood_rate"), pp, true)}</b><span>flooded${f(prev, "flood_rate") != null ? ` (was ${pct(f(prev, "flood_rate"))})` : ""}</span></div>
+      <div class="kpi"><b>${f(cur, "win_rate") != null ? pct(f(cur, "win_rate")) : "–"}${delta(f(cur, "win_rate"), f(prev, "win_rate"), pp, false)}</b><span>fast-model win rate${f(prev, "win_rate") != null ? ` (was ${pct(f(prev, "win_rate"))})` : ""}</span></div>
+    </div>
+    <p class="mute small">Hand and mana numbers come from the fast model, which plays a quick test whenever the list changes${cur.fast ? "" : "; the test for this version hasn't finished yet"}. They are comparable between versions only roughly, since the opponents can differ.</p>` : "";
+  return `<div class="card" style="margin-top:1rem"><h2>Versions <span class="mute small">results are kept per decklist</span></h2>
+    <p class="mute small">Changing the card list starts a new version. Its results, recommendations and card numbers start fresh, so cards that have left the deck don't colour them; earlier versions are archived with their results and can be opened from the deck's results page.</p>
+    ${cmp}
+    <div class="scroll" style="max-height:300px;margin-top:.6rem"><table><thead><tr><th>Version</th><th>From</th><th>Change</th><th class="num">Cards</th><th class="num">Real games</th><th class="num">Win rate</th><th></th></tr></thead><tbody>
+    ${vs.map(v => `<tr><td>v${v.n}${v.current ? ' <span class="tag theme">current</span>' : ""}</td><td class="small">${new Date(v.created * 1000).toLocaleDateString([], { dateStyle: "medium" })}</td>
+      <td class="small">${v.removed.length || v.added.length ? `${v.removed.length ? "out: " + v.removed.slice(0, 5).map(esc).join(", ") + (v.removed.length > 5 ? "…" : "") : ""}${v.removed.length && v.added.length ? " · " : ""}${v.added.length ? "in: " + v.added.slice(0, 5).map(esc).join(", ") + (v.added.length > 5 ? "…" : "") : ""}` : '<span class="mute">first list</span>'}${v.same_as ? ` <span class="mute">(same list as v${v.same_as})</span>` : ""}</td>
+      <td class="num">${v.count}</td><td class="num">${v.real ? v.real.games : 0}</td><td class="num">${v.real && v.real.games ? pct(v.real.win_rate, 1) : "–"}</td>
+      <td class="right"><a href="#all=${encodeURIComponent(id)}" data-ver="${v.current ? "current" : v.n}">Results</a></td></tr>`).join("")}</tbody></table></div></div>`;
+}
+
 /* Deck scan: our own written read of a deck (archetype, primer, weaknesses, key cards) */
 function scanBlock(sc, opts = {}) {
   const head = `<div class="row"><h2 class="grow" style="margin:0">Deck scan${sc && sc.archetype ? ` <span class="mute small">${esc(sc.archetype)}</span>` : ""}</h2>${opts.button || ""}</div>`;
@@ -344,6 +376,7 @@ views.deck = async id => {
     ${d.deckcheck ? "" : `<h2>DeckCheck</h2><p class="mute small">Link this deck's page on deckcheck.co to bring in its Threat Index, bracket and written analysis as a second opinion, and to keep the two lists in step.</p>`}
     <div class="row"><input id="dcUrl" class="grow" placeholder="https://deckcheck.co/app/builder/…" value="${esc(d.deck.deckcheck_url || "")}"><button id="dcSave">${d.deck.deckcheck_url ? "Refresh from DeckCheck" : "Link"}</button>
       ${d.deckcheck && (d.deckcheck.only_there.length || d.deckcheck.only_here.length) ? `<button id="dcSync">Replace this list with DeckCheck's</button>` : ""}</div></div></div>` : ""}
+  ${(d.versions || []).length ? versionsCard(d.versions, id) : ""}
   ${d.bracket ? `<div class="card" style="margin-top:1rem"><h2>Bracket estimate</h2><div class="kpis">${bracketChip(d.bracket)}${d.deckcheck && d.deckcheck.bracket ? `<div class="kpi"><b>${d.deckcheck.bracket}</b><span>DeckCheck's bracket</span></div>` : ""}</div>
     <ul class="small" style="margin:.6rem 0 0">${d.bracket.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul><p class="mute small">${esc(d.bracket.note)}</p></div>` : ""}
   <div style="margin-top:1rem">${statsBlock(st)}</div>${oddsCalc(st)}
@@ -354,6 +387,7 @@ views.deck = async id => {
       <td>${c.roles.map(r => `<span class="tag">${r}</span>`).join("")}${c.theme ? '<span class="tag theme">theme</span>' : ""}${c.ai_weak ? '<span class="tag bad" title="Forge AI plays this card poorly">AI-weak</span>' : ""}</td></tr>`).join("")}
     </tbody></table></div></div>`;
   bindAgent(id); bindOdds();
+  $$("a[data-ver]").forEach(a => a.onclick = () => { S.cVer = a.dataset.ver; S.cVerDeck = id; });
   if ($("#scanBtn")) $("#scanBtn").onclick = () => { $("#scanBtn").disabled = true; runScan(id, route); };
   if ($("#dcSave")) $("#dcSave").onclick = async () => {
     const url = $("#dcUrl").value.trim(), enc = encodeURIComponent(id);
@@ -363,7 +397,7 @@ views.deck = async id => {
   };
   if ($("#dcSync")) $("#dcSync").onclick = async () => {
     if (!confirm("Replace this deck's card list with the one on DeckCheck? Strategy, lessons and results are kept.")) return;
-    try { await api("/api/deckcheck/sync?id=" + encodeURIComponent(id), { method: "POST" }); toast("List updated from DeckCheck."); route(); } catch (e) { toast(e.message, 7000); }
+    try { const r = await api("/api/deckcheck/sync?id=" + encodeURIComponent(id), { method: "POST" }); toast(changeNote(r.list_change) || "List updated from DeckCheck.", 12000); route(); } catch (e) { toast(e.message, 7000); }
   };
   $("#testBtn").onclick = () => { setPrimary(id); location.hash = "simulate"; };
   $("#oppBtn").onclick = () => { addOpp(id); toast("Added to opponents."); };
@@ -372,7 +406,7 @@ views.deck = async id => {
     const body = { name: $("#eName").value.trim(), commanders: [$("#cmdSel").value, $("#cmdSel2").value].filter(Boolean) };
     if ($("#cmdFace")) body.commander_face = $("#cmdFace").value;
     if ($("#eText").value.trim() !== d.text.trim()) body.text = $("#eText").value;
-    try { await api("/api/deck?id=" + encodeURIComponent(id), { method: "PUT", body }); toast("Saved."); route(); } catch (e) { toast(e.message, 6000); }
+    try { const r = await api("/api/deck?id=" + encodeURIComponent(id), { method: "PUT", body }); toast(changeNote(r.list_change) || "Saved.", r.list_change ? 12000 : 3000); route(); } catch (e) { toast(e.message, 6000); }
   };
 };
 
@@ -881,7 +915,9 @@ function renderReport(r) {
 views.all = async id => {
   await loadBase();
   let eng = S.cEng || "real"; const role = S.cRole || "all";
-  const get = e => api(`/api/compiled?id=${encodeURIComponent(id)}&engines=${e}&role=${role}`);
+  if (S.cVerDeck !== id) { S.cVer = "current"; S.cVerDeck = id; }
+  const ver = S.cVer || "current";
+  const get = e => api(`/api/compiled?id=${encodeURIComponent(id)}&engines=${e}&role=${role}&ver=${ver}`);
   let d = await get(eng);
   if (!d.games && d.available.length && eng === "real") { eng = S.cEng = "all"; d = await get("all"); }
   setIdentity(d.identity);
@@ -902,7 +938,7 @@ views.all = async id => {
   app.innerHTML = banner(d.commanders[0], `<div class="crumbs"><a href="#dresults">Deck results</a> / every run of this deck</div><h1>${esc(d.name)}</h1>
       <div class="sub">${pips(d.identity)} ${esc(d.commanders.join(" and "))}</div>`,
     d.games ? `<div class="right"><div class="big" style="color:${col}">${pct(d.win_rate, 1)}</div><div class="sub" style="font-size:.95rem">${d.wins} wins in ${d.games} games<br>95% range ${pct(d.ci[0])} to ${pct(d.ci[1])}; an even share is ${pct(fair)}</div></div>` : "") + `
-  <div class="row" style="align-items:flex-end;margin-bottom:1rem"><div class="grow mute small">Showing every run of this deck. Filter by engine or by the seat it played:</div>${engSelect}${roleSel}<a href="#report=${encodeURIComponent(id)}"><button type="button" class="primary">Report (PDF)</button></a></div>
+  <div class="row" style="align-items:flex-end;margin-bottom:1rem"><div class="grow mute small">Showing every run of this deck. Filter by engine or by the seat it played:</div>${(d.versions || []).length > 1 ? `<select id="cVer" style="width:auto" title="Which decklist version's results to show">${d.versions.map((v, i) => `<option value="${i === 0 ? "current" : v.n}">v${v.n}${i === 0 ? " (current list)" : ""}</option>`).join("")}<option value="all">All versions together</option></select>` : ""}${engSelect}${roleSel}<a href="#report=${encodeURIComponent(id)}"><button type="button" class="primary">Report (PDF)</button></a></div>
   ${!d.games ? `<div class="card"><p>No games recorded for this deck with these filters. <a href="#simulate">Set up a run</a>.</p></div>` : `
   <div class="card"><div class="kpis">
       ${Object.entries(d.per_engine).map(([k, v]) => `<div class="kpi"><b>${pct(v.games ? v.wins / v.games : null, 1)}</b><span>${el[k] || k}: ${v.wins} of ${v.games} games, ${v.runs} run${v.runs === 1 ? "" : "s"}</span></div>`).join("")}
@@ -991,6 +1027,7 @@ views.all = async id => {
   $("#cRole").value = role; $("#cEng").value = eng;
   $("#cRole").onchange = e => { S.cRole = e.target.value; route(); };
   $("#cEng").onchange = e => { S.cEng = e.target.value; route(); };
+  if ($("#cVer")) { $("#cVer").value = ver; $("#cVer").onchange = e => { S.cVer = e.target.value; route(); }; }
 };
 views.hdeck = views.all;      // old links land on the same page
 

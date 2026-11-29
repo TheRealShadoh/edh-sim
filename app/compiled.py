@@ -121,10 +121,13 @@ def _run_report(run_id: str) -> dict:
     return ((_run(run_id) or {}).get("report")) or {}
 
 
-def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: bool = True) -> dict | None:
+def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: bool = True, ver: str = "current") -> dict | None:
+    """`ver`: "current" (the list as it is now, the default), "all" (every version), or a version number."""
     engines = ENGINES.get(which, ENGINES["real"])
     role = role if role in ("all", "hero", "opp") else "all"
-    base = history.deck(deck_id, which, role)
+    from . import versions
+    vers = versions.hashes_for(deck_id, ver)
+    base = history.deck(deck_id, which, role, vers)
     deck = decks.get_deck(deck_id)
     if not base and not deck:
         return None
@@ -226,7 +229,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
         res = decks.resolve(deck)
         st = analysis.deck_stats(res, deck.get("theme", ""))
         identity, commanders = st["identity"], st["commanders"] or commanders
-        if _pooled:
+        if _pooled and ver == "current":
             try:
                 pv = pooled(deck_id, res, st, _run_report(latest["run"]) if latest and latest.get("run") else None)
             except Exception:
@@ -267,7 +270,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
     except Exception:
         pass
     return {
-        "deck_id": deck_id, "name": (deck or {}).get("name") or base["name"], "filter": which, "role": role,
+        "deck_id": deck_id, "name": (deck or {}).get("name") or base["name"], "filter": which, "role": role, "ver": ver,
         "available": sorted({e["engine"] for e in base["engines"]}), "per_engine": per_engine, "by_role": by_role,
         "runs_hero": base["runs_hero"], "runs_opp": base["runs_opp"],
         "identity": identity, "commanders": commanders,

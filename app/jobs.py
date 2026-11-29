@@ -531,6 +531,12 @@ def _execute(run: dict):
         real = [x for x in (sims.get("forge"), sims.get("pilot")) if x]
         sim = max(real, key=lambda x: x["games"]) if real else sims.get("fast")
         meta = {r["deck"]["id"]: _seat_info(r) for r in [hero_res] + opp_res}
+        try:        # file every deck's games under the decklist version that played them
+            from . import versions as _ver
+            for r_ in [hero_res] + opp_res:
+                meta[r_["deck"]["id"]]["ver"] = _ver.ensure(r_["deck"])[0]["hash"]
+        except Exception:
+            pass
         for eng_name, a in aggs.items():
             try:
                 hist.record(run["id"], eng_name, a["decks"], meta, hero_deck["id"])
@@ -625,6 +631,7 @@ def _execute(run: dict):
                                   "overrides": sum(s["overrides"] for s in run["_opp_sessions"] if s["deck_name"] == n)}
                                  for n in sorted({s["deck_name"] for s in run["_opp_sessions"]})], "pilot": pilot_report, "insights": ins, "cuts": cuts, "adds": adds,
                   "combos": combo_report, "notes": notes, "ai": None, "ai_error": None, "deckcheck": dc_view,
+                  "list_hash": (meta.get(hero_deck["id"]) or {}).get("ver"), "version_check": bool(p.get("version_check")),
                   "bracket": _bracket(hero_res, combo_report),
                   "opponents": [r["deck"]["name"] for r in opp_res] if not random_opps else [],
                   "random_opponents": len(opp_res) if random_opps else 0, "engine": engine, "pod_size": pod,
