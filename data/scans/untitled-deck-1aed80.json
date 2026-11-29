@@ -1,0 +1,77 @@
+{
+ "t": 1795990665.7691317,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "6e35e8c75c9f",
+ "deck_id": "untitled-deck-1aed80",
+ "archetype": "Vampire Tribal Aggro",
+ "overview": "The deck revolves around Edgar Markov and a suite of vampire tribal synergies that flood the board with 1/1 vampire tokens, then pump them with anthem effects, equipment, and +1/+1 counters. Early turns focus on casting multiple vampires to trigger Edgar's eminence and token generators, while mid\u2011game turns build a swarm that attacks for life\u2011gain and damage. The plan is to overwhelm opponents before they can stabilize, using token\u2011based card draw and cheap removal to keep the board clear.",
+ "core_strategy": [
+  "Cast Edgar Markov and other low\u2011cost vampires (e.g., Anje, Maid of Dishonor, Blood Seeker) to trigger token creation.",
+  "Play token generators and anthem effects (e.g., Baron Bertram Graywater, Legion Lieutenant, Indulgent Aristocrat) to flood the board and boost token power.",
+  "Deploy cheap ramp/artifacts (Arcane Signet, Orzhov Signet, Talisman of Conviction) to accelerate mana and enable early plays.",
+  "Use equipment and counters (Blade of the Bloodchief, Dark Impostor) to turn the swarm into a lethal force.",
+  "Attack with the swarm, using token\u2011based draw engines (Glass\u2011Cast Heart, Gluttonous Guest) to maintain card advantage.",
+  "Finish with a mid\u2011turn board wipe or mass damage (Olivia's Wrath, Deadly Tempest) if needed, then continue attacking."
+ ],
+ "mulligan": {
+  "keep": "Hands containing at least two low\u2011cost vampires or token generators and a reliable mana source (e.g., a signet or land that produces both colors).",
+  "avoid": "Hands with only high\u2011cost spells, no creatures, or insufficient mana fixing."
+ },
+ "key_tips": [
+  "Cast Edgar Markov as early as possible; his eminence creates a token on every vampire spell, even before he hits the battlefield.",
+  "Prioritize token generators that trigger once per turn (e.g., Anje, Maid of Dishonor, Baron Bertram Graywater) before playing equipment to maximize token count.",
+  "Use Blade of the Bloodchief on a vampire to gain two +1/+1 counters per death, then equip other vampires to spread counters quickly.",
+  "When you have five or more vampires, transform Bloodline Keeper for a 2/2 token and extra mana.",
+  "Play Anthem effects (Legion Lieutenant, Indulgent Aristocrat) before attacking to ensure each token hits hard."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Only two wipe cards (Deadly Tempest, Olivia's Wrath) \u2013 insufficient against large, entrenched boards."
+  ],
+  "moderate": [
+   "Limited card draw beyond token\u2011based engines; the deck can run dry if token creation stalls."
+  ],
+  "minor": [
+   "Reliance on token generators means the deck is weaker against decks that ban token creation or heavily punish early aggression."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Edgar Markov",
+   "why": "Provides constant token creation via eminence on every vampire spell."
+  },
+  {
+   "card": "Anje, Maid of Dishonor",
+   "why": "Creates a Blood token on vampire entry, adding both board presence and life\u2011gain."
+  },
+  {
+   "card": "Baron Bertram Graywater",
+   "why": "Generates additional vampire tokens when any token enters, amplifying the swarm."
+  },
+  {
+   "card": "Blade of the Bloodchief",
+   "why": "Pumps the swarm heavily with +1/+1 counters on each death, scaling damage quickly."
+  },
+  {
+   "card": "Arcane Signet",
+   "why": "Essential mana acceleration to cast multiple vampires early."
+  }
+ ],
+ "speed": {
+  "engine_turn": 2,
+  "threat_turn": 4,
+  "win_turn": 5
+ },
+ "pilot_strategy": "Prioritize getting Edgar Markov and at least two other vampires onto the battlefield by turn 2, then flood the board with token generators. Use anthem effects and Blade of the Bloodchief to pump the swarm, and attack aggressively while maintaining card draw through token triggers. Only cast your removal and wipe cards when the opponent attempts to build a non\u2011vampire board that threatens your swarm.",
+ "bracket": {
+  "bracket": 2,
+  "label": "Core",
+  "reasons": [
+   "no Game Changers, mass land destruction or extra-turn package found",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": null
+}

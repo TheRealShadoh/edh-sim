@@ -1,0 +1,77 @@
+{
+ "t": 1795990740.276204,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "d124e8a0ee15",
+ "deck_id": "untitled-deck-06e1a9",
+ "archetype": "Token Swarm Control",
+ "overview": "The deck focuses on creating massive numbers of creature tokens, buffing them, and using token-triggered draw effects to overwhelm opponents. Early turns prioritize ramp and token generators, followed by casting Marneus Calgar to draw cards from token entries. Mid\u2011game, the deck floods the board with tokens, buffs them with anthem effects, and uses token synergies to gain card advantage. The engine is built around token creation, while the turn\u2011by\u2011turn plan is to generate, empower, and then deploy tokens before opponents can react.",
+ "core_strategy": [
+  "Ramp safely with low\u2011cost mana sources and artifacts (Arcane Signet, Commander's Sphere, Talisman of Progress/Hierarchy).",
+  "Deploy token generators and anthem effects (Intangible Virtue, Commander's Insignia, Valor in Akros, Kinbinding).",
+  "Cast Marneus Calgar and other token\u2011centric creatures (Baron Bertram Graywater, Goldnight Commander) to trigger card draw.",
+  "Use token\u2011based draw engines (Hardened Tactician, Citizen's Crowbar) to refill hand while maintaining board presence.",
+  "Play token buffs and combat tricks to finish the game with a swarm of empowered tokens."
+ ],
+ "mulligan": {
+  "keep": "Hands containing at least two mana sources (one colored, one colorless) and a token generator or anthem effect.",
+  "avoid": "Hands with only high\u2011cost spells, no mana, or no token synergy, as they delay the engine."
+ },
+ "key_tips": [
+  "Play Intangible Virtue and Commander's Insignia early; they boost all tokens and increase the value of each token created.",
+  "Use Marneus Calgar's token draw ability to replenish your hand after a token wave.",
+  "Combine token generators (Baron Bertram Graywater, Goldnight Commander) with Anthem effects for exponential growth.",
+  "When you have a token in hand, sacrifice it to Hardened Tactician for a card; keep a token reserve for later trades.",
+  "Use cheap ramp artifacts (Arcane Signet, Commander's Sphere) to accelerate token deployment before turn 4."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Token reliance makes the deck vulnerable to mass token wipes and token\u2011removing spells."
+  ],
+  "moderate": [
+   "High token count can be throttled by board\u2011clearing effects or heavy removal.",
+   "Mana acceleration is limited; running out of mana can stall the engine."
+  ],
+  "minor": [
+   "Few direct win\u2011conditions beyond token swarm; may struggle against decks with strong control."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Marneus Calgar",
+   "why": "Draws cards whenever tokens enter, keeping the hand full while the token engine runs."
+  },
+  {
+   "card": "Intangible Virtue",
+   "why": "Provides +1/+1 and vigilance to all tokens, turning a swarm into a lethal force."
+  },
+  {
+   "card": "Baron Bertram Graywater",
+   "why": "Creates additional tokens whenever any token enters, amplifying the token engine."
+  },
+  {
+   "card": "Citizen's Crowbar",
+   "why": "Creates a token and equips it, giving a free +1/+1 boost and a token for sacrifice."
+  },
+  {
+   "card": "Kinbinding",
+   "why": "Temporarily grants massive power boosts based on token creation, useful for a surprise finish."
+  }
+ ],
+ "speed": {
+  "engine_turn": 3,
+  "threat_turn": 5,
+  "win_turn": 6
+ },
+ "pilot_strategy": "Prioritize safe ramp and early token generators, then bring Marneus Calgar onto the battlefield to start drawing cards. Keep the board growing with anthem effects and sacrifice tokens to Hardened Tactic for card advantage. Once you have a sizable token army, buff them with Kinbinding or Intangible Virtue and attack. Use your token draw engine to stay ahead of the opponent's resources.",
+ "bracket": {
+  "bracket": 2,
+  "label": "Core",
+  "reasons": [
+   "no Game Changers, mass land destruction or extra-turn package found",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": null
+}

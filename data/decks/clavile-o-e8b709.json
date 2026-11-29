@@ -1,0 +1,336 @@
+{
+ "name": "Clavile\u00f1o",
+ "commanders": [
+  "Clavile\u00f1o, First of the Blessed"
+ ],
+ "cards": [
+  {
+   "name": "Clavile\u00f1o, First of the Blessed",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1
+  },
+  {
+   "name": "Austere Command",
+   "qty": 1
+  },
+  {
+   "name": "Bartolom\u00e9 del Presidio",
+   "qty": 1
+  },
+  {
+   "name": "Blade of the Bloodchief",
+   "qty": 1
+  },
+  {
+   "name": "Blood Artist",
+   "qty": 1
+  },
+  {
+   "name": "Bloodghast",
+   "qty": 1
+  },
+  {
+   "name": "Bloodline Necromancer",
+   "qty": 1
+  },
+  {
+   "name": "Bloodtracker",
+   "qty": 1
+  },
+  {
+   "name": "Bojuka Bog",
+   "qty": 1
+  },
+  {
+   "name": "Butcher of Malakir",
+   "qty": 1
+  },
+  {
+   "name": "Carmen, Cruel Skymarcher",
+   "qty": 1
+  },
+  {
+   "name": "Champion of Dusk",
+   "qty": 1
+  },
+  {
+   "name": "Charismatic Conqueror",
+   "qty": 1
+  },
+  {
+   "name": "Command Tower",
+   "qty": 1
+  },
+  {
+   "name": "Commander's Sphere",
+   "qty": 1
+  },
+  {
+   "name": "Cordial Vampire",
+   "qty": 1
+  },
+  {
+   "name": "Crossway Troublemakers",
+   "qty": 1
+  },
+  {
+   "name": "Cruel Celebrant",
+   "qty": 1
+  },
+  {
+   "name": "Damn",
+   "qty": 1
+  },
+  {
+   "name": "Drana, Liberator of Malakir",
+   "qty": 1
+  },
+  {
+   "name": "Dusk Legion Sergeant",
+   "qty": 1
+  },
+  {
+   "name": "Dusk Legion Zealot",
+   "qty": 1
+  },
+  {
+   "name": "Elenda's Hierophant",
+   "qty": 1
+  },
+  {
+   "name": "Elenda, the Dusk Rose",
+   "qty": 1
+  },
+  {
+   "name": "Etchings of the Chosen",
+   "qty": 1
+  },
+  {
+   "name": "Exquisite Blood",
+   "qty": 1
+  },
+  {
+   "name": "Falkenrath Noble",
+   "qty": 1
+  },
+  {
+   "name": "Glass-Cast Heart",
+   "qty": 1
+  },
+  {
+   "name": "Heirloom Blade",
+   "qty": 1
+  },
+  {
+   "name": "Indulgent Aristocrat",
+   "qty": 1
+  },
+  {
+   "name": "Isolated Chapel",
+   "qty": 1
+  },
+  {
+   "name": "Kindred Boon",
+   "qty": 1
+  },
+  {
+   "name": "Legion Lieutenant",
+   "qty": 1
+  },
+  {
+   "name": "March of the Canonized",
+   "qty": 1
+  },
+  {
+   "name": "Martyr of Dusk",
+   "qty": 1
+  },
+  {
+   "name": "Master of Dark Rites",
+   "qty": 1
+  },
+  {
+   "name": "Mavren Fein, Dusk Apostle",
+   "qty": 1
+  },
+  {
+   "name": "Mind Stone",
+   "qty": 1
+  },
+  {
+   "name": "Myriad Landscape",
+   "qty": 1
+  },
+  {
+   "name": "New Blood",
+   "qty": 1
+  },
+  {
+   "name": "Nighthawk Scavenger",
+   "qty": 1
+  },
+  {
+   "name": "Oathsworn Vampire",
+   "qty": 1
+  },
+  {
+   "name": "Olivia's Wrath",
+   "qty": 1
+  },
+  {
+   "name": "Order of Sacred Dusk",
+   "qty": 1
+  },
+  {
+   "name": "Orzhov Basilica",
+   "qty": 1
+  },
+  {
+   "name": "Orzhov Signet",
+   "qty": 1
+  },
+  {
+   "name": "Pact of the Serpent",
+   "qty": 1
+  },
+  {
+   "name": "Path of Ancestry",
+   "qty": 1
+  },
+  {
+   "name": "Patron of the Vein",
+   "qty": 1
+  },
+  {
+   "name": "Plains",
+   "qty": 8
+  },
+  {
+   "name": "Promise of Aclazotz // Foul Rebirth",
+   "qty": 1
+  },
+  {
+   "name": "Radiant Destiny",
+   "qty": 1
+  },
+  {
+   "name": "Redemption Choir",
+   "qty": 1
+  },
+  {
+   "name": "Return to Dust",
+   "qty": 1
+  },
+  {
+   "name": "Rogue's Passage",
+   "qty": 1
+  },
+  {
+   "name": "Sanctum Seeker",
+   "qty": 1
+  },
+  {
+   "name": "Secluded Courtyard",
+   "qty": 1
+  },
+  {
+   "name": "Shineshadow Snarl",
+   "qty": 1
+  },
+  {
+   "name": "Sol Ring",
+   "qty": 1
+  },
+  {
+   "name": "Sorin, Lord of Innistrad",
+   "qty": 1
+  },
+  {
+   "name": "Swamp",
+   "qty": 13
+  },
+  {
+   "name": "Swiftfoot Boots",
+   "qty": 1
+  },
+  {
+   "name": "Swords to Plowshares",
+   "qty": 1
+  },
+  {
+   "name": "Tainted Field",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "qty": 1
+  },
+  {
+   "name": "Temple of Silence",
+   "qty": 1
+  },
+  {
+   "name": "Temple of the False God",
+   "qty": 1
+  },
+  {
+   "name": "Timothar, Baron of Bats",
+   "qty": 1
+  },
+  {
+   "name": "Twilight Prophet",
+   "qty": 1
+  },
+  {
+   "name": "Unclaimed Territory",
+   "qty": 1
+  },
+  {
+   "name": "Utter End",
+   "qty": 1
+  },
+  {
+   "name": "Vault of the Archangel",
+   "qty": 1
+  },
+  {
+   "name": "Village Rites",
+   "qty": 1
+  },
+  {
+   "name": "Viscera Seer",
+   "qty": 1
+  },
+  {
+   "name": "Voldaren Estate",
+   "qty": 1
+  },
+  {
+   "name": "Vona, Butcher of Magan",
+   "qty": 1
+  },
+  {
+   "name": "Wayfarer's Bauble",
+   "qty": 1
+  },
+  {
+   "name": "Welcoming Vampire",
+   "qty": 1
+  },
+  {
+   "name": "Windbrisk Heights",
+   "qty": 1
+  },
+  {
+   "name": "Yahenni, Undying Partisan",
+   "qty": 1
+  }
+ ],
+ "theme": "",
+ "strategy": "",
+ "id": "clavile-o-e8b709",
+ "created": 1795990477
+}

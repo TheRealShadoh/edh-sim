@@ -1,0 +1,75 @@
+{
+ "t": 1795991047.9479098,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "8ebce8e641b5",
+ "deck_id": "untitled-deck-1d396c",
+ "archetype": "Green Ramp Creature Midrange",
+ "overview": "The deck is built around Goreclaw, Terror of Qal Sisma, leveraging cheap ramp, big green creatures, and combat tricks to dominate the board. Early turns focus on accelerating mana with ramp spells and landfall effects, then deploying high\u2011power creatures that benefit from Goreclaw's cost reduction and combat triggers. The deck wins by overwhelming opponents with trample and reach, then finishing with a few big creatures or a well\u2011timed combat damage boost.",
+ "core_strategy": [
+  "Ramp: Play lands, use Cultivate, Explore, Utopia Sprawl, and other ramp spells to hit a solid mana base by turn 3.",
+  "Deploy mid\u2011range threats: Bring out creatures with power 4+ (e.g., Goreclaw, Rampaging Brontodon, Ghalta) to trigger Goreclaw's cost reduction and gain board presence.",
+  "Combat enhancement: Use Audacity, Trash the Town, Fanatical Strength, and similar spells to boost your creatures and gain trample/hexproof before attacks.",
+  "Finish: Attack with multiple trample creatures, then use a turn\u2011based draw engine (e.g., Elemental Bond, Overwhelming Instinct) to keep pressure while you close out the game."
+ ],
+ "mulligan": {
+  "keep": "A hand containing at least one ramp spell (Cultivate, Explore, Utopia Sprawl) and a creature with power 4 or greater, or a card that can protect early threats (e.g., Audacity).",
+  "avoid": "Hands with only low\u2011value spells, no lands, or only high\u2011cost creatures without ramp support."
+ },
+ "key_tips": [
+  "Cast Goreclaw early; its cost reduction applies to all subsequent high\u2011power creature spells, making them cheaper.",
+  "Prioritize landfall triggers (e.g., Elfsworn Giant) to generate token allies and extra draws.",
+  "Use Audacity and Trash the Town on your biggest attacker to maximize damage before combat.",
+  "Play Utopia Sprawl on a Forest to gain extra mana for casting big creatures faster.",
+  "When you have ten or more lands, Crash of Rhino Beetles becomes a massive threat; protect it with your own creatures."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Only two explicit removal cards (Beast Within, Barroom Brawl) limit your ability to deal with dangerous non\u2011creature threats."
+  ],
+  "moderate": [
+   "Ramp is limited to 11 cards; aggressive opponents may outpace you before your big threats land."
+  ],
+  "minor": [
+   "Few direct counters or board wipes; reliance on combat may be risky against decks with strong removal."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Goreclaw, Terror of Qal Sisma",
+   "why": "Reduces the cost of all power\u20114+ creature spells and punishes opponents for attacking."
+  },
+  {
+   "card": "Ghalta, Primal Hunger",
+   "why": "Can be cast for effectively zero mana when you have enough creature power, providing a massive trample threat."
+  },
+  {
+   "card": "Rampaging Brontodon",
+   "why": "Gains +1/+1 per land, scaling safely with your ramped board."
+  },
+  {
+   "card": "Cultivate",
+   "why": "Provides reliable ramp and card safety while accelerating your land count."
+  },
+  {
+   "card": "Elemental Bond",
+   "why": "Creates a draw engine whenever a large creature enters, keeping you fed."
+  }
+ ],
+ "speed": {
+  "engine_turn": 3,
+  "threat_turn": 4,
+  "win_turn": 5
+ },
+ "pilot_strategy": "Get the ramp spells and land drops early, then play Goreclaw as soon as you have a reliable mana base. Follow with a power\u20114+ creature to trigger Goreclaw's discount, and use Audacity or Trash the Town to boost that creature before attacking. Keep the board safe with your own trample creatures and use draw engines like Elemental Bond to stay ahead, then finish with a big creature such as Ghalta or Rampaging Brontodon.",
+ "bracket": {
+  "bracket": 2,
+  "label": "Core",
+  "reasons": [
+   "no Game Changers, mass land destruction or extra-turn package found",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": null
+}

@@ -1,0 +1,80 @@
+{
+ "t": 1795990914.6788406,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "3831f800c459",
+ "deck_id": "untitled-deck-8fe075",
+ "archetype": "Saga Tribal",
+ "overview": "The deck revolves around Tom Bombadil gaining hexproof and indestructible once four or more lore counters are present on any of the many Saga cards you control. By casting and replaying Sagas you build a board of creatures, tokens, and enchantments that boost each other, then use big finishers like Clash of the Eikons or Rise of the Witch\u2011king. Early turns focus on ramp and Saga deployment, mid\u2011game stabilizes with Tom and a growing board, and the win is achieved by a well\u2011timed Saga replay that fuels a large combat or spell effect.",
+ "core_strategy": [
+  "Ramp aggressively with Arcane Signet, Chromatic Lantern, mana\u2011producing lands, and low\u2011cost mana artifacts to cast multiple Sagas quickly.",
+  "Cast Sagas and use their early chapters to generate creatures, tokens, and buffs while accumulating lore counters.",
+  "Play Tom Bombadil as soon as you have enough mana; once four lore counters exist, Tom gains hexproof and indestructible, protecting your board.",
+  "Utilize final\u2011chapter triggers (e.g., Satsuki, the Living Lore) to add additional lore counters and replay Sagas, keeping the counter total high.",
+  "Deploy a finisher such as Clash of the Eikons or Rise of the Witch\u2011king when you have sufficient counters and board presence, then finish the opponent."
+ ],
+ "mulligan": {
+  "keep": "A hand containing at least one land or mana\u2011fixing artifact and a Saga or a ramp card (Arcane Signet, Chromatic Lantern, Sol Ring).",
+  "avoid": "Hands with no mana sources, no low\u2011cost ramp, or only high\u2011cost cards that delay Saga deployment."
+ },
+ "key_tips": [
+  "Use Satsuki, the Living Lore to add a lore counter to every Saga you control each turn, accelerating Tom's protection.",
+  "Play Tom Bombadil after you have four lore counters; his hexproof and indestructible let you safely cast big spells.",
+  "When a Saga reaches its final chapter, replay it with its own effect to keep the board growing and the lore counter count high.",
+  "Cast low\u2011cost mana artifacts (Arcane Signet, Chromatic Lantern) early to ensure you can cast multiple Sagas in a single turn.",
+  "Combine token generators (e.g., Historian's Boon, The Bath Song) with anthem effects like Strength of the Harvest to boost your creatures."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Only moderate removal; a well\u2011timed board wipe can cripple your token\u2011heavy strategy."
+  ],
+  "moderate": [
+   "Limited card draw beyond Saga effects; running out of cards can stall the engine."
+  ],
+  "minor": [
+   "Heavy reliance on lore counters; if the opponent can force you to discard or exile Sagas, the deck loses its core advantage."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "Tom Bombadil",
+   "why": "Provides hexproof and indestructible once four lore counters are present, protecting the board."
+  },
+  {
+   "card": "Satsuki, the Living Lore",
+   "why": "Adds a lore counter to every Saga each turn, accelerating Tom's protection and enabling replay."
+  },
+  {
+   "card": "Arcane Signet",
+   "why": "Essential mana source that works with any commander color, enabling early Saga casting."
+  },
+  {
+   "card": "Chromatic Lantern",
+   "why": "Ensures all lands can produce any color, smoothing out multicolor mana requirements."
+  },
+  {
+   "card": "Clash of the Eikons",
+   "why": "Finisher that can force a fight and remove a lore counter, turning your board advantage into damage."
+  },
+  {
+   "card": "Battle for Bretagard",
+   "why": "Creates early token and later buffs, helping to build the creature base."
+  }
+ ],
+ "speed": {
+  "engine_turn": 4,
+  "threat_turn": 6,
+  "win_turn": 7
+ },
+ "pilot_strategy": "Prioritize ramp and early Saga casting to reach four lore counters by turn 4, then drop Tom Bombadil to lock in protection. Keep the lore counter count high with Satsuki and replayed Sagas, while building a token army and anthem effects. When the board is solid, cast your finisher (Clash of the Eikons or Rise of the Witch\u2011king) and finish the opponent before they can mount a serious threat.",
+ "bracket": {
+  "bracket": 2,
+  "label": "Core",
+  "reasons": [
+   "no Game Changers, mass land destruction or extra-turn package found",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": null
+}
