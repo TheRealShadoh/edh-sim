@@ -76,7 +76,7 @@ def _table(hero_id: str, p: dict) -> tuple[list[str], int]:
     pod = max(2, min(4, int(p.get("pod_size") or 4)))
     others = [d["id"] for d in decks.list_decks() if d["id"] != hero_id]
     random.shuffle(others)
-    precon = p.get("precon") or "none"
+    precon = (p.get("precon") or "none") if (p.get("mode") or "rotate") == "rotate" else "none"     # the two random modes never seat precons
     pre_ids = [d["id"] for d in decks.list_precons()]
     seats: list[str] = []
     if precon == "random" and pre_ids:
@@ -179,11 +179,20 @@ def _loop():
             if not mine:
                 STATE["error"] = "There are no saved decks to gather data for."
                 break
-            if len(mine) < 2 and (p.get("precon") or "none") == "none":
+            mode = p.get("mode") or "rotate"
+            if len(mine) < 2 and ((p.get("precon") or "none") == "none" or mode != "rotate"):
                 STATE["error"] = "Only one saved deck and no precon seat: nothing to play against."
                 break
-            order = mine[:]
-            random.shuffle(order)
+            if mode == "main":          # one deck is always the tested deck; the other seats are drawn from the rest of My decks
+                order = [d for d in mine if d["id"] == p.get("main_deck")]
+                if not order:
+                    STATE["error"] = "The main deck for this gather no longer exists."
+                    break
+            elif mode == "random":      # every seat, the tested deck included, is drawn at random from My decks
+                order = [random.choice(mine)]
+            else:
+                order = mine[:]
+                random.shuffle(order)
             for hero in order:
                 if STATE["stop"] or (STATE["deadline"] and time.time() >= STATE["deadline"]):
                     break
