@@ -36,10 +36,10 @@ Borg creature type / Artifacts / Steal opponents creatures with Assimilate
 
 ## Plan
 
-Ramp to The Borg Queen, use her anthem and assimilation to flood the board with artifact creatures and boost them, then attack repeatedly to win.
-- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Skullclamp
-- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Locutus of Borg, One, Borg Evolved, Urza, Chief Artificer, Arcane Signet, Sol Ring, Disallow, Everflowing Chalice
-- Enablers: Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Springleaf Drum, Ambulatory Reactor, Urza, Prince of Kroog, Master of Etherium, Fateful Discovery, Thoughtcast, Thirst for Knowledge, Thought Monitor, Tempered Steel, Borg Scout Sphere, Clever Concealment, Stoic Rebuttal
+Flood the board with artifact creatures, boost them with The Borg Queen's anthem, and assimilate opponents' creatures to win.
+- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Primary Unimatrix Adjunct
+- Key pieces: Command Subadjunct, Co-Option Adjutant, Locutus of Borg, Ambulatory Reactor, Everflowing Chalice, Arcane Signet, Disallow, Skullclamp
+- Enablers: Sol Ring, Springleaf Drum, Etherium Sculptor, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Thoughtcast, Thought Monitor, Urza, Chief Artificer, Urza, Prince of Kroog, Tempered Steel, Borg Scout Sphere, Death Is Irrelevant, Clever Concealment
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
@@ -145,16 +145,41 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Use Wayfarer's Bauble activation early to reduce artifact costs.
 - Play The Borg Queen only after you have at least one artifact creature for the anthem.
 - Cast Conquest Mission when you have tokens to gain quest counters.
-
-## Track record
-
+- Play Everflowing Chalice before any attacks to accelerate mana safely.
+- Cast Primary Unimatrix Adjunct before attacking to maximize double‑strike damage.
+- Use Skullclamp on token‑generating artifacts for card draw and life gain.
+- Use Etherium Sculptor early to lower artifact costs.
+- Activate Type‑03 Borg Vessel before any other artifact spells for maximum token gain.
+- Play The Borg Queen as soon as you can afford her to start the anthem.
+- Play artifact creatures before the Queen to let her anthem apply.
+- Use Talisman of Hierarchy early to accelerate artifact casting.
+- Cast Primary Unimatrix Adjunct only when a creature can benefit.
+- Play The Borg Queen as soon as you have sufficient mana to activate her anthem.
+- Equip Skullclamp only on artifact creatures, preferably tokens, to maximize card draw.
+- Use Talisman of Hierarchy early to accelerate blue mana for your artifact synergies.
+- Play The Borg Queen before any token generators to maximize the anthem effect.
+- Use Skullclamp on 1/1 tokens, not on artifacts like Supplementation Node.
+- Cast Borg Incursion only after the Queen is present for token buffs.
+- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Skullclamp
+- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Locutus of Borg, One, Borg Evolved, Urza, Chief Artificer, Arcane Signet, Sol Ring, Disallow, Everflowing Chalice
+- Enablers: Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Springleaf Drum, Ambulatory Reactor, Urza, Prince of Kroog, Master of Etherium, Fateful Discovery, Thoughtcast, Thirst for Knowledge, Thought Monitor, Tempered Steel, Borg Scout Sphere, Clever Concealment, Stoic Rebuttal
+- Equip Skullclamp on a token creature to draw two cards when it dies
+- Cast Urza, Prince of Kroog before The Borg Queen to boost early anthem
+- Play One, Borg Evolved early only after the queen is on the battlefield
 - Runs: 45 as the tested deck, 86 as an opponent
-- Fast model: 1524 wins in 2000 games (76%)
-- Forge engine: 22 wins in 40 games (55%)
 - AI pilot: 240 wins in 645 games (37%)
 - Most impactful cards (real games): The Borg Queen (+29 pts), One, Borg Evolved (+32 pts), Cyberdrive Awakener (+28 pts), Death Is Irrelevant (+28 pts), Organic Extinction (+28 pts)
 - Worst cards (real games): Skullclamp (-11 pts), Toxic Deluge (-12 pts), Swiftfoot Boots (-10 pts), Ambulatory Reactor (-10 pts), Locutus, the One Who Speaks (-9 pts)
+
+## Track record
+
+- Runs: 45 as the tested deck, 87 as an opponent
+- Fast model: 1524 wins in 2000 games (76%)
+- Forge engine: 22 wins in 40 games (55%)
+- AI pilot: 241 wins in 650 games (37%)
+- Most impactful cards (real games): The Borg Queen (+30 pts), One, Borg Evolved (+33 pts), Death Is Irrelevant (+28 pts), Cyberdrive Awakener (+28 pts), Organic Extinction (+28 pts)
+- Worst cards (real games): Skullclamp (-10 pts), Swiftfoot Boots (-10 pts), Toxic Deluge (-11 pts), Ambulatory Reactor (-10 pts), Locutus, the One Who Speaks (-9 pts)
 - Most impactful cards (fast model): The Borg Queen (+67 pts), Type-03 Borg Vessel (+13 pts), Simulacrum Synthesizer (+12 pts), Conquest Mission (+11 pts), Jurati, Cordial Queen (+10 pts)
 - Worst cards (fast model): Toxic Deluge (-14 pts), Organic Extinction (-18 pts), Borg Scout Sphere (-6 pts), Stoic Rebuttal (-6 pts), Bitter Triumph (-5 pts)
 
-_Updated 2026-11-29 21:41._
+_Updated 2026-11-29 21:56._

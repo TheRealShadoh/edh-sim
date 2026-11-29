@@ -15,10 +15,10 @@ God tribal, mana acceleration
 
 ## Plan
 
-Accelerate mana to cast The Prismatic Bridge early, flip on upkeep to draw threats, then use planeswalkers and mana generators to protect and eventually win with The World Tree.
-- Win cards: The World Tree
-- Key pieces: Arcane Signet, Chromatic Lantern, Mana Vault, Basalt Monolith, Grim Monolith, Rings of Brighthearth, Domri Rade, Tamiyo, Field Researcher, Esika, God of the Tree
-- Enablers: Commander's Sphere, Darksteel Ingot, Gilded Lotus, Kruphix, God of Horizons, Purphoros, Bronze-Blooded, Maja, Bretagard Protector, Jorn, God of Winter, Birgi, God of Storytelling, Nicol Bolas, Planeswalker, Assassin's Trophy, Plasm Capture, Dreadbore, Decimate, Artifact Mutation
+Ramp fast to cast The Prismatic Bridge, flip on each upkeep to draw and deploy your gods, then use Path to the World Tree to bring all your gods onto the battlefield before finishing with token generators.
+- Win cards: Path to the World Tree, Maja, Bretagard Protector, Svella, Ice Shaper
+- Key pieces: Kruphix, God of Horizons, Chromatic Lantern, Arcane Signet, Domri Rade, Purphoros, Bronze-Blooded, Birgi, God of Storytelling, Esika, God of the Tree
+- Enablers: Mana Vault, Basalt Monolith, Grim Monolith, Darksteel Ingot, Commander's Sphere, Gilded Lotus, Rings of Brighthearth, Alrund, God of the Cosmos, Toralf, God of Fury, Jorn, God of Winter, Nylea, God of the Hunt, Mogis, God of Slaughter, Assassin's Trophy, Plasm Capture, Artifact Mutation, Unexpected Results, Dreadbore, Decimate, Tymna the Weaver
 
 _Read from the strategy by the linked AI on 2026-11-29._
 
@@ -124,14 +124,35 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Ramp safely early; avoid casting Grim Monolith when removal is available.
 - Play Thassa before creating tokens to maximize card draw.
 - Use Bridge only after you have enough mana to protect it.
+- Play The Prismatic Bridge earlier to avoid falling behind.
+- Target dangerous creatures with Feed the Serpent to stay ahead.
+- Use Mana Vault early to accelerate The Prismatic Bridge deployment.
+- Cast Glittering Frost before any other spells to preserve mana.
+- Play lands as soon as possible to avoid mana starvation.
+- Play The Prismatic Bridge as soon as you have enough mana; it is the core win condition.
+- Use Domri Rade's draw ability before any mana‑generating artifact activation.
+- Activate Grim Monolith only when you need the extra mana; avoid wasteful activations.
+- Use Mana Vault aggressively; activate it before casting any spells.
+- Cast The Prismatic Bridge as early as possible to flip gods.
+- Play lands that give the colors needed for your next spells.
+- Use The Prismatic Bridge early to flip gods on upkeep
+- Tap lands for mana before casting big spells like Kruphix
+- Play lands each turn to avoid mana shortages
+- Win cards: The World Tree
+- Key pieces: Arcane Signet, Chromatic Lantern, Mana Vault, Basalt Monolith, Grim Monolith, Rings of Brighthearth, Domri Rade, Tamiyo, Field Researcher, Esika, God of the Tree
+- Enablers: Commander's Sphere, Darksteel Ingot, Gilded Lotus, Kruphix, God of Horizons, Purphoros, Bronze-Blooded, Maja, Bretagard Protector, Jorn, God of Winter, Birgi, God of Storytelling, Nicol Bolas, Planeswalker, Assassin's Trophy, Plasm Capture, Dreadbore, Decimate, Artifact Mutation
 - Activate Basalt Monolith before casting Bridge to use its mana efficiently.
 - Play lands early; avoid delaying land drops for later rounds.
-
-## Track record
-
 - Runs: 43 as the tested deck, 85 as an opponent
 - AI pilot: 81 wins in 640 games (13%)
 - Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Keranos, God of Storms (+13 pts), Thraximundar (+15 pts), Kaya the Inexorable (+13 pts)
 - Worst cards (real games): The Ringhart Crest (-15 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-14 pts), Rings of Brighthearth (-8 pts)
 
-_Updated 2026-11-29 21:41._
+## Track record
+
+- Runs: 44 as the tested deck, 85 as an opponent
+- AI pilot: 82 wins in 645 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Thraximundar (+15 pts), Keranos, God of Storms (+14 pts), Kaya the Inexorable (+13 pts)
+- Worst cards (real games): The Ringhart Crest (-16 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Rings of Brighthearth (-8 pts)
+
+_Updated 2026-11-29 21:56._
