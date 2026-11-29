@@ -119,7 +119,7 @@ function scanBlock(sc, opts = {}) {
   const sp = sc.speed || {}, w = sc.weaknesses || {}, li = xs => (xs || []).map(x => `<li>${esc(x)}</li>`).join("");
   const sev = (label, xs, cls) => (xs || []).length ? `<h4>${label}</h4>` + xs.map(x => `<div class="sw ${cls}"><span class="dot"></span><div><span class="small">${esc(x)}</span></div></div>`).join("") : "";
   return `<div class="card">${head}
-    <p class="mute small">Written by ${esc(sc.model || "the linked AI")} on ${new Date(sc.t * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })} from the list${sc.record ? ` and ${sc.record.games.toLocaleString()} recorded games` : ""}. Card names are checked against the list, but a scan can still state details wrongly.${sc.stale ? ' <b style="color:var(--bad)">The list has changed since this scan: rescan.</b>' : ""}</p>
+    <p class="mute small">Written by ${esc(sc.model || "the linked AI")} on ${new Date(sc.t * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })} from the list${sc.record ? ` and ${sc.record.games.toLocaleString()} recorded games` : ""}. Card names are checked against the list${sc.checked ? `, and a second pass checked ${sc.checked.statements || 0} statements against the cards' rules text${(sc.checked.removed || []).length ? ` and removed ${sc.checked.removed.length} that misdescribed a card` : ""}` : ""}. A scan can still state details wrongly.${sc.stale ? ' <b style="color:var(--bad)">The list has changed since this scan: rescan.</b>' : ""}</p>
     <p>${esc(sc.overview)}</p>
     ${sp.engine_turn || sp.threat_turn || sp.win_turn ? `<div class="kpis">${sp.engine_turn ? `<div class="kpi"><b>${sp.engine_turn}</b><span>turn the engine is online</span></div>` : ""}${sp.threat_turn ? `<div class="kpi"><b>${sp.threat_turn}</b><span>turn of the first must-answer threat</span></div>` : ""}${sp.win_turn ? `<div class="kpi"><b>${sp.win_turn}</b><span>typical winning turn</span></div>` : ""}${sc.bracket ? bracketChip(sc.bracket) : ""}</div>` : ""}
     <div class="grid g2" style="margin-top:.8rem"><div><h3>Game plan</h3><ol class="small">${li(sc.core_strategy)}</ol>
@@ -754,7 +754,7 @@ function agentCard(a, id, readOnly) {
         <label>Theme</label><input id="aTheme" value="${esc(a.theme)}" placeholder="e.g. dragons, tokens, lifegain" ${readOnly ? "readonly" : ""}>
         <label>Lessons learned from playing <span class="mute">(added by post-game reviews; edit freely)</span></label><textarea id="aLessons" class="prose" style="min-height:150px" placeholder="Reviews of AI-pilot games add lessons here." ${readOnly ? "readonly" : ""}>${esc(a.lessons)}</textarea>
         ${readOnly ? `<p class="small"><a href="#deck=${encodeURIComponent(id)}">Edit on the deck page</a></p>` : `<div class="row" style="margin-top:.6rem"><button class="primary sm" id="aSave">Save strategy, theme and lessons</button><button class="sm" id="aAudit" title="Have the linked AI delete lessons that are wrong about a card, contradict your strategy or contradict each other">Audit lessons</button><button class="sm" id="aTidy" title="Have the linked AI merge and shorten the lessons">Tidy lessons</button><span class="mute small" id="aMsg"></span></div>
-          <p class="mute small">Each deck keeps up to the number of lessons set under Settings (100 by default); past that, the AI merges duplicates and trims back down.</p>`}</div>
+          <p class="mute small">Each deck keeps up to the number of lessons set under Settings (100 by default); past that, the AI merges duplicates and trims back down. Start a lesson with <code>[keep]</code> to mark it as yours: it is never removed and audits treat it as true.</p><div id="aRemoved"></div>`}</div>
       <div><h3 style="margin-top:.6rem">Plan</h3>${mdBlock(a.plan)}<h3>Track record</h3>${mdBlock(a.record)}</div>
     </div></div>`;
 }
@@ -764,12 +764,21 @@ function bindAgent(id) {
     try { await api("/api/agent?deck=" + encodeURIComponent(id), { method: "PUT", body: { strategy: $("#aStrat").value, theme: $("#aTheme").value, lessons: $("#aLessons").value } }); $("#aMsg").textContent = "Saved."; await loadBase(); }
     catch (e) { toast(e.message, 6000); }
   };
+  const removedBox = async () => {
+    const box = $("#aRemoved"); if (!box) return;
+    const r = (await api("/api/lessons/removed?deck=" + encodeURIComponent(id))).removed;
+    box.innerHTML = r.length ? `<details><summary class="small">Lessons removed by audits (${r.length})</summary><table><tbody>${r.slice().reverse().map((x, i) => `<tr><td class="small">${esc(x.lesson)}<div class="mute">${esc(x.why || "")}</div></td><td class="right"><button class="sm" data-restore="${r.length - 1 - i}">Put back</button></td></tr>`).join("")}</tbody></table></details>` : "";
+    box.querySelectorAll("[data-restore]").forEach(b => b.onclick = async () => { await api("/api/lessons/restore", { method: "POST", body: { deck: id, lesson: r[+b.dataset.restore].lesson } });
+      const a = await api("/api/agent?deck=" + encodeURIComponent(id)); $("#aLessons").value = a.lessons; removedBox(); });
+  };
+  removedBox();
   if ($("#aAudit")) $("#aAudit").onclick = async () => {
-    $("#aMsg").textContent = "Auditing the lessons against the cards' rules text and your strategy. This can take a couple of minutes…";
+    $("#aMsg").textContent = "Auditing: each lesson is checked against the rules text of the cards it names. A lesson is only removed when the proof can be quoted from the card or from your strategy. This takes a few minutes…";
     try { await api("/api/agent?deck=" + encodeURIComponent(id), { method: "PUT", body: { lessons: $("#aLessons").value } });
       const r = await api("/api/lessons/audit?deck=" + encodeURIComponent(id), { method: "POST" });
       const a = await api("/api/agent?deck=" + encodeURIComponent(id)); $("#aLessons").value = a.lessons;
-      $("#aMsg").innerHTML = r.error ? "Audit failed: " + esc(r.error) : r.dropped.length ? `Removed ${r.dropped.length} of ${r.before} lessons:<ul class="small">${r.dropped.map(x => `<li>${esc(x.lesson)} <span class="mute">(${esc(x.why)})</span></li>`).join("")}</ul>` : `All ${r.before} lessons passed.`; }
+      const note = r.untrusted_batches ? ` ${r.untrusted_batches} of ${r.batches} batches were ignored because the model failed a control question.` : "";
+      $("#aMsg").innerHTML = r.dropped.length ? `Removed ${r.dropped.length} of ${r.before} lessons (listed below with the proof; any can be put back).${note}` : `All ${r.before} lessons passed.${note}`; removedBox(); }
     catch (e) { $("#aMsg").textContent = ""; toast(e.message, 7000); }
   };
   if ($("#aTidy")) $("#aTidy").onclick = async () => {

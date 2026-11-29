@@ -319,6 +319,19 @@ def lessons_audit(deck: str):
     return agent.audit_lessons(deck, d["name"])
 
 
+@app.get("/api/lessons/removed")
+def lessons_removed(deck: str):
+    return {"removed": agent.removed_lessons(deck)}
+
+
+@app.post("/api/lessons/restore")
+def lessons_restore(body: dict = Body(...)):
+    d = decks.get_deck(body.get("deck") or "")
+    if not d or not body.get("lesson"):
+        raise HTTPException(400, "Need a deck and a lesson.")
+    return {"removed": agent.restore_lesson(d["id"], d["name"], body["lesson"])}
+
+
 @app.get("/api/ignored")
 def ignored_list(deck: str):
     return {"ignored": ignored.load(deck)}

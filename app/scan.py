@@ -139,6 +139,10 @@ def run(deck_id: str) -> dict:
             "weaknesses": {"critical": strs(w.get("critical"), 4), "moderate": strs(w.get("moderate"), 4), "minor": strs(w.get("minor"), 4)},
             "key_cards": keys[:14], "speed": {k: num(sp.get(k)) for k in ("engine_turn", "threat_turn", "win_turn")},
             "pilot_strategy": str(out.get("pilot_strategy", ""))[:700], "bracket": br, "record": record}
+    try:
+        scan["checked"] = _verify(scan, res)
+    except Exception:
+        scan["checked"] = None
     DIR.mkdir(parents=True, exist_ok=True)
     _path(deck_id).write_text(json.dumps(scan, indent=1), "utf-8")
     # a deck whose owner wrote no strategy plays from the scan's
@@ -151,6 +155,57 @@ def run(deck_id: str) -> dict:
     except Exception:
         pass
     return scan
+
+
+VERIFY_SYS = (
+    "You fact-check statements about a Magic: The Gathering Commander deck against the rules text of its cards. Flag a statement only when it says "
+    "a named card does something its rules text does not say, mixes up two cards, or gives a wrong mana value. For each flagged statement name the "
+    "card and copy, word for word from that card's rules text, the phrase showing what the card really does (for a wrong mana value, quote the "
+    "mana value line). A flag without an exact quote is ignored. When in doubt, do not flag. "
+    'Reply with JSON only: {"wrong": [{"n": <number>, "card": "<card name>", "evidence": "<exact quote>", "why": "<at most 12 words>"}]}'
+)
+
+
+def _verify(scan: dict, res: dict) -> dict:
+    """Second pass over a scan: statements that misdescribe a card are removed, but only when the model can quote
+    the card's real text as proof. Returns what was removed."""
+    norm = lambda t: re.sub(r"[^a-z0-9 ]+", " ", (t or "").lower()).strip()
+    facts = {f["card"]: f for f in card_facts(res, 420)}
+    short = {n: n.split(",")[0].strip() for n in facts}
+    items: list[tuple[str, int, str]] = []          # (section, index, text)
+    for sec in ("core_strategy", "key_tips"):
+        items += [(sec, i, t) for i, t in enumerate(scan.get(sec) or [])]
+    for sev in ("critical", "moderate", "minor"):
+        items += [("weaknesses." + sev, i, t) for i, t in enumerate((scan.get("weaknesses") or {}).get(sev) or [])]
+    items += [("key_cards", i, f"{k['card']}: {k['why']}") for i, k in enumerate(scan.get("key_cards") or [])]
+    if not items:
+        return {"removed": []}
+    blob = " ".join(t for _, _, t in items).lower()
+    used = [n for n in facts if n.lower() in blob or (len(short[n]) >= 5 and short[n].lower() in blob)][:40]
+    texts = "\n".join(f"- {n} (mana value {int(facts[n]['mv'] or 0)}, {facts[n]['type']}): {facts[n]['text']}" for n in used)
+    raw = llm.chat([{"role": "system", "content": VERIFY_SYS},
+                    {"role": "user", "content": f"Card rules text:\n{texts}\n\nStatements:\n" + "\n".join(f"{i + 1}. {t}" for i, (_, _, t) in enumerate(items))}],
+                   max_tokens=900, timeout=420, temperature=0.0)
+    m = re.search(r"\{.*\}", raw, re.S)
+    flags = (json.loads(m.group(0)).get("wrong") or []) if m else []
+    removed, kill = [], set()
+    for f in flags:
+        n = f.get("n")
+        if not str(n).isdigit() or not (1 <= int(n) <= len(items)):
+            continue
+        card = next((c for c in used if c.lower() == str(f.get("card", "")).strip().lower() or short[c].lower() == str(f.get("card", "")).strip().lower()), None)
+        ev = norm(str(f.get("evidence", "")))
+        proof_text = norm(facts[card]["text"] + f" mana value {int(facts[card]['mv'] or 0)}") if card else ""
+        if card and len(ev) >= 10 and ev in proof_text:
+            sec, idx, text = items[int(n) - 1]
+            kill.add((sec, idx))
+            removed.append({"statement": text[:200], "why": str(f.get("why", ""))[:100], "card": card})
+    for sec in ("core_strategy", "key_tips"):
+        scan[sec] = [t for i, t in enumerate(scan.get(sec) or []) if (sec, i) not in kill]
+    for sev in ("critical", "moderate", "minor"):
+        scan["weaknesses"][sev] = [t for i, t in enumerate(scan["weaknesses"].get(sev) or []) if ("weaknesses." + sev, i) not in kill]
+    scan["key_cards"] = [k for i, k in enumerate(scan.get("key_cards") or []) if ("key_cards", i) not in kill]
+    return {"removed": removed, "statements": len(items)}
 
 
 def primer_text(deck_id: str) -> str:

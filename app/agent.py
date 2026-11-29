@@ -193,66 +193,173 @@ def condense_now(deck_id: str, name: str) -> dict:
     return {"before": len(have), "after": len(_bullets(load(deck_id).get("Lessons learned", "")))}
 
 
+def _norm(t: str) -> str:
+    return re.sub(r"[^a-z0-9 ]+", " ", (t or "").lower()).strip()
+
+
+def _removed_path(deck_id: str):
+    return path(deck_id).with_suffix(".removed.json")
+
+
+def removed_lessons(deck_id: str) -> list[dict]:
+    """Lessons an audit took out, kept so the owner can read why and put any back."""
+    try:
+        return json.loads(_removed_path(deck_id).read_text("utf-8"))
+    except Exception:
+        return []
+
+
+def restore_lesson(deck_id: str, name: str, lesson: str) -> list[dict]:
+    with _lock:
+        rows = removed_lessons(deck_id)
+        keep = [r for r in rows if r["lesson"] != lesson]
+        if len(keep) != len(rows):
+            _removed_path(deck_id).write_text(json.dumps(keep, indent=1), "utf-8")
+            sec = load(deck_id)
+            sec["Lessons learned"] = (sec.get("Lessons learned", "").rstrip() + "\n- " + lesson).strip()
+            _write(deck_id, name, sec)
+        return keep
+
+
+AUDIT_SYS = (
+    "You check lessons that an AI pilot reads before playing one Magic: The Gathering Commander deck. For each numbered lesson give one verdict:\n"
+    '- "keep": consistent with the card rules text, the owner\'s strategy and the owner\'s confirmed lessons, or you cannot prove otherwise.\n'
+    '- "wrong": it says a card does something its rules text does not say, or mixes up two cards. Name the card and copy, word for word from that '
+    "card's rules text below, the phrase that shows what the card really does.\n"
+    '- "contradicts": it goes against the owner\'s strategy or a confirmed lesson. Copy, word for word, the phrase from the strategy or confirmed lesson it goes against.\n'
+    "You must be able to quote your proof exactly from the text given; a verdict without an exact quote is ignored. When in doubt, keep. "
+    'Reply with JSON only: {"verdicts": [{"n": <number>, "verdict": "keep"|"wrong"|"contradicts", "card": "<card name, for wrong>", "evidence": "<exact quote>", "why": "<at most 12 words>"}]}'
+)
+
+
 def audit_lessons(deck_id: str, name: str) -> dict:
-    """Have the AI throw out lessons that misdescribe a card, contradict the owner's strategy or each other, or
-    tell the pilot to hold back the deck's own engine. Card rules text is supplied so it judges from the cards."""
+    """Remove lessons that are provably wrong, and nothing else.
+
+    A model on its own deletes too much and for bad reasons, so it is boxed in:
+    1. duplicates are found by text comparison, not by the model;
+    2. the model sees lessons in small batches with the rules text of every card they name, and must quote its proof
+       word for word; a verdict whose quote is not really in that card's text (or in the owner's strategy) is thrown away;
+    3. every batch carries two control lessons, one true and one false, written from the card data; if the model gets
+       either wrong, that whole batch is ignored;
+    4. the owner's [keep] lessons are never touched, and are the yardstick for 'contradicts';
+    5. removed lessons are kept in a side file with the reason, and can be put back."""
+    from concurrent.futures import ThreadPoolExecutor
+    from difflib import SequenceMatcher
     from . import cards as _cards, decks as _decks, llm
     with _lock:
         have = _bullets(load(deck_id).get("Lessons learned", ""))
-    if len(have) < 2 or not llm.configured():
-        return {"before": len(have), "after": len(have), "dropped": []}
+    before = len(have)
+    if before < 2:
+        return {"before": before, "after": before, "dropped": [], "batches": 0, "untrusted_batches": 0}
     deck = _decks.get_deck(deck_id) or {}
-    blob = " ".join(have).lower()
+    is_pinned = lambda l: l[2:].lstrip().lower().startswith("[keep]")
+    dropped: list[dict] = []
+
+    # 1. duplicates, by text
+    kept: list[str] = []
+    for l in have:
+        twin = None if is_pinned(l) else next((k for k in kept if SequenceMatcher(None, _norm(l[2:]), _norm(k[2:])).ratio() >= 0.88), None)
+        if twin:
+            dropped.append({"lesson": l[2:], "why": "says the same as: " + twin[2:][:80], "kind": "duplicate"})
+        else:
+            kept.append(l)
+
+    # card text for every card a lesson names (full name, or the short name before the comma)
     names_ = [c["name"].split(" // ")[0] for c in deck.get("cards", [])]
-    mentioned = [n for n in names_ if n.lower() in blob][:45]
-    for c in deck.get("commanders") or []:
-        if c.split(" // ")[0] not in mentioned:
-            mentioned.insert(0, c.split(" // ")[0])
-    found, _ = _cards.lookup(mentioned, allow_network=False)
-    texts = "\n".join(f"- {n} (mana value {found[n].get('cmc')}, {found[n].get('type_line')}): " + re.sub(r"\s+", " ", found[n].get("oracle") or "")[:260]
-                      for n in mentioned if n in found)
-    primer = ""
-    try:
-        from . import scan
-        primer = scan.primer_text(deck_id)
-    except Exception:
-        pass
-    numbered = "\n".join(f"{i + 1}. {l[2:]}" for i, l in enumerate(have))
-    pinned = {i + 1 for i, l in enumerate(have) if l[2:].lstrip().lower().startswith("[keep]")}
-    dropped = []
-    try:
-        out = llm.chat([{"role": "system", "content":
-                         "You audit the lessons file an AI pilot reads before every game with one Magic: The Gathering Commander deck. "
-                         "Delete every lesson that: (a) says a card does something its rules text below does not say, or confuses two cards; "
-                         "(b) contradicts the owner's strategy or the primer; (c) tells the pilot to delay or not cast the deck's commander or main engine; "
-                         "(d) contradicts another lesson (keep the one that fits the strategy); (e) duplicates another lesson; (f) is generic advice naming no card. "
-                         "Judge card behaviour only from the rules text given. Lessons marked [keep] were written by the deck's owner: they are "
-                         "correct, never delete them, and delete any other lesson that contradicts one of them. Be conservative: when a lesson is "
-                         "plausible and consistent with the strategy and card text, keep it. "
-                         'Reply with JSON only: {"drop": [{"n": <line number>, "why": "<at most 10 words>"}]}'},
-                        {"role": "user", "content": f"Deck: {name}. Commander: {', '.join(deck.get('commanders') or [])}.\n"
-                                                    f"Owner's strategy: {(deck.get('strategy') or 'none given').strip()}\n"
-                                                    + (f"Primer:\n{primer}\n" if primer else "")
-                                                    + f"\nCard rules text:\n{texts}\n\nLessons:\n{numbered}"}],
-                       max_tokens=400 + len(have) * 22, timeout=600, temperature=0.1)
-        m = re.search(r"\{.*\}", out, re.S)
-        for x in (json.loads(m.group(0)).get("drop") or []) if m else []:
-            n = x.get("n") if isinstance(x, dict) else x
-            if str(n).lstrip("-").isdigit() and 1 <= int(n) <= len(have) and int(n) not in pinned:
-                dropped.append({"lesson": have[int(n) - 1][2:], "why": str(x.get("why", "") if isinstance(x, dict) else "")[:120]})
-    except Exception as ex:
-        return {"before": len(have), "after": len(have), "dropped": [], "error": f"{type(ex).__name__}: {str(ex)[:120]}"}
-    if len(dropped) > 0.6 * len(have):          # a model that wants most of the file gone is not trusted with all of it
-        dropped = dropped[:int(0.6 * len(have))]
+    found, _ = _cards.lookup(names_, allow_network=False)
+    short = {n: n.split(",")[0].strip() for n in names_}
+    text_of = {n: re.sub(r"\s+", " ", (found[n].get("oracle") or "")) for n in names_ if n in found}
+
+    def cards_in(lesson: str) -> list[str]:
+        low = lesson.lower()
+        return [n for n in names_ if n in text_of and (n.lower() in low or (len(short[n]) >= 5 and short[n].lower() in low))]
+
+    untrusted = batches = 0
+    if llm.configured():
+        cmds = [c.split(" // ")[0] for c in deck.get("commanders") or []]
+        strategy = (deck.get("strategy") or "").strip()
+        primer = ""
+        try:
+            from . import scan
+            primer = scan.primer_text(deck_id)
+        except Exception:
+            pass
+        anchors = [l[2:].replace("[keep]", "").replace("[KEEP]", "").strip() for l in kept if is_pinned(l)]
+        ground = _norm(" ".join([strategy] + anchors))
+        todo = [l for l in kept if not is_pinned(l)]
+        # controls: one true and one false statement built from card data, to catch a model that is guessing
+        ctl_card = next((n for n in cmds if n in text_of), next(iter(text_of), None))
+        land = next((n for n in names_ if n in found and found[n].get("is_land") and not text_of.get(n, "").strip() == ""), None)
+        ctl_true = f"{ctl_card} has mana value {int(found[ctl_card].get('cmc') or 0)}." if ctl_card else None
+        ctl_false = (f"{ctl_card} is a land: tap it for mana instead of casting it." if ctl_card and not found[ctl_card].get("is_land") else None)
+        size = 10
+        groups = [todo[i:i + size] for i in range(0, len(todo), size)]
+
+        def judge(group: list[str]) -> list[dict] | None:
+            items = [l[2:] for l in group]
+            extra = [x for x in (ctl_true, ctl_false) if x]
+            numbered = items + extra
+            used = []
+            for it in numbered:
+                for n in cards_in(it):
+                    if n not in used:
+                        used.append(n)
+            for n in cmds:
+                if n in text_of and n not in used:
+                    used.append(n)
+            texts = "\n".join(f"- {n} (mana value {int(found[n].get('cmc') or 0)}, {found[n].get('type_line')}): {text_of[n][:420]}" for n in used[:30])
+            user = (f"Deck: {name}. Commander: {', '.join(cmds)}.\nOwner's strategy: {strategy or 'none given'}\n"
+                    + ("Owner's confirmed lessons (always true):\n" + "\n".join("- " + a for a in anchors) + "\n" if anchors else "")
+                    + f"\nCard rules text:\n{texts}\n\nLessons to check:\n" + "\n".join(f"{i + 1}. {t}" for i, t in enumerate(numbered)))
+            try:
+                out = llm.chat([{"role": "system", "content": AUDIT_SYS}, {"role": "user", "content": user}],
+                               max_tokens=300 + len(numbered) * 70, timeout=420, temperature=0.0)
+                m = re.search(r"\{.*\}", out, re.S)
+                verdicts = {int(v["n"]): v for v in (json.loads(m.group(0)).get("verdicts") or []) if str(v.get("n", "")).isdigit()} if m else None
+            except Exception:
+                return None
+            if verdicts is None:
+                return None
+            vt = lambda i: str((verdicts.get(i) or {}).get("verdict", "keep")).lower()
+            # controls
+            if ctl_true and vt(len(items) + 1) != "keep":
+                return None
+            if ctl_false and vt(len(items) + (2 if ctl_true else 1)) == "keep":
+                return None
+            res = []
+            for i, it in enumerate(items, 1):
+                v = verdicts.get(i) or {}
+                kind, ev = vt(i), _norm(str(v.get("evidence", "")))
+                if kind not in ("wrong", "contradicts") or len(ev) < (6 if kind == "wrong" else 12):
+                    continue
+                if kind == "wrong":
+                    card = next((n for n in used if n.lower() == str(v.get("card", "")).strip().lower() or short[n].lower() == str(v.get("card", "")).strip().lower()), None)
+                    ok = bool(card) and ev in _norm(text_of[card]) and card in cards_in(it)
+                    proof = f"{card}'s text: \"{str(v.get('evidence', ''))[:110]}\"" if ok else ""
+                else:
+                    ok = ev in ground
+                    proof = f"against: \"{str(v.get('evidence', ''))[:110]}\"" if ok else ""
+                if ok:
+                    res.append({"lesson": it, "why": (str(v.get("why", ""))[:90] + " (" + proof + ")").strip(), "kind": kind})
+            return res
+
+        with ThreadPoolExecutor(max_workers=3) as ex:
+            for group, res in zip(groups, ex.map(judge, groups)):
+                batches += 1
+                if res is None:
+                    untrusted += 1
+                else:
+                    dropped += res
     gone = {"- " + d["lesson"] for d in dropped}
-    if gone and len(gone) < len(have):          # never wipe the whole file on one model's say-so
+    if gone:
         with _lock:
             sec = load(deck_id)
             sec["Lessons learned"] = "\n".join(l for l in _bullets(sec.get("Lessons learned", "")) if l not in gone)
             _write(deck_id, name, sec)
-    elif gone:
-        dropped = []
-    return {"before": len(have), "after": len(have) - len(dropped), "dropped": dropped}
+            rows = removed_lessons(deck_id)
+            rows += [dict(d, t=time.time()) for d in dropped]
+            _removed_path(deck_id).write_text(json.dumps(rows[-300:], indent=1), "utf-8")
+    return {"before": before, "after": before - len(gone), "dropped": dropped, "batches": batches, "untrusted_batches": untrusted}
 
 
 def _condense(text: str, force: bool = False) -> str:
