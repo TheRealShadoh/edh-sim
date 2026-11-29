@@ -1,0 +1,344 @@
+{
+ "name": "Temmet",
+ "commanders": [
+  "Temmet, Naktamun's Will"
+ ],
+ "cards": [
+  {
+   "name": "Temmet, Naktamun's Will",
+   "qty": 1
+  },
+  {
+   "name": "Accursed Duneyard",
+   "qty": 1
+  },
+  {
+   "name": "Adarkar Wastes",
+   "qty": 1
+  },
+  {
+   "name": "Angel of Sanctions",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Sanctum",
+   "qty": 1
+  },
+  {
+   "name": "Arcane Signet",
+   "qty": 1
+  },
+  {
+   "name": "Archfiend of Ifnir",
+   "qty": 1
+  },
+  {
+   "name": "Ash Barrens",
+   "qty": 1
+  },
+  {
+   "name": "Binding Mummy",
+   "qty": 1
+  },
+  {
+   "name": "Bontu's Monument",
+   "qty": 1
+  },
+  {
+   "name": "Burnished Hart",
+   "qty": 1
+  },
+  {
+   "name": "Caves of Koilos",
+   "qty": 1
+  },
+  {
+   "name": "Cemetery Reaper",
+   "qty": 1
+  },
+  {
+   "name": "Command Tower",
+   "qty": 1
+  },
+  {
+   "name": "Commander's Sphere",
+   "qty": 1
+  },
+  {
+   "name": "Corpse Knight",
+   "qty": 1
+  },
+  {
+   "name": "Crowded Crypt",
+   "qty": 1
+  },
+  {
+   "name": "Cryptbreaker",
+   "qty": 1
+  },
+  {
+   "name": "Damn",
+   "qty": 1
+  },
+  {
+   "name": "Dark Ritual",
+   "qty": 1
+  },
+  {
+   "name": "Death Baron",
+   "qty": 1
+  },
+  {
+   "name": "Decorum Dissertation",
+   "qty": 1
+  },
+  {
+   "name": "Desert of the True",
+   "qty": 1
+  },
+  {
+   "name": "Despark",
+   "qty": 1
+  },
+  {
+   "name": "Dimir Signet",
+   "qty": 1
+  },
+  {
+   "name": "Dread Summons",
+   "qty": 1
+  },
+  {
+   "name": "Dreadhorde Invasion",
+   "qty": 1
+  },
+  {
+   "name": "Dusk // Dawn",
+   "qty": 1
+  },
+  {
+   "name": "Elbrus, the Binding Blade // Withengar Unbound",
+   "qty": 1
+  },
+  {
+   "name": "Eternal Skylord",
+   "qty": 1
+  },
+  {
+   "name": "Eternal Taskmaster",
+   "qty": 1
+  },
+  {
+   "name": "Exotic Orchard",
+   "qty": 1
+  },
+  {
+   "name": "Fix What's Broken",
+   "qty": 1
+  },
+  {
+   "name": "Forgotten Creation",
+   "qty": 1
+  },
+  {
+   "name": "Forlorn Flats",
+   "qty": 1
+  },
+  {
+   "name": "Glacial Fortress",
+   "qty": 1
+  },
+  {
+   "name": "Gleaming Overseer",
+   "qty": 1
+  },
+  {
+   "name": "God-Eternal Oketra",
+   "qty": 1
+  },
+  {
+   "name": "Grave Titan",
+   "qty": 1
+  },
+  {
+   "name": "Gravecrawler",
+   "qty": 1
+  },
+  {
+   "name": "Hashaton, Scarab's Fist",
+   "qty": 1
+  },
+  {
+   "name": "Inside Information",
+   "qty": 1
+  },
+  {
+   "name": "Irrigated Farmland",
+   "qty": 1
+  },
+  {
+   "name": "Island",
+   "qty": 5
+  },
+  {
+   "name": "Isolated Chapel",
+   "qty": 1
+  },
+  {
+   "name": "Lazotep Chancellor",
+   "qty": 1
+  },
+  {
+   "name": "Liliana, Death's Majesty",
+   "qty": 1
+  },
+  {
+   "name": "Lim-D\u00fbl's Vault",
+   "qty": 1
+  },
+  {
+   "name": "Lord of the Accursed",
+   "qty": 1
+  },
+  {
+   "name": "Lord of the Void",
+   "qty": 1
+  },
+  {
+   "name": "Lost Monarch of Ifnir",
+   "qty": 1
+  },
+  {
+   "name": "Midnight Reaper",
+   "qty": 1
+  },
+  {
+   "name": "Murderous Rider // Swift End",
+   "qty": 1
+  },
+  {
+   "name": "My Precious // Allure of Power",
+   "qty": 1
+  },
+  {
+   "name": "Never // Return",
+   "qty": 1
+  },
+  {
+   "name": "On Wings of Gold",
+   "qty": 1
+  },
+  {
+   "name": "Orzhov Basilica",
+   "qty": 1
+  },
+  {
+   "name": "Orzhov Signet",
+   "qty": 1
+  },
+  {
+   "name": "Path of Ancestry",
+   "qty": 1
+  },
+  {
+   "name": "Plague Belcher",
+   "qty": 1
+  },
+  {
+   "name": "Plains",
+   "qty": 6
+  },
+  {
+   "name": "Prairie Stream",
+   "qty": 1
+  },
+  {
+   "name": "Priest of the Crossing",
+   "qty": 1
+  },
+  {
+   "name": "Propaganda",
+   "qty": 1
+  },
+  {
+   "name": "Prophet of the Scarab",
+   "qty": 1
+  },
+  {
+   "name": "Renewed Solidarity",
+   "qty": 1
+  },
+  {
+   "name": "Rot Hulk",
+   "qty": 1
+  },
+  {
+   "name": "Sen Triplets",
+   "qty": 1
+  },
+  {
+   "name": "Shire Terrace",
+   "qty": 1
+  },
+  {
+   "name": "Sol Ring",
+   "qty": 1
+  },
+  {
+   "name": "Swamp",
+   "qty": 9
+  },
+  {
+   "name": "Swords to Plowshares",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Dominance",
+   "qty": 1
+  },
+  {
+   "name": "Talisman of Hierarchy",
+   "qty": 1
+  },
+  {
+   "name": "Temple of Silence",
+   "qty": 1
+  },
+  {
+   "name": "The Scarab God",
+   "qty": 1
+  },
+  {
+   "name": "Time Stop",
+   "qty": 1
+  },
+  {
+   "name": "Undead Augur",
+   "qty": 1
+  },
+  {
+   "name": "Unholy Grotto",
+   "qty": 1
+  },
+  {
+   "name": "Vizier of Many Faces",
+   "qty": 1
+  },
+  {
+   "name": "Warren Soultrader",
+   "qty": 1
+  },
+  {
+   "name": "Wayward Servant",
+   "qty": 1
+  },
+  {
+   "name": "Zombie Master",
+   "qty": 1
+  }
+ ],
+ "theme": "",
+ "strategy": "",
+ "id": "untitled-deck-c32aa8",
+ "created": 1795989595
+}

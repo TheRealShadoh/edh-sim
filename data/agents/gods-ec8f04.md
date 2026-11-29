@@ -124,6 +124,8 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Ramp safely early; avoid casting Grim Monolith when removal is available.
 - Play Thassa before creating tokens to maximize card draw.
 - Use Bridge only after you have enough mana to protect it.
+- Activate Basalt Monolith before casting Bridge to use its mana efficiently.
+- Play lands early; avoid delaying land drops for later rounds.
 
 ## Track record
 

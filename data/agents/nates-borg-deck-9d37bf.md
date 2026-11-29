@@ -36,10 +36,10 @@ Borg creature type / Artifacts / Steal opponents creatures with Assimilate
 
 ## Plan
 
-Flood the board with artifact creatures, boost them with The Borg Queen's anthem, and assimilate opponents' creatures to win.
-- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Primary Unimatrix Adjunct
-- Key pieces: Command Subadjunct, Co-Option Adjutant, Locutus of Borg, Ambulatory Reactor, Everflowing Chalice, Arcane Signet, Disallow, Skullclamp
-- Enablers: Sol Ring, Springleaf Drum, Etherium Sculptor, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Thoughtcast, Thought Monitor, Urza, Chief Artificer, Urza, Prince of Kroog, Tempered Steel, Borg Scout Sphere, Death Is Irrelevant, Clever Concealment
+Ramp to The Borg Queen, use her anthem and assimilation to flood the board with artifact creatures and boost them, then attack repeatedly to win.
+- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Skullclamp
+- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Locutus of Borg, One, Borg Evolved, Urza, Chief Artificer, Arcane Signet, Sol Ring, Disallow, Everflowing Chalice
+- Enablers: Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Springleaf Drum, Ambulatory Reactor, Urza, Prince of Kroog, Master of Etherium, Fateful Discovery, Thoughtcast, Thirst for Knowledge, Thought Monitor, Tempered Steel, Borg Scout Sphere, Clever Concealment, Stoic Rebuttal
 
 _Read from the strategy by the linked AI on 2026-11-29._
 

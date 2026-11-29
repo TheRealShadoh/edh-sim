@@ -1,0 +1,92 @@
+{
+ "t": 1795989438.5617564,
+ "model": "openai/gpt-oss-120b-abliterated",
+ "list_hash": "74382239926b",
+ "deck_id": "nates-borg-deck-9d37bf",
+ "archetype": "Esper Artifact Borg",
+ "overview": "The deck is built around The Borg Queen, an anthem and assimilation engine. Early turns focus on rapid mana acceleration and flooding the board with cheap artifact creatures and token generators. Once the Queen is cast (typically around turn 8), her static +2/+2 buff and assimilation trigger turn every attack into a free creature from an opponent's library, quickly swelling your board. The combination of anthem\u2011boosted tokens, draw engines like Skullclamp, and artifact synergies creates a relentless pressure that forces opponents to either lose the game or be unable to stop the Queen's attacks.",
+ "core_strategy": [
+  "Ramp aggressively with mana rocks, talismans, and cost\u2011reduction artifacts to reach seven mana safely.",
+  "Populate the board with cheap artifact creatures and token makers (e.g., Borg Incursion, Reclamation Specialist, Supplementation Node).",
+  "Cast The Borg Queen as soon as you can afford her, establishing the anthem and assimilation engine.",
+  "Attack with the Queen every combat, using her trigger to steal a creature from each opponent.",
+  "Leverage the +2/+2 anthem on all artifact creatures, draw cards with Skullclamp and other draw engines, and keep the pressure on."
+ ],
+ "mulligan": {
+  "keep": "A hand containing at least one ramp piece (e.g., Everflowing Chalice, Talisman, or mana rock) and a cheap artifact creature or token generator.",
+  "avoid": "Hands lacking any ramp or containing only high\u2011cost cards; also avoid if you have no artifact creatures to benefit from the Queen's anthem."
+ },
+ "key_tips": [
+  "Never let the Queen be the sole source of mana; keep a mana rock or two on the battlefield in case you need to tap for mana.",
+  "Use Skullclamp on 1/1 Borg tokens to turn them into a massive card draw engine.",
+  "Play token generators before the Queen enters; the anthem will immediately make those tokens 3/3, giving you a strong early board.",
+  "Use cheap cost\u2011reduction cards (e.g., Arcane Signet, Etherium Sculptor) to accelerate the Queen\u2019s cast and keep the deck\u2019s tempo high.",
+  "When you have three or more artifacts, Metalcraft triggers (e.g., Stoic Rebuttal) let you cheapen spells further, making the Queen\u2019s cost effectively lower."
+ ],
+ "weaknesses": {
+  "critical": [
+   "Artifacts only: any mass artifact removal or artifact\u2011targeted wipe instantly neutralizes the entire strategy."
+  ],
+  "moderate": [
+   "Heavy reliance on reaching seven mana; a well\u2011timed early ramp denial or tax can stall the engine."
+  ],
+  "minor": [
+   "Random assimilation may yield low\u2011value cards; treat each stolen creature as a net gain, not a targeted answer."
+  ]
+ },
+ "key_cards": [
+  {
+   "card": "The Borg Queen",
+   "why": "Core engine; provides anthem and assimilation on entry/attack."
+  },
+  {
+   "card": "Everflowing Chalice",
+   "why": "Scalable mana source that can be kicked to generate extra mana for early ramp."
+  },
+  {
+   "card": "Borg Incursion",
+   "why": "Creates 1/1 Borg tokens that become 3/3 under the Queen's anthem."
+  },
+  {
+   "card": "Skullclamp",
+   "why": "Turns the inevitable death of 1/1 tokens into massive card draw."
+  }
+ ],
+ "speed": {
+  "engine_turn": 8,
+  "threat_turn": 5,
+  "win_turn": 10
+ },
+ "pilot_strategy": "Prioritize ramp and get a mana rock online before any opponent can threaten you. Populate the board with artifact creatures and token generators, then cast The Borg Queen at the earliest safe opportunity (around turn\u202f8). Attack with the Queen every combat to assimilate opponents' creatures, and use Skullclamp and other draw engines to keep your hand full. Finally, keep the pressure on by constantly deploying more artifact creatures and tokens, never giving anyone a chance to set up a board wipe.",
+ "bracket": {
+  "bracket": 2,
+  "label": "Core",
+  "reasons": [
+   "the Game Changers list couldn't be loaded, so those weren't counted",
+   "two-card combos are only counted after a run has checked combos"
+  ],
+  "game_changers": [],
+  "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
+ },
+ "record": {
+  "games": 685,
+  "win_rate": 0.3825,
+  "avg_win_round": 11.2,
+  "avg_game_rounds": 11.7,
+  "covers": "real engine games",
+  "commander_dependence": {
+   "commander": "The Borg Queen",
+   "games_cast": 512,
+   "win_rate_when_cast": 0.478,
+   "games_not_cast": 173,
+   "win_rate_when_not_cast": 0.098,
+   "avg_round_cast": 7.9
+  },
+  "loses_most_to": {
+   "Easter": 88,
+   "Gods": 26,
+   "Goblin Storm": 13,
+   "Tramplesaurus Rex": 1
+  }
+ }
+}

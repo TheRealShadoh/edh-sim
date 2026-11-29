@@ -18,3 +18,5 @@ reads this file before every game.
 - Attack with tokens only after opponent's board weakens; monitor token count for anthem.
 - Cast draw spells like Rishkar's Expertise before combat.
 - When behind, ramp before creatures; draw cards to avoid running out of options.
+- Tap ramp artifacts only when needed for spells.
+- Keep mana open for future big plays.
