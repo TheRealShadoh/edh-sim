@@ -6,17 +6,17 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Ramp and draw early; secure mana advantage before playing big spells.
-- Use cheap removal on dangerous creatures first; reserve high‑cost spells for protection.
-- Attack only when lethal or a safe trade, considering opponent's life total.
-- Maintain board presence with token swarms; use anthem effects before creating many artifact creatures.
-- Activate mana‑doubling artifacts only when spell colors align with your deck.
-- Use commander only when it directly advances your win condition.
-- Draw cards before casting powerful spells; keep hand size manageable.
-- Cast ramp spells before finishers to sustain mana flow.
-- Play lands each turn to keep mana available.
-- Use Thought Monitor to prevent card‑draw starvation early.
-- Sacrifice tokens to Skullclamp only when tokens are present.
-- Track opponent life totals and adjust attacks accordingly.
-- Play ramp spells before high‑cost creatures.
-- Activate mana lands before casting spells that cost mana.
+- Follow the deck owner's strategy; generic cards only if they support that plan.
+- Early game: ramp, draw, mana rocks, then cheap creatures or token generators.
+- Generate tokens early when anthem/board‑boost effects are present to fuel draws.
+- Attack each turn, maintaining pressure and timing lethal based on opponents' life.
+- Use mana‑fixing (e.g., Chromatic Lantern) before casting aggressive spells.
+- Play mana artifacts to avoid idle mana; cast high‑cost spells after sufficient ramp.
+- Ensure enough mana for responses; never let resources sit idle.
+- Use counters only on genuine threats; resume aggression immediately after.
+- Activate Monolith only by tapping two artifacts simultaneously.
+- Use turn‑based land effects (e.g., Turntimber Symbiosis) only when necessary.
+- Activate draw abilities only when you can afford a spell that turn.
+- Prioritize board development over token creation when not supporting anthem effects.
+- Use token‑generating gods before opponents can target them.
+- Activate damage‑dealing gods after you have declared attackers.
