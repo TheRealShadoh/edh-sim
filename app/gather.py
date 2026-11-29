@@ -190,6 +190,15 @@ def _loop():
                 if _needs_model(engine) and not model_ok():
                     if not _wait_for_model("The linked AI model is not answering, so the AI pilot can't play."):
                         break
+                try:        # a deck with no scan yet, or whose list changed, is scanned first so the pilot has its primer
+                    from . import scan as _scan
+                    full = decks.get_deck(hero["id"])
+                    sv = _scan.view(full) if full else None
+                    if full and llm.configured() and (not sv or sv.get("stale")):
+                        STATE.update(phase="scanning", message=f"Scanning {hero['name']} before it plays.")
+                        _scan.run(hero["id"])
+                except Exception:
+                    pass
                 out = _one_run(hero, p)
                 if out == "outage":
                     if not _wait_for_model("The linked AI model stopped answering during a run, so the run was stopped."):

@@ -5,7 +5,7 @@ from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from . import agent, analysis, art, autofill, brackets, cards, compiled, config, deckcheck, decks, forge, gather, history, jobs, llm, pilot
+from . import agent, analysis, art, autofill, brackets, cards, compiled, config, deckcheck, decks, forge, gather, history, ignored, jobs, llm, pilot, scan
 
 app = FastAPI(title="EDH Deck Simulator")
 
@@ -72,6 +72,7 @@ def deck_detail(id: str, theme: str | None = None):
                if "Legendary" in e["card"]["supertypes"] and ("Creature" in e["card"]["types"] or "can be your commander" in e["card"]["oracle"].lower())]
     return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon", "commander_face", "deckcheck_url")},
             "deckcheck": deckcheck.view(d), "bracket": brackets.estimate(res, allow_network=config.ALLOW_NETWORK),
+            "scan": scan.view(d), "ignored": ignored.load(id),
             "two_sided": [e["name"] for e in res["entries"] if e["commander"] and "\n//\n" in (e["card"].get("oracle") or "")],
             "stats": stats, "legends": legends, "agent": _agent_view(id, d),
             "insights": analysis.insights(stats, None),
@@ -173,6 +174,9 @@ def get_run(id: str):
     r = jobs.get(id)
     if not r:
         raise HTTPException(404, "Run not found")
+    did = (r.get("report") or {}).get("deck_id")
+    if did:
+        r = dict(r, ignored=ignored.load(did))      # recommendations the owner has since declined
     return r
 
 
@@ -236,12 +240,57 @@ def compiled_deck(id: str, engines: str = "real", role: str = "all"):
     dk = decks.get_deck(id)
     d["agent"] = _agent_view(id, dk) if dk else None
     d["deckcheck"] = deckcheck.view(dk) if dk else None
+    d["scan"] = scan.view(dk) if dk else None
+    d["ignored"] = ignored.load(id)
     try:
         res = decks.resolve(dk) if dk else None
         d["bracket"] = brackets.estimate(res, (d.get("latest") or {}).get("combos"), allow_network=config.ALLOW_NETWORK) if res else None
     except Exception:
         d["bracket"] = None
     return d
+
+
+@app.get("/api/scan")
+def scan_status():
+    return scan.status()
+
+
+@app.post("/api/scan")
+def scan_start(id: str = "", scope: str = ""):
+    """Scan one deck, or every deck under My decks (scope=mine), in the background."""
+    if not llm.configured():
+        raise HTTPException(400, "Link an AI model in Settings first.")
+    ids = [x["id"] for x in decks.list_decks()] if scope == "mine" else ([id] if decks.get_deck(id) else [])
+    if not ids:
+        raise HTTPException(404, "No such deck.")
+    return scan.start(ids)
+
+
+@app.post("/api/lessons/audit")
+def lessons_audit(deck: str):
+    d = decks.get_deck(deck)
+    if not d:
+        raise HTTPException(404, "No such deck.")
+    if not llm.configured():
+        raise HTTPException(400, "Link an AI model in Settings first.")
+    return agent.audit_lessons(deck, d["name"])
+
+
+@app.get("/api/ignored")
+def ignored_list(deck: str):
+    return {"ignored": ignored.load(deck)}
+
+
+@app.post("/api/ignored")
+def ignored_add(body: dict = Body(...)):
+    if not body.get("deck") or body.get("kind") not in ("cut", "add") or not body.get("card"):
+        raise HTTPException(400, "Need a deck, a kind (cut or add) and a card.")
+    return {"ignored": ignored.add(body["deck"], body["kind"], body["card"], body.get("reason", ""))}
+
+
+@app.delete("/api/ignored")
+def ignored_remove(deck: str, kind: str, card: str):
+    return {"ignored": ignored.remove(deck, kind, card)}
 
 
 @app.post("/api/deckcheck/refresh")

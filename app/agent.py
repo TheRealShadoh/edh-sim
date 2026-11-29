@@ -191,6 +191,63 @@ def condense_now(deck_id: str, name: str) -> dict:
     return {"before": len(have), "after": len(_bullets(load(deck_id).get("Lessons learned", "")))}
 
 
+def audit_lessons(deck_id: str, name: str) -> dict:
+    """Have the AI throw out lessons that misdescribe a card, contradict the owner's strategy or each other, or
+    tell the pilot to hold back the deck's own engine. Card rules text is supplied so it judges from the cards."""
+    from . import cards as _cards, decks as _decks, llm
+    with _lock:
+        have = _bullets(load(deck_id).get("Lessons learned", ""))
+    if len(have) < 2 or not llm.configured():
+        return {"before": len(have), "after": len(have), "dropped": []}
+    deck = _decks.get_deck(deck_id) or {}
+    blob = " ".join(have).lower()
+    names_ = [c["name"].split(" // ")[0] for c in deck.get("cards", [])]
+    mentioned = [n for n in names_ if n.lower() in blob][:45]
+    for c in deck.get("commanders") or []:
+        if c.split(" // ")[0] not in mentioned:
+            mentioned.insert(0, c.split(" // ")[0])
+    found, _ = _cards.lookup(mentioned, allow_network=False)
+    texts = "\n".join(f"- {n} (mana value {found[n].get('cmc')}, {found[n].get('type_line')}): " + re.sub(r"\s+", " ", found[n].get("oracle") or "")[:260]
+                      for n in mentioned if n in found)
+    primer = ""
+    try:
+        from . import scan
+        primer = scan.primer_text(deck_id)
+    except Exception:
+        pass
+    numbered = "\n".join(f"{i + 1}. {l[2:]}" for i, l in enumerate(have))
+    dropped = []
+    try:
+        out = llm.chat([{"role": "system", "content":
+                         "You audit the lessons file an AI pilot reads before every game with one Magic: The Gathering Commander deck. "
+                         "Delete every lesson that: (a) says a card does something its rules text below does not say, or confuses two cards; "
+                         "(b) contradicts the owner's strategy or the primer; (c) tells the pilot to delay or not cast the deck's commander or main engine; "
+                         "(d) contradicts another lesson (keep the one that fits the strategy); (e) duplicates another lesson; (f) is generic advice naming no card. "
+                         "Judge card behaviour only from the rules text given. "
+                         'Reply with JSON only: {"drop": [{"n": <line number>, "why": "<at most 10 words>"}]}'},
+                        {"role": "user", "content": f"Deck: {name}. Commander: {', '.join(deck.get('commanders') or [])}.\n"
+                                                    f"Owner's strategy: {(deck.get('strategy') or 'none given').strip()}\n"
+                                                    + (f"Primer:\n{primer}\n" if primer else "")
+                                                    + f"\nCard rules text:\n{texts}\n\nLessons:\n{numbered}"}],
+                       max_tokens=400 + len(have) * 22, timeout=420, temperature=0.1, think=False)
+        m = re.search(r"\{.*\}", out, re.S)
+        for x in (json.loads(m.group(0)).get("drop") or []) if m else []:
+            n = x.get("n") if isinstance(x, dict) else x
+            if str(n).lstrip("-").isdigit() and 1 <= int(n) <= len(have):
+                dropped.append({"lesson": have[int(n) - 1][2:], "why": str(x.get("why", "") if isinstance(x, dict) else "")[:120]})
+    except Exception as ex:
+        return {"before": len(have), "after": len(have), "dropped": [], "error": f"{type(ex).__name__}: {str(ex)[:120]}"}
+    gone = {"- " + d["lesson"] for d in dropped}
+    if gone and len(gone) < len(have):          # never wipe the whole file on one model's say-so
+        with _lock:
+            sec = load(deck_id)
+            sec["Lessons learned"] = "\n".join(l for l in _bullets(sec.get("Lessons learned", "")) if l not in gone)
+            _write(deck_id, name, sec)
+    elif gone:
+        dropped = []
+    return {"before": len(have), "after": len(have) - len(dropped), "dropped": dropped}
+
+
 def _condense(text: str, force: bool = False) -> str:
     """Trim a lessons list to the kept number. Short lists are rewritten and merged by the AI. Long ones are
     trimmed by asking only for the numbers of the lines to drop, which takes a model seconds instead of minutes."""

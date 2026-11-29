@@ -141,10 +141,18 @@ def apply_face(rule: dict | None, opts: list[dict], ai_pick: int) -> tuple[list[
     return allowed, (ai_pick if any(o["i"] == ai_pick for o in allowed) else -1), wanted
 
 
+def _primer(deck_id: str) -> str:
+    try:
+        from . import scan
+        return scan.primer_text(deck_id)
+    except Exception:
+        return ""
+
+
 def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False) -> dict:
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
-         "face": face_rule(deck), "rules_only": rules_only,
+         "face": face_rule(deck), "rules_only": rules_only, "primer": _primer(deck["id"]),
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
     with _lock:
@@ -177,6 +185,8 @@ def _system(s: dict) -> str:
             "offers you legal plays; it also handles land drops, targets, payments, combat and responses. Your job is to pick "
             "the play that best follows the deck owner's strategy.\n"
             f"Deck: {s['deck_name']}.\nOwner's strategy: {s['strategy'] or 'none given: play to win sensibly.'}{plan_txt}\n"
+            + (f"\nPrimer from a scan of this list (follow it where it doesn't conflict with the owner's strategy):\n{s['primer']}\n" if s.get("primer") else "") +
+            "\nIf a lesson below contradicts the owner's strategy, the primer or a card's rules text, ignore that lesson.\n"
             f"\nYour own lessons from earlier games (general):\n{s['soul'] or '(none yet)'}\n"
             f"\nYour lessons for this deck:\n{s['deck_notes'] or '(none yet)'}\n"
             '\nReply with JSON only: {"choice": <option number, or "pass">, "why": "<reason in at most 8 words>"}. '
@@ -330,7 +340,10 @@ REVIEW_SYS = (
     '"rules_flags": ["<anything that looked wrong with the rules handling>"], '
     '"lessons_deck": ["<lesson specific to piloting this deck>"], "lessons_general": ["<lesson that applies to any deck>"]}\n'
     "At most 5 mistakes, 3 deck lessons and 2 general lessons. Each lesson is one sentence of at most 20 words that names the "
-    "cards involved; skip any lesson that is generic advice. Use empty lists when there is nothing worth saying."
+    "cards involved; skip any lesson that is generic advice. Use empty lists when there is nothing worth saying. "
+    "Lessons are read by the pilot before every future game, so a wrong one does lasting harm: describe what a card does only from "
+    "the rules text given under 'Card texts'; never write a lesson that contradicts the owner's strategy or tells the pilot to delay "
+    "the deck's commander or main engine; one lost game is not proof a play was wrong. If unsure, write no lesson."
 )
 
 
@@ -375,6 +388,21 @@ def review_game(replay: dict, deck: dict, strategy: str, decisions: list[dict] |
              f"Result: the deck {'WON' if replay.get('won') else 'LOST'} in round {replay.get('rounds')}. Pilot: "
              + ("an AI pilot (its decisions and hands are listed below)." if decisions else "the engine's built-in AI (hands are not visible in the log)."),
              "\nGame log (R = round):\n" + _transcript(replay)]
+    try:
+        hero = replay.get("hero_seat")
+        played = []
+        for e in replay.get("events") or []:
+            if e[0] in ("c", "g", "e") and e[1] == hero and isinstance(e[2], str) and e[2] not in played:
+                played.append(e[2])
+        cmds = [c.split(" // ")[0] for c in deck.get("commanders") or []]
+        texts = [_card_text(n) for n in (cmds + [p for p in played if p not in cmds])[:28]]
+        if texts:
+            parts.insert(2, "Card texts (the only source for what these cards do):\n" + "\n".join("  - " + t for t in texts))
+        primer = _primer(deck.get("id", ""))
+        if primer:
+            parts.insert(2, "Primer for this deck:\n" + primer)
+    except Exception:
+        pass
     if decisions:
         dl = []
         for x in decisions[-70:]:

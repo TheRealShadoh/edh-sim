@@ -80,6 +80,63 @@ function meter(label, n, lo, hi) {
 function hbar(label, value, max, text, color = "var(--accent)") {
   return `<div class="hbar"><span>${label}</span><div class="track"><div class="fill" style="width:${Math.min(100, value / (max || 1) * 100)}%;background:${color}"></div></div><span class="right">${text}</span></div>`;
 }
+/* Deck scan: our own written read of a deck (archetype, primer, weaknesses, key cards) */
+function scanBlock(sc, opts = {}) {
+  const head = `<div class="row"><h2 class="grow" style="margin:0">Deck scan${sc && sc.archetype ? ` <span class="mute small">${esc(sc.archetype)}</span>` : ""}</h2>${opts.button || ""}</div>`;
+  if (!sc) return `<div class="card">${head}<p class="mute small">A scan has the linked AI read the whole list, card text included, together with the deck's record, and write up how it plays: game plan, mulligans, tips, weaknesses and key cards. The AI pilot reads the game plan before every game.</p><div id="scanMsg" class="mute small"></div></div>`;
+  const sp = sc.speed || {}, w = sc.weaknesses || {}, li = xs => (xs || []).map(x => `<li>${esc(x)}</li>`).join("");
+  const sev = (label, xs, cls) => (xs || []).length ? `<h4>${label}</h4>` + xs.map(x => `<div class="sw ${cls}"><span class="dot"></span><div><span class="small">${esc(x)}</span></div></div>`).join("") : "";
+  return `<div class="card">${head}
+    <p class="mute small">Written by ${esc(sc.model || "the linked AI")} on ${new Date(sc.t * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })} from the list${sc.record ? ` and ${sc.record.games.toLocaleString()} recorded games` : ""}. Card names are checked against the list, but a scan can still state details wrongly.${sc.stale ? ' <b style="color:var(--bad)">The list has changed since this scan: rescan.</b>' : ""}</p>
+    <p>${esc(sc.overview)}</p>
+    ${sp.engine_turn || sp.threat_turn || sp.win_turn ? `<div class="kpis">${sp.engine_turn ? `<div class="kpi"><b>${sp.engine_turn}</b><span>turn the engine is online</span></div>` : ""}${sp.threat_turn ? `<div class="kpi"><b>${sp.threat_turn}</b><span>turn of the first must-answer threat</span></div>` : ""}${sp.win_turn ? `<div class="kpi"><b>${sp.win_turn}</b><span>typical winning turn</span></div>` : ""}${sc.bracket ? bracketChip(sc.bracket) : ""}</div>` : ""}
+    <div class="grid g2" style="margin-top:.8rem"><div><h3>Game plan</h3><ol class="small">${li(sc.core_strategy)}</ol>
+        <h3>Mulligans</h3><p class="small"><b>Keep:</b> ${esc((sc.mulligan || {}).keep || "")}</p><p class="small"><b>Send back:</b> ${esc((sc.mulligan || {}).avoid || "")}</p>
+        <h3>Tips</h3><ul class="small">${li(sc.key_tips)}</ul></div>
+      <div><h3>Weaknesses</h3>${sev("Critical", w.critical, "w")}${sev("Moderate", w.moderate, "w")}${sev("Minor", w.minor, "")}
+        <h3>Key cards</h3>${(sc.key_cards || []).map(k => `<div class="sw s">${thumb(k.card)}<div><b>${cardLink(k.card)}</b><span class="mute small">${esc(k.why)}</span></div></div>`).join("")}</div></div>
+    <div id="scanMsg" class="mute small"></div></div>`;
+}
+async function runScan(id, after) {
+  const msg = () => $("#scanMsg");
+  try { await api("/api/scan?id=" + encodeURIComponent(id), { method: "POST" }); } catch (e) { return toast(e.message, 7000); }
+  if (msg()) msg().textContent = "Scanning: the model is reading the whole list. This takes a few minutes; you can leave the page.";
+  const t = setInterval(async () => {
+    const st = await api("/api/scan"); if (!msg()) return clearInterval(t);
+    if (!st.running) { clearInterval(t); const last = st.done.filter(x => x.deck === id).pop(); if (last && !last.ok) { msg().textContent = ""; toast("Scan failed: " + last.error, 8000); } else after(); }
+  }, 5000);
+}
+/* Ignore a recommendation with a reason; show what has been ignored */
+function decorateRecs(root, deckId, ign, refresh) {
+  if (!root || !deckId) return;
+  const gone = k => new Set((ign || []).filter(x => x.kind === k).map(x => x.card));
+  root.querySelectorAll(".card").forEach(card => {
+    const h = card.querySelector("h2"); if (!h) return;
+    const kind = h.textContent.startsWith("Suggested cuts") ? "cut" : h.textContent.startsWith("Suggested additions") ? "add" : null; if (!kind) return;
+    const skip = gone(kind);
+    card.querySelectorAll(".sw").forEach(row => {
+      const el = row.querySelector(".cardname"); if (!el) return; const name = el.dataset.card;
+      if (skip.has(name)) return row.remove();
+      const b = document.createElement("button"); b.className = "sm"; b.textContent = "Ignore"; b.style.marginLeft = "auto"; b.title = "Stop suggesting this, and say why";
+      b.onclick = async () => { const reason = prompt(`Why ignore "${kind === "cut" ? "cut" : "add"} ${name}"? (the AI analysis is told your reason)`, ""); if (reason === null) return;
+        await api("/api/ignored", { method: "POST", body: { deck: deckId, kind, card: name, reason } }); toast("Ignored. New suggestions take its place after the next run."); refresh(); };
+      row.appendChild(b);
+    });
+  });
+}
+function ignoredBlock(ign) {
+  if (!(ign || []).length) return "";
+  return `<div class="card" style="margin-top:1rem"><details><summary><b>Ignored recommendations (${ign.length})</b></summary>
+    <table style="margin-top:.5rem"><thead><tr><th>Suggestion</th><th>Your reason</th><th>When</th><th></th></tr></thead><tbody>
+    ${ign.slice().sort((a, b) => b.t - a.t).map(x => `<tr><td>${x.kind === "cut" ? "Cut" : "Add"} ${cardLink(x.card)}</td><td class="small">${esc(x.reason || "no reason given")}</td><td class="small mute">${new Date(x.t * 1000).toLocaleDateString([], { dateStyle: "medium" })}</td><td class="right"><button class="sm" data-unignore="${esc(x.kind)}|${esc(x.card)}">Restore</button></td></tr>`).join("")}
+    </tbody></table></details></div>`;
+}
+function bindIgnored(root, deckId, refresh) {
+  if (!root) return;
+  root.querySelectorAll("[data-unignore]").forEach(b => b.onclick = async () => { const [kind, ...rest] = b.dataset.unignore.split("|");
+    await api(`/api/ignored?deck=${encodeURIComponent(deckId)}&kind=${kind}&card=${encodeURIComponent(rest.join("|"))}`, { method: "DELETE" }); toast("Restored."); refresh(); });
+}
+
 /* DeckCheck (deckcheck.co): an outside analyser used as a second opinion */
 function deckcheckBlock(dc, opts = {}) {
   if (!dc) return "";
@@ -254,6 +311,7 @@ views.deck = async id => {
       <div class="row" style="margin-top:.7rem"><button id="saveBtn">Save changes</button></div>` : ""}
   </div>
   <div style="margin-top:1rem">${agentCard(d.agent, id)}</div>
+  <div style="margin-top:1rem">${scanBlock(d.scan, { button: S.status.ai && S.status.ai.configured ? `<button id="scanBtn" class="${d.scan && !d.scan.stale ? "" : "primary"}">${d.scan ? "Rescan" : "Scan this deck"}</button>` : "" })}</div>
   ${own ? `<div style="margin-top:1rem">${deckcheckBlock(d.deckcheck, { analysis: true, controls: "" }) || ""}<div class="card" ${d.deckcheck ? 'style="margin-top:.6rem"' : ""}>
     ${d.deckcheck ? "" : `<h2>DeckCheck</h2><p class="mute small">Link this deck's page on deckcheck.co to bring in its Threat Index, bracket and written analysis as a second opinion, and to keep the two lists in step.</p>`}
     <div class="row"><input id="dcUrl" class="grow" placeholder="https://deckcheck.co/app/builder/…" value="${esc(d.deck.deckcheck_url || "")}"><button id="dcSave">${d.deck.deckcheck_url ? "Refresh from DeckCheck" : "Link"}</button>
@@ -268,6 +326,7 @@ views.deck = async id => {
       <td>${c.roles.map(r => `<span class="tag">${r}</span>`).join("")}${c.theme ? '<span class="tag theme">theme</span>' : ""}${c.ai_weak ? '<span class="tag bad" title="Forge AI plays this card poorly">AI-weak</span>' : ""}</td></tr>`).join("")}
     </tbody></table></div></div>`;
   bindAgent(id); bindOdds();
+  if ($("#scanBtn")) $("#scanBtn").onclick = () => { $("#scanBtn").disabled = true; runScan(id, route); };
   if ($("#dcSave")) $("#dcSave").onclick = async () => {
     const url = $("#dcUrl").value.trim(), enc = encodeURIComponent(id);
     try { await api("/api/deck?id=" + enc, { method: "PUT", body: { deckcheck_url: url } });
@@ -629,7 +688,7 @@ function agentCard(a, id, readOnly) {
       <div>${a.auto ? `<div class="note">The strategy and theme were written automatically from the decklist by ${esc(a.auto)}. Edit them if they miss the point.</div>` : ""}<label>Strategy: how this deck wants to play</label><textarea id="aStrat" class="prose" style="min-height:110px" placeholder="${STRAT_PH}" ${readOnly ? "readonly" : ""}>${esc(a.strategy)}</textarea>
         <label>Theme</label><input id="aTheme" value="${esc(a.theme)}" placeholder="e.g. dragons, tokens, lifegain" ${readOnly ? "readonly" : ""}>
         <label>Lessons learned from playing <span class="mute">(added by post-game reviews; edit freely)</span></label><textarea id="aLessons" class="prose" style="min-height:150px" placeholder="Reviews of AI-pilot games add lessons here." ${readOnly ? "readonly" : ""}>${esc(a.lessons)}</textarea>
-        ${readOnly ? `<p class="small"><a href="#deck=${encodeURIComponent(id)}">Edit on the deck page</a></p>` : `<div class="row" style="margin-top:.6rem"><button class="primary sm" id="aSave">Save strategy, theme and lessons</button><button class="sm" id="aTidy" title="Have the linked AI merge and shorten the lessons">Tidy lessons</button><span class="mute small" id="aMsg"></span></div>
+        ${readOnly ? `<p class="small"><a href="#deck=${encodeURIComponent(id)}">Edit on the deck page</a></p>` : `<div class="row" style="margin-top:.6rem"><button class="primary sm" id="aSave">Save strategy, theme and lessons</button><button class="sm" id="aAudit" title="Have the linked AI delete lessons that are wrong about a card, contradict your strategy or contradict each other">Audit lessons</button><button class="sm" id="aTidy" title="Have the linked AI merge and shorten the lessons">Tidy lessons</button><span class="mute small" id="aMsg"></span></div>
           <p class="mute small">Each deck keeps up to the number of lessons set under Settings (100 by default); past that, the AI merges duplicates and trims back down.</p>`}</div>
       <div><h3 style="margin-top:.6rem">Plan</h3>${mdBlock(a.plan)}<h3>Track record</h3>${mdBlock(a.record)}</div>
     </div></div>`;
@@ -639,6 +698,14 @@ function bindAgent(id) {
   b.onclick = async () => {
     try { await api("/api/agent?deck=" + encodeURIComponent(id), { method: "PUT", body: { strategy: $("#aStrat").value, theme: $("#aTheme").value, lessons: $("#aLessons").value } }); $("#aMsg").textContent = "Saved."; await loadBase(); }
     catch (e) { toast(e.message, 6000); }
+  };
+  if ($("#aAudit")) $("#aAudit").onclick = async () => {
+    $("#aMsg").textContent = "Auditing the lessons against the cards' rules text and your strategy. This can take a couple of minutes…";
+    try { await api("/api/agent?deck=" + encodeURIComponent(id), { method: "PUT", body: { lessons: $("#aLessons").value } });
+      const r = await api("/api/lessons/audit?deck=" + encodeURIComponent(id), { method: "POST" });
+      const a = await api("/api/agent?deck=" + encodeURIComponent(id)); $("#aLessons").value = a.lessons;
+      $("#aMsg").innerHTML = r.error ? "Audit failed: " + esc(r.error) : r.dropped.length ? `Removed ${r.dropped.length} of ${r.before} lessons:<ul class="small">${r.dropped.map(x => `<li>${esc(x.lesson)} <span class="mute">(${esc(x.why)})</span></li>`).join("")}</ul>` : `All ${r.before} lessons passed.`; }
+    catch (e) { $("#aMsg").textContent = ""; toast(e.message, 7000); }
   };
   if ($("#aTidy")) $("#aTidy").onclick = async () => {
     $("#aMsg").textContent = "Tidying…";
@@ -768,7 +835,9 @@ function renderReport(r) {
     ai: () => `<div class="card"><h2>AI analysis ${R.ai_model ? `<span class="mute small">${esc(R.ai_model)}</span>` : ""}</h2>${R.pooled ? `<p class="mute small">Written from the deck's whole record (${R.pooled.games.toLocaleString()} games across every run) plus this run.</p>` : ""}${R.ai ? `<div class="md">${md(R.ai)}</div>` : `<div class="note err">The AI call failed: ${esc(R.ai_error)}</div>`}</div>`,
   };
   let cur = "over";
-  const show = () => { $("#rBody").innerHTML = tabs[cur](); };
+  const refreshIgn = async () => { r.ignored = (await api("/api/ignored?deck=" + encodeURIComponent(R.deck_id))).ignored; show(); };
+  const show = () => { $("#rBody").innerHTML = tabs[cur]() + (cur === "recs" ? ignoredBlock(r.ignored) : "");
+    if (cur === "recs") { decorateRecs($("#rBody"), R.deck_id, r.ignored, refreshIgn); bindIgnored($("#rBody"), R.deck_id, refreshIgn); } };
   $("#rTabs").onclick = e => { if (e.target.dataset.t) { cur = e.target.dataset.t; $$("#rTabs button").forEach(b => b.classList.toggle("on", b === e.target)); show(); } };
   $("#rBody").onclick = async e => { if (e.target.dataset.rp != null) return openReplay(r.id, +e.target.dataset.rp);
     if (e.target.dataset.goreplay != null) { cur = "replay"; $$("#rTabs button").forEach(b => b.classList.toggle("on", b.dataset.t === "replay")); show(); return openReplay(r.id, +e.target.dataset.goreplay); }
@@ -837,7 +906,7 @@ views.all = async id => {
       if (!L && d.deckcheck) return deckcheckBlock(d.deckcheck, { analysis: true, open: true });
       if (!L) return '<div class="card"><p class="mute">No recommendations yet. Run this deck as the tested deck.</p></div>';
       const c = L.combos, cuts = L.cuts || [], adds = L.adds || [];
-      return recNote + (d.deckcheck ? `<div style="margin-bottom:1rem">${deckcheckBlock(d.deckcheck, { analysis: true })}</div>` : "") + `<div class="grid g2">
+      return recNote + (d.scan ? `<div style="margin-bottom:1rem">${scanBlock(d.scan)}</div>` : "") + (d.deckcheck ? `<div style="margin-bottom:1rem">${deckcheckBlock(d.deckcheck, { analysis: true })}</div>` : "") + `<div class="grid g2">
       <div class="card"><h2>Suggested cuts</h2>${cuts.length ? cuts.map(x => `<div class="sw w"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span></b><span class="mute small">${esc(x.reasons.join("; "))}</span></div></div>`).join("") : '<p class="mute">No clear cuts found.</p>'}</div>
       <div class="card"><h2>Suggested additions</h2>${adds.length ? Object.entries(adds.reduce((a, x) => ((a[x.reason] = a[x.reason] || []).push(x), a), {})).map(([reason, xs]) => `<h3>${esc(reason)}</h3>` + xs.map(x =>
         `<div class="sw s"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span>${x.theme ? ' <span class="tag theme">theme</span>' : ""}</b><span class="mute small">${esc(x.type)}${x.note ? " · " + esc(x.note) : ""}${x.forge ? "" : " · not in Forge"}</span></div></div>`).join("")).join("") : `<p class="mute">${L.run ? "No additions suggested." : "Run it as the tested deck to get additions."}</p>`}</div></div>
@@ -856,9 +925,9 @@ views.all = async id => {
       const rows = d.cards.slice(); const { key, dir } = S.csort || (S.csort = { key: "impact", dir: -1 });
       rows.sort((x, y) => key === "name" ? dir * x.name.localeCompare(y.name) : dir * ((x[key] ?? -9) - (y[key] ?? -9)));
       const th = (k, label, num = true) => `<th class="sort ${num ? "num" : ""}" data-k="${k}">${label}${key === k ? (dir < 0 ? " ▾" : " ▴") : ""}</th>`;
-      return `<div class="card"><h2>Card performance</h2><p class="mute small">Every game this deck has sat in under the filters above. "Played" means cast, or put onto the battlefield another way in engine games. Impact is measured against the deck's typical card and needs 8 games on each side. It is correlation from the game logs.</p>
+      return `<div class="card"><h2>Card performance</h2><p class="mute small">Every game this deck has sat in under the filters above. "Played" means cast, or put onto the battlefield another way in engine games. Impact is measured against the deck's typical card and needs 8 games on each side. It is correlation from the game logs. Cards tagged <span class="tag">early</span> are cheap and cast in most games, win or lose, so their numbers look worse than the cards are; cards tagged <span class="tag">late</span> are only cast in games that went long, so theirs look better. Neither is used for or against a card in the recommendations.</p>
         <div class="scroll"><table><thead><tr>${th("name", "Card", false)}${th("impact", "Impact (pts)")}${th("cast", "Games played")}${th("cast_rate", "Played in")}${th("wr_cast", "Win rate when played")}${th("avg_round", "Avg round")}</tr></thead><tbody>
-        ${rows.map(c => `<tr><td>${cardLink(c.name)}</td><td class="num">${impactCell(c.impact)}</td><td class="num">${c.cast}</td><td class="num">${pct(c.cast_rate)}</td><td class="num">${pct(c.wr_cast)}</td><td class="num">${c.avg_round ?? "–"}</td></tr>`).join("") || '<tr><td colspan="6" class="mute">No games yet.</td></tr>'}</tbody></table></div></div>`;
+        ${rows.map(c => `<tr><td>${cardLink(c.name)}${c.bias ? ` <span class="tag" title="${c.bias === "early" ? "Cheap or cast in most games: the number understates it" : "Only cast in long games: the number overstates it"}">${c.bias}</span>` : ""}</td><td class="num">${impactCell(c.impact)}</td><td class="num">${c.cast}</td><td class="num">${pct(c.cast_rate)}</td><td class="num">${pct(c.wr_cast)}</td><td class="num">${c.avg_round ?? "–"}</td></tr>`).join("") || '<tr><td colspan="6" class="mute">No games yet.</td></tr>'}</tbody></table></div></div>`;
     },
     replay: () => `<div class="card"><h2>Game replays</h2><p class="mute small">Saved games from every run that tested this deck, newest run first. Engine games are rebuilt from the game log: the feed shows casts, triggered and activated abilities, attacks and blocks, and the battlefield is approximate.</p>
       <div id="rpList">${d.replays.map(x => `<button class="sm ${x.won ? "won" : ""}" data-run="${x.run}" data-rp="${x.n}" title="${new Date((x.created || 0) * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}">${new Date((x.created || 0) * 1000).toLocaleDateString([], { month: "short", day: "numeric" })} · game ${x.n + 1} · ${x.engine === "forge" ? "Forge" : x.engine === "pilot" ? "AI pilot" : "Fast"} · ${x.won ? "Won" : x.winner ? "Lost" : "Draw"} · ${x.rounds} rounds</button>`).join(" ")}</div></div><div id="rpBody" style="margin-top:1rem"></div>`,
@@ -876,7 +945,9 @@ views.all = async id => {
       <div class="card" style="margin-top:1rem"><h2>This deck's lessons</h2><p class="mute small">The pilot reads these before every game. Edit them on the <a href="#deck=${encodeURIComponent(id)}">deck page</a>.</p><div class="md small">${md((d.agent && d.agent.lessons) || "Nothing yet.")}</div></div>`; },
     ai: () => `<div class="card"><h2>AI analysis ${L.ai_model ? `<span class="mute small">${esc(L.ai_model)}</span>` : ""}</h2>${aiNote}${L.ai ? `<div class="md">${md(L.ai)}</div>` : `<div class="note err">The AI call failed: ${esc(L.ai_error)}</div>`}</div>`,
   };
-  const show = () => { $("#aBody").innerHTML = tabs[cur](); bindOdds(); };
+  const refreshIgn = async () => { d.ignored = (await api("/api/ignored?deck=" + encodeURIComponent(id))).ignored; show(); };
+  const show = () => { $("#aBody").innerHTML = tabs[cur]() + (cur === "recs" ? ignoredBlock(d.ignored) : ""); bindOdds();
+    if (cur === "recs") { decorateRecs($("#aBody"), id, d.ignored, refreshIgn); bindIgnored($("#aBody"), id, refreshIgn); } };
   $("#aTabs").onclick = e => { if (e.target.dataset.t) { stopReplay(); cur = S.cTab = e.target.dataset.t; $$("#aTabs button").forEach(x => x.classList.toggle("on", x === e.target)); show(); } };
   const markRp = (run, n) => $$("#rpList button").forEach(x => x.classList.toggle("on", x.dataset.run === run && +x.dataset.rp === n));
   $("#aBody").onclick = async e => {

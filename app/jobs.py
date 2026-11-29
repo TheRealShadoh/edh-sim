@@ -609,7 +609,14 @@ def _execute(run: dict):
             protected = set(planmod.levels(plan))
             cuts = [c for c in cuts if c["name"] not in protected or c["name"] in lim["cut_pieces"]]
         budget = float(p["budget"]) if p.get("budget") else None
-        adds = analysis.suggest_adds(hero_res, stats, theme, lim["blocked_adds"], budget, notes)
+        try:        # recommendations the owner has declined stay out, and make room for others
+            from . import ignored as _ign
+            _skip = _ign.names(hero_deck["id"], "add")
+            cuts = [c for c in cuts if c["name"] not in _ign.names(hero_deck["id"], "cut")]
+            blocked = dict(lim["blocked_adds"], **{n: "you declined this suggestion" for n in _skip})
+        except Exception:
+            blocked = lim["blocked_adds"]
+        adds = analysis.suggest_adds(hero_res, stats, theme, blocked, budget, notes)
         report = {"deck_id": hero_deck["id"], "deck_name": hero_deck["name"], "theme": theme, "combo_max": combo_max,
                   "stats": stats, "sim": sim, "sims": sims, "strategy": strategy, "plan": plan_report,
                   "impact": impact, "reviews": sorted(run["_reviews"], key=lambda r: r.get("game", 0)),

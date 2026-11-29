@@ -55,7 +55,7 @@ def estimate(resolved: dict, combos: dict | None = None, allow_network: bool = T
         if name.lower() in gc_all or front.lower() in gc_all or e["name"].split(" // ")[0].lower() in gc_all:
             gcs.append(front)
         text = c.get("oracle") or ""
-        if "Land" not in (c.get("type") or "") and RE_MLD.search(text):
+        if not c.get("is_land") and RE_MLD.search(text):
             mld.append(front)
         if RE_EXTRA_TURN.search(text):
             turns.append(front)

@@ -26,6 +26,18 @@ def _run(run_id: str) -> dict | None:
 MIN_REAL = 20      # below this many real games, the pooled view leans on fast-model games too
 
 
+def timing_bias(mv, cast_rate: float, avg_round, avg_game_rounds) -> str | None:
+    """Why a card's impact number can't be trusted: 'early' (cheap, cast in most games win or lose) or
+    'late' (expensive, only cast in games the deck was already surviving)."""
+    if mv is None:
+        return None
+    if mv <= 2 or cast_rate >= 0.6:
+        return "early"
+    if mv >= 6 or (avg_round and avg_game_rounds and avg_round >= 0.7 * avg_game_rounds):
+        return "late"
+    return None
+
+
 def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: dict | None = None) -> dict | None:
     """Strengths, weaknesses and cuts worked out from the deck's whole record instead of one run.
 
@@ -51,7 +63,36 @@ def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: 
            "by_opponent": {o["name"]: o for o in C["by_opponent"]}, "lost_to": C["lost_to"],
            "cards": {c["name"]: {"cast": c["cast"], "seen": c["cast"], "cast_wr": c["wr_cast"], "avg_round": c["avg_round"], "impact": c["impact"]}
                      for c in C["cards"]}}
+    # Cheap cards are cast in nearly every game, wins and losses alike; expensive ones only in games that went long.
+    # Their impact numbers measure timing, not quality, so they are not used for or against a card.
+    mv = {(e["card"].get("front") or e["card"]["name"]): (e["card"].get("cmc") or 0) for e in res["entries"]}
+    cmd_names = {c.split(" // ")[0] for c in st["commanders"]}
+    for n, c in sim["cards"].items():
+        b = timing_bias(mv.get(n), (c["cast"] / sim["games"]) if sim["games"] else 0, c.get("avg_round"), sim.get("avg_turns"))
+        if b and n not in cmd_names:
+            c["bias"] = b
+            c["impact"] = None
     ins = analysis.insights(st, sim)
+    try:
+        from . import scan as _scan
+        dep = _scan.commander_dependence(sim, st["commanders"])
+        if dep and dep["win_rate_when_cast"] - dep["win_rate_when_not_cast"] >= 0.2:
+            ins["weaknesses"].insert(0, {"title": f"The deck leans on {dep['commander']}",
+                "detail": f"It won {round(dep['win_rate_when_cast'] * 100)}% of the {dep['games_cast']} games where {dep['commander']} was cast and "
+                          f"{round(dep['win_rate_when_not_cast'] * 100)}% of the {dep['games_not_cast']} where it wasn't. Protection and getting it down earlier matter more than most card swaps."})
+    except Exception:
+        dep = None
+    try:
+        mine = {d["name"] for d in decks.list_decks()}
+        own = [o for o in C["by_opponent"] if o["name"] in mine]
+        pre = [o for o in C["by_opponent"] if o["name"] not in mine]
+        g1, w1, g2, w2 = sum(o["games"] for o in own), sum(o["wins"] for o in own), sum(o["games"] for o in pre), sum(o["wins"] for o in pre)
+        if g1 >= 10 and g2 >= 10 and abs(w1 / g1 - w2 / g2) >= 0.08:
+            ins["weaknesses" if w1 / g1 < w2 / g2 else "strengths"].append({"title": "Does better against precons than against your own decks" if w1 / g1 < w2 / g2 else "Holds up against your own decks",
+                "detail": f"{round(w1 / g1 * 100)}% with one of your decks at the table ({g1} table-games), {round(w2 / g2 * 100)}% with a precon ({g2}). "
+                          "Your own decks are the truer benchmark."})
+    except Exception:
+        pass
     combos = (base or {}).get("combos") or {}
     plan = (base or {}).get("plan") or {}
     for v in (combos.get("violations") or [])[:1]:
@@ -64,8 +105,14 @@ def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: 
     cuts = analysis.suggest_cuts(res, st, sim, theme, pieces)
     protected = {r["name"] for r in plan.get("cards") or []}
     cuts = [c for c in cuts if c["name"] not in protected or c["name"] in pieces]
+    try:
+        from . import ignored
+        skip = ignored.names(deck_id, "cut")
+        cuts = [c for c in cuts if c["name"] not in skip]
+    except Exception:
+        pass
     eng = (real if use_real else everything)["per_engine"]
-    return {"sim": sim, "insights": ins, "cuts": cuts,
+    return {"sim": sim, "insights": ins, "cuts": cuts, "commander_dependence": dep,
             "basis": {"games": C["games"], "wins": C["wins"], "real_only": use_real, "runs_hero": C["runs_hero"], "runs_opp": C["runs_opp"],
                       "engines": {k: v["games"] for k, v in eng.items()}, "rated_cards": (C.get("impact") or {}).get("rated", 0)}}
 
@@ -196,6 +243,29 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
     replays.sort(key=lambda x: (-(x.get("created") or 0), x.get("n", 0)))
     reviews.sort(key=lambda x: (-(x.get("created") or 0), x.get("game", 0)))
     g = base["games"]
+    # mark cards whose impact number reflects when they are cast, and keep them out of the headline lists
+    try:
+        if deck:
+            mvs = {(e["card"].get("front") or e["card"]["name"]): (e["card"].get("cmc") or 0) for e in res["entries"]}
+            cmds = {c.split(" // ")[0] for c in commanders}
+            avg_len = round(tot["turns"] / tot["turn_games"], 1) if tot["turn_games"] else None
+            biased = {}
+            for c in base["cards"]:
+                b = timing_bias(mvs.get(c["name"]), c.get("cast_rate") or 0, c.get("avg_round"), avg_len)
+                if b and c["name"] not in cmds:
+                    c["bias"] = biased[c["name"]] = b
+            im = dict(base["impact"])
+            im["best"] = [c for c in im.get("best") or [] if c["name"] not in biased]
+            im["worst"] = [c for c in im.get("worst") or [] if c["name"] not in biased]
+            im["most"] = im["best"][0] if im["best"] else None
+            im["set_aside"] = len(biased)
+            base["impact"] = im
+            if latest and latest.get("adds"):
+                from . import ignored as _ign
+                skip = _ign.names(deck_id, "add")
+                latest["adds"] = [a for a in latest["adds"] if a["name"] not in skip]
+    except Exception:
+        pass
     return {
         "deck_id": deck_id, "name": (deck or {}).get("name") or base["name"], "filter": which, "role": role,
         "available": sorted({e["engine"] for e in base["engines"]}), "per_engine": per_engine, "by_role": by_role,

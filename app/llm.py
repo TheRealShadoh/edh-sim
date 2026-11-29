@@ -10,21 +10,30 @@ import json
 from . import config
 
 SYSTEM = (
-    "You are an expert Magic: The Gathering Commander (EDH) deck analyst. You are given a decklist, "
-    "computed deck statistics, simulation results and rule-based findings as JSON. Write a clear, specific "
-    "report for the deck's owner with these sections, using plain markdown headings: "
-    "Verdict, Strengths, Weaknesses, Cuts, Additions, Game plan notes. "
-    "Rules: ground every claim in the data provided; name specific cards; keep to the commander's colour "
-    "identity; respect the owner's stated theme; judge the deck against the owner's stated strategy and say, from "
-    "plan_execution, how often that plan actually came together and what would make it more reliable; "
-    " never recommend adding a card that would create an "
-    "infinite combo at or under the owner's combo-size limit; pair each addition with a named cut so the "
-    "deck stays at 100 cards; say plainly when the sample size is too small to trust a number. "
-    "When deckcheck_second_opinion is present, treat it as an outside reviewer's read: use its weaknesses and key cards as ideas, "
-    "check them against the simulation record, and say briefly where the two agree or disagree. "
-    "When all_runs_record is present it is the deck's whole history across every saved run: base the verdict, "
-    "strengths, weaknesses and cuts on it, state how many games it covers, and mention this run only where it differs. "
-    "Be direct and concise: under 600 words."
+    "You are an expert Magic: The Gathering Commander deck analyst writing for the deck's owner. You are given the list with each card's "
+    "mana value and type (card_facts), the deck's statistics, its simulation record and rule-based findings. Hard rules: every number you "
+    "state must be copied from the data, never estimated or recalled; take mana values only from card_facts; name only real cards, and for "
+    "cuts only cards in card_facts; never recommend a card in do_not_add or in owner_declined (the owner has turned those down, with reasons). "
+    "impact_caveat explains that cheap cards and expensive cards have misleading win-rate numbers: do not call a cheap staple weak or an "
+    "expensive card strong on those numbers alone, and never suggest cutting cheap ramp, removal or card draw because of them. "
+    "When deckcheck_second_opinion or deck_scan is present, use it as an outside read and say where the record agrees or disagrees. "
+    "When all_runs_record is present it is the deck's whole history: base conclusions on it and state how many games it covers.\n"
+    "Write in Markdown with exactly these sections:\n"
+    "## What the numbers say\n3-5 bullets: the findings that matter most, each with its numbers (commander dependence, who beats it and "
+    "whether wins come against precons or the owner's decks, what the hand and mana numbers show). Say which numbers not to trust and why.\n"
+    "## Suggested swaps\nUp to 8 lines, each exactly: '- Cut <card> -> Add <card>: <why this swap serves the owner's strategy>'. "
+    "Equal cuts and adds unless the deck is short of 100 cards. Prefer cuts with no role in the plan.\n"
+    "## Bigger decisions\n2-4 bullets on structural choices (win conditions that don't fit the list, colours and lands, card draw).\n"
+    "## Pilot lessons to fix\nOnly if pilot_lessons is present: quote lessons that are wrong about a card (check card_facts and deck_scan), "
+    "contradict the strategy, or contradict each other, and say what the lesson should be. Otherwise omit the section.\n"
+    "Be direct and specific. Under 650 words. No preamble."
+)
+
+VERIFY = (
+    "You fact-check a deck analysis against the data it was written from. Find statements the data contradicts: a wrong mana value, a wrong "
+    "win rate or count, a card called uncast when the data shows casts, a card not in the list named as in it, a card recommended that is in "
+    "do_not_add or owner_declined. If there are none, reply with exactly OK. Otherwise reply with the full analysis rewritten with only those "
+    "statements corrected or removed, same sections and format, nothing else."
 )
 
 
@@ -147,5 +156,39 @@ def analyse(report: dict, pooled: dict | None = None) -> str:
             "strengths": pooled["insights"]["strengths"], "weaknesses": pooled["insights"]["weaknesses"],
         }
         payload["rule_based_cuts"] = pooled["cuts"]
-    return chat([{"role": "system", "content": SYSTEM},
-                 {"role": "user", "content": json.dumps(payload, default=str)}])
+    try:
+        from . import agent, ignored, scan as _scan, decks as _dk
+        did = report.get("deck_id") or ""
+        dk = _dk.get_deck(did)
+        if dk:
+            res = _dk.resolve(dk)
+            payload["card_facts"] = [{k: v for k, v in f.items() if k != "text" and v is not None} for f in _scan.card_facts(res)]
+            sc = _scan.load(did)
+            if sc:
+                payload["deck_scan"] = {k: sc.get(k) for k in ("archetype", "core_strategy", "key_tips", "weaknesses", "speed")}
+                payload["deck_scan"]["key_cards"] = [k["card"] for k in sc.get("key_cards") or []]
+            lessons = [l[2:] for l in (agent.load(did).get("Lessons learned") or "").splitlines() if l.startswith("- ")]
+            if lessons:
+                payload["pilot_lessons"] = lessons[:60]
+            dec = ignored.load(did)
+            if dec:
+                payload["owner_declined"] = [{"kind": x["kind"], "card": x["card"], "reason": x["reason"]} for x in dec]
+            src = (pooled or {}).get("sim") or sim
+            dep = (pooled or {}).get("commander_dependence") or _scan.commander_dependence(src, stats["commanders"])
+            if dep:
+                payload["commander_dependence"] = dep
+    except Exception:
+        pass
+    payload["impact_caveat"] = ("Win rate 'when cast' is biased by timing. Cheap cards (mana value 2 or less) are cast in almost every game, "
+                                "including the losses, so they look weak. Cards costing 6 or more are only cast in games the deck was already "
+                                "surviving, so they look strong. Cards marked bias in the data are affected; judge them by role, not by that number.")
+    data = json.dumps(payload, default=str)
+    draft = chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": data}], max_tokens=1700, temperature=0.2)
+    try:        # second pass: check the draft's numbers and card facts against the same data
+        checked = chat([{"role": "system", "content": VERIFY},
+                        {"role": "user", "content": "DATA:\n" + data + "\n\nANALYSIS:\n" + draft}], max_tokens=1900, temperature=0.0, think=False)
+        if checked and checked.strip() != "OK" and len(checked) > 0.5 * len(draft) and "##" in checked:
+            return checked.strip()
+    except Exception:
+        pass
+    return draft
