@@ -13,8 +13,16 @@ from . import config
 
 FILE = config.DATA_DIR / "game_changers.json"
 MAX_AGE = 14 * 86400
-RE_MLD = re.compile(r"destroy all lands|each player sacrifices all lands|destroy all nonbasic lands|lands don't untap|"
-                    r"exile all lands|sacrifices? all lands|destroy each land", re.I)
+# Mass land denial as the bracket guidelines mean it: destroying, exiling, bouncing or sacrificing lands in bulk
+# (including "all permanents" effects such as Bearer of the Heavens), and locks that stop lands untapping or
+# turn nonbasic lands off (Winter Orb, Vorinclex, Voice of Hunger, Blood Moon).
+RE_MLD = re.compile(
+    r"destroy all (?:[\w,' -]*\b)?lands\b|destroy all permanents|destroy each land|"
+    r"exile all (?:[\w,' -]*\b)?lands\b|exile all permanents|"
+    r"return all (?:permanents|lands)\b|"
+    r"each player sacrifices [^.]*\b(?:lands|permanents)\b|sacrifices? all (?:lands|permanents)\b|"
+    r"lands? (?:don't|doesn't|do not|does not) untap|can't untap more than|"
+    r"nonbasic lands are\b", re.I)
 RE_EXTRA_TURN = re.compile(r"take an? (?:extra|additional) turn|takes an extra turn", re.I)
 LABELS = {2: "Core", 3: "Upgraded", 4: "Optimized"}
 
