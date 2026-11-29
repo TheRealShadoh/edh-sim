@@ -80,6 +80,45 @@ function meter(label, n, lo, hi) {
 function hbar(label, value, max, text, color = "var(--accent)") {
   return `<div class="hbar"><span>${label}</span><div class="track"><div class="fill" style="width:${Math.min(100, value / (max || 1) * 100)}%;background:${color}"></div></div><span class="right">${text}</span></div>`;
 }
+/* DeckCheck (deckcheck.co): an outside analyser used as a second opinion */
+function deckcheckBlock(dc, opts = {}) {
+  if (!dc) return "";
+  const when = dc.fetched ? new Date(dc.fetched * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" }) : "";
+  const groups = {}; (dc.tiers || []).forEach(t => (groups[t.group] = groups[t.group] || []).push(t));
+  const tierColor = t => ({ S: "var(--good)", A: "var(--good)", B: "var(--info)", C: "var(--warn, #c9a227)", D: "var(--bad)", F: "var(--bad)" }[t] || "var(--mute)");
+  return `<div class="card"><div class="row"><h2 class="grow" style="margin:0">DeckCheck's read</h2><a class="small" href="${esc(dc.url)}" target="_blank" rel="noopener">Open on DeckCheck</a></div>
+    <p class="mute small">A second opinion from deckcheck.co, fetched ${when}. The AI analysis is given this too.</p>
+    ${dc.scanned ? `<div class="kpis"><div class="kpi"><b>${dc.score ?? "–"}<span class="mute" style="font-size:.8rem"> / ${dc.max_score}</span></b><span>Threat Index</span></div><div class="kpi"><b>${dc.bracket ?? "–"}</b><span>bracket</span></div>
+      ${Object.entries(groups).map(([g, ts]) => `<div class="kpi"><b>${ts.map(t => `<span style="color:${tierColor(t.tier)}" title="${t.code}">${t.tier}</span>`).join(" ")}</b><span>${g} (${ts.map(t => t.code).join(", ")})</span></div>`).join("")}</div>
+      ${opts.analysis && dc.analysis ? `<details style="margin-top:.7rem" ${opts.open ? "open" : ""}><summary>DeckCheck's written analysis</summary><div class="md small">${md(dc.analysis)}</div></details>` : ""}`
+      : `<div class="note">This deck hasn't had a Threat Index scan on DeckCheck yet, so there is no score or written analysis to bring in. Run "Get your deck's power level" there, then refresh here.</div>`}
+    ${(dc.only_there || []).length || (dc.only_here || []).length ? `<div class="note warn" style="margin-top:.7rem">The list on DeckCheck (${dc.count} cards) differs from this one.${dc.only_there.length ? ` Only on DeckCheck: ${dc.only_there.slice(0, 12).map(cardLink).join(", ")}${dc.only_there.length > 12 ? "…" : ""}.` : ""}${dc.only_here.length ? ` Only here: ${dc.only_here.slice(0, 12).map(cardLink).join(", ")}${dc.only_here.length > 12 ? "…" : ""}.` : ""}</div>` : ""}
+    ${(dc.considering || []).length ? `<p class="small" style="margin-top:.6rem"><b>On your DeckCheck "Considering" list:</b> ${dc.considering.slice(0, 30).map(cardLink).join(", ")}</p>` : ""}
+    ${opts.controls || ""}</div>`;
+}
+function bracketChip(b) {
+  return b ? `<div class="kpi" title="${esc(b.reasons.join(". ") + ". " + b.note)}"><b>${b.bracket} <span class="mute" style="font-size:.8rem">${b.label}</span></b><span>bracket estimate: ${esc(b.reasons[0])}</span></div>` : "";
+}
+/* chance of at least one of `hits` cards among the first 7 + turn - 1 cards of a 99-card library */
+function drawOdds(hits, turn, deck = 99) {
+  const seen = Math.min(deck, 7 + Math.max(0, turn - 1)); let miss = 1;
+  for (let i = 0; i < seen; i++) miss *= Math.max(0, deck - hits - i) / (deck - i);
+  return 1 - miss;
+}
+function oddsCalc(st) {
+  const rc = st.role_counts, groups = [["Lands", st.lands + (st.flex_lands || 0)], ["Ramp", rc.ramp], ["Card draw", rc.draw], ["Targeted removal", rc.removal], ["Board wipes", rc.wipe], ["Tutors", rc.tutor], ["Theme cards", (st.theme_cards || []).length]].filter(g => g[1] > 0);
+  return `<div class="card" style="margin-top:1rem"><h2>Draw odds</h2><p class="mute small">Chance of having drawn at least one of a group of cards by a given turn, from a 7-card hand and one draw a turn.</p>
+    <div class="row"><select id="oddsGroup" style="width:auto">${groups.map(g => `<option value="${g[1]}">${g[0]} (${g[1]})</option>`).join("")}<option value="1">One specific card (1)</option></select>
+      <label class="small" style="margin:0">or a number of cards</label><input id="oddsN" type="number" min="1" max="99" style="width:5rem" placeholder="n"></div>
+    <div id="oddsOut" style="margin-top:.6rem"></div></div>`;
+}
+function bindOdds() {
+  if (!$("#oddsGroup")) return;
+  const paint = () => { const n = +$("#oddsN").value || +$("#oddsGroup").value;
+    $("#oddsOut").innerHTML = [1, 2, 3, 4, 5, 6, 8, 10].map(t => hbar(`by turn ${t}`, drawOdds(n, t), 1, pct(drawOdds(n, t)), "var(--info)")).join(""); };
+  $("#oddsGroup").onchange = () => { $("#oddsN").value = ""; paint(); }; $("#oddsN").oninput = paint; paint();
+}
+
 function statsBlock(st) {
   const rc = st.role_counts, b = st.bench, o = st.odds;
   const colors = Object.entries(st.color_balance).map(([c, v]) =>
@@ -215,14 +254,30 @@ views.deck = async id => {
       <div class="row" style="margin-top:.7rem"><button id="saveBtn">Save changes</button></div>` : ""}
   </div>
   <div style="margin-top:1rem">${agentCard(d.agent, id)}</div>
-  <div style="margin-top:1rem">${statsBlock(st)}</div>
+  ${own ? `<div style="margin-top:1rem">${deckcheckBlock(d.deckcheck, { analysis: true, controls: "" }) || ""}<div class="card" ${d.deckcheck ? 'style="margin-top:.6rem"' : ""}>
+    ${d.deckcheck ? "" : `<h2>DeckCheck</h2><p class="mute small">Link this deck's page on deckcheck.co to bring in its Threat Index, bracket and written analysis as a second opinion, and to keep the two lists in step.</p>`}
+    <div class="row"><input id="dcUrl" class="grow" placeholder="https://deckcheck.co/app/builder/…" value="${esc(d.deck.deckcheck_url || "")}"><button id="dcSave">${d.deck.deckcheck_url ? "Refresh from DeckCheck" : "Link"}</button>
+      ${d.deckcheck && (d.deckcheck.only_there.length || d.deckcheck.only_here.length) ? `<button id="dcSync">Replace this list with DeckCheck's</button>` : ""}</div></div></div>` : ""}
+  ${d.bracket ? `<div class="card" style="margin-top:1rem"><h2>Bracket estimate</h2><div class="kpis">${bracketChip(d.bracket)}${d.deckcheck && d.deckcheck.bracket ? `<div class="kpi"><b>${d.deckcheck.bracket}</b><span>DeckCheck's bracket</span></div>` : ""}</div>
+    <ul class="small" style="margin:.6rem 0 0">${d.bracket.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul><p class="mute small">${esc(d.bracket.note)}</p></div>` : ""}
+  <div style="margin-top:1rem">${statsBlock(st)}</div>${oddsCalc(st)}
   <div style="margin-top:1rem">${swList(d.insights)}</div>
   <div class="card" style="margin-top:1rem"><h2>Cards</h2>${st.theme ? `<p class="mute small">${st.theme_cards.length} nonland cards match the theme "${esc(st.theme)}" (${pct(st.theme_share)}).</p>` : ""}
     <div class="scroll"><table><thead><tr><th>Card</th><th>Type</th><th class="num">MV</th><th>Roles</th></tr></thead><tbody>
     ${st.cards.map(c => `<tr><td>${c.qty > 1 ? c.qty + "× " : ""}${cardLink(c.name)} ${c.commander ? '<span class="tag theme">commander</span>' : ""}</td><td>${c.type}</td><td class="num">${c.type === "Land" ? "" : c.cmc}</td>
       <td>${c.roles.map(r => `<span class="tag">${r}</span>`).join("")}${c.theme ? '<span class="tag theme">theme</span>' : ""}${c.ai_weak ? '<span class="tag bad" title="Forge AI plays this card poorly">AI-weak</span>' : ""}</td></tr>`).join("")}
     </tbody></table></div></div>`;
-  bindAgent(id);
+  bindAgent(id); bindOdds();
+  if ($("#dcSave")) $("#dcSave").onclick = async () => {
+    const url = $("#dcUrl").value.trim(), enc = encodeURIComponent(id);
+    try { await api("/api/deck?id=" + enc, { method: "PUT", body: { deckcheck_url: url } });
+      if (url) await api("/api/deckcheck/refresh?id=" + enc, { method: "POST" });
+      toast(url ? "Fetched from DeckCheck." : "DeckCheck link removed."); route(); } catch (e) { toast(e.message, 7000); }
+  };
+  if ($("#dcSync")) $("#dcSync").onclick = async () => {
+    if (!confirm("Replace this deck's card list with the one on DeckCheck? Strategy, lessons and results are kept.")) return;
+    try { await api("/api/deckcheck/sync?id=" + encodeURIComponent(id), { method: "POST" }); toast("List updated from DeckCheck."); route(); } catch (e) { toast(e.message, 7000); }
+  };
   $("#testBtn").onclick = () => { setPrimary(id); location.hash = "simulate"; };
   $("#oppBtn").onclick = () => { addOpp(id); toast("Added to opponents."); };
   if (!own) $("#copyBtn").onclick = async () => { const c = await api("/api/deck/copy?id=" + encodeURIComponent(id), { method: "POST" }); location.hash = "deck=" + encodeURIComponent(c.deck.id); };
@@ -779,9 +834,10 @@ views.all = async id => {
       <p class="mute small" style="margin-top:.7rem">Every number on this page is added up from the same saved runs. Win rates and card numbers cover every game the deck has sat in under the filters above; matchups, game length, hand numbers, replays and reviews come from the runs where it was the deck under test. Deleting a run under Results removes it from here. If the list changed between runs, the versions are mixed together.</p>
       <div style="margin-top:1rem">${agentCard(d.agent, id, true)}</div>`,
     recs: () => {
+      if (!L && d.deckcheck) return deckcheckBlock(d.deckcheck, { analysis: true, open: true });
       if (!L) return '<div class="card"><p class="mute">No recommendations yet. Run this deck as the tested deck.</p></div>';
       const c = L.combos, cuts = L.cuts || [], adds = L.adds || [];
-      return recNote + `<div class="grid g2">
+      return recNote + (d.deckcheck ? `<div style="margin-bottom:1rem">${deckcheckBlock(d.deckcheck, { analysis: true })}</div>` : "") + `<div class="grid g2">
       <div class="card"><h2>Suggested cuts</h2>${cuts.length ? cuts.map(x => `<div class="sw w"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span></b><span class="mute small">${esc(x.reasons.join("; "))}</span></div></div>`).join("") : '<p class="mute">No clear cuts found.</p>'}</div>
       <div class="card"><h2>Suggested additions</h2>${adds.length ? Object.entries(adds.reduce((a, x) => ((a[x.reason] = a[x.reason] || []).push(x), a), {})).map(([reason, xs]) => `<h3>${esc(reason)}</h3>` + xs.map(x =>
         `<div class="sw s"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span>${x.theme ? ' <span class="tag theme">theme</span>' : ""}</b><span class="mute small">${esc(x.type)}${x.note ? " · " + esc(x.note) : ""}${x.forge ? "" : " · not in Forge"}</span></div></div>`).join("")).join("") : `<p class="mute">${L.run ? "No additions suggested." : "Run it as the tested deck to get additions."}</p>`}</div></div>
@@ -795,7 +851,7 @@ views.all = async id => {
       <div class="card"><h2>Win rate by opponent at the table</h2>${opp.length > 24 ? `<p class="mute small">Showing the 12 toughest and 12 easiest of the ${opp.length} opponents it has met.</p>` : ""}
         ${(opp.length > 24 ? opp.slice(0, 12).concat(opp.slice(-12)) : opp).map(o => hbar(esc(o.name), o.wins / o.games, 1, pct(o.wins / o.games), o.wins / o.games >= fair ? "var(--good)" : "var(--bad)") + `<div class="mute small" style="margin:-.2rem 0 .4rem">${o.wins} wins in ${o.games} games</div>`).join("") || '<p class="mute">No opponent data.</p>'}</div>
       <div class="card"><h2>Who won when it lost</h2>${lost.length ? lost.map(([n, v]) => hbar(esc(n), v, lostMax, v, "var(--info)")).join("") : '<p class="mute">It never lost.</p>'}</div></div>`,
-    stats: () => d.stats ? statsBlock(d.stats) : '<div class="card"><p class="mute">The decklist is no longer saved, so there are no deck stats.</p></div>',
+    stats: () => d.stats ? (d.bracket ? `<div class="card" style="margin-bottom:1rem"><h2>Bracket estimate</h2><div class="kpis">${bracketChip(d.bracket)}${d.deckcheck && d.deckcheck.bracket ? `<div class="kpi"><b>${d.deckcheck.bracket}</b><span>DeckCheck's bracket</span></div>` : ""}</div><ul class="small" style="margin:.6rem 0 0">${d.bracket.reasons.map(r => `<li>${esc(r)}</li>`).join("")}</ul></div>` : "") + statsBlock(d.stats) + oddsCalc(d.stats) : '<div class="card"><p class="mute">The decklist is no longer saved, so there are no deck stats.</p></div>',
     cards: () => {
       const rows = d.cards.slice(); const { key, dir } = S.csort || (S.csort = { key: "impact", dir: -1 });
       rows.sort((x, y) => key === "name" ? dir * x.name.localeCompare(y.name) : dir * ((x[key] ?? -9) - (y[key] ?? -9)));
@@ -820,7 +876,7 @@ views.all = async id => {
       <div class="card" style="margin-top:1rem"><h2>This deck's lessons</h2><p class="mute small">The pilot reads these before every game. Edit them on the <a href="#deck=${encodeURIComponent(id)}">deck page</a>.</p><div class="md small">${md((d.agent && d.agent.lessons) || "Nothing yet.")}</div></div>`; },
     ai: () => `<div class="card"><h2>AI analysis ${L.ai_model ? `<span class="mute small">${esc(L.ai_model)}</span>` : ""}</h2>${aiNote}${L.ai ? `<div class="md">${md(L.ai)}</div>` : `<div class="note err">The AI call failed: ${esc(L.ai_error)}</div>`}</div>`,
   };
-  const show = () => { $("#aBody").innerHTML = tabs[cur](); };
+  const show = () => { $("#aBody").innerHTML = tabs[cur](); bindOdds(); };
   $("#aTabs").onclick = e => { if (e.target.dataset.t) { stopReplay(); cur = S.cTab = e.target.dataset.t; $$("#aTabs button").forEach(x => x.classList.toggle("on", x === e.target)); show(); } };
   const markRp = (run, n) => $$("#rpList button").forEach(x => x.classList.toggle("on", x.dataset.run === run && +x.dataset.rp === n));
   $("#aBody").onclick = async e => {

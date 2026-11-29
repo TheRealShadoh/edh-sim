@@ -20,6 +20,8 @@ SYSTEM = (
     " never recommend adding a card that would create an "
     "infinite combo at or under the owner's combo-size limit; pair each addition with a named cut so the "
     "deck stays at 100 cards; say plainly when the sample size is too small to trust a number. "
+    "When deckcheck_second_opinion is present, treat it as an outside reviewer's read: use its weaknesses and key cards as ideas, "
+    "check them against the simulation record, and say briefly where the two agree or disagree. "
     "When all_runs_record is present it is the deck's whole history across every saved run: base the verdict, "
     "strengths, weaknesses and cuts on it, state how many games it covers, and mention this run only where it differs. "
     "Be direct and concise: under 600 words."
@@ -120,6 +122,16 @@ def analyse(report: dict, pooled: dict | None = None) -> str:
         "combo_rule_violations": [v["cards"] for v in report["combos"].get("violations", [])],
         "do_not_add": list(report["combos"].get("blocked_adds", {}).keys()),
     }
+    try:
+        from . import deckcheck, decks as _decks
+        dk = _decks.get_deck(report.get("deck_id") or "")
+        dc = deckcheck.for_ai(dk) if dk else None
+        if dc:
+            payload["deckcheck_second_opinion"] = dc
+    except Exception:
+        pass
+    if report.get("bracket"):
+        payload["bracket_estimate"] = {k: report["bracket"][k] for k in ("bracket", "label", "reasons")}
     if pooled:
         ps, b = pooled["sim"], pooled["basis"]
         rated = sorted(((n, v) for n, v in ps["cards"].items() if v.get("impact") is not None), key=lambda t: -t[1]["impact"])

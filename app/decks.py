@@ -119,6 +119,12 @@ def import_url(url: str) -> dict:
     u = urlparse(url.strip())
     host = u.netloc.lower().replace("www.", "")
     path = u.path.rstrip("/")
+    if "deckcheck.co" in host:
+        from . import deckcheck
+        d = deckcheck.fetch(url)
+        if not d["cards"]:
+            raise ValueError("DeckCheck returned an empty list for that link.")
+        return {"name": d["name"], "commanders": d["commanders"], "cards": d["cards"], "source": url, "deckcheck_url": d["url"]}
     if "archidekt.com" in host:
         m = re.search(r"/decks/(\d+)", path)
         if not m:

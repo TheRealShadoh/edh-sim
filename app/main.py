@@ -5,7 +5,7 @@ from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
 
-from . import agent, analysis, art, autofill, cards, compiled, config, decks, forge, gather, history, jobs, llm, pilot
+from . import agent, analysis, art, autofill, brackets, cards, compiled, config, deckcheck, decks, forge, gather, history, jobs, llm, pilot
 
 app = FastAPI(title="EDH Deck Simulator")
 
@@ -51,6 +51,11 @@ def create_deck(body: dict = Body(...)):
     d["theme"] = body.get("theme", "")
     d["strategy"] = body.get("strategy", "")
     saved = decks.save_deck(d)
+    if saved.get("deckcheck_url"):
+        try:
+            deckcheck.refresh(saved["id"], saved["deckcheck_url"])
+        except Exception:
+            pass
     if d["strategy"] or d["theme"]:
         agent.save(saved["id"], saved["name"], strategy=d["strategy"], theme=d["theme"])
     return deck_detail(saved["id"])
@@ -65,7 +70,8 @@ def deck_detail(id: str, theme: str | None = None):
     stats = analysis.deck_stats(res, theme if theme is not None else d.get("theme", ""))
     legends = [e["name"] for e in res["entries"]
                if "Legendary" in e["card"]["supertypes"] and ("Creature" in e["card"]["types"] or "can be your commander" in e["card"]["oracle"].lower())]
-    return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon", "commander_face")},
+    return {"deck": {k: d.get(k) for k in ("id", "name", "commanders", "theme", "strategy", "source", "precon", "commander_face", "deckcheck_url")},
+            "deckcheck": deckcheck.view(d), "bracket": brackets.estimate(res, allow_network=config.ALLOW_NETWORK),
             "two_sided": [e["name"] for e in res["entries"] if e["commander"] and "\n//\n" in (e["card"].get("oracle") or "")],
             "stats": stats, "legends": legends, "agent": _agent_view(id, d),
             "insights": analysis.insights(stats, None),
@@ -119,9 +125,11 @@ def update_deck(id: str, body: dict = Body(...)):
         d["cards"] = parsed["cards"]
         if parsed["commanders"]:
             d["commanders"] = parsed["commanders"]
-    for k in ("name", "theme", "strategy", "commander_face"):
+    for k in ("name", "theme", "strategy", "commander_face", "deckcheck_url"):
         if k in body:
             d[k] = body[k]
+    if "deckcheck_url" in body and not (body["deckcheck_url"] or "").strip():
+        deckcheck.forget(d["id"])
     if "commanders" in body:
         d["commanders"] = [c for c in body["commanders"] if c]
     decks.save_deck(d)
@@ -227,7 +235,46 @@ def compiled_deck(id: str, engines: str = "real", role: str = "all"):
         raise HTTPException(404, "No runs for that deck yet")
     dk = decks.get_deck(id)
     d["agent"] = _agent_view(id, dk) if dk else None
+    d["deckcheck"] = deckcheck.view(dk) if dk else None
+    try:
+        res = decks.resolve(dk) if dk else None
+        d["bracket"] = brackets.estimate(res, (d.get("latest") or {}).get("combos"), allow_network=config.ALLOW_NETWORK) if res else None
+    except Exception:
+        d["bracket"] = None
     return d
+
+
+@app.post("/api/deckcheck/refresh")
+def deckcheck_refresh(id: str):
+    """Fetch DeckCheck's current view of a deck (its list, and its Threat Index scan if one has been run there)."""
+    d = decks.get_deck(id)
+    if not d or not (d.get("deckcheck_url") or "").strip():
+        raise HTTPException(400, "Add this deck's DeckCheck link first.")
+    try:
+        deckcheck.refresh(id, d["deckcheck_url"], force=True)
+    except ValueError as ex:
+        raise HTTPException(400, str(ex))
+    return deckcheck.view(d)
+
+
+@app.post("/api/deckcheck/sync")
+def deckcheck_sync(id: str):
+    """Replace this deck's list with the one on DeckCheck. Strategy, theme, lessons and results stay."""
+    d = decks.get_deck(id)
+    if not d or d.get("precon") or not (d.get("deckcheck_url") or "").strip():
+        raise HTTPException(400, "Add this deck's DeckCheck link first.")
+    try:
+        dc = deckcheck.refresh(id, d["deckcheck_url"], force=True)
+    except ValueError as ex:
+        raise HTTPException(400, str(ex))
+    if not dc.get("cards"):
+        raise HTTPException(400, "DeckCheck returned an empty list.")
+    raw = decks._get_deck(id)
+    raw["cards"] = dc["cards"]
+    if dc.get("commanders"):
+        raw["commanders"] = dc["commanders"]
+    decks.save_deck(raw)
+    return deck_detail(id)
 
 
 @app.get("/api/gather")

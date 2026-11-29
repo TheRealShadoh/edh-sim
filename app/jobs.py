@@ -588,6 +588,19 @@ def _execute(run: dict):
                 elif row["role"] in ("win", "key") and n >= 20 and row["cast_rate"] < 0.15:
                     ins["weaknesses"].append({"title": f"The plan rarely finds {row['name']}",
                                               "detail": f"Cast in only {round(row['cast_rate']*100)}% of games. More tutors or card draw would get it there more often."})
+        # DeckCheck as a second opinion, when the deck has a DeckCheck link (one cached request, refreshed at most twice a day)
+        dc_view = None
+        try:
+            from . import brackets, deckcheck
+            if (hero_deck.get("deckcheck_url") or "").strip() and config.ALLOW_NETWORK:
+                try:
+                    deckcheck.refresh(hero_deck["id"], hero_deck["deckcheck_url"])
+                except ValueError as ex:
+                    notes.append(f"DeckCheck: {ex}")
+            dc_view = deckcheck.view(hero_deck)
+            ins["weaknesses"] += deckcheck.insights(hero_deck)
+        except Exception:
+            pass
         if lim["violations"]:
             ins["weaknesses"].insert(0, {"title": f"{len(lim['violations'])} infinite combo(s) break your {combo_max}-card rule",
                                          "detail": "; ".join(" + ".join(v["cards"]) for v in lim["violations"][:4])})
@@ -604,7 +617,8 @@ def _execute(run: dict):
                   "opp_pilots": [{"deck": n, "decisions": sum(s["calls"] for s in run["_opp_sessions"] if s["deck_name"] == n),
                                   "overrides": sum(s["overrides"] for s in run["_opp_sessions"] if s["deck_name"] == n)}
                                  for n in sorted({s["deck_name"] for s in run["_opp_sessions"]})], "pilot": pilot_report, "insights": ins, "cuts": cuts, "adds": adds,
-                  "combos": combo_report, "notes": notes, "ai": None, "ai_error": None,
+                  "combos": combo_report, "notes": notes, "ai": None, "ai_error": None, "deckcheck": dc_view,
+                  "bracket": _bracket(hero_res, combo_report),
                   "opponents": [r["deck"]["name"] for r in opp_res] if not random_opps else [],
                   "random_opponents": len(opp_res) if random_opps else 0, "engine": engine, "pod_size": pod,
                   "replays": [{"n": i, "engine": x["engine"], "won": x["won"], "rounds": x["rounds"],
@@ -698,6 +712,14 @@ def replay(run_id: str, n: int) -> dict | None:
             return None
         items = json.loads(p.read_text("utf-8"))
     return items[n] if 0 <= n < len(items) else None
+
+
+def _bracket(res: dict, combo_report: dict | None) -> dict | None:
+    try:
+        from . import brackets
+        return brackets.estimate(res, combo_report, allow_network=config.ALLOW_NETWORK)
+    except Exception:
+        return None
 
 
 def history() -> list[dict]:
