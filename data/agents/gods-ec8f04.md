@@ -27,32 +27,6 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Use your early ramp cards (Domri Rade, Gilded Lotus) to accelerate token creation, not just mana.
 - Cast Tergrid early for menace and board control.
 - Cast Toralf early; it provides board presence and mana.
-- Use Rings of Brighthearth to copy Bridge triggers and multiply token creation.
-- Cast Decimate early to clear aggressive token decks before they can swarm.
-- Use The World Tree as soon as possible for accelerated God deployment.
-- Use Erebos, God of the Dead activations only when you can afford the mana.
-- Cast ramp spells (e.g., Commander's Sphere) on turn 1 when possible.
-- Play Path to the World Tree as soon as possible for early ramp.
-- Use Xenagos, God of Revels early to accelerate creature threats.
-- Cast The Prismatic Bridge before opponents can build token armies.
-- Use early low‑cost planeswalkers like Ajani to protect your creatures before they become targets.
-- Cast land drops each turn; missing a land quickly limits your ability to ramp.
-- Prioritize casting Kaldring, the Rimestaff before using Valki.
-- Use Valki’s ability only after securing enough mana.
-- Keep a mana artifact like Arcane Signet for consistent ramp.
-- Play your Gods early; they are the core win condition.
-- Play Chromatic Lantern only after you have enough mana sources.
-- Use Birgi only when you can discard a non‑creature spell.
-- Prioritize mana rocks over creatures to reach Bridge faster.
-- Use Tamiyo, Field Researcher early to control opponent's board.
-- Prioritize early land drops over static mana rocks like Chromatic Lantern.
-- Use Toralf, God of Fury’s ability immediately to gain combat advantage.
-- Deploy The Prismatic Bridge before round 6 to accelerate threats.
-- Bridge must be cast early; delay gives opponents time to kill you.
-- Play early ramp spells like Feed the Serpent to accelerate mana.
-- Use your Gods' abilities promptly to generate board advantage.
-- Cast Alrund early for card draw and Bridge synergy.
-- Activate Basalt Monolith only when you can spend the mana.
 - Play early ramp cards like Cultivate instead of casting low-impact creatures.
 - Cast gods when you have board control to avoid being overwhelmed.
 - Play The World Tree early to unlock its god‑ramping ability.
@@ -147,12 +121,15 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - AI pilot: 81 wins in 640 games (13%)
 - Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Keranos, God of Storms (+13 pts), Thraximundar (+15 pts), Kaya the Inexorable (+13 pts)
 - Worst cards (real games): The Ringhart Crest (-15 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-14 pts), Rings of Brighthearth (-8 pts)
+- Play Unexpected Results before any mana‑generating artifact to keep mana free.
+- Activate Grim Monolith only after you have a spell to cast with the generated mana.
+- Use Dreadbore on opponent’s threats, never on your own tokens.
 
 ## Track record
 
-- Runs: 44 as the tested deck, 85 as an opponent
-- AI pilot: 82 wins in 645 games (13%)
+- Runs: 44 as the tested deck, 86 as an opponent
+- AI pilot: 82 wins in 647 games (13%)
 - Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Thraximundar (+15 pts), Keranos, God of Storms (+14 pts), Kaya the Inexorable (+13 pts)
-- Worst cards (real games): The Ringhart Crest (-16 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Rings of Brighthearth (-8 pts)
+- Worst cards (real games): The Ringhart Crest (-15 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Rings of Brighthearth (-8 pts)
 
-_Updated 2026-11-29 21:56._
+_Updated 2026-11-29 22:04._
