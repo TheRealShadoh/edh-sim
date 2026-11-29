@@ -6,17 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the deck owner's stated strategy before using generic “good stuff” plays.
-- Ramp and draw early; maintain a smooth mana curve, then use low‑cost accelerators responsibly.
-- Play a land each turn, respecting color identity and a stable mana curve.
-- Prioritize cheap early creatures, flyers, or token generators to establish board presence.
-- Use token generators with sacrifice outlets and Skullclamp for draw; ensure anthem/damage effects are safe.
-- Cast draw spells when behind or facing threats, before playing non‑essential cards.
-- Deploy board control—removal and disruption—before playing large finishers to secure advantage.
-- Time ETB‑triggered creatures for maximum impact; use mana doublers before casting expensive spells.
-- Attack with tokens only after opponent’s board is weakened; monitor token counts for anthem activation.
-- Use equipment only when a legal creature is present to attach.
-- Maintain board presence; retaliate against token clears to avoid losing advantage.
-- Keep at least one mana accelerator active for consistent ramp throughout the game.
-- Cast low‑cost removal before high‑cost threats to keep opponents in check.
-- Maintain mana flexibility; avoid spending on cards that don’t advance your win condition.
+- Early ramp and card draw, maintain a smooth mana curve, then execute the deck's strategy.
+- Prioritize cheap early creatures, flyers, and token generators for board presence.
+- Use token generators with sacrifice outlets; ensure anthem effects are active before pumping.
+- Low‑cost removal must be used before high‑cost threats, focusing on non‑artifacts.
+- Use mana doublers only before casting expensive spells.
+- Play a land each turn; keep mana flexible and balanced to avoid cliffs.
+- Equip weapons only when a legal creature is present.
+- Use cheap artifact creatures before cost‑reduction tools; never tap mana rocks for illegal targets.
+- Scry whenever possible to improve draw quality.
+- Attack with tokens only after opponent's board weakens; monitor token count for anthem.
+- Cast draw spells like Rishkar's Expertise before combat.
+- When behind, ramp before creatures; draw cards to avoid running out of options.

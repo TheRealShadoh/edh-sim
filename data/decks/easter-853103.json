@@ -13,6 +13,10 @@
    "qty": 2
   },
   {
+   "name": "Verdant Sun's Avatar",
+   "qty": 1
+  },
+  {
    "name": "Plains",
    "qty": 2
   },
@@ -376,5 +380,6 @@
  "source": "https://moxfield.com/decks/cL4qykQYukeswv-aX6Ne9A",
  "theme": "",
  "id": "easter-853103",
- "created": 1795814862
+ "created": 1795814862,
+ "strategy": ""
 }

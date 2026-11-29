@@ -32,15 +32,11 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Use The World Tree as soon as possible for accelerated God deployment.
 - Use Erebos, God of the Dead activations only when you can afford the mana.
 - Cast ramp spells (e.g., Commander's Sphere) on turn 1 when possible.
-- Play lands before casting expensive spells like The Prismatic Bridge.
 - Play Path to the World Tree as soon as possible for early ramp.
 - Use Xenagos, God of Revels early to accelerate creature threats.
 - Cast The Prismatic Bridge before opponents can build token armies.
 - Use early low‑cost planeswalkers like Ajani to protect your creatures before they become targets.
 - Cast land drops each turn; missing a land quickly limits your ability to ramp.
-- Play lands before casting spells to avoid wasting mana.
-- Play land drops each turn; the log shows no missed land plays.
-- Play a land each turn; the deck’s early ramp is crucial.
 - Prioritize casting Kaldring, the Rimestaff before using Valki.
 - Use Valki’s ability only after securing enough mana.
 - Keep a mana artifact like Arcane Signet for consistent ramp.
@@ -57,41 +53,27 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Use your Gods' abilities promptly to generate board advantage.
 - Cast Alrund early for card draw and Bridge synergy.
 - Activate Basalt Monolith only when you can spend the mana.
-- Play a land each turn to avoid mana shortages.
 - Play early ramp cards like Cultivate instead of casting low-impact creatures.
-- Use The Prismatic Bridge only when you have a creature to protect.
 - Cast gods when you have board control to avoid being overwhelmed.
 - Play The World Tree early to unlock its god‑ramping ability.
 - Use token generators before activating Prismatic Bridge.
-- Cast ramp artifacts (e.g., Arcane Signet) only when no immediate board impact is possible.
 - Play early ramp (Jorn, God of Winter) before high‑cost threats.
-- Use land drops strategically to enable immediate casting of key spells.
 - Cast removal (Assassin's Trophy) when a dangerous creature is on the battlefield.
 - Ramp to The Prismatic Bridge ASAP; early Gilded Lotus or similar should fund it.
 - Use Bridge each upkeep; never skip a trigger.
-- Maintain a balanced mana base to avoid land flooding.
-- Play basic lands early to protect dual lands.
 - Use low-cost removal (Dreadbore) before sorcery removal (Crippling Fear).
 - Target permanent threats with control spells, not temporary tokens.
-- Play lands before any mana artifacts to avoid early mana starvation.
-- Cast The Prismatic Bridge early; it is the core win condition.
 - Use Valki, God of Lies' exile ability on a powerful opponent creature.
 - Play Kolvori early to secure mana for The Prismatic Bridge.
 - Use Basalt Monolith responsibly; charge it before casting big spells.
-- Cast The Prismatic Bridge at the first safe opportunity.
-- Play lands before casting creatures to avoid early mana starvation.
 - Use Gilded Lotus only after you have a solid mana base.
-- Cast The Prismatic Bridge as soon as you can afford it.
 - Ramp early: The World Tree, Toralf's Hammer, and mana rocks should be prioritized.
-- Use The Prismatic Bridge only after you have enough mana to cast the threats it produces.
 - Play your own tokens before equipping them; equip only on creatures that will stay on the battlefield.
 - Play early lands that match your mana colors to enable Birgi and Heliod.
 - Use Tergrid's Lantern only after you have a creature to sacrifice.
-- Cast The Prismatic Bridge before opponents can build large boards.
 - Play Path to the World Tree’s land‑fetch ability early to accelerate mana.
 - Prioritize casting The Prismatic Bridge before turn 5 to start flipping.
 - Use Gilded Lotus only when you can cast a high‑cost spell immediately.
-- Prioritize early ramp (Grim Monolith) to enable Bridge.
 - Cast The Prismatic Bridge as soon as possible.
 - Use god abilities (e.g., Xenagos, Birgi) to amplify board presence.
 - Play Mana Vault responsibly; use its charge ability before casting big spells.
@@ -124,12 +106,30 @@ _Read from the strategy by the linked AI on 2026-11-29._
 - Play Chromatic Lantern before any Bridge activation to secure mana fixing.
 - Cast The Prismatic Bridge before any combat to maximize its early impact.
 - Use early ramp spells (e.g., Arcane Signet, Darksteel Ingot) to accelerate Bridge deployment.
+- Play lands each turn; early ramp is crucial for Esika, God of the Tree.
+- Use token generators (e.g., The Ringhart Crest) early to build board.
+- Cast your commander quickly; delaying Esika loses the game.
+- Play The Prismatic Bridge early; it’s the core win condition.
+- Use Rings of Brighthearth only when you can copy a beneficial spell.
+- Cast Path to the World Tree before opponents can attack heavily.
+- Cast Prismatic Bridge early to enable the flip mechanic.
+- Use ramp or token generators before playing high-cost gods.
+- Play creatures before using planeswalkers to avoid board emptiness.
+- Play The World Tree early to enable ramp and Bridge casting.
+- Use Heliod and Purphoros only after securing mana base.
+- Cast The Prismatic Bridge on turn 2 if possible to flip early.
+- Play The World Tree early to establish ramp.
+- Use Gilded Lotus before it can be destroyed.
+- Activate Grim Monolith before casting Bridge for extra mana.
+- Ramp safely early; avoid casting Grim Monolith when removal is available.
+- Play Thassa before creating tokens to maximize card draw.
+- Use Bridge only after you have enough mana to protect it.
 
 ## Track record
 
-- Runs: 42 as the tested deck, 84 as an opponent
-- AI pilot: 81 wins in 630 games (13%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Thraximundar (+15 pts), Keranos, God of Storms (+13 pts), Kaya the Inexorable (+13 pts)
-- Worst cards (real games): The Ringhart Crest (-16 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-15 pts), Hakka, Whispering Raven (-11 pts)
+- Runs: 43 as the tested deck, 85 as an opponent
+- AI pilot: 81 wins in 640 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+20 pts), Keranos, God of Storms (+13 pts), Thraximundar (+15 pts), Kaya the Inexorable (+13 pts)
+- Worst cards (real games): The Ringhart Crest (-15 pts), Artifact Mutation (-12 pts), Mana Vault (-10 pts), Toralf's Hammer (-14 pts), Rings of Brighthearth (-8 pts)
 
-_Updated 2026-11-29 20:58._
+_Updated 2026-11-29 21:41._
