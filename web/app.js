@@ -971,15 +971,17 @@ views.report = async id => {
 /* ------------------------------------------------------------------ deck results index */
 views.dresults = async () => {
   await loadBase();
-  const h = await api("/api/history/decks?engines=all");
-  const rec = Object.fromEntries(h.decks.map(x => [x.deck_id, x]));
+  // Same numbers as each deck's page opens with: real games (Forge and AI pilot). Fast-model-only decks say so.
+  const [hr, ha] = await Promise.all([api("/api/history/decks?engines=real"), api("/api/history/decks?engines=all")]);
+  const rec = Object.fromEntries(ha.decks.map(x => [x.deck_id, { ...x, fastOnly: true }]));
+  hr.decks.forEach(x => { if (x.games) rec[x.deck_id] = { ...x, fastOnly: false, last_run: (rec[x.deck_id] || x).last_run }; });
   const row = d => { const r = rec[d.id];
     return `<a class="item" href="#all=${encodeURIComponent(d.id)}" style="text-decoration:none;color:inherit"><div class="grow"><div class="t">${esc(d.name)}${d.set ? ` <span class="mute small">${esc(d.set)} ${d.year || ""}</span>` : ""}</div>
       <div class="mute small">${esc((d.commanders || []).join(" + ") || "no commander set")}${d.theme ? " · " + esc(d.theme.length > 60 ? d.theme.slice(0, 58) + "…" : d.theme) : ""}</div></div>
-      ${r ? `<div class="right small"><b>${pct(r.win_rate, 1)}</b> win rate<div class="mute">${r.games.toLocaleString()} games · ${r.runs_hero} tested, ${r.runs_opp} as opponent</div></div>` : '<div class="right mute small">no runs yet</div>'}</a>`; };
+      ${r ? `<div class="right small"><b>${pct(r.win_rate, 1)}</b> win rate<div class="mute">${r.games.toLocaleString()} ${r.fastOnly ? "fast-model games" : "real games"} · ${r.runs_hero} tested, ${r.runs_opp} as opponent</div></div>` : '<div class="right mute small">no runs yet</div>'}</a>`; };
   const match = (d, q) => !q || (d.name + " " + (d.commanders || []).join(" ") + " " + (d.theme || "") + " " + (d.set || "") + " " + (d.year || "")).toLowerCase().includes(q);
   const sortRuns = xs => xs.slice().sort((a, b) => ((rec[b.id] || {}).last_run || 0) - ((rec[a.id] || {}).last_run || 0));
-  app.innerHTML = pagehead("Deck results", "Open any deck to see every run it has played in: win rate, recommendations, matchups, card performance, replays and reviews.") + `
+  app.innerHTML = pagehead("Deck results", "Open any deck to see every run it has played in. Win rates here count real games (Forge and AI pilot), the same as each deck's page opens with; a deck with only fast-model games shows those and says so.") + `
   <div class="row" style="margin-bottom:1rem"><input id="drSearch" type="search" class="grow" placeholder="Search decks by name, commander, theme or set" value="${esc(S.drQ || "")}"><label class="small" style="margin:0;white-space:nowrap"><input type="checkbox" id="drPlayed" ${S.drPlayed ? "checked" : ""} style="width:auto"> only decks with runs</label></div>
   <div class="grid g2"><div class="card"><h2>My decks <span class="mute small" id="drN1"></span></h2><div class="list" id="drMine"></div></div>
     <div class="card"><h2>Precons <span class="mute small" id="drN2"></span></h2><div class="list scroll" id="drPre" style="max-height:70vh"></div></div></div>`;
