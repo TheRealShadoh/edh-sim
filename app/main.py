@@ -42,12 +42,23 @@ def create_deck(body: dict = Body(...)):
         raise HTTPException(502, f"Couldn't fetch that link ({type(ex).__name__}). Try pasting the exported list instead.")
     if not d["cards"]:
         raise HTTPException(400, "No cards were found in that list.")
+    try:
+        typed = decks.split_commanders(body.get("commander") or "")
+        if typed:                                   # the commander field wins over anything marked in the list
+            d["commanders"] = typed
+            have = {c["name"].split(" // ")[0].lower() for c in d["cards"]}
+            d["cards"] = [{"name": n, "qty": 1} for n in typed if n.split(" // ")[0].lower() not in have] + d["cards"]
+        if d.get("commanders"):
+            d["commanders"] = decks.check_commanders(d["commanders"])
+        else:
+            d["commanders"] = decks.guess_commander(d)
+    except ValueError as ex:
+        raise HTTPException(400, str(ex))
+    generic = (d.get("name") or "").strip().lower() in ("", "untitled deck", "deck", "pasted deck", "my deck", "new deck")
     if body.get("name"):
         d["name"] = body["name"]
-    elif not d.get("name") and d.get("commanders"):
-        d["name"] = d["commanders"][0]
-    if body.get("commander"):
-        d["commanders"] = [body["commander"]]
+    elif generic and d.get("commanders"):
+        d["name"] = " and ".join(c.split(" // ")[0].split(",")[0] for c in d["commanders"])
     d["theme"] = body.get("theme", "")
     d["strategy"] = body.get("strategy", "")
     saved = decks.save_deck(d)

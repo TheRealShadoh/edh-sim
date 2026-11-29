@@ -21,8 +21,9 @@ LINE_RE = re.compile(r"^(?:(\d+)\s*[xX]?\s+)?(.+?)$")
 
 def _clean_name(raw: str) -> tuple[str, bool]:
     """Strip set codes, collector numbers, foil marks and tags. Returns (name, is_commander_tag)."""
-    is_cmdr = bool(re.search(r"\*CMDR\*|\[COMMANDER|#!?Commander|\bCommander\{top\}", raw, re.I))
+    is_cmdr = bool(re.search(r"\*CMDR\*|\[COMMANDER|#!?Commander|\bCommander\{top\}|\((?:commander|cmdr)\)", raw, re.I))
     s = raw.split("|")[0]                       # Forge "Name|SET|1"
+    s = re.sub(r"\s*\((?:commander|cmdr)\)", "", s, flags=re.I)   # "Atla Palani, Nest Tender (Commander)"
     s = re.sub(r"(?<=\w)\+\s*$", "", s.strip())  # Forge foil mark: "Atraxa, Praetors' Voice+|C16"
     s = re.sub(r"\s#.*$", "", s)                # deckstats tags
     s = re.sub(r"\*[A-Z]+\*", "", s)            # *F*, *CMDR*
@@ -90,6 +91,48 @@ def parse_text(text: str) -> dict:
     for n, q, _ in entries:
         merged[n] = merged.get(n, 0) + q
     return {"name": name, "commanders": commanders, "cards": [{"name": n, "qty": q} for n, q in merged.items()]}
+
+
+def split_commanders(text: str) -> list[str]:
+    """Commander names typed in a field: one per line, or two joined by ' + ', ' & ' or ' / '."""
+    parts = re.split(r"\n|\s\+\s|\s&\s|;|\s/\s", (text or "").replace("\r", ""))
+    out = []
+    for p in parts:
+        n, _ = _clean_name(re.sub(r"^\d+\s*[xX]?\s+", "", p.strip()))
+        if n and n not in out:
+            out.append(n)
+    return out
+
+
+def check_commanders(names: list[str]) -> list[str]:
+    """Validate a deck's commanders and return their card names as the card data spells them.
+    One commander is always fine. Two need to be a legal pair: both Partner, a matching 'Partner with' pair,
+    both Friends forever, 'Choose a Background' with a Background, or a Doctor with a Doctor's companion."""
+    if len(names) > 2:
+        raise ValueError(f"{len(names)} cards are marked as commander ({', '.join(names)}). A deck has one, or two that pair.")
+    found, missing = cards.lookup(names)
+    if missing:
+        raise ValueError(f"Commander not recognised: {', '.join(missing)}. Check the spelling.")
+    if len(names) < 2:
+        return names
+    a, b = found[names[0]], found[names[1]]
+
+    def has(c, kw):
+        return kw in (c.get("keywords") or []) or kw.lower() in (c.get("oracle") or "").lower()
+
+    def doctor(c):
+        return "Doctor" in (c.get("subtypes") or []) and "Lord" in (c.get("subtypes") or [])
+    ok = ((("Partner" in (a.get("keywords") or [])) and ("Partner" in (b.get("keywords") or [])))
+          or (has(a, "Partner with") and has(b, "Partner with") and names[1].split(",")[0].lower() in (a.get("oracle") or "").lower())
+          or (has(a, "Friends forever") and has(b, "Friends forever"))
+          or (has(a, "Choose a Background") and "Background" in (b.get("subtypes") or []))
+          or (has(b, "Choose a Background") and "Background" in (a.get("subtypes") or []))
+          or (has(a, "Doctor's companion") and doctor(b)) or (has(b, "Doctor's companion") and doctor(a)))
+    if not ok:
+        raise ValueError(f"{names[0]} and {names[1]} are both marked as commander, but they can't share the command zone: "
+                         "two commanders need Partner (or a matching Partner with, Friends forever, a Background, or a Doctor and companion). "
+                         "Mark only one as the commander.")
+    return names
 
 
 def guess_commander(deck: dict) -> list[str]:

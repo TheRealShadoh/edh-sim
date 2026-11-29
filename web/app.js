@@ -251,6 +251,7 @@ views.decks = async () => {
     <div class="card"><h2>Add a deck</h2>
       <div class="tabs" id="addTabs"><button class="on" data-t="paste">Paste list</button><button data-t="file">Upload file</button><button data-t="link">From a link</button></div>
       <div id="addBody"></div>
+      <label>Commander <span class="mute">(optional: paste the name; for two partners put one per line or join with " + ")</span></label><input id="dCmd" placeholder="Read from the list if a card is marked (Commander), *CMDR* or sits under a Commander heading">
       <div class="cols2"><div><label>Deck name (optional)</label><input id="dName" placeholder="Taken from the commander if blank"></div>
       <div><label>Theme (optional)</label><input id="dTheme" placeholder="e.g. dragons, +1/+1 counters, artifacts"></div></div>
       <label>Strategy (optional)</label><textarea id="dStrat" class="prose" placeholder="How the deck wants to play, in your own words. e.g. Make eggs and changelings, get them sacrificed or killed so Atla Palani flips them into big creatures. If it finds Primal Surge, cast it and win that way."></textarea>
@@ -275,7 +276,7 @@ views.decks = async () => {
   body();
   $("#addTabs").onclick = e => { if (e.target.dataset.t) { tab = e.target.dataset.t; $$("#addTabs button").forEach(b => b.classList.toggle("on", b === e.target)); body(); } };
   $("#addBtn").onclick = async () => {
-    const payload = { name: $("#dName").value.trim(), theme: $("#dTheme").value.trim(), strategy: $("#dStrat").value.trim() };
+    const payload = { name: $("#dName").value.trim(), commander: $("#dCmd").value.trim(), theme: $("#dTheme").value.trim(), strategy: $("#dStrat").value.trim() };
     if (tab === "paste") payload.text = $("#dText").value;
     else if (tab === "link") payload.url = $("#dUrl").value.trim();
     else { const f = $("#dFile").files[0]; if (!f) return toast("Choose a file first."); payload.text = await f.text(); if (!payload.name) payload.name = f.name.replace(/\.\w+$/, ""); }
