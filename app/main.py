@@ -1,6 +1,8 @@
 """EDH deck simulator: web API."""
 from __future__ import annotations
 
+import re
+
 from fastapi import Body, FastAPI, HTTPException
 from fastapi.responses import FileResponse, RedirectResponse, Response
 from fastapi.staticfiles import StaticFiles
@@ -23,7 +25,19 @@ def status():
 # ------------------------------------------------------------ decks
 @app.get("/api/decks")
 def list_decks():
-    return {"decks": decks.list_decks(), "precons": decks.list_precons()}
+    mine, pre = decks.list_decks(), decks.list_precons()
+    for d in mine:                      # scan state for the Decks page: "ok", "stale" (list changed since), or absent
+        try:
+            full = decks.get_deck(d["id"])
+            sv = scan.view(full) if full else None
+            d["scan"] = ("stale" if sv.get("stale") else "ok") if sv else ""
+        except Exception:
+            d["scan"] = ""
+    have = {p.stem for p in scan.DIR.glob("*.json")} if scan.DIR.exists() else set()
+    for d in pre:
+        d["scan"] = "ok" if re.sub(r"[^\w.-]+", "_", d["id"]) in have else ""
+    st = scan.status()
+    return {"decks": mine, "precons": pre, "scanning": [st["deck"]] + st["queued"] if st["running"] else []}
 
 
 @app.post("/api/decks")

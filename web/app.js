@@ -33,7 +33,7 @@ const deckName = id => (S.decks.find(d => d.id === id) || S.precons.find(d => d.
 
 async function loadBase() {
   const [st, dk] = await Promise.all([api("/api/status"), api("/api/decks")]);
-  S.status = st; S.decks = dk.decks; S.precons = dk.precons;
+  S.status = st; S.decks = dk.decks; S.precons = dk.precons; S.scanning = dk.scanning || [];
   const f = st.forge, a = st.ai;
   $("#engineBadge").innerHTML =
     `<span class="badge ok" title="Fast model ready">Fast model ready</span>` +
@@ -246,6 +246,15 @@ function md(text) {
 /* ------------------------------------------------------------------ decks view */
 views.decks = async () => {
   await loadBase();
+  const scanning = S.scanning;
+  const scanClick = async e => {          // "Scan" next to Open: start it and refresh the labels when it finishes
+    const id = e.target.dataset.scan; if (!id) return false;
+    e.target.disabled = true; e.target.textContent = "Scanning…";
+    try { await api("/api/scan?id=" + encodeURIComponent(id), { method: "POST" }); } catch (err) { toast(err.message, 7000); return true; }
+    toast("Scanning. It takes a few minutes; the label appears when it's done.");
+    clearInterval(S.tick); S.tick = setInterval(async () => { const st = await api("/api/scan"); if (!st.running) { clearInterval(S.tick); const bad = st.done.filter(x => !x.ok).pop(); if (bad) toast("Scan failed: " + bad.error, 8000); if (location.hash.slice(1).split("=")[0] === "decks" || location.hash === "") route(); } }, 6000);
+    return true;
+  };
   app.innerHTML = pagehead("Decks", "Your lists and every Commander precon, ready to shuffle up.") + `
   <div class="grid g2">
     <div class="card"><h2>Add a deck</h2>
@@ -259,8 +268,8 @@ views.decks = async () => {
     </div>
     <div class="card"><h2>My decks</h2>
       <div class="list" id="myDecks">${S.decks.length ? S.decks.map(d => `
-        <div class="item"><div class="grow"><div class="t">${esc(d.name)}</div><div class="mute small">${esc((d.commanders || []).join(" + ") || "no commander set")} · ${d.count} cards${d.theme ? " · " + esc(d.theme) : ""}</div></div>
-        <button class="sm" data-view="${esc(d.id)}">Open</button><button class="sm" data-test="${esc(d.id)}">Test</button><button class="sm danger ghost" data-del="${esc(d.id)}">✕</button></div>`).join("")
+        <div class="item"><div class="grow"><div class="t">${esc(d.name)} ${scanning.includes(d.id) ? '<span class="tag">scanning…</span>' : d.scan === "ok" ? '<span class="tag theme">scanned</span>' : d.scan === "stale" ? '<span class="tag bad" title="The list changed since the scan">scan out of date</span>' : ""}</div><div class="mute small">${esc((d.commanders || []).join(" + ") || "no commander set")} · ${d.count} cards${d.theme ? " · " + esc(d.theme) : ""}</div></div>
+        <button class="sm" data-view="${esc(d.id)}">Open</button><button class="sm" data-scan="${esc(d.id)}" ${S.status.ai.configured && !scanning.includes(d.id) ? "" : "disabled"} title="Have the linked AI read the list and write up how it plays">${d.scan ? "Rescan" : "Scan"}</button><button class="sm" data-test="${esc(d.id)}">Test</button><button class="sm danger ghost" data-del="${esc(d.id)}">✕</button></div>`).join("")
       : '<div class="item mute">No decks yet. Add one on the left, or open a precon below.</div>'}</div>
     </div>
   </div>
@@ -286,6 +295,7 @@ views.decks = async () => {
     $("#addBtn").disabled = false;
   };
   $("#myDecks").onclick = async e => {
+    if (await scanClick(e)) return;
     const b = e.target.dataset;
     if (b.view) location.hash = "deck=" + encodeURIComponent(b.view);
     if (b.test) { setPrimary(b.test); location.hash = "simulate"; }
@@ -294,11 +304,12 @@ views.decks = async () => {
   const renderP = () => {
     const q = $("#pSearch").value.toLowerCase();
     $("#pList").innerHTML = S.precons.filter(p => !q || (p.name + " " + p.set + " " + p.year).toLowerCase().includes(q)).map(p => `
-      <div class="item"><div class="grow"><div class="t">${esc(p.name)}</div><div class="mute small">${esc(p.set)} · ${p.year}</div></div>
-      <button class="sm" data-view="${esc(p.id)}">Open</button><button class="sm" data-test="${esc(p.id)}">Test</button><button class="sm" data-opp="${esc(p.id)}">+ Opponent</button></div>`).join("");
+      <div class="item"><div class="grow"><div class="t">${esc(p.name)} ${scanning.includes(p.id) ? '<span class="tag">scanning…</span>' : p.scan ? '<span class="tag theme">scanned</span>' : ""}</div><div class="mute small">${esc(p.set)} · ${p.year}</div></div>
+      <button class="sm" data-view="${esc(p.id)}">Open</button><button class="sm" data-scan="${esc(p.id)}" ${S.status.ai.configured && !scanning.includes(p.id) ? "" : "disabled"}>${p.scan ? "Rescan" : "Scan"}</button><button class="sm" data-test="${esc(p.id)}">Test</button><button class="sm" data-opp="${esc(p.id)}">+ Opponent</button></div>`).join("");
   };
   renderP(); $("#pSearch").oninput = renderP;
-  $("#pList").onclick = e => {
+  $("#pList").onclick = async e => {
+    if (await scanClick(e)) return;
     const b = e.target.dataset;
     if (b.view) location.hash = "deck=" + encodeURIComponent(b.view);
     if (b.test) { setPrimary(b.test); location.hash = "simulate"; }

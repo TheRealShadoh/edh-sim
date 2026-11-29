@@ -173,7 +173,9 @@ def add_lessons(deck_id: str, name: str, lessons: list[str]) -> None:
 
 
 def _trim(deck_id: str, name: str, snapshot: list[str], force: bool = False) -> None:
-    kept = _condense("\n".join(snapshot), force).splitlines()    # the slow part, outside the lock
+    pinned = [l for l in snapshot if l[2:].lstrip().lower().startswith("[keep]")]      # the owner's own lessons are never trimmed
+    rest = [l for l in snapshot if l not in pinned]
+    kept = pinned + _condense("\n".join(rest), force).splitlines()    # the slow part, outside the lock
     with _lock:
         sec = load(deck_id)
         now = _bullets(sec.get("Lessons learned", ""))
@@ -216,6 +218,7 @@ def audit_lessons(deck_id: str, name: str) -> dict:
     except Exception:
         pass
     numbered = "\n".join(f"{i + 1}. {l[2:]}" for i, l in enumerate(have))
+    pinned = {i + 1 for i, l in enumerate(have) if l[2:].lstrip().lower().startswith("[keep]")}
     dropped = []
     try:
         out = llm.chat([{"role": "system", "content":
@@ -223,20 +226,24 @@ def audit_lessons(deck_id: str, name: str) -> dict:
                          "Delete every lesson that: (a) says a card does something its rules text below does not say, or confuses two cards; "
                          "(b) contradicts the owner's strategy or the primer; (c) tells the pilot to delay or not cast the deck's commander or main engine; "
                          "(d) contradicts another lesson (keep the one that fits the strategy); (e) duplicates another lesson; (f) is generic advice naming no card. "
-                         "Judge card behaviour only from the rules text given. "
+                         "Judge card behaviour only from the rules text given. Lessons marked [keep] were written by the deck's owner: they are "
+                         "correct, never delete them, and delete any other lesson that contradicts one of them. Be conservative: when a lesson is "
+                         "plausible and consistent with the strategy and card text, keep it. "
                          'Reply with JSON only: {"drop": [{"n": <line number>, "why": "<at most 10 words>"}]}'},
                         {"role": "user", "content": f"Deck: {name}. Commander: {', '.join(deck.get('commanders') or [])}.\n"
                                                     f"Owner's strategy: {(deck.get('strategy') or 'none given').strip()}\n"
                                                     + (f"Primer:\n{primer}\n" if primer else "")
                                                     + f"\nCard rules text:\n{texts}\n\nLessons:\n{numbered}"}],
-                       max_tokens=400 + len(have) * 22, timeout=420, temperature=0.1, think=False)
+                       max_tokens=400 + len(have) * 22, timeout=600, temperature=0.1)
         m = re.search(r"\{.*\}", out, re.S)
         for x in (json.loads(m.group(0)).get("drop") or []) if m else []:
             n = x.get("n") if isinstance(x, dict) else x
-            if str(n).lstrip("-").isdigit() and 1 <= int(n) <= len(have):
+            if str(n).lstrip("-").isdigit() and 1 <= int(n) <= len(have) and int(n) not in pinned:
                 dropped.append({"lesson": have[int(n) - 1][2:], "why": str(x.get("why", "") if isinstance(x, dict) else "")[:120]})
     except Exception as ex:
         return {"before": len(have), "after": len(have), "dropped": [], "error": f"{type(ex).__name__}: {str(ex)[:120]}"}
+    if len(dropped) > 0.6 * len(have):          # a model that wants most of the file gone is not trusted with all of it
+        dropped = dropped[:int(0.6 * len(have))]
     gone = {"- " + d["lesson"] for d in dropped}
     if gone and len(gone) < len(have):          # never wipe the whole file on one model's say-so
         with _lock:
