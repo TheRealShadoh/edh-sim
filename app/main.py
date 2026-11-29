@@ -344,8 +344,20 @@ def gather_status():
 
 @app.post("/api/gather/start")
 def gather_start(body: dict = Body(...)):
-    if not decks.list_decks():
+    mode = body.get("mode") or "rotate"
+    if mode == "chosen":
+        if not decks.get_deck(body.get("primary") or ""):
+            raise HTTPException(400, "Choose the deck to test.")
+        if not (body.get("opponents") or body.get("random_opponents")):
+            raise HTTPException(400, "Pick at least one deck to play against, or tick random opponents.")
+    elif not decks.list_decks():
         raise HTTPException(400, "Add at least one deck under Decks first.")
+    elif mode == "main" and not any(d["id"] == body.get("main_deck") for d in decks.list_decks()):
+        raise HTTPException(400, "The main deck has to be one of My decks.")
+    elif mode in ("main", "random") and len(decks.list_decks()) < 2:
+        raise HTTPException(400, "This needs at least two decks under My decks.")
+    if body.get("engine") == "auto":
+        body["engine"] = "forge" if config.forge_available() else "fast"
     if (body.get("engine") or "pilot") == "pilot" and not pilot.available():
         raise HTTPException(400, "The AI pilot needs Forge and a linked AI model. Link one in Settings, or pick the Forge engine or the fast model.")
     return gather.start(body)

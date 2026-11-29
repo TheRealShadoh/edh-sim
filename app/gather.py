@@ -58,7 +58,7 @@ def model_ok() -> bool:
 
 
 def _needs_model(engine: str) -> bool:
-    return engine in ("pilot", "all")
+    return engine == "pilot" or (engine == "all" and pilot.available())
 
 
 def _sleep(seconds: float) -> bool:
@@ -113,20 +113,33 @@ def _one_run(hero: dict, p: dict) -> str:
     """Play one run for one deck. Returns 'ok', 'outage' or 'stop'."""
     engine = p.get("engine") or "pilot"
     games = max(1, int(p.get("games") or 5))
-    opps, pod = _table(hero["id"], p)
-    if not opps:
-        return "ok"
+    chosen = (p.get("mode") or "rotate") == "chosen"
+    if chosen:      # the classic set-up: opponents the owner picked, or a fresh random table every game
+        opps = [o for o in (p.get("opponents") or []) if decks.get_deck(o)]
+        pod = max(2, min(4, int(p.get("pod_size") or 4)))
+        if not opps and not p.get("random_opponents"):
+            return "ok"
+    else:
+        opps, pod = _table(hero["id"], p)
+        if not opps:
+            return "ok"
     while any(r["status"] == "running" for r in jobs.RUNS.values()):      # never pile onto a run started by hand
         STATE.update(phase="queued", message="Waiting for another run to finish.")
         if not _sleep(10):
             return "stop"
     body = {"primary": hero["id"], "opponents": opps, "games": games, "engine": engine, "pod_size": pod,
-            "parallel": int(p.get("parallel") or 0), "use_ai": True, "gather": True,
-            "combo_max": int(p.get("combo_max") or 0),
-            "engines": {"forge": {"games": games}, "pilot": {"games": games}, "fast": {"games": int(p.get("fast_games") or 2000)}}}
+            "parallel": int(p.get("parallel") or 0), "use_ai": bool(p.get("use_ai", True)), "gather": True,
+            "combo_max": int(p.get("combo_max") or 0), "budget": p.get("budget") or "",
+            "random_opponents": bool(chosen and p.get("random_opponents")),
+            "engines": p.get("engines") or {"forge": {"games": games}, "pilot": {"games": games}, "fast": {"games": int(p.get("fast_games") or 2000)}}}
+    if chosen or (p.get("mode") == "main"):       # a theme or strategy typed on the page applies to the one deck being tested
+        for k in ("theme", "strategy"):
+            if (p.get(k) or "").strip():
+                body[k] = p[k].strip()
     run = jobs.start(body)
     rid = run["id"]
-    STATE.update(phase="playing", current={"run": rid, "deck": hero["name"], "deck_id": hero["id"], "opponents": [jobs_name(o) for o in opps]},
+    STATE.update(phase="playing", current={"run": rid, "deck": hero["name"], "deck_id": hero["id"],
+                          "opponents": [jobs_name(o) for o in opps] or (["random opponents each game"] if body["random_opponents"] else [])},
                  message=f"{hero['name']} is playing {games} game{'s' if games != 1 else ''}.")
     fails, last_ping, outcome = 0, time.time(), "ok"
     while True:
@@ -158,7 +171,7 @@ def _one_run(hero: dict, p: dict) -> str:
     STATE["log"].append({"t": time.time(), "kind": "run", "run": rid, "deck": hero["name"], "deck_id": hero["id"], "engine": engine,
                          "games": played, "wins": wins, "status": r.get("status"), "error": (r.get("error") or "")[:160],
                          "lessons": sum(len(v.get("lessons_deck") or []) for v in rep.get("reviews") or []),
-                         "opponents": [jobs_name(o) for o in opps]})
+                         "opponents": [jobs_name(o) for o in opps] or (["random opponents each game"] if body["random_opponents"] else [])})
     STATE["log"] = STATE["log"][-400:]
     STATE["current"] = None
     _save()
@@ -176,14 +189,20 @@ def _loop():
     try:
         while not STATE["stop"] and not (STATE["deadline"] and time.time() >= STATE["deadline"]):
             mine = decks.list_decks()
-            if not mine:
+            if not mine and (p.get("mode") or "rotate") != "chosen":
                 STATE["error"] = "There are no saved decks to gather data for."
                 break
             mode = p.get("mode") or "rotate"
-            if len(mine) < 2 and ((p.get("precon") or "none") == "none" or mode != "rotate"):
+            if mode != "chosen" and len(mine) < 2 and ((p.get("precon") or "none") == "none" or mode != "rotate"):
                 STATE["error"] = "Only one saved deck and no precon seat: nothing to play against."
                 break
-            if mode == "main":          # one deck is always the tested deck; the other seats are drawn from the rest of My decks
+            if mode == "chosen":        # one deck against the opponents picked on the page (it may be a precon)
+                full = decks.get_deck(p.get("primary") or "")
+                order = [{"id": full["id"], "name": full["name"]}] if full else []
+                if not order:
+                    STATE["error"] = "The deck for this run no longer exists."
+                    break
+            elif mode == "main":        # one deck is always the tested deck; the other seats are drawn from the rest of My decks
                 order = [d for d in mine if d["id"] == p.get("main_deck")]
                 if not order:
                     STATE["error"] = "The main deck for this gather no longer exists."
@@ -217,6 +236,8 @@ def _loop():
             else:
                 STATE["passes"] += 1
                 _save()
+                if not p.get("repeat", True):       # run once: one turn for every deck, or one run in the single-deck modes
+                    break
     except Exception as ex:
         STATE["error"] = f"{type(ex).__name__}: {str(ex)[:200]}"
     finally:

@@ -372,9 +372,20 @@ views.simulate = async () => {
   S.opponents = S.opponents.filter(id => all.some(d => d.id === id));
   if (!all.some(d => d.id === S.primary)) S.primary = (S.decks[0] || {}).id || "";
   const opt = d => `<option value="${esc(d.id)}" ${d.id === S.primary ? "selected" : ""}>${esc(d.name)}${d.set ? " (" + esc(d.set) + " " + d.year + ")" : ""}</option>`;
-  app.innerHTML = pagehead("Simulate", "Seat a deck, pick its opponents, and deal.") + `
+  const sv = JSON.parse(localStorage.getItem("simMode") || "{}");
+  app.innerHTML = pagehead("Simulate", "Seat the table, pick an engine, and run it once or leave it running to keep gathering data.") + `
+  <div id="gatherArea" style="margin-bottom:1rem"></div>
+  <div class="card" style="margin-bottom:1rem"><h2>Who plays</h2>
+    <div class="cols2"><div><label>Table</label><select id="sMode">
+        <option value="chosen">One deck against opponents I pick</option>
+        <option value="main">One main deck against three of my other decks, drawn at random</option>
+        <option value="rotate">Every one of my decks takes a turn as the tested deck</option>
+        <option value="random">Every seat drawn at random from my decks</option></select></div>
+      <div id="gPreBox" hidden><label>Precon seat</label><select id="gPre"><option value="none">None: only my decks</option><option value="random">One random precon, redrawn each run</option><option value="pick">One precon I choose</option></select></div>
+      <div id="gPickBox" hidden><label>Which precon</label><input id="gPick" list="gPreList" placeholder="Start typing a precon name" value="${esc(sv.pick || "")}"><datalist id="gPreList">${S.precons.map(p => `<option value="${esc(p.name + " [" + p.set + " " + p.year + "]")}">`).join("")}</datalist></div></div>
+    <p class="mute small" id="modeHint" style="margin-bottom:0"></p></div>
   <div class="grid g2">
-    <div class="card"><h2>1. Deck to test</h2>
+    <div class="card" id="deckCard"><h2>1. Deck to test</h2>
       <select id="primary"><option value="">— choose a deck —</option><optgroup label="My decks">${S.decks.map(opt).join("")}</optgroup><optgroup label="Precons">${S.precons.map(opt).join("")}</optgroup></select>
       <label>Theme the deck should follow (optional)</label><input id="theme" placeholder="e.g. dragons, +1/+1 counters, spellslinger">
       <label>Strategy the deck should play to <span class="mute">(remembered with the deck; change it here and it's saved when you run)</span></label><textarea id="strategy" class="prose" placeholder="How the deck wants to play, in your own words. e.g. Make eggs and changelings, get them sacrificed or killed so Atla Palani flips them into big creatures. If it finds Primal Surge, cast it and win that way."></textarea>
@@ -382,7 +393,7 @@ views.simulate = async () => {
         <select id="combo"><option value="0">No combo restriction</option><option value="2">2 cards or fewer</option><option value="3">3 cards or fewer</option><option value="4">4 cards or fewer</option><option value="5">5 cards or fewer</option></select></div>
       <div><label>Max price per suggested card, USD (optional)</label><input id="budget" type="number" min="0" step="1" placeholder="no limit"></div></div>
     </div>
-    <div class="card"><h2>2. Decks to play against</h2>
+    <div class="card" id="oppCard"><h2>2. Decks to play against</h2>
       <div class="checkrow" style="margin:0 0 .7rem"><input type="checkbox" id="randOpp" ${localStorage.getItem("randOpp") === "1" ? "checked" : ""}><label for="randOpp">Random opponents each game <span class="mute">(drawn fresh every game from all ${S.precons.length} precons and your other decks; repeats allowed)</span></label></div>
       <div id="oppPick">
       <div id="oppChips"></div>
@@ -410,7 +421,9 @@ views.simulate = async () => {
       <p class="mute small" id="agentHint"></p>
       <div class="checkrow"><input type="checkbox" id="useAi" ${S.status.ai.configured ? "checked" : "disabled"}><label for="useAi">Have the linked AI write the analysis ${S.status.ai.configured ? "(" + esc(S.status.ai.model) + ")" : '(<a href="#settings">link one in Settings</a>)'}</label></div>
       <p class="mute small" id="engHint"></p>
-      <div class="row"><button class="primary" id="runBtn">Run simulation</button></div>
+      <div class="cols2"><div class="checkrow" style="margin:0"><input type="checkbox" id="sRepeat"><label for="sRepeat">Keep repeating until I stop it <span class="mute">(each round is saved, analysed and learned from before the next)</span></label></div>
+        <div id="sHoursBox" hidden><label>Time limit in hours <span class="mute">(blank for no limit)</span></label><input id="sHours" type="number" min="0" step="0.5" placeholder="no limit" value="${sv.hours || ""}"></div></div>
+      <div class="row" style="margin-top:.6rem"><button class="primary" id="runBtn">Run simulation</button><span class="mute small" id="runBusy" hidden>A repeating run is going. Stop it above to start another.</span></div>
     </div>
   </div>`;
   const cur = all.find(d => d.id === S.primary); if (cur && cur.theme) $("#theme").value = cur.theme; if (cur && cur.strategy) $("#strategy").value = cur.strategy;
@@ -422,6 +435,23 @@ views.simulate = async () => {
     const allOn = e === "all"; $("#allBox").hidden = !allOn; $("#gamesBox").style.display = allOn ? "none" : ""; $("#parBox").style.display = allOn ? "none" : "";
   };
   $("#engine").onchange = () => { const e = $("#engine").value; $("#games").value = e === "pilot" ? 5 : (e === "fast" || (e === "auto" && !f.available)) ? 2000 : 40; hint(); }; hint();
+  if (sv.mode) $("#sMode").value = sv.mode; if (sv.pre) $("#gPre").value = sv.pre; $("#sRepeat").checked = !!sv.repeat;
+  const modeUI = () => {
+    const m = $("#sMode").value, n = S.decks.length, rep = $("#sRepeat").checked, pre = $("#gPre").value;
+    $("#deckCard").style.display = m === "chosen" || m === "main" ? "" : "none";
+    $("#oppCard").style.display = m === "chosen" ? "" : "none";
+    $("#gPreBox").hidden = m !== "rotate"; $("#gPickBox").hidden = m !== "rotate" || pre !== "pick";
+    $("#sHoursBox").hidden = !rep;
+    $$("#primary optgroup")[1].hidden = m === "main"; if (m === "main" && !S.decks.some(d => d.id === $("#primary").value)) { $("#primary").value = (S.decks[0] || {}).id || ""; setPrimary($("#primary").value); }
+    $("#modeHint").textContent = (m === "chosen" ? "The classic set-up: your deck against the pool you tick below, or a fresh random table every game."
+      : m === "main" ? "The deck you choose is the tested deck in every run. Its opponents are redrawn from your other decks each run, never precons."
+      : m === "rotate" ? `Each of your ${n} decks takes a turn as the tested deck against your other decks${pre === "none" ? "" : ", with a precon in one seat"}. Empty seats stay empty unless you add a random precon seat.`
+      : "Each run draws the tested deck and its opponents at random from your decks, never precons.")
+      + (rep ? " It repeats until you stop it or the time limit passes; if the AI model stops answering it waits 15 minutes and tries again." : m === "rotate" ? " Run once gives every deck one turn." : "");
+    $("#runBtn").textContent = rep ? "Start and keep repeating" : m === "rotate" ? "Run one turn for every deck" : "Run simulation";
+  };
+  ["sMode", "gPre", "sRepeat"].forEach(i => $("#" + i).onchange = modeUI); modeUI();
+  gatherPanel();
   const agentHint = async () => {
     const el = $("#agentHint"); if (!el) return; el.textContent = "";
     if (!S.primary) return;
@@ -449,45 +479,35 @@ views.simulate = async () => {
   $("#clearO").onclick = () => { S.opponents = []; saveO(); renderO(); };
   $("#rand3").onclick = () => { const pool = S.precons.filter(p => p.id !== S.primary && !S.opponents.includes(p.id)); for (let i = 0; i < 3 && pool.length; i++) S.opponents.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0].id); saveO(); renderO(); };
   $("#runBtn").onclick = async () => {
-    if (!S.primary) return toast("Choose the deck to test.");
+    const mode = $("#sMode").value, repeat = $("#sRepeat").checked, pre = mode === "rotate" ? $("#gPre").value : "none";
+    if ((mode === "chosen" || mode === "main") && !S.primary) return toast("Choose the deck to test.");
     const rand = $("#randOpp").checked;
-    if (!rand && !S.opponents.length) return toast("Pick at least one deck to play against, or tick random opponents.");
+    if (mode === "chosen" && !rand && !S.opponents.length) return toast("Pick at least one deck to play against, or tick random opponents.");
+    let precon = pre;
+    if (pre === "pick") { const p = S.precons.find(p => (p.name + " [" + p.set + " " + p.year + "]") === $("#gPick").value.trim()); if (!p) return toast("Choose a precon from the list."); precon = p.id; }
+    localStorage.setItem("simMode", JSON.stringify({ mode, pre, repeat, hours: $("#sHours").value, pick: $("#gPick").value }));
     const body = { primary: S.primary, opponents: rand ? [] : S.opponents, random_opponents: rand, games: +$("#games").value || 100, engine: $("#engine").value, pod_size: +$("#pod").value,
       engines: $("#engine").value === "all" ? Object.fromEntries(["forge", "pilot", "fast"].map(k => { localStorage.setItem("allg_" + k, $("#g_" + k).value); localStorage.setItem("allw_" + k, $("#w_" + k).value); return [k, { games: +$("#g_" + k).value || 0, parallel: +$("#w_" + k).value || 0 }]; })) : undefined,
       parallel: +$("#parallel").value || 0, theme: $("#theme").value.trim(), strategy: $("#strategy").value.trim(), combo_max: +$("#combo").value, budget: $("#budget").value, use_ai: $("#useAi").checked };
-    try { const r = await api("/api/runs", { method: "POST", body }); location.hash = "run=" + r.id; } catch (e) { toast(e.message, 6000); }
+    if (mode === "chosen" && !repeat) {          // a single run of one deck: straight to its live page
+      try { const r = await api("/api/runs", { method: "POST", body }); location.hash = "run=" + r.id; } catch (e) { toast(e.message, 6000); }
+      return;
+    }
+    Object.assign(body, { mode, repeat, hours: repeat ? (+$("#sHours").value || 0) : 0, precon, main_deck: mode === "main" ? S.primary : "" });
+    try { await api("/api/gather/start", { method: "POST", body }); gatherPanel.sig = null; window.scrollTo({ top: 0, behavior: "smooth" }); toast(repeat ? "Started. It keeps going until you stop it." : "Started."); }
+    catch (e) { toast(e.message, 7000); }
   };
 };
 
 /* ------------------------------------------------------------------ data gather for my decks */
-views.gather = async () => {
-  await loadBase();
-  const el = { pilot: "AI pilot", forge: "Forge engine", fast: "Fast model", all: "All three" };
+/* The repeating runner's live panel and log, shown on the Simulate page */
+async function gatherPanel() {
+  const box = () => $("#gatherArea");
+  const el = { pilot: "AI pilot", forge: "Forge engine", fast: "Fast model", all: "All three", auto: "Auto" };
   const when = t => new Date(t * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" });
   const span = s => { s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} h ${m} min` : m ? `${m} min` : `${s} s`; };
-  const saved = JSON.parse(localStorage.getItem("gather") || "{}");
-  const form = g => { const f = S.status.forge.available, pa = g.pilot_available;
-    return `<div class="card"><h2>Set it going</h2>
-    <p class="small">Every deck under My decks takes a turn as the tested deck, plays a few games against your other decks, and the results, lessons and recommendations are saved before the next deck's turn. When every deck has had a turn it starts over, using what was just learned. It keeps going until you stop it or the time limit is reached.</p>
-    <div class="cols2">
-      <div><label>Who plays</label><select id="gMode"><option value="rotate">Every deck takes a turn as the tested deck</option><option value="main">One main deck, against three of my other decks drawn at random</option><option value="random">Every seat drawn at random from my decks</option></select></div>
-      <div id="gMainBox" hidden><label>Main deck</label><select id="gMain">${S.decks.map(x => `<option value="${esc(x.id)}">${esc(x.name)}</option>`).join("")}</select></div>
-      <div><label>Engine</label><select id="gEng">
-        <option value="pilot" ${pa ? "" : "disabled"}>AI pilot: your linked AI plays the tested deck${pa ? "" : " (link an AI in Settings)"}</option>
-        <option value="forge" ${f ? "" : "disabled"}>Forge rules engine${f ? "" : " (not installed)"}</option>
-        <option value="fast">Fast model</option>
-        <option value="all" ${f ? "" : "disabled"}>All: fast model, Forge, then AI pilot</option></select></div>
-      <div><label>Games per deck, each turn</label><input id="gGames" type="number" min="1" value="${saved.games || 5}"></div>
-      <div><label>Players per game</label><select id="gPod"><option>4</option><option>3</option><option>2</option></select></div>
-      <div><label>Time limit in hours <span class="mute">(blank for no limit)</span></label><input id="gHours" type="number" min="0" step="0.5" placeholder="no limit" value="${saved.hours || ""}"></div>
-      <div id="gPreBox"><label>Precon seat</label><select id="gPre"><option value="none">None: only my decks</option><option value="random">One random precon, redrawn each run</option><option value="pick">One precon I choose</option></select></div>
-      <div id="gPickBox" hidden><label>Which precon</label><input id="gPick" list="gPreList" placeholder="Start typing a precon name" value="${esc(saved.pick || "")}"><datalist id="gPreList">${S.precons.map(p => `<option value="${esc(p.name + " [" + p.set + " " + p.year + "]")}">`).join("")}</datalist></div>
-      <div><label>Simultaneous workers <span class="mute">(optional)</span></label><input id="gPar" type="number" min="1" max="64" placeholder="auto (${S.status.default_parallel.pilot || 1} tables for the AI pilot)" value="${saved.parallel || ""}"></div>
-    </div>
-    <p class="mute small" id="gHint"></p>
-    <div class="row"><button class="primary" id="gStart" ${S.decks.length ? "" : "disabled"}>Start gathering</button><span class="mute small">${S.decks.length} deck${S.decks.length === 1 ? "" : "s"} under My decks</span></div></div>`; };
   const live = g => { const c = g.current, p = g.params || {}, pr = c && c.progress;
-    return `<div class="card"><div class="row"><h2 class="grow" style="margin:0">${g.phase === "waiting" ? "Waiting for the AI model" : "Gathering"}</h2>
+    return `<div class="card"><div class="row"><h2 class="grow" style="margin:0">${g.phase === "waiting" ? "Waiting for the AI model" : g.phase === "scanning" ? "Scanning a deck" : (g.params || {}).repeat === false ? "Running" : "Running on repeat"}</h2>
       <button id="gStopAfter" ${g.stop ? "disabled" : ""}>Stop after this run</button><button class="danger" id="gStopNow" ${g.stop === "now" ? "disabled" : ""}>Stop now</button></div>
     <p>${esc(g.message || "")}</p>
     ${c ? `<p class="small"><a href="#run=${c.run}"><b>${esc(c.deck)}</b></a> <span class="mute">against ${esc(c.opponents.join(", "))}</span></p>
@@ -496,56 +516,33 @@ views.gather = async () => {
     <p class="mute small">${p.mode === "main" ? `Main deck ${esc(deckName(p.main_deck))} against random decks of yours` : p.mode === "random" ? "Every seat random from your decks" : "Every deck takes a turn"}. ${el[p.engine || "pilot"]}, ${p.games || 5} games per deck each turn, ${p.pod_size || 4} players, precon seat: ${p.precon === "random" ? "one random" : p.precon && p.precon !== "none" ? esc(deckName(p.precon)) : "none"}.
       Started ${when(g.started)}; ${g.deadline ? `stops by ${when(g.deadline)} (${span(g.deadline - g.now)} left)` : "no time limit"}.</p></div>`; };
   const draw = async () => {
-    const g = await api("/api/gather"); if (location.hash.slice(1).split("=")[0] !== "gather") return;
+    if (!box()) return false;
+    const g = await api("/api/gather"); if (!box()) return false;
     const runs = g.log.filter(x => x.kind === "run");
     const sig = [g.running, g.phase, g.stop, g.log.length, g.current && g.current.run].join("|");
-    const same = draw.sig === sig && $("#gLive");
-    draw.sig = sig;
-    if (same && !g.running) return;                 // idle: leave the form alone so choices aren't reset
-    if (same) { $("#gLive").innerHTML = live(g); bind(g); return; }
-    app.innerHTML = pagehead("Data gather", "Keep your decks playing each other so their records, lessons and recommendations keep growing.") + `
-    <div id="gLive">${g.running ? live(g) : form(g)}</div>
-    ${g.started ? `<div class="card" style="margin-top:1rem"><h2>${g.running ? "So far" : "Last gather"}</h2>
+    if (gatherPanel.sig === sig && box().dataset.drawn) { if (g.running && $("#gLive")) { $("#gLive").innerHTML = live(g); bind(); } return g.running; }
+    gatherPanel.sig = sig; box().dataset.drawn = "1";
+    box().innerHTML = (g.running ? `<div id="gLive">${live(g)}</div>` : "") + `
+    ${g.started ? `<div class="card" style="margin-top:1rem"><h2>${g.running ? "So far" : "Last repeating run"}</h2>
       <div class="kpis"><div class="kpi"><b>${g.passes}</b><span>${(g.params || {}).mode && g.params.mode !== "rotate" ? "rounds completed" : "full turns through every deck"}</span></div><div class="kpi"><b>${g.runs}</b><span>runs</span></div><div class="kpi"><b>${g.games.toLocaleString()}</b><span>games played</span></div>
         <div class="kpi"><b>${g.outages}</b><span>pauses waiting for the AI model</span></div><div class="kpi"><b>${span((g.running ? g.now : g.finished || g.now) - g.started)}</b><span>${g.running ? "running" : "ran for"}</span></div></div>
       ${!g.running && g.message ? `<p class="small" style="margin-top:.7rem">${esc(g.message)}</p>` : ""}
       ${g.log.length ? `<div class="scroll" style="max-height:420px;margin-top:.8rem"><table><thead><tr><th>When</th><th>Deck</th><th>Against</th><th>Engine</th><th class="num">Games</th><th class="num">Wins</th><th class="num">New lessons</th><th></th></tr></thead><tbody>
         ${g.log.slice().reverse().map(x => x.kind === "run" ? `<tr><td>${when(x.t)}</td><td><a href="#all=${encodeURIComponent(x.deck_id)}">${esc(x.deck)}</a></td><td class="small mute">${esc(x.opponents.join(", "))}</td><td>${el[x.engine] || x.engine}${x.status === "cancelled" ? ' <span class="tag">stopped early</span>' : x.status === "error" ? ' <span class="tag bad">failed</span>' : ""}</td><td class="num">${x.games}</td><td class="num">${x.wins}</td><td class="num">${x.lessons || "–"}</td><td class="right"><a href="#run=${x.run}">Open</a></td></tr>`
           : `<tr><td>${when(x.t)}</td><td colspan="7" class="small" style="color:${x.kind === "wait" ? "var(--bad)" : "var(--good)"}">${esc(x.text)}</td></tr>`).join("")}</tbody></table></div>` : ""}</div>` : ""}`;
-    bind(g);
+    bind();
+    if ($("#runBtn")) { $("#runBtn").disabled = g.running; $("#runBusy").hidden = !g.running; }
+    return g.running;
   };
-  const bind = g => {
-    if ($("#gStopAfter")) $("#gStopAfter").onclick = async () => { await api("/api/gather/stop", { method: "POST" }); draw(); };
-    if ($("#gStopNow")) $("#gStopNow").onclick = async () => { await api("/api/gather/stop?now=true", { method: "POST" }); draw(); };
-    if (!$("#gStart")) return;
-    if (saved.engine && !$(`#gEng option[value=${saved.engine}]`).disabled) $("#gEng").value = saved.engine; else if (!g.pilot_available) $("#gEng").value = S.status.forge.available ? "forge" : "fast";
-    if (saved.pod_size) $("#gPod").value = saved.pod_size;
-    if (saved.pre) $("#gPre").value = saved.pre;
-    if (saved.mode) $("#gMode").value = saved.mode;
-    if (saved.main_deck && S.decks.some(x => x.id === saved.main_deck)) $("#gMain").value = saved.main_deck;
-    const hint = () => { const e = $("#gEng").value, n = S.decks.length, pod = +$("#gPod").value, mode = $("#gMode").value, pre = mode === "rotate" ? $("#gPre").value : "none";
-      $("#gMainBox").hidden = mode !== "main"; $("#gPreBox").hidden = mode !== "rotate";
-      $("#gPickBox").hidden = pre !== "pick";
-      const seats = pre === "none" ? Math.min(pod, n) : pre === "random" ? pod : Math.min(pod, n + 1);
-      $("#gHint").textContent = (e === "pilot" ? "The AI pilot plays every one of your decks at the table, each from its own strategy and lessons; Forge's own AI plays any precon. Every game is reviewed from each of your decks' seats and the lessons go into their files before the next run. If the model stops answering, the run in progress is stopped with its finished games kept, and it tries again every 15 minutes."
-        : e === "forge" ? "Forge's own AI plays every seat with the full rules. No lessons are written, but win rates, card impact and recommendations keep growing."
-        : e === "fast" ? "The fast model is a statistical shortcut: good for hand and mana numbers, rough for win rates. Set a few hundred games or more per deck."
-        : "Each deck's turn runs the fast model (2,000 games), then Forge, then the AI pilot, with the games count above for the last two.")
-        + (mode === "main" ? " The main deck is the tested deck in every run; its opponents are redrawn from your other decks each run, never precons." : mode === "random" ? " Each run draws the tested deck and its opponents at random from your decks, never precons." : "")
-        + ` With ${n} deck${n === 1 ? "" : "s"} of yours, each game seats ${seats} player${seats === 1 ? "" : "s"}` + (seats < pod ? `: there aren't enough decks to fill ${pod} seats${pre === "none" ? ", so add a precon seat or more decks for bigger tables" : ""}.` : pre === "random" && n < pod ? ", with random precons filling the empty seats." : ".");
-      $("#gStart").disabled = seats < 2; };
-    ["gEng", "gPod", "gPre", "gMode"].forEach(i => $("#" + i).onchange = () => { if (i === "gEng") $("#gGames").value = $("#gEng").value === "fast" ? 1000 : 5; hint(); }); hint();
-    $("#gStart").onclick = async () => {
-      const mode = $("#gMode").value, pre = mode === "rotate" ? $("#gPre").value : "none"; let precon = pre;
-      if (pre === "pick") { const p = S.precons.find(p => (p.name + " [" + p.set + " " + p.year + "]") === $("#gPick").value.trim()); if (!p) return toast("Choose a precon from the list."); precon = p.id; }
-      const body = { engine: $("#gEng").value, games: +$("#gGames").value || 5, pod_size: +$("#gPod").value, hours: +$("#gHours").value || 0, precon, parallel: +$("#gPar").value || 0, mode, main_deck: mode === "main" ? $("#gMain").value : "" };
-      localStorage.setItem("gather", JSON.stringify({ ...body, pre, pick: $("#gPick").value }));
-      try { await api("/api/gather/start", { method: "POST", body }); draw.sig = null; draw(); } catch (e) { toast(e.message, 6000); }
-    };
+  const bind = () => {
+    if ($("#gStopAfter")) $("#gStopAfter").onclick = async () => { await api("/api/gather/stop", { method: "POST" }); gatherPanel.sig = null; draw(); };
+    if ($("#gStopNow")) $("#gStopNow").onclick = async () => { await api("/api/gather/stop?now=true", { method: "POST" }); gatherPanel.sig = null; draw(); };
   };
+  gatherPanel.sig = null;
   await draw();
   S.poll = setInterval(draw, 3000);
-};
+}
+views.gather = async () => { location.hash = "simulate"; };
 
 /* ------------------------------------------------------------------ results */
 views.results = async () => {
