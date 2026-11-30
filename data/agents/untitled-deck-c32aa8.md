@@ -13,12 +13,12 @@ _None set._
 
 ## Plan
 
-Cast Temmet immediately, build a fast mana base, use draw‑and‑discard combat loops to fuel zombie token generators and amass, and bring a big zombie producer online by turn 2‑3 to overwhelm with menace‑granted zombies.
+Cast Temmet immediately, build a fast mana base, use combat draw‑and‑discard to fuel zombie token generators and amass, then bring a big zombie producer like Grave Titan, God‑Eternal Oketra or The Scarab God to overwhelm with menace zombies.
 - Win cards: Temmet, Naktamun's Will, Grave Titan, The Scarab God
-- Key pieces: Arcane Signet, Dimir Signet, Orzhov Signet, Sol Ring, Dreadhorde Invasion, Cryptbreaker, Lord of the Accursed
-- Enablers: Bontu's Monument, Crowded Crypt, Dark Ritual, Death Baron, Liliana, Death's Majesty, Undead Augur, Binding Mummy, Archfiend of Ifnir, Lazotep Chancellor, Eternal Taskmaster, Eternal Skylord, Gleaming Overseer, Forgotten Creation, Midnight Reaper, Plague Belcher, Warren Soultrader, Talisman of Dominance, Talisman of Hierarchy
+- Key pieces: Dreadhorde Invasion, Eternal Skylord, Gleaming Overseer, Cryptbreaker, Arcane Signet, Dimir Signet, Sol Ring
+- Enablers: Orzhov Signet, Bontu's Monument, Commander's Sphere, Talisman of Dominance, Talisman of Hierarchy, Dark Ritual, Crowded Crypt, Dread Summons, Lord of the Accursed, Lord of the Void, Archfiend of Ifnir, Binding Mummy, Death Baron
 
-_Read from the strategy by the linked AI on 2026-11-29._
+_Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
@@ -26,12 +26,12 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 1 as the tested deck, 5 as an opponent
+- Runs: 2 as the tested deck, 9 as an opponent
 - Fast model: 32734 wins in 100000 games (33%)
-- Forge engine: 18 wins in 40 games (45%)
-- Most impactful cards (real games): Priest of the Crossing (+40 pts), On Wings of Gold (+29 pts), The Scarab God (+14 pts), God-Eternal Oketra (+8 pts), Archfiend of Ifnir (+6 pts)
-- Worst cards (real games): Bontu's Monument (-39 pts), Wayward Servant (-29 pts), Warren Soultrader (-29 pts), My Precious (-29 pts), Crowded Crypt (-29 pts)
+- Forge engine: 82 wins in 240 games (34%)
+- Most impactful cards (real games): Return (+24 pts), God-Eternal Oketra (+20 pts), On Wings of Gold (+18 pts), Never (+17 pts), Priest of the Crossing (+16 pts)
+- Worst cards (real games): My Precious (-20 pts), Undead Augur (-22 pts), Commander's Sphere (-18 pts), Gravecrawler (-14 pts), Renewed Solidarity (-14 pts)
 - Most impactful cards (fast model): The Scarab God (+20 pts), Grave Titan (+16 pts), Temmet, Naktamun's Will (+16 pts), Sen Triplets (+19 pts), Lord of the Void (+20 pts)
 - Worst cards (fast model): Liliana, Death's Majesty (-19 pts), Dusk // Dawn (-18 pts), Burnished Hart (-10 pts), Commander's Sphere (-7 pts), Gravecrawler (-6 pts)
 
-_Updated 2026-11-30 00:04._
+_Updated 2026-11-30 01:19._
