@@ -147,7 +147,7 @@ def analyse(report: dict, pooled: dict | None = None) -> str:
         payload["all_runs_record"] = {
             "note": "The deck's whole record across every saved run, this one included. Base your conclusions on this; use 'simulation' (this run alone) only to say what was different this time. 'impact' is win-rate lift against the deck's typical card.",
             "games": b["games"], "wins": b["wins"], "games_by_engine": b["engines"],
-            "covers": "Forge and AI-pilot games only" if b["real_only"] else "every engine, including the fast statistical model",
+            "covers": {"pilot": "AI-piloted games only (the closest thing to real play)", "real": "AI-piloted and Forge games"}.get(b.get("kind"), "every engine, including the fast statistical model"),
             "runs_as_tested_deck": b["runs_hero"], "runs_as_opponent": b["runs_opp"],
             **{k: ps.get(k) for k in ("win_rate", "ci", "avg_pod_size", "avg_turns", "avg_win_turn", "metrics", "lost_to")},
             "by_opponent": dict(list(ps["by_opponent"].items())[:8] + list(ps["by_opponent"].items())[-8:]),

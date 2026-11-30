@@ -23,7 +23,8 @@ def _run(run_id: str) -> dict | None:
         return None
 
 
-MIN_REAL = 20      # below this many real games, the pooled view leans on fast-model games too
+MIN_REAL = 20      # below this many games in a tier, the pooled view steps down to the next tier
+BASIS = {"pilot": "AI-piloted games", "real": "AI-piloted and Forge games", "all": "games on every engine"}
 
 
 def timing_bias(mv, cast_rate: float, avg_round, avg_game_rounds) -> str | None:
@@ -41,8 +42,8 @@ def timing_bias(mv, cast_rate: float, avg_round, avg_game_rounds) -> str | None:
 def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: dict | None = None) -> dict | None:
     """Strengths, weaknesses and cuts worked out from the deck's whole record instead of one run.
 
-    Real games (Forge and AI pilot) are used when there are at least MIN_REAL of them; otherwise every
-    engine is pooled. Hand and mana numbers only the fast model measures are always taken from it.
+    AI-piloted games are treated as the closest thing to a real game, so they are used alone once there are
+    MIN_REAL of them. Below that Forge games are added, and below that again every engine is pooled. Hand and mana numbers only the fast model measures are always taken from it.
     `base` is the newest run report: its combo check and plan (which depend on the list, not on results) carry over."""
     deck = decks.get_deck(deck_id)
     if not deck:
@@ -50,10 +51,14 @@ def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: 
     res = res or decks.resolve(deck)
     theme = deck.get("theme", "")
     st = st or analysis.deck_stats(res, theme)
-    real = compile_deck(deck_id, "real", "all", _pooled=False)
     everything = compile_deck(deck_id, "all", "all", _pooled=False)
-    use_real = bool(real and real["games"] >= MIN_REAL)
-    C = real if use_real else everything
+    kind, C = "all", everything
+    for k in ("pilot", "real"):
+        t = compile_deck(deck_id, k, "all", _pooled=False)
+        if t and t["games"] >= MIN_REAL:
+            kind, C = k, t
+            break
+    use_real = kind != "all"
     if not C or not C["games"]:
         return None
     metrics = dict((everything or {}).get("metrics") or {})
@@ -111,9 +116,9 @@ def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: 
         cuts = [c for c in cuts if c["name"] not in skip]
     except Exception:
         pass
-    eng = (real if use_real else everything)["per_engine"]
+    eng = C["per_engine"]
     return {"sim": sim, "insights": ins, "cuts": cuts, "commander_dependence": dep,
-            "basis": {"games": C["games"], "wins": C["wins"], "real_only": use_real, "runs_hero": C["runs_hero"], "runs_opp": C["runs_opp"],
+            "basis": {"games": C["games"], "wins": C["wins"], "real_only": use_real, "kind": kind, "label": BASIS[kind], "runs_hero": C["runs_hero"], "runs_opp": C["runs_opp"],
                       "engines": {k: v["games"] for k, v in eng.items()}, "rated_cards": (C.get("impact") or {}).get("rated", 0)}}
 
 
@@ -172,7 +177,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
             if not rep.get("sims"):
                 continue
             post_round_fix = "replays" in rep
-            row = {"id": r["id"], "created": r.get("created"), "engines": [], "random_opponents": rep.get("random_opponents", 0)}
+            row = {"id": r["id"], "created": r.get("created"), "secs": (round(r["finished"] - r["created"], 1) if r.get("finished") and r.get("created") else None), "engines": [], "random_opponents": rep.get("random_opponents", 0)}
             for eng, s in rep["sims"].items():
                 if eng not in engines:
                     continue

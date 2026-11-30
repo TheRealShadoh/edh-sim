@@ -167,9 +167,12 @@ def history(deck_id: str) -> list[dict]:
             fast = compiled.compile_deck(deck_id, "fast", "all", _pooled=False, ver=str(v["n"]))
             m = (fast or {}).get("metrics") or {}
             row["real"] = {"games": real["games"], "wins": real["wins"], "win_rate": real["win_rate"]} if real else None
+            for k in ("pilot", "forge"):
+                e = ((real or {}).get("per_engine") or {}).get(k)
+                row[k] = {"games": e["games"], "wins": e["wins"], "win_rate": e["wins"] / e["games"] if e["games"] else None} if e else None
             row["fast"] = {"games": fast["games"], "win_rate": fast["win_rate"],
                            **{k: m.get(k) for k in ("screw_rate", "color_screw_rate", "flood_rate", "mull_rate", "mana_efficiency", "avg_commander_turn")}} if fast else None
         except Exception:
-            row["real"] = row["fast"] = None
+            row["real"] = row["fast"] = row["pilot"] = row["forge"] = None
         out.append(row)
     return out[::-1]

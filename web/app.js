@@ -105,10 +105,10 @@ function versionsCard(vs, id) {
   return `<div class="card" style="margin-top:1rem"><h2>Versions <span class="mute small">results are kept per decklist</span></h2>
     <p class="mute small">Changing the card list starts a new version. Its results, recommendations and card numbers start fresh, so cards that have left the deck don't colour them; earlier versions are archived with their results and can be opened from the deck's results page.</p>
     ${cmp}
-    <div class="scroll" style="max-height:300px;margin-top:.6rem"><table><thead><tr><th>Version</th><th>From</th><th>Change</th><th class="num">Cards</th><th class="num">Real games</th><th class="num">Win rate</th><th></th></tr></thead><tbody>
+    <div class="scroll" style="max-height:300px;margin-top:.6rem"><table><thead><tr><th>Version</th><th>From</th><th>Change</th><th class="num">Cards</th><th class="num">AI piloted</th><th class="num">Forge</th><th></th></tr></thead><tbody>
     ${vs.map(v => `<tr><td>v${v.n}${v.current ? ' <span class="tag theme">current</span>' : ""}</td><td class="small">${new Date(v.created * 1000).toLocaleDateString([], { dateStyle: "medium" })}</td>
       <td class="small">${v.removed.length || v.added.length ? `${v.removed.length ? "out: " + v.removed.slice(0, 5).map(esc).join(", ") + (v.removed.length > 5 ? "…" : "") : ""}${v.removed.length && v.added.length ? " · " : ""}${v.added.length ? "in: " + v.added.slice(0, 5).map(esc).join(", ") + (v.added.length > 5 ? "…" : "") : ""}` : '<span class="mute">first list</span>'}${v.same_as ? ` <span class="mute">(same list as v${v.same_as})</span>` : ""}</td>
-      <td class="num">${v.count}</td><td class="num">${v.real ? v.real.games : 0}</td><td class="num">${v.real && v.real.games ? pct(v.real.win_rate, 1) : "–"}</td>
+      <td class="num">${v.count}</td>${["pilot", "forge"].map(k => `<td class="num">${v[k] && v[k].games ? `${pct(v[k].win_rate, 1)} <span class="mute small">of ${v[k].games.toLocaleString()}</span>` : "–"}</td>`).join("")}
       <td class="right"><a href="#all=${encodeURIComponent(id)}" data-ver="${v.current ? "current" : v.n}">Results</a></td></tr>`).join("")}</tbody></table></div></div>`;
 }
 
@@ -453,7 +453,7 @@ views.simulate = async () => {
       <div class="cols2"><div><label>Engine</label><select id="engine">
           <option value="auto">Auto (${f.available ? "Forge" : "fast model"})</option>
           <option value="fast">Fast model: thousands of games in seconds</option>
-          <option value="forge" ${f.available ? "" : "disabled"}>Forge rules engine: real games${f.available ? "" : " (not installed)"}</option>
+          <option value="forge" ${f.available ? "" : "disabled"}>Forge rules engine: full games, Forge's own AI${f.available ? "" : " (not installed)"}</option>
           <option value="all" ${f.available ? "" : "disabled"}>All: Forge, AI pilot and fast model${f.available ? "" : " (needs Forge)"}</option>
           <option value="pilot" ${S.status.pilot.available ? "" : "disabled"}>AI pilot: your linked AI plays your deck${S.status.pilot.available ? "" : (f.available ? " (link an AI first)" : " (needs Forge)")}</option></select></div>
         <div id="gamesBox"><label>Games</label><input id="games" type="number" min="1" value="${f.available ? 40 : 2000}"></div>
@@ -476,7 +476,7 @@ views.simulate = async () => {
     const e = $("#engine").value, eff = e === "auto" ? (f.available ? "forge" : "fast") : e, p = S.status.default_parallel;
     $("#engHint").textContent = eff === "pilot" ? `Forge runs the rules and your linked AI (${S.status.ai.model || "none"}) decides for your deck: mulligans and which spell or ability to play, following the strategy above and its own notes. Forge's AI still handles land drops, targets and combat. Any of your own decks seated as opponents are AI-piloted the same way, from their own strategy and lessons; precons are played by Forge's AI. Each game is reviewed afterwards for every one of your decks at the table and the lessons are saved. Slow: expect minutes per game. Auto plays ${p.pilot || 1} tables at once, since the model server answers several tables together.`
       : eff === "fast" ? `Fast model treats each card by role (ramp, draw, removal, threat) and cost. Good for consistency and speed numbers, rough for win rates. Auto uses ${p.fast} worker(s).`
-      : `Forge plays real games with the full rules and an AI pilot in every seat: roughly 30–90 seconds per four-player game per worker. Auto uses ${p.forge} worker(s) of about 3 GB each.` + (eff === "all" ? " With All, the fast model also runs for hand and mana statistics, and the AI pilot plays its own games with your linked model, each reviewed afterwards." : "");
+      : `Forge plays full games with the complete rules and its own built-in AI in every seat: roughly 30–90 seconds per four-player game per worker. Auto uses ${p.forge} worker(s) of about 3 GB each.` + (eff === "all" ? " With All, the fast model also runs for hand and mana statistics, and the AI pilot plays its own games with your linked model, each reviewed afterwards." : "");
     const allOn = e === "all"; $("#allBox").hidden = !allOn; $("#gamesBox").style.display = allOn ? "none" : ""; $("#parBox").style.display = allOn ? "none" : "";
   };
   $("#engine").onchange = () => { const e = $("#engine").value; $("#games").value = e === "pilot" ? 5 : (e === "fast" || (e === "auto" && !f.available)) ? 2000 : 40; hint(); }; hint();
@@ -572,9 +572,9 @@ async function gatherPanel() {
       <div class="kpis"><div class="kpi"><b>${g.passes}</b><span>${(g.params || {}).mode && g.params.mode !== "rotate" ? "rounds completed" : "full turns through every deck"}</span></div><div class="kpi"><b>${g.runs}</b><span>runs</span></div><div class="kpi"><b>${g.games.toLocaleString()}</b><span>games played</span></div>
         <div class="kpi"><b>${g.outages}</b><span>pauses waiting for the AI model</span></div><div class="kpi"><b>${span((g.running ? g.now : g.finished || g.now) - g.started)}</b><span>${g.running ? "running" : "ran for"}</span></div></div>
       ${!g.running && g.message ? `<p class="small" style="margin-top:.7rem">${esc(g.message)}</p>` : ""}
-      ${g.log.length ? `<div class="scroll" style="max-height:420px;margin-top:.8rem"><table><thead><tr><th>When</th><th>Deck</th><th>Against</th><th>Engine</th><th class="num">Games</th><th class="num">Wins</th><th class="num">New lessons</th><th></th></tr></thead><tbody>
-        ${g.log.slice().reverse().map(x => x.kind === "run" ? `<tr><td>${when(x.t)}</td><td><a href="#all=${encodeURIComponent(x.deck_id)}">${esc(x.deck)}</a></td><td class="small mute">${esc(x.opponents.join(", "))}</td><td>${el[x.engine] || x.engine}${x.status === "cancelled" ? ' <span class="tag">stopped early</span>' : x.status === "error" ? ' <span class="tag bad">failed</span>' : ""}</td><td class="num">${x.games}</td><td class="num">${x.wins}</td><td class="num">${x.lessons || "–"}</td><td class="right"><a href="#run=${x.run}">Open</a></td></tr>`
-          : `<tr><td>${when(x.t)}</td><td colspan="7" class="small" style="color:${x.kind === "wait" ? "var(--bad)" : "var(--good)"}">${esc(x.text)}</td></tr>`).join("")}</tbody></table></div>` : ""}</div>` : ""}`;
+      ${g.log.length ? `<div class="scroll" style="max-height:420px;margin-top:.8rem"><table><thead><tr><th>When</th><th>Deck</th><th>Against</th><th>Engine</th><th class="num">Games</th><th class="num">Wins</th><th class="num">Took</th><th class="num">New lessons</th><th></th></tr></thead><tbody>
+        ${g.log.slice().reverse().map(x => x.kind === "run" ? `<tr><td>${when(x.t)}</td><td><a href="#all=${encodeURIComponent(x.deck_id)}">${esc(x.deck)}</a></td><td class="small mute">${esc(x.opponents.join(", "))}</td><td>${el[x.engine] || x.engine}${x.status === "cancelled" ? ' <span class="tag">stopped early</span>' : x.status === "error" ? ' <span class="tag bad">failed</span>' : ""}</td><td class="num">${x.games}</td><td class="num">${x.wins}</td><td class="num">${took(x.secs)}</td><td class="num">${x.lessons || "–"}</td><td class="right"><a href="#run=${x.run}">Open</a></td></tr>`
+          : `<tr><td>${when(x.t)}</td><td colspan="8" class="small" style="color:${x.kind === "wait" ? "var(--bad)" : "var(--good)"}">${esc(x.text)}</td></tr>`).join("")}</tbody></table></div>` : ""}</div>` : ""}`;
     bind();
     if ($("#runBtn")) { $("#runBtn").disabled = g.running; $("#runBusy").hidden = !g.running; }
     return g.running;
@@ -594,9 +594,9 @@ views.results = async () => {
   await loadBase();
   const { runs } = await api("/api/runs");
   const comp = (await api("/api/history/decks?engines=all")).decks.filter(c => c.runs_hero);
-  app.innerHTML = pagehead("Results", "Every run so far, newest first.") + (comp.length ? `<div class="card" style="margin-bottom:1rem"><h2>By deck, all runs together</h2><div class="row">${comp.map(c => `<a href="#all=${encodeURIComponent(c.deck_id)}"><button type="button">${esc(c.name)} <span class="mute">${c.runs_hero} run${c.runs_hero === 1 ? "" : "s"}</span></button></a>`).join("")}</div></div>` : "") + `<div class="card"><h2>Simulation runs</h2>${runs.length ? `<div class="scroll"><table><thead><tr><th>When</th><th>Deck</th><th>Engine</th><th class="num">Games</th><th class="num">Win rate</th><th></th></tr></thead><tbody>
+  app.innerHTML = pagehead("Results", "Every run so far, newest first.") + (comp.length ? `<div class="card" style="margin-bottom:1rem"><h2>By deck, all runs together</h2><div class="row">${comp.map(c => `<a href="#all=${encodeURIComponent(c.deck_id)}"><button type="button">${esc(c.name)} <span class="mute">${c.runs_hero} run${c.runs_hero === 1 ? "" : "s"}</span></button></a>`).join("")}</div></div>` : "") + `<div class="card"><h2>Simulation runs</h2>${runs.length ? `<div class="scroll"><table><thead><tr><th>When</th><th>Deck</th><th>Engine</th><th class="num">Games</th><th class="num">Win rate</th><th class="num">Took</th><th></th></tr></thead><tbody>
     ${runs.map(r => `<tr><td>${new Date(r.created * 1000).toLocaleString()}</td><td><a href="#run=${r.id}">${esc(r.deck || "—")}</a>${r.deck_id ? ` <a class="small mute" href="#all=${encodeURIComponent(r.deck_id)}">all runs</a>` : ""}</td><td>${esc(r.engine || "")}</td><td class="num">${r.games ?? ""}</td>
-      <td class="num">${r.status === "running" ? "running…" : r.status === "error" ? "failed" : pct(r.win_rate, 1)}</td><td class="right"><button class="sm ghost danger" data-del="${r.id}">✕</button></td></tr>`).join("")}
+      <td class="num">${r.status === "running" ? "running…" : r.status === "error" ? "failed" : pct(r.win_rate, 1)}</td><td class="num">${took(r.secs)}</td><td class="right"><button class="sm ghost danger" data-del="${r.id}">✕</button></td></tr>`).join("")}
     </tbody></table></div>` : '<p class="mute">No runs yet. Set one up under Simulate.</p>'}</div>`;
   app.onclick = async e => { if (e.target.dataset.del) { await api("/api/run?id=" + e.target.dataset.del, { method: "DELETE" }); app.onclick = null; route(); } };
 };
@@ -839,7 +839,7 @@ function renderReport(r) {
   const kp = (v, label) => v == null ? "" : `<div class="kpi"><b>${v}</b><span>${label}</span></div>`;
   setIdentity(st.identity);
   app.innerHTML = banner(st.commanders[0], `<div class="crumbs"><a href="#results">Results</a> / ${esc(engLabel[sim.engine])}, ${sim.games} games${r.status === "cancelled" ? " (stopped early)" : ""}</div>
-      <h1>${esc(R.deck_name)}</h1><div class="sub"><a href="#all=${encodeURIComponent(R.deck_id)}">Every run of this deck</a> &nbsp; <a href="#report=${encodeURIComponent(R.deck_id)}" id="pdfFromRun">Report (PDF)</a></div><div class="sub">${pips(st.identity)} ${esc(st.commanders.join(" and "))}${R.theme ? ", " + esc(R.theme.length > 48 ? R.theme.slice(0, 46) + "…" : R.theme) : ""}</div>`,
+      <h1>${esc(R.deck_name)}</h1><div class="sub"><a href="#all=${encodeURIComponent(R.deck_id)}">Every run of this deck</a> &nbsp; <a href="#report=${encodeURIComponent(R.deck_id)}" id="pdfFromRun">Report (PDF)</a>${r.finished && r.created ? ` &nbsp; <span class="mute">Run took ${took(r.finished - r.created)}</span>` : ""}</div><div class="sub">${pips(st.identity)} ${esc(st.commanders.join(" and "))}${R.theme ? ", " + esc(R.theme.length > 48 ? R.theme.slice(0, 46) + "…" : R.theme) : ""}</div>`,
     `<div class="right"><div class="big" style="color:${col}">${pct(sim.win_rate, 1)}</div><div class="sub" style="font-size:.95rem">win rate; an even share is ${pct(fair)}<br>95% range ${pct(sim.ci[0])} to ${pct(sim.ci[1])}</div></div>`) + `
   <div class="card">
     <div class="kpis" style="margin-top:.9rem">
@@ -861,7 +861,7 @@ function renderReport(r) {
     recs: () => {
       const c = R.combos;
       return `<div class="grid g2">
-      <div class="card"><h2>Suggested cuts</h2>${R.pooled ? `<p class="mute small">Based on this deck's whole record: ${R.pooled.games.toLocaleString()} ${R.pooled.real_only ? "real " : ""}games across every run, this one included${R.pooled.real_only ? "" : " (fast-model games count until there are 20 real ones)"}.</p>` : ""}${R.cuts.length ? R.cuts.map(x => `<div class="sw w"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span></b><span class="mute small">${esc(x.reasons.join("; "))}</span></div></div>`).join("") : '<p class="mute">No clear cuts found.</p>'}</div>
+      <div class="card"><h2>Suggested cuts</h2>${R.pooled ? `<p class="mute small">Based on this deck's whole record: ${R.pooled.games.toLocaleString()} ${basisTxt(R.pooled)} across every run, this one included${basisWhy(R.pooled)}.</p>` : ""}${R.cuts.length ? R.cuts.map(x => `<div class="sw w"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span></b><span class="mute small">${esc(x.reasons.join("; "))}</span></div></div>`).join("") : '<p class="mute">No clear cuts found.</p>'}</div>
       <div class="card"><h2>Suggested additions</h2>${R.adds.length ? Object.entries(R.adds.reduce((a, x) => ((a[x.reason] = a[x.reason] || []).push(x), a), {})).map(([reason, xs]) => `<h3>${esc(reason)}</h3>` + xs.map(x =>
         `<div class="sw s"><span class="dot"></span>${thumb(x.name)}<div><b>${cardLink(x.name)} <span class="mute small">MV ${x.cmc}</span>${x.theme ? ' <span class="tag theme">theme</span>' : ""}</b><span class="mute small">${esc(x.type)}${x.note ? " · " + esc(x.note) : ""}${x.forge ? "" : " · not in Forge"}</span></div></div>`).join("")).join("") : '<p class="mute">No additions suggested.</p>'}</div></div>
       <div class="card" style="margin-top:1rem"><h2>Combos in the deck</h2>
@@ -923,16 +923,16 @@ function renderReport(r) {
 /* ------------------------------------------------------------------ compiled deck results */
 views.all = async id => {
   await loadBase();
-  let eng = S.cEng || "real"; const role = S.cRole || "all";
+  let eng = S.cEng || "pilot"; const role = S.cRole || "all";
   if (S.cVerDeck !== id) { S.cVer = "current"; S.cVerDeck = id; }
   const ver = S.cVer || "current";
   const get = e => api(`/api/compiled?id=${encodeURIComponent(id)}&engines=${e}&role=${role}&ver=${ver}`);
   let d = await get(eng);
-  if (!d.games && d.available.length && eng === "real") { eng = S.cEng = "all"; d = await get("all"); }
+  if (!d.games && d.available.length) { eng = ENG_ORDER.find(k => d.available.includes(k)) || "all"; d = await get(eng); }   // no AI-piloted games yet: open on the next best engine
   setIdentity(d.identity);
   const el = { forge: "Forge engine", pilot: "AI pilot", fast: "Fast model" };
-  const filters = [["real", "Real games"], ["forge", "Forge engine"], ["pilot", "AI pilot"], ["fast", "Fast model"], ["all", "Everything"]]
-    .filter(([k]) => k === "all" || k === "real" ? true : d.available.includes(k));
+  const filters = [["pilot", "AI piloted"], ["forge", "Forge engine"], ["fast", "Fast model"], ["all", "Everything"]]
+    .filter(([k]) => k === "all" || k === eng ? true : d.available.includes(k));
   const fair = d.avg_pod_size ? 1 / d.avg_pod_size : .25, m = d.metrics || {};
   const col = !d.games ? "var(--mute)" : d.ci[0] > fair ? "var(--good)" : d.ci[1] < fair ? "var(--bad)" : "var(--text)";
   const kp = (v, label) => v == null ? "" : `<div class="kpi"><b>${v}</b><span>${label}</span></div>`;
@@ -964,15 +964,15 @@ views.all = async id => {
   <div class="tabs" id="aTabs" style="margin-top:1rem">${tabList.map(([k, label]) => `<button data-t="${k}" class="${k === cur ? "on" : ""}">${label}</button>`).join("")}</div>
   <div id="aBody"></div>`;
   const PB = L && L.pooled;
-  const poolTxt = PB ? `Strengths, weaknesses and cuts are worked out from this deck's whole record: ${PB.games.toLocaleString()} ${PB.real_only ? "real games (Forge and AI pilot)" : "games on every engine (fast-model games count until there are 20 real ones)"}, ${PB.rated_cards} cards with enough games to rate. They update with every run.` : "";
+  const poolTxt = PB ? `Strengths, weaknesses and cuts are worked out from this deck's whole record: ${PB.games.toLocaleString()} ${basisTxt(PB)}${basisWhy(PB)}, ${PB.rated_cards} cards with enough games to rate. They update with every run.` : "";
   const recNote = !L ? "" : L.run ? `<p class="mute small">${poolTxt} Additions and the combo check depend on the list, not on results, and come from the newest run that tested the deck (<a href="#run=${L.run}">${new Date(L.created * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</a>).</p>`
     : `<p class="mute small">${poolTxt || "This deck has no games yet, so these come from reading the list."} It has never been the tested deck: run it as one to get suggested additions and a combo check.</p>`;
   const aiNote = L && L.run ? `<p class="mute small">${L.ai_pooled ? "Written from the deck's whole record as it stood" : "Written from one run only (before analyses pooled every run)"} on <a href="#run=${L.run}">${new Date(L.created * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</a>. The next run rewrites it.</p>` : "";
   const tabs = {
-    over: () => (d.games ? impactBlock({ impact: d.impact }) : "") + (L && L.plan ? planBlock({ plan: L.plan }) : "") + (PB ? `<p class="mute small" style="margin:0 0 .6rem">Strengths and weaknesses below are worked out from all ${PB.games.toLocaleString()} ${PB.real_only ? "real " : ""}games in this deck's record.</p>` : "") + (L && L.insights ? swList(L.insights) : "") + `
+    over: () => (d.games ? impactBlock({ impact: d.impact }) : "") + (L && L.plan ? planBlock({ plan: L.plan }) : "") + (PB ? `<p class="mute small" style="margin:0 0 .6rem">Strengths and weaknesses below are worked out from all ${PB.games.toLocaleString()} ${basisTxt(PB)} in this deck's record.</p>` : "") + (L && L.insights ? swList(L.insights) : "") + `
       <div class="grid g2" style="margin-top:1rem">
-        ${heroDetail ? `<div class="card"><h2>Runs as the tested deck</h2><div class="scroll" style="max-height:340px"><table><thead><tr><th>When</th><th>Engine</th><th class="num">Games</th><th class="num">Win rate</th><th></th></tr></thead><tbody>
-          ${d.runs.map(r => r.engines.map(e => `<tr><td><a href="#run=${r.id}">${new Date(r.created * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</a></td><td>${el[e.engine] || e.engine}${r.random_opponents ? ' <span class="tag">random opponents</span>' : ""}</td><td class="num">${e.games}</td><td class="num">${pct(e.win_rate, 1)}</td><td class="right"><a href="#run=${r.id}">Open</a></td></tr>`).join("")).join("")}
+        ${heroDetail ? `<div class="card"><h2>Runs as the tested deck</h2><div class="scroll" style="max-height:340px"><table><thead><tr><th>When</th><th>Engine</th><th class="num">Games</th><th class="num">Win rate</th><th class="num">Run took</th><th></th></tr></thead><tbody>
+          ${d.runs.map(r => r.engines.map(e => `<tr><td><a href="#run=${r.id}">${new Date(r.created * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</a></td><td>${el[e.engine] || e.engine}${r.random_opponents ? ' <span class="tag">random opponents</span>' : ""}</td><td class="num">${e.games}</td><td class="num">${pct(e.win_rate, 1)}</td><td class="num">${took(r.secs)}</td><td class="right"><a href="#run=${r.id}">Open</a></td></tr>`).join("")).join("")}
           </tbody></table></div></div>
         <div class="card"><h2>Game length</h2><p class="mute small">Round in which each game ended, all runs together. A round is one turn for every player.</p>${Object.keys(d.turn_hist).length ? histChart(d.turn_hist) : '<p class="mute">No round data for this filter.</p>'}</div>` : ""}
       </div>
@@ -1045,10 +1045,9 @@ const GLOSSARY = [
   ["Win rate", "Share of games the deck won. In a four-player game an even share is 25%, so 30% is good and 20% is below par."],
   ["95% range", "With this many games, the true win rate is very likely somewhere in this range. Few games give a wide range; hundreds give a narrow one."],
   ["Round", "One turn for every player. Round 1 is everyone's first turn. Game length and \"average round\" figures count rounds."],
-  ["Forge engine", "Real games played by Forge, an open-source Magic rules engine. The full rules are enforced and Forge's built-in AI plays every seat."],
-  ["AI pilot", "Forge still runs the rules, but your linked AI model decides for your deck: mulligans and which spell or ability to play. Forge's AI handles land drops, targets, combat and the other seats."],
+  ["Forge engine", "Full games played by Forge, an open-source Magic rules engine. The full rules are enforced and Forge's built-in AI plays every seat. Its AI plays some decks poorly, so these count as their own thing, below AI-piloted games."],
+  ["AI piloted", "The closest thing here to a real game, and what pages open on. Forge still runs the rules, but your linked AI model decides for your deck: mulligans and which spell or ability to play. Forge's AI handles land drops, targets, combat and the other seats."],
   ["Fast model", "A statistical shortcut, not real Magic. Each card is reduced to its role, cost, colours and power. Good for consistency numbers (lands, colours, curve); rough for win rates."],
-  ["Real games", "Forge engine and AI pilot games together, as opposed to the fast model."],
   ["Tested deck / opponent", "The tested deck is the one a run was set up to study. Every other deck at the table is an opponent. A deck's record can include games in both roles."],
   ["Random opponents", "Each game drew its opponents afresh from every precon and every other saved deck."],
   ["Impact (pts)", "How much more the deck won in games where the card was cast than in games where it wasn't, compared with the deck's typical card, in percentage points. +10 means ten points better than typical. It is a correlation from game logs, not proof, and a card needs 8 games on each side to be rated."],
@@ -1070,19 +1069,19 @@ const GLOSSARY = [
 ];
 views.report = async id => {
   await loadBase();
-  const eng = S.cEng || "real", role = S.cRole || "all";
+  const eng = S.cEng || "pilot", role = S.cRole || "all";
   let d = await api(`/api/compiled?id=${encodeURIComponent(id)}&engines=${eng}&role=${role}`);
   let engUsed = eng;
-  if (!d.games && d.available.length) { engUsed = "all"; d = await api(`/api/compiled?id=${encodeURIComponent(id)}&engines=all&role=${role}`); }
+  if (!d.games && d.available.length) { engUsed = ENG_ORDER.find(k => d.available.includes(k)) || "all"; d = await api(`/api/compiled?id=${encodeURIComponent(id)}&engines=${engUsed}&role=${role}`); }
   const runId = S.reportRun && d.runs.some(r => r.id === S.reportRun) ? S.reportRun : (d.runs[0] || {}).id;
   let R = null;
   if (runId) { try { R = (await api("/api/run?id=" + runId)).report; } catch (e) { } }
   if (!R) { try { const all = await api(`/api/compiled?id=${encodeURIComponent(id)}&engines=all&role=hero`); if (all.runs[0]) R = (await api("/api/run?id=" + all.runs[0].id)).report; } catch (e) { } }
   const PBr = d.latest && d.latest.pooled;
   if (R && PBr) R = { ...R, insights: d.latest.insights, cuts: d.latest.cuts };     // strengths, weaknesses and cuts from every run pooled
-  const poolLine = PBr ? `Worked out from the deck's whole record: ${PBr.games.toLocaleString()} ${PBr.real_only ? "real games" : "games on every engine"} across all runs.` : "";
+  const poolLine = PBr ? `Worked out from the deck's whole record: ${PBr.games.toLocaleString()} ${basisTxt(PBr)} across all runs.` : "";
   const el = { forge: "Forge engine", pilot: "AI pilot", fast: "Fast model" };
-  const engName = { real: "real games (Forge engine and AI pilot)", forge: "Forge engine games", pilot: "AI pilot games", fast: "fast model games", all: "all games, every engine" }[engUsed];
+  const engName = ENG_GAMES[engUsed];
   const roleName = { all: "as the tested deck and as an opponent", hero: "as the tested deck only", opp: "as an opponent only" }[role];
   const fair = d.avg_pod_size ? 1 / d.avg_pod_size : .25, m = d.metrics || {}, a = d.agent || {};
   const kp = (v, label) => v == null ? "" : `<div class="kpi"><b>${v}</b><span>${label}</span></div>`;
@@ -1107,7 +1106,7 @@ views.report = async id => {
   <table class="pframe"><thead><tr><td><div class="pspace"></div></td></tr></thead><tfoot><tr><td><div class="pspace"></div></td></tr></tfoot><tbody><tr><td>
   ${banner(d.commanders[0], `<div class="crumbs">Deck report, ${new Date().toLocaleDateString([], { dateStyle: "long" })}</div><h1>${esc(d.name)}</h1>
       <div class="sub">${pips(d.identity)} ${esc(d.commanders.join(" and "))}</div>
-      <div class="sub" style="font-size:.95rem">${d.games.toLocaleString()} ${({ real: "real ", forge: "Forge engine ", pilot: "AI pilot ", fast: "fast model ", all: "" })[engUsed]}games, ${roleName}</div>`,
+      <div class="sub" style="font-size:.95rem">${d.games.toLocaleString()} ${engUsed === "all" ? "games" : ENG_GAMES[engUsed]}, ${roleName}</div>`,
     d.games ? `<div class="right"><div class="big" style="color:${colr}">${pct(d.win_rate, 1)}</div><div class="sub" style="font-size:.95rem">${d.wins} wins in ${d.games.toLocaleString()} games<br>95% range ${pct(d.ci[0])} to ${pct(d.ci[1])}</div></div>` : "")}
   <article class="preport">
     <p class="small pcover">Covers ${engName}, ${roleName}: ${d.games.toLocaleString()} games from ${d.runs_hero} run${d.runs_hero === 1 ? "" : "s"} as the tested deck${d.runs_opp ? ` and ${d.runs_opp} as an opponent` : ""}.</p>
@@ -1175,17 +1174,17 @@ views.report = async id => {
 /* ------------------------------------------------------------------ deck results index */
 views.dresults = async () => {
   await loadBase();
-  // Same numbers as each deck's page opens with: real games (Forge and AI pilot). Fast-model-only decks say so.
-  const [hr, ha] = await Promise.all([api("/api/history/decks?engines=real"), api("/api/history/decks?engines=all")]);
-  const rec = Object.fromEntries(ha.decks.map(x => [x.deck_id, { ...x, fastOnly: true }]));
-  hr.decks.forEach(x => { if (x.games) rec[x.deck_id] = { ...x, fastOnly: false, last_run: (rec[x.deck_id] || x).last_run }; });
+  // Same numbers as each deck's page opens with: AI-piloted games, else Forge, else the fast model, and it says which.
+  const lists = await Promise.all(["fast", "forge", "pilot"].map(e => api("/api/history/decks?engines=" + e)));
+  const rec = {};
+  ["fast", "forge", "pilot"].forEach((e, i) => lists[i].decks.forEach(x => { if (x.games) rec[x.deck_id] = { ...x, eng: e, last_run: Math.max(x.last_run || 0, (rec[x.deck_id] || {}).last_run || 0) }; }));
   const row = d => { const r = rec[d.id];
     return `<a class="item" href="#all=${encodeURIComponent(d.id)}" style="text-decoration:none;color:inherit"><div class="grow"><div class="t">${esc(d.name)}${d.set ? ` <span class="mute small">${esc(d.set)} ${d.year || ""}</span>` : ""}</div>
       <div class="mute small">${esc((d.commanders || []).join(" + ") || "no commander set")}${d.theme ? " · " + esc(d.theme.length > 60 ? d.theme.slice(0, 58) + "…" : d.theme) : ""}</div></div>
-      ${r ? `<div class="right small"><b>${pct(r.win_rate, 1)}</b> win rate<div class="mute">${r.games.toLocaleString()} ${r.fastOnly ? "fast-model games" : "real games"} · ${r.runs_hero} tested, ${r.runs_opp} as opponent</div></div>` : '<div class="right mute small">no runs yet</div>'}</a>`; };
+      ${r ? `<div class="right small"><b>${pct(r.win_rate, 1)}</b> win rate<div class="mute">${r.games.toLocaleString()} ${ENG_GAMES[r.eng]} · ${r.runs_hero} tested, ${r.runs_opp} as opponent</div></div>` : '<div class="right mute small">no runs yet</div>'}</a>`; };
   const match = (d, q) => !q || (d.name + " " + (d.commanders || []).join(" ") + " " + (d.theme || "") + " " + (d.set || "") + " " + (d.year || "")).toLowerCase().includes(q);
   const sortRuns = xs => xs.slice().sort((a, b) => ((rec[b.id] || {}).last_run || 0) - ((rec[a.id] || {}).last_run || 0));
-  app.innerHTML = pagehead("Deck results", "Open any deck to see every run it has played in. Win rates here count real games (Forge and AI pilot), the same as each deck's page opens with; a deck with only fast-model games shows those and says so.") + `
+  app.innerHTML = pagehead("Deck results", "Open any deck to see every run it has played in. Win rates here count AI-piloted games, the same as each deck's page opens with. A deck with none yet shows its Forge games, or failing that its fast-model games, and says which.") + `
   <div class="row" style="margin-bottom:1rem"><input id="drSearch" type="search" class="grow" placeholder="Search decks by name, commander, theme or set" value="${esc(S.drQ || "")}"><label class="small" style="margin:0;white-space:nowrap"><input type="checkbox" id="drPlayed" ${S.drPlayed ? "checked" : ""} style="width:auto"> only decks with runs</label></div>
   <div class="grid g2"><div class="card"><h2>My decks <span class="mute small" id="drN1"></span></h2><div class="list" id="drMine"></div></div>
     <div class="card"><h2>Precons <span class="mute small" id="drN2"></span></h2><div class="list scroll" id="drPre" style="max-height:70vh"></div></div></div>`;
@@ -1201,11 +1200,17 @@ views.dresults = async () => {
 };
 
 /* ------------------------------------------------------------------ history */
-const engSel = () => `<select id="hEng" style="width:auto"><option value="real">Real games (Forge and AI pilot)</option><option value="fast">Fast model</option><option value="all">Everything</option></select>`;
+const took = s => { if (s == null) return "–"; s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} h ${m} min` : m ? `${m} min ${s % 60} s` : `${s} s`; };
+const ENG_NAME = { pilot: "AI piloted", forge: "Forge engine", fast: "Fast model", all: "Everything", real: "AI piloted + Forge" };
+const ENG_GAMES = { pilot: "AI-piloted games", forge: "Forge engine games", fast: "fast-model games", all: "games on every engine", real: "AI-piloted and Forge games" };
+const ENG_ORDER = ["pilot", "forge", "fast"];      // most to least like a real game
+const basisTxt = b => b.label || (b.real_only ? "AI-piloted and Forge games" : "games on every engine");
+const basisWhy = b => b.kind === "pilot" ? "" : b.kind === "real" ? " (Forge games count until there are 20 AI-piloted ones)" : " (fast-model games count until there are 20 AI-piloted or Forge ones)";
+const engSel = () => `<select id="hEng" style="width:auto"><option value="pilot">AI piloted</option><option value="forge">Forge engine</option><option value="fast">Fast model</option><option value="all">Everything</option></select>`;
 const impactCell = c => c == null ? "–" : `<span style="color:${c > 0.02 ? "var(--good)" : c < -0.02 ? "var(--bad)" : ""}">${c > 0 ? "+" : ""}${(c * 100).toFixed(0)}</span>`;
 views.history = async () => {
   await loadBase();
-  const eng = S.hEng || "real";
+  const eng = S.hEng || "pilot";
   const [dk, cards] = await Promise.all([api("/api/history/decks?engines=" + eng), api("/api/history/cards?engines=" + eng)]);
   const cardRows = xs => xs.slice(0, 15).map(c => `<tr><td>${cardLink(c.name)}</td><td class="num">${impactCell(c.impact)}</td><td class="num">${c.cast}</td><td class="num">${c.decks}</td></tr>`).join("");
   const head = `<thead><tr><th>Card</th><th class="num">Impact (pts)</th><th class="num">Games cast</th><th class="num">Decks</th></tr></thead>`;

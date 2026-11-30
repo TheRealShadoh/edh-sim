@@ -393,6 +393,12 @@ def cancel(run_id: str) -> bool:
     return True
 
 
+def took(run: dict) -> float | None:
+    """Seconds a run took from start to finish (None while it runs or if the times weren't saved)."""
+    a, b = run.get("created"), run.get("finished")
+    return round(b - a, 1) if a and b and b >= a else None
+
+
 def public(run: dict) -> dict:
     return {k: v for k, v in run.items() if not k.startswith("_") and k != "cancel"}
 
@@ -527,9 +533,8 @@ def _execute(run: dict):
                 aggs["pilot"] = agg
             elif not run.get("cancel"):
                 notes.append("The AI pilot produced no completed games; see the notes above.")
-        # headline engine: real games first, and of the two real engines the one with more games
-        real = [x for x in (sims.get("forge"), sims.get("pilot")) if x]
-        sim = max(real, key=lambda x: x["games"]) if real else sims.get("fast")
+        # headline engine: AI-piloted games are the closest thing to real play, then Forge, then the fast model
+        sim = sims.get("pilot") or sims.get("forge") or sims.get("fast")
         meta = {r["deck"]["id"]: _seat_info(r) for r in [hero_res] + opp_res}
         try:        # file every deck's games under the decklist version that played them
             from . import versions as _ver
@@ -744,14 +749,14 @@ def history() -> list[dict]:
             rep = r.get("report") or {}
             sim = rep.get("sim") or {}
             out[r["id"]] = {"id": r["id"], "status": r["status"], "created": r["created"], "deck": rep.get("deck_name"), "deck_id": rep.get("deck_id"),
-                            "engine": rep.get("engine"), "games": sim.get("games"), "win_rate": sim.get("win_rate")}
+                            "engine": rep.get("engine"), "games": sim.get("games"), "win_rate": sim.get("win_rate"), "secs": took(r)}
         except Exception:
             continue
     for r in RUNS.values():
         if r["status"] == "running":
             d = decks.get_deck(r["params"].get("primary", "")) or {}
             out[r["id"]] = {"id": r["id"], "status": "running", "created": r["created"], "deck": d.get("name"),
-                            "engine": r["params"].get("engine"), "games": None, "win_rate": None}
+                            "engine": r["params"].get("engine"), "games": None, "win_rate": None, "secs": round(time.time() - r["created"], 1)}
     return sorted(out.values(), key=lambda r: -r["created"])[:50]
 
 

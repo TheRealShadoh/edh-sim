@@ -97,7 +97,7 @@ def run(deck_id: str) -> dict:
         if pv:
             sim = pv["sim"]
             record = {"games": sim["games"], "win_rate": sim["win_rate"], "avg_win_round": sim.get("avg_win_turn"), "avg_game_rounds": sim.get("avg_turns"),
-                      "covers": "real engine games" if pv["basis"]["real_only"] else "every engine, including a rough statistical model",
+                      "covers": pv["basis"].get("label") or "every engine, including a rough statistical model",
                       "commander_dependence": commander_dependence(sim, st["commanders"]), "loses_most_to": dict(list((sim.get("lost_to") or {}).items())[:4])}
     except Exception:
         record = None

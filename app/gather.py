@@ -169,7 +169,7 @@ def _one_run(hero: dict, p: dict) -> str:
     STATE["runs"] += 1
     STATE["games"] += played
     STATE["log"].append({"t": time.time(), "kind": "run", "run": rid, "deck": hero["name"], "deck_id": hero["id"], "engine": engine,
-                         "games": played, "wins": wins, "status": r.get("status"), "error": (r.get("error") or "")[:160],
+                         "games": played, "wins": wins, "secs": jobs.took(r) or round(time.time() - (r.get("created") or time.time()), 1), "status": r.get("status"), "error": (r.get("error") or "")[:160],
                          "lessons": sum(len(v.get("lessons_deck") or []) for v in rep.get("reviews") or []),
                          "opponents": [jobs_name(o) for o in opps] or (["random opponents each game"] if body["random_opponents"] else [])})
     STATE["log"] = STATE["log"][-400:]
