@@ -13,10 +13,10 @@ _None set._
 
 ## Plan
 
-Deploy Bard and King of Dale with early mana rocks, flood the board with token generators and draw‑trigger cards, layer anthem effects, then boost everything for a finishing blow.
-- Win cards: Battle Screech, Intangible Virtue, Kinbinding, Bard's Company
-- Key pieces: Bard, King of Dale, Bard the Bowman, Arcane Signet
-- Enablers: Commander's Sphere, Sol Ring, Talisman of Progress, The Arkenstone, Knowledge Is Power, Bilbo, Luckwearer, Bilbo's Gambit, Bident of Thassa, Eagle of the Great Shelf, Esgaroth Garrison, Fíli the Pathfinder, Goldberry, River-Daughter, Horn of Gondor, Idol of Oblivion, Knowledge Pool, Kíli the Resourceful, Lake-town Toymaker, Lakeshore Apothecary, Mischievous Mystic, Nadir Kraken, Old Fat Spider Can't See Me, Patient Instructor, Rangers of Ithilien, Rosie Cotton of South Lane, Smothering Tithe, War of the Last Alliance, Welcoming Vampire, Wizard's Staff
+Deploy Bard, King of Dale and a mana rock by turn 2, flood the board with token generators and draw‑trigger cards, layer anthem effects, then use a single large boost to finish.
+- Win cards: Battle Screech, Defenders of Humanity, Intangible Virtue, Kinbinding
+- Key pieces: Bard, King of Dale, Arcane Signet, Sol Ring, Knowledge Is Power
+- Enablers: Bard the Bowman, Bilbo's Gambit, Bilbo, Luckwearer, Dáin, Lord of the Iron Hills, The Arkenstone, Smothering Tithe, Knowledge Pool, Plunder the Trollshaws, Esgaroth Garrison, Faramir, Prince of Ithilien, Lake-town Toymaker, Lakeshore Apothecary, Mischievous Mystic, Nadir Kraken, Patient Instructor, Commander's Sphere, Talisman of Progress, Goldberry, River-Daughter, Horn of Gondor
 
 _Read from the strategy by the linked AI on 2026-11-30._
 
@@ -63,16 +63,42 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play token generators early; Bard’s doubling will otherwise be wasted.
 - Cast The Arkenstone only after you have a solid token base.
 - Use Fíli the Pathfinder only when the story condition can be met.
+- Play token generators early; Bard, King of Dale doubles token creation, so use them by turn 2.
+- Use Intangible Virtue as soon as you have a few tokens to boost attacks.
+- Cast a large anthem spell only after you have a sizable token count.
+- Play a land each turn; Rivendell provides mana and scry.
+- Use Stone by Sunlight to remove early threats, not Lakeshore Apothecyst.
+- Cast Kinbinding only after a token or creature enters the battlefield.
+- Prioritize Arcane Signet or Sol Ring before any creature to ensure early mana.
+- Cast Bard, King of Dale as soon as you have a token to double it.
+- Use War of the Last Alliance to fetch Bard early and add anthem effects.
+- Equip Wizard's Staff to Dáin for prowess and early combat boost.
+- Cast Bard, King of Dale by turn 2 to double token output.
+- Play Intangible Virtue before generating tokens to give them +1/+1 and vigilance.
+- Play Bard, King of Dale early; his abilities double token creation and draw triggers
+- Use Path of Ancestry only for mana, not for scrying
+- Cast Troop of Ponies only once; it can fetch lands but isn’t a repeatable ramp
+- Play Intangible Virtue before any token attacks to give them +1/+1 and vigilance.
+- Cast Kinbinding only after a large number of tokens entered that turn for maximum X.
+- Use Battle Screech's flashback cost (tap three white creatures) to create tokens without spending mana.
+- Play Bard, King of Dale by turn 2 to double token creation
+- Equip Orcrist on a Human token for treasure and trample
+- Use Patient Instructor before any anthem effects
+- Cast Kinbinding before any token attacks to boost all creatures.
+- Use Lake‑town Toymaker only after drawing two cards that turn.
+- Intangible Virtue only helps when you have many tokens; don’t cast it early.
+- Play Sol Ring before any non‑essential creature or boost effects.
+- Use Goldberry, River‑Daughter to transfer counters to your biggest creature.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 9 as an opponent
+- Runs: 4 as the tested deck, 10 as an opponent
 - Fast model: 24988 wins in 100000 games (25%)
 - Forge engine: 28 wins in 160 games (18%)
-- AI pilot: 2 wins in 14 games (14%)
-- Most impactful cards (real games): Burglar's Plot (+35 pts), The Mountain-king's Return (+22 pts), Thranduil's Decree (+24 pts), Smothering Tithe (+15 pts), Battle Screech (+15 pts)
-- Worst cards (real games): Enchanted River's Grasp (-12 pts), Wizard's Staff (-11 pts), Celebrate the Mountain-king (-10 pts), Thrór's Map (-12 pts), Bard the Bowman (-9 pts)
+- AI pilot: 2 wins in 24 games (8%)
+- Most impactful cards (real games): Burglar's Plot (+36 pts), The Mountain-king's Return (+21 pts), Thranduil's Decree (+26 pts), Battle Screech (+14 pts), Smothering Tithe (+13 pts)
+- Worst cards (real games): Wizard's Staff (-10 pts), Thrór's Map (-11 pts), Enchanted River's Grasp (-10 pts), Celebrate the Mountain-king (-9 pts), Arcane Signet (-9 pts)
 - Most impactful cards (fast model): Kinbinding (+13 pts), Knowledge Is Power (+13 pts), Fíli the Pathfinder (+12 pts), The Arkenstone (+14 pts), Retreat to Emeria (+9 pts)
 - Worst cards (fast model): Farewell (-22 pts), Austere Command (-22 pts), Troop of Ponies (-9 pts), Arcane Signet (-8 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-11-30 02:47._
+_Updated 2026-11-30 05:31._

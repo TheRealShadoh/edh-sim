@@ -15,10 +15,10 @@ God tribal, mana acceleration
 
 ## Plan
 
-Accelerate early with Mana Vault and Basalt Monolith, cast Esika to unlock unlimited mana abilities, then flood the board with Gods, tokens, and duplicate mana using Rings of Brighthearth.
-- Win cards: Mana Vault, Basalt Monolith, Esika, God of the Tree, Maja, Bretagard Protector
-- Key pieces: Rings of Brighthearth, Arcane Signet, Chromatic Lantern
-- Enablers: Grim Monolith, Commander's Sphere, Darksteel Ingot, Gilded Lotus, Birgi, God of Storytelling, Kruphix, God of Horizons, Purphoros, Bronze-Blooded, Purphoros, God of the Forge, Alrund, God of the Cosmos, Toralf, God of Fury, Jorn, God of Winter, Reidane, God of the Worthy, Svella, Ice Shaper, Plasm Capture, Unexpected Results, Artifact Mutation, Domri Rade, Mogis, God of Slaughter, Nylea, God of the Hunt
+Accelerate early with Mana Vault and a Monolith, cast Esika to unlock unlimited mana abilities, duplicate them with Rings of Brighthearth, then flood the board with token‑creating Gods and finish with a token swarm.
+- Win cards: Maja, Bretagard Protector, Svella, Ice Shaper, Basalt Monolith, Mana Vault
+- Key pieces: Esika, God of the Tree, Rings of Brighthearth, Arcane Signet, Chromatic Lantern, Commander's Sphere, Gilded Lotus
+- Enablers: Darksteel Ingot, Grim Monolith, Birgi, God of Storytelling, Kruphix, God of Horizons, Purphoros, Bronze-Blooded, Alrund, God of the Cosmos, Toralf, God of Fury, Jorn, God of Winter, Mogis, God of Slaughter, Pact of the Serpent, Unexpected Results, Artifact Mutation, Plasm Capture, Dreadbore, Decimate, Assassin's Trophy, Anguished Unmaking, Thraximundar, The Scarab God
 
 _Read from the strategy by the linked AI on 2026-11-30._
 
@@ -36,62 +36,45 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Ramp to The Prismatic Bridge ASAP; early Gilded Lotus or similar should fund it.
 - Use Bridge each upkeep; never skip a trigger.
 - Use low-cost removal (Dreadbore) before sorcery removal (Crippling Fear).
-- Target permanent threats with control spells, not temporary tokens.
 - Use Valki, God of Lies' exile ability on a powerful opponent creature.
 - Play Kolvori early to secure mana for The Prismatic Bridge.
 - Use Basalt Monolith responsibly; charge it before casting big spells.
-- Use Gilded Lotus only after you have a solid mana base.
-- Ramp early: The World Tree, Toralf's Hammer, and mana rocks should be prioritized.
 - Play your own tokens before equipping them; equip only on creatures that will stay on the battlefield.
 - Play early lands that match your mana colors to enable Birgi and Heliod.
 - Use Tergrid's Lantern only after you have a creature to sacrifice.
 - Play Path to the World Tree’s land‑fetch ability early to accelerate mana.
-- Prioritize casting The Prismatic Bridge before turn 5 to start flipping.
-- Use Gilded Lotus only when you can cast a high‑cost spell immediately.
 - Cast The Prismatic Bridge as soon as possible.
 - Use god abilities (e.g., Xenagos, Birgi) to amplify board presence.
 - Play Mana Vault responsibly; use its charge ability before casting big spells.
 - Use Hakka, Whispering Raven only when you can gain card advantage.
-- Cast The Prismatic Bridge only after you have enough mana to sustain its upkeep.
-- Play Toralf early; his power spikes quickly.
 - Use Heliod to boost devotion and enable token damage.
 - Cast Xenagos only when a valid target exists.
 - Use Svella, Ice Shaper early for safe ramp token creation.
 - Cast Grim Monolith only after you have a turn to develop mana.
-- Play The Prismatic Bridge before any other permanent.
 - Play The Prismatic Bridge early; it is the win condition.
 - Use snow‑untap effects only when a protected creature is present.
 - Cast ramp artifacts only after the bridge is online.
-- Play The Prismatic Bridge before any non‑essential spells like Purphoros.
 - Use Rings of Brighthearth only with high‑impact abilities, not on your own triggers.
 - Cast Gods that provide board advantage before defensive artifacts.
 - Use Basalt Monolith early but tap it only after casting a creature to avoid wasting mana.
 - Tap Thassa, God of the Sea for card draw before using Bridge to keep hand full.
 - Play Selvala, Heart of the Wilds early to generate extra mana for Bridge activation.
-- Ramp early with lands and artifacts; The Prismatic Bridge needs mana fast.
-- Tap your mana generators (Grim Monolith, Mana Vault) as soon as possible.
 - Use your commander’s abilities (Vorinclex, Xenagos) to control board.
 - Play lands before casting expensive spells to ensure you have enough mana.
 - Prioritize permanent mana sources over temporary ones when aiming for early Bridge.
 - Use your turn 7 Bridge cast as soon as possible; otherwise opponents will outpace you.
 - Play Arcane Signet early; it’s essential for ramp to The Prismatic Bridge.
-- Prioritize mana rocks over lands when behind on resources.
 - Use devotion‑based gods (Erebos, Heliod) to boost Bridge activation.
 - Play Chromatic Lantern before any Bridge activation to secure mana fixing.
-- Cast The Prismatic Bridge before any combat to maximize its early impact.
 - Use early ramp spells (e.g., Arcane Signet, Darksteel Ingot) to accelerate Bridge deployment.
-- Play lands each turn; early ramp is crucial for Esika, God of the Tree.
 - Use token generators (e.g., The Ringhart Crest) early to build board.
 - Cast your commander quickly; delaying Esika loses the game.
 - Play The Prismatic Bridge early; it’s the core win condition.
-- Use Rings of Brighthearth only when you can copy a beneficial spell.
 - Cast Path to the World Tree before opponents can attack heavily.
-- Cast Prismatic Bridge early to enable the flip mechanic.
 - Use ramp or token generators before playing high-cost gods.
 - Play creatures before using planeswalkers to avoid board emptiness.
 - Play The World Tree early to enable ramp and Bridge casting.
 - Use Heliod and Purphoros only after securing mana base.
-- Cast The Prismatic Bridge on turn 2 if possible to flip early.
 - Play The World Tree early to establish ramp.
 - Use Gilded Lotus before it can be destroyed.
 - Activate Grim Monolith before casting Bridge for extra mana.
@@ -138,16 +121,31 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Tap Mana Vault as soon as you cast it to accelerate early mana.
 - Use Grim Monolith's {T}: Add {C}{C}{C} to stay ahead on ramp.
 - Cast Esika early; her mana‑add ability fuels the deck.
+- Tap Mana Vault immediately; it provides colorless mana for early ramp.
+- Use Esika, God of the Tree early to give all legendary creatures mana abilities.
+- Play lands before casting spells to maximize available mana each turn.
+- Tap Mana Vault before casting any spell; it provides essential early mana.
+- Use Darksteel Ingot only after you have a clear need for extra mana.
+- Cast token generators before high‑cost Gods to build board safety.
+- Cast Chromatic Lantern only after playing a land each turn.
+- Delay Kolvori until you control three legendary creatures for its power boost.
+- Use Glittering Frost exclusively on snow lands to gain extra mana.
+- Play The World Tree before any other spells to maximize early mana acceleration.
+- Tap Darksteel Ingot for mana as soon as possible; it’s a free source of any color.
+- Use The Prismatic Bridge only after you have enough mana to cast spells it can produce.
+- Cast Esika early to unlock legendary creature mana abilities.
+- Pay the {4} cost to untap Grim Monolith; otherwise its activation is illegal.
+- Use Rings of Brighthearth to copy Esika's mana ability for unlimited ramp.
 
 ## Track record
 
-- Runs: 46 as the tested deck, 93 as an opponent
+- Runs: 46 as the tested deck, 94 as an opponent
 - Fast model: 9967 wins in 80000 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 83 wins in 652 games (13%)
+- AI pilot: 83 wins in 657 games (13%)
 - Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+17 pts), Iroas, God of Victory (+15 pts), Keranos, God of Storms (+12 pts), Kaya the Inexorable (+12 pts)
-- Worst cards (real games): Mana Vault (-12 pts), The Ringhart Crest (-16 pts), Artifact Mutation (-13 pts), Rings of Brighthearth (-12 pts), Tergrid's Lantern (-18 pts)
+- Worst cards (real games): Mana Vault (-12 pts), The Ringhart Crest (-16 pts), Artifact Mutation (-13 pts), Rings of Brighthearth (-11 pts), Tergrid's Lantern (-18 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+19 pts), Hansk, Slayer Zealot (+10 pts), The Scarab God (+9 pts), Tymna the Weaver (+8 pts), Gregor, Shrewd Magistrate (+7 pts)
 - Worst cards (fast model): Plasm Capture (-7 pts), Damnation (-9 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts), Darksteel Ingot (-6 pts)
 
-_Updated 2026-11-30 03:07._
+_Updated 2026-11-30 05:31._

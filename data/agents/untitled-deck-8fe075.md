@@ -62,16 +62,29 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Battle for Bretagard before attacking to add lore counters early.
 - Use Tangled Florahedron only for mana, not as an attacker.
 - Add lore counters with cheap sagas before casting Tom Bombadil.
+- Play Bountiful Landscape only when you can afford its mana loss.
+- Cast early sagas that create tokens before pure counter‑adding sagas.
+- Use Faeburrow Elder early to boost mana for ramp and saga casting.
+- Play Chromatic Lantern before any Saga to maximize early ramp.
+- Use Elvish Archivist's artifact entry trigger each turn for +2 counters.
+- Cast Satsuki only as a sorcery after you control a Saga.
+- Use Satsuki before you have four lore counters; it builds the threshold safely.
+- Cast token‑generating Sagas (e.g., Vault 75) after you already control a Saga for maximum counters.
+- Cast an early saga by turn 2 to start accumulating lore counters.
+- Use Chromatic Lantern immediately; it makes all lands safe mana sources.
+- Play early sagas like The Restoration of Eiganjo to start lore counters quickly.
+- Use Faeburrow Elder's ability before it leaves the battlefield.
+- Cast Starnheim Courser before multiple sagas to reduce their costs.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 6 as an opponent
+- Runs: 2 as the tested deck, 7 as an opponent
 - Fast model: 7550 wins in 40000 games (19%)
 - Forge engine: 22 wins in 120 games (18%)
-- AI pilot: 7 wins in 14 games (50%)
-- Most impactful cards (real games): Summon: Shiva (+23 pts), King Narfi's Betrayal (+19 pts), Summon: Kujata (+18 pts), The Weatherseed Treaty (+14 pts), There and Back Again (+18 pts)
-- Worst cards (real games): Rise of the Witch-king (-24 pts), Sol Ring (-25 pts), Restricted Office (-31 pts), Clash of the Eikons (-13 pts), Arcane Signet (-16 pts)
+- AI pilot: 8 wins in 19 games (42%)
+- Most impactful cards (real games): Ghostly Dancers (+42 pts), Summon: Shiva (+22 pts), King Narfi's Betrayal (+21 pts), Summon: Kujata (+17 pts), There and Back Again (+21 pts)
+- Worst cards (real games): Rise of the Witch-king (-23 pts), Sol Ring (-23 pts), Restricted Office (-25 pts), Jukai Naturalist (-14 pts), Arcane Signet (-15 pts)
 - Most impactful cards (fast model): Satsuki, the Living Lore (+12 pts), Tom Bombadil (+12 pts), Clash of the Eikons (+10 pts), Revival of the Ancestors (+12 pts), Angel of the Ruins (+19 pts)
 - Worst cards (fast model): The Weatherseed Treaty (-6 pts), The Binding of the Titans (-6 pts), Tangled Florahedron (-5 pts), Summon: Fenrir (-6 pts), What Must Be Done (-6 pts)
 
-_Updated 2026-11-30 03:29._
+_Updated 2026-11-30 04:21._

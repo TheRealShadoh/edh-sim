@@ -51,16 +51,46 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play a cheap vampire token generator early to meet the token threshold by turn 2.
 - Cast Legion Lieutenant before any other vampire to grant +1/+1 to all vampires.
 - Activate Immersturm Predator only after anthem effects are in place.
+- Cast a cheap vampire token generator by turn 2 to hit the token threshold early.
+- Play Stromkirk Captain early to give your vampires first strike and boost them.
+- Use Shared Animosity only when you have a sizable vampire swarm; otherwise it adds little value.
+- Cast Mavren Fein early to generate vampire tokens.
+- Equip Blade of the Bloodchief only on a vampire for two counters per death.
+- Use Shared Animosity to boost all your vampires' attacks.
+- Play Legion Lieutenant after a token generator to ensure all vampires benefit
+- Use Shared Animosity only when multiple vampires are present to avoid wasted buffs
+- Cast token generators early; they fuel both draw and anthem effects
+- Cast Edgar Markov early to trigger Eminence token generation.
+- Play anthem effects before combat to increase damage.
+- Use token‑based draw cards (Glass‑Cast Heart) before attacking.
+- Play Edgar Markov as early as possible to trigger eminence token creation.
+- Use anthem effects like Legion Lieutenant before casting high‑damage vampires.
+- Activate Blood Tokens after you have a vampire on the battlefield for draw.
+- Use Baron Bertram Graywater early to draw cards and generate token triggers.
+- Equip Blade of the Bloodchief on any vampire to grow counters from deaths.
+- Play anthem effects like Stromkirk Captain before combat to boost the swarm.
+- Play a land each turn; missing land drops stalls mana and swarm growth.
+- Use token generators early; without them you can't hit the five‑vampire threshold.
+- Attack with all vampires; partial attacks waste damage and allow opponents to recover.
+- Play Captivating Vampire on a high‑value target to gain control of opponent's threats.
+- Use Replicating Ring early to provide extra mana and accelerate token production.
+- Cast Edgar Markov as soon as possible to maximize token generation from other vampire spells.
+- Cast Edgar Markov early to trigger eminence token creation.
+- Prioritize token generators before anthem effects like Stromkirk Captain.
+- Use Immersturm Predator's tap ability after combat to avoid losing its counters.
+- Play a red source early; without red you can't cast Edgar Markov on turn 1.
+- Prioritize token generators (e.g., Vampire Nighthawk) before drawing cards to hit the token threshold.
+- Use anthem effects as soon as you have two vampires to maximize early combat power.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 6 as an opponent
+- Runs: 4 as the tested deck, 8 as an opponent
 - Fast model: 20531 wins in 60000 games (34%)
 - Forge engine: 72 wins in 200 games (36%)
-- AI pilot: 3 wins in 10 games (30%)
-- Most impactful cards (real games): Nirkana Revenant (+24 pts), Olivia's Wrath (+22 pts), Captivating Vampire (+19 pts), Vampire Nighthawk (+16 pts), Malakir Bloodwitch (+16 pts)
-- Worst cards (real games): Glass-Cast Heart (-34 pts), Gatekeeper of Malakir (-18 pts), Voldaren Ambusher (-14 pts), Commander's Sphere (-16 pts), Rakish Heir (-14 pts)
+- AI pilot: 8 wins in 20 games (40%)
+- Most impactful cards (real games): Nirkana Revenant (+24 pts), Captivating Vampire (+22 pts), Olivia's Wrath (+21 pts), Stromkirk Captain (+17 pts), Champion of Dusk (+16 pts)
+- Worst cards (real games): Glass-Cast Heart (-30 pts), Gatekeeper of Malakir (-18 pts), Commander's Sphere (-17 pts), Voldaren Ambusher (-14 pts), Feed the Swarm (-12 pts)
 - Most impactful cards (fast model): Edgar Markov (+26 pts), Captivating Vampire (+25 pts), Bloodline Keeper (+23 pts), Anje, Maid of Dishonor (+13 pts), New Blood (+14 pts)
 - Worst cards (fast model): Deadly Tempest (-16 pts), Replicating Ring (-9 pts), Final Act (-14 pts), Talisman of Conviction (-8 pts), Blade of the Bloodchief (-4 pts)
 
-_Updated 2026-11-30 03:07._
+_Updated 2026-11-30 05:31._
