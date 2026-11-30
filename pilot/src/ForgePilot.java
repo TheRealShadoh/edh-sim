@@ -188,6 +188,8 @@ public class ForgePilot {
         private final Set<String> triedThisTurn = new HashSet<>();
         private final Set<Integer> heldLands = new HashSet<>();
         private boolean loopedThisTurn = false;
+        private int searchAsks = 0;
+        private String loopKey = null;               // the untap ability the mana loop used this turn: no use activating it again by hand
         private int offAsks = 0, sideAsks = 0;       // asks outside my main phases; asks about attacks, blocks and trigger targets
         private String passedAt = "";
         private final Set<String> vetoed = new HashSet<>();      // plays the pilot turned down this turn when the engine's AI wanted them
@@ -361,7 +363,7 @@ public class ForgePilot {
                 if (!src.isInZone(ZoneType.Battlefield) || src.isTapped()) { if (DEBUG) System.out.println("DBG loop stop src i=" + i + " tapped=" + src.isTapped()); break; }
                 int now = me.getManaPool().totalMana();
                 if (DEBUG && i < 4) System.out.println("DBG loop i=" + i + " pool=" + now + " mana=" + mana);
-                if (now <= last) { if (DEBUG) System.out.println("DBG loop stop nogain i=" + i); break; }            // a round that gains no mana: not a loop
+                if (now <= last && !(i == 0 && mana == null)) { if (DEBUG) System.out.println("DBG loop stop nogain i=" + i); break; }            // a round that gains no mana: not a loop
                 last = now;
             }
             SpellAbility mana = manaOf(src);
@@ -457,6 +459,8 @@ public class ForgePilot {
                 asksThisTurn = 0;
                 offAsks = 0;
                 sideAsks = 0;
+                searchAsks = 0;
+                loopKey = null;
                 passedAt = "";
                 vetoed.clear();
                 trigChoice.clear();
@@ -490,7 +494,7 @@ public class ForgePilot {
              .append(",\"turn\":").append(ph.getTurn()).append(",\"round\":").append(Math.max(1, myTurns)).append(",\"phase\":").append(q(String.valueOf(ph.getPhase())))
              .append(",\"active\":").append(q(ph.getPlayerTurn() == me ? "you" : strip(ph.getPlayerTurn())))
              .append(",\"stack\":").append(stackJson())
-             .append(",\"me\":{\"life\":").append(me.getLife())
+             .append(",\"me\":{\"life\":").append(me.getLife()).append(",\"pool\":").append(me.getManaPool().totalMana())
              .append(",\"hand\":").append(names(me.getCardsIn(ZoneType.Hand)))
              .append(",\"command\":").append(names(commanders(me)))
              .append(",\"board\":").append(board(me))
@@ -641,6 +645,38 @@ public class ForgePilot {
                 return true;
             } catch (RuntimeException e) {
                 return ok;
+            }
+        }
+
+        /** Searching a library (tutors) or picking a card to move: the engine's AI picks, then the pilot may choose. */
+        @Override
+        public Card chooseSingleCardForZoneChange(ZoneType destination, List<ZoneType> origin, SpellAbility sa, forge.game.card.CardCollection fetchList,
+                forge.game.player.DelayedReveal delayedReveal, String selectPrompt, boolean isOptional, Player decider) {
+            Card ai = super.chooseSingleCardForZoneChange(destination, origin, sa, fetchList, delayedReveal, selectPrompt, isOptional, decider);
+            try {
+                tick();
+                if (decider != me || sa == null || sa.getHostCard() == null || fetchList == null || fetchList.size() < 2 || searchAsks >= 6) return ai;
+                Map<String, Card> byName = new LinkedHashMap<>();
+                for (Card c : fetchList) { if (byName.size() < 80) byName.putIfAbsent(c.getName(), c); }
+                if (byName.size() < 2) return ai;
+                List<String> names = new ArrayList<>(byName.keySet());
+                StringBuilder b = new StringBuilder("{\"type\":\"search\",").append(state()).append(",\"card\":").append(q(sa.getHostCard().getName()))
+                        .append(",\"text\":").append(q(String.valueOf(sa))).append(",\"to\":").append(q(String.valueOf(destination)))
+                        .append(",\"optional\":").append(isOptional).append(",\"ai\":").append(ai == null ? -1 : names.indexOf(ai.getName())).append(",\"choices\":[");
+                for (int i = 0; i < names.size(); i++) {
+                    Card c = byName.get(names.get(i));
+                    if (i > 0) b.append(',');
+                    b.append("{\"name\":").append(q(c.getName())).append(",\"cost\":").append(q(c.getManaCost() == null ? "" : c.getManaCost().toString()))
+                     .append(",\"type\":").append(q(String.valueOf(c.getType()))).append('}');
+                }
+                b.append("]}");
+                searchAsks++;
+                String r = post(b.toString(), 240);
+                if (r == null || !r.trim().matches("\\d+")) return ai;
+                int i = Integer.parseInt(r.trim());
+                return i >= 0 && i < names.size() ? byName.get(names.get(i)) : ai;
+            } catch (RuntimeException e) {
+                return ai;
             }
         }
 
@@ -826,7 +862,9 @@ public class ForgePilot {
                         }
                         continue;
                     }
-                    if ((triedThisTurn.contains(key) && !(loopedThisTurn && sa.isActivatedAbility())) || !seen.add(key)) continue;
+                    if (key.equals(loopKey) || !seen.add(key)) continue;
+                    boolean again = triedThisTurn.contains(key);          // tried already this turn: offered again only after a loop, and only if the AI still wants it
+                    if (again && !(loopedThisTurn && sa.isActivatedAbility())) continue;
                     sa.setActivatingPlayer(me);
                     boolean would;
                     try {
@@ -838,6 +876,7 @@ public class ForgePilot {
                     }
                     // A play that needs exactly one target is offered with its legal targets so the pilot can choose;
                     // other targeted plays are offered only when the built-in AI would make them (with its targets).
+                    if (again && !would) continue;
                     List<GameObject> tc = candidates(sa);
                     if (!would && sa.usesTargeting() && tc == null) continue;
                     opts.add(sa);
@@ -944,6 +983,7 @@ public class ForgePilot {
                     for (Player o : game.getPlayers()) { if (o != me) life += Math.max(0, o.getLife()); }
                     int got = runLoop(loop[0], Math.min(600, 2 * life + 30));
                     loopedThisTurn = true;
+                    loopKey = loop[0].getHostCard().getName() + "|" + loop[0];
                     System.out.println("Pilot loop: " + me.getName() + " made " + got + " mana with " + loop[0].getHostCard().getName());
                     post("{\"type\":\"loop\",\"session\":" + q(session) + ",\"game\":" + gameNo + ",\"mana\":" + got + "}", 20);
                     return chooseSpellAbilityToPlay();        // now spend it

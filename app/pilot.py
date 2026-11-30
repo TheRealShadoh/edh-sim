@@ -215,7 +215,7 @@ def _system(s: dict) -> str:
             "the play that best follows the deck owner's strategy.\n"
             "You make every decision the engine's AI would otherwise make alone: mulligans, which spell or ability to play in any phase "
             "(your main phases, in response to an opponent's spell, in the end step before your turn), the target of a play or trigger "
-            "that takes one target, your attacks and your blocks. Each time you are shown what the engine's AI would do; keep it when "
+            "that takes one target, which card a tutor fetches, your attacks and your blocks. Each time you are shown what the engine's AI would do; keep it when "
             "it is right and change it when your plan says otherwise. Outside your own main phases, act only when it matters now "
             "(stopping a real threat, protecting your win, a play your plan wants at that moment); otherwise pass.\n"
             "You are also told what each opponent's deck is trying to do, including any combo it can win with at once. Use it to judge "
@@ -271,6 +271,8 @@ def _state_text(d: dict, s: dict | None = None) -> str:
     whose = d.get("active")
     turn_txt = "" if not whose else (" It is your turn." if whose == "you" else f" It is {whose}'s turn, not yours.")
     stack_txt = ("\nOn the stack, top first: " + "; ".join(d["stack"]) + ".") if d.get("stack") else ""
+    if (d.get("me") or {}).get("pool"):
+        stack_txt += f"\nMana floating in your pool right now: {d['me']['pool']} (it is lost when this phase ends, so spend it now)."
     return (f"Round {d.get('round') or d['turn']}, {d['phase']}.{turn_txt}{stack_txt} Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
             f"Cards in library: {me['library']}, graveyard: {me['graveyard']}.\n"
             f"Commander still in the command zone: {', '.join(me['command']) or 'none (already out or unavailable)'}.\n"
@@ -338,6 +340,35 @@ def _ask_model(s: dict, user: str, max_tokens: int = 160) -> dict | None:
 
 
 WHY_TABLE = "(answered from what this deck has learned)"
+
+
+def _search(s: dict, d: dict, log: list) -> str:
+    """A tutor or similar: the engine's AI has picked a card to take; the pilot may take a different one."""
+    if s.get("rules_only"):
+        return "ai"
+    ch = d["choices"]
+    names = [c["name"] for c in ch]
+    ai = d.get("ai", -1)
+    show = "\n".join(f"  [{i}] {c['name']} {c.get('cost') or ''} ({c.get('type') or ''})" for i, c in enumerate(ch))
+    user = (_state_text(d, s) + f"\n\n{_card_text(d['card'])} lets you take one card (it goes to: {str(d.get('to', '')).lower()}). Choices:\n{show}"
+            + (f"\nThe engine's AI would take [{ai}] {names[ai]}." if 0 <= ai < len(names) else "")
+            + "\nTake the card your plan needs most right now. If you have a mana loop available or a lot of mana floating, take the card that wins with it. "
+              "A card with X in its cost put straight onto the battlefield has X = 0."
+            + '\nReply with JSON only: {"take": <choice number>, "why": "<reason in at most 8 words>"}')
+    enc = lambda a: names[int(str(a.get("take", "")).strip())] if str(a.get("take", "")).strip().isdigit() and int(str(a.get("take", "")).strip()) < len(names) else None
+    dec = lambda sem: {"take": names.index(sem), "why": WHY_TABLE} if sem in names else None
+    pool = (d.get("me") or {}).get("pool") or 0
+    ans = _ask(s, user, learn=(policy.signature("search", d, [d["card"], d.get("to"), sorted(names), names[ai] if 0 <= ai < len(names) else None, "big" if pool >= 20 else "small"]), enc, dec))
+    t = str((ans or {}).get("take", "")).strip()
+    ok = t.isdigit() and int(t) < len(names)
+    engine = names[ai] if 0 <= ai < len(names) else "(nothing)"
+    if ok and int(t) != ai:
+        s["overrides"] += 1
+    log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
+                "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": names[:14],
+                "pick": f"{d['card']} finds {names[int(t)] if ok else engine}", "engine": f"{d['card']} finds {engine}",
+                "why": str((ans or {}).get("why", ""))[:240], "by": "pilot" if ok else "engine"})
+    return t if ok else "ai"
 
 
 def _pairs_codec(left: list[str], right: list[str], field: str):
@@ -558,7 +589,9 @@ def _decide(d: dict) -> str:
         lines = []
         for o in opts:
             if o["kind"] == "loop":
-                lines.append(f"  {o['i']}: MANA LOOP available. {o['text']}. The engine runs it for you and you keep the mana until this phase ends.")
+                lines.append(f"  {o['i']}: MANA LOOP available. {o['text']}. The engine runs it for you and you keep the mana until this phase ends. "
+                             "It achieves nothing unless you then spend the mana this same turn: on a finisher in your hand, or on a tutor or draw spell that finds one. "
+                             "If you have neither, do not take it; play your normal turn.")
                 continue
             label = "Cast" if o["kind"] == "cast" else "Activate an ability of"
             extra = "" if o["kind"] == "cast" else f" ({o['text'][:140]})"
@@ -629,6 +662,8 @@ def _decide(d: dict) -> str:
                     "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [name_of(o) for o in opts],
                     "pick": picked + (f" -> {target_txt}" if target_txt else ""), "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
         return reply or out
+    if kind == "search":
+        return _search(s, d, log)
     if kind in ("attack", "block", "target"):
         return _side(s, d, kind, log)
     if kind == "loop":
