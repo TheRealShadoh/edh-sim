@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-Lock the table with stax pieces while staying functional via mana creatures and untap engines, then win with combat or infinite Ballista damage.
-- Win cards: Walking Ballista, Devoted Druid, Swift Reconfiguration, Bloom Tender, Faeburrow Elder, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Nature's Will, Opposition, Stasis, Wilderness Reclamation, Silence
-- Key pieces: Derevi, Empyrial Tactician, Seedborn Muse, Winter Orb, Static Orb, Root Maze, Thalia, Heretic Cathar, Archon of Emeria, Collector Ouphe, Grand Abolisher, Finale of Devastation
-- Enablers: Birds of Paradise, Noble Hierarch, Mystic Remora, Arcane Signet, Sol Ring, Mox Amber, Esper Sentinel, Sylvan Library, Utopia Sprawl, Wild Growth
+Derevi‑led asymmetric prison that locks opponents with Stasis or Orbs while building mana engines and winning via Walking Ballista or Finale of Devastation.
+- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Stasis, Winter Orb, Static Orb, Seedborn Muse, Sol Ring, Arcane Signet, Utopia Sprawl, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: The Queen of Dale, Archon of Emeria, Ranger-Captain of Eos
 
 _Read from the strategy by the linked AI on 2026-11-30._
 
@@ -97,16 +97,46 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - [keep] Cast Walking Ballista only with real mana behind it (X of zero dies) and search it into hand, never straight onto the battlefield. Finale of Devastation needs X of ten or more for the pump and haste, and gives no trample.
 - [keep] Tutor targets: Enlightened Tutor and Idyllic Tutor find Freed from the Real, Swift Reconfiguration and lock enchantments; Green Sun's Zenith finds only green creatures (Devoted Druid, Bloom Tender, Faeburrow Elder, Sanctum Weaver, Seedborn Muse, Collector Ouphe); Recruiter of the Guard and Ranger-Captain of Eos find Walking Ballista; Muddle the Mixture finds mana value two (Stasis, Devoted Druid, Bloom Tender, Winter Orb, Sanctum Weaver, Finale).
 - [keep] Counter only what would win the game for an opponent, destroy a critical engine or break the lock. Use Grand Abolisher, Silence, Ranger-Captain of Eos or Teferi to protect the winning turn.
+- Use Derevi's entry triggers on your own lands, not opponents', to keep mana flowing.
+- Tap a land for mana before attacking with Derevi to ensure you have resources for subsequent turns.
+- Cast Winter Orb only after you have multiple untap engines to avoid self‑locking.
+- Equip Wizard's Staff before Collector Ouphe appears; Ouphe disables artifact abilities.
+- Play Root Maze before any artifact mana sources; it would prevent them from entering untapped.
+- Use Derevi's command‑zone ability early to gain extra untap triggers.
+- Equip Wizard's Staff only after a creature is on the battlefield to avoid wasted actions
+- Play Faeburrow Elder early to generate mana for later triggers
+- Use Derevi's command‑zone ability when cheaper than casting normally
+- Never equip Wizard's Staff to Derevi while Collector Ouphe is on the battlefield.
+- Use Derevi triggers to untap lands before casting spells, not after.
+- Run Stasis only after securing a reliable blue mana source for the upkeep.
+- Equip Wizard's Staff to Derevi before casting Collector Ouphe to double triggers.
+- Cast Freed from the Real before Derevi to protect the untap loop.
+- Use Wilderness Reclamation to untap lands before playing spells each turn.
+- Never cast Lavinia before a reliable mana source; protect your early lock.
+- Use Opposition as soon as you have it to tap opponent artifacts.
+- Tap your own lands with Derevi triggers before combat to keep mana flowing.
+- Never waste Derevi triggers on opponent's permanents; always protect your own engine.
+- Activate Devoted Druid only when you can keep it alive for the loop.
+- Cast Seedborn Muse after establishing a reliable mana engine.
+- Never waste Derevi triggers; always untap your own mana source or tap an opponent's before combat.
+- Play Archon of Emeria before any mana loops to maximize its lock effect.
+- Use Wild Growth on opponent‑controlled lands, not on your own.
+- Utopia Sprawl adds extra mana; cast it before using land for spells
+- Wizard's Staff must be equipped before Ouphe becomes active
+- Derevi triggers can untap lands; prioritize untap targets over tokens
+- Play Back to Basics early to lock opponents before they can untap nonbasic lands.
+- Never cast Utopia Sprawl after Stasis; it wastes the mana‑boosting effect.
+- Use Green Sun's Zenith to fetch combo pieces, not low‑value creatures.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 13 as an opponent
+- Runs: 6 as the tested deck, 13 as an opponent
 - Fast model: 9695 wins in 80000 games (12%)
 - Forge engine: 5 wins in 280 games (2%)
-- AI pilot: 1 wins in 35 games (3%)
-- Most impactful cards (real games): Stasis (+6 pts), Deafening Silence (+3 pts), Aven Mindcensor (+3 pts), Freed from the Real (+5 pts), Silence (+2 pts)
+- AI pilot: 1 wins in 45 games (2%)
+- Most impactful cards (real games): Stasis (+6 pts), Carpet of Flowers (+8 pts), Deafening Silence (+4 pts), Aven Mindcensor (+3 pts), Silence (+2 pts)
 - Worst cards (real games): Sanctum Weaver (-5 pts), Fierce Guardianship (-4 pts), Wargate (-4 pts), Arcane Signet (-4 pts), Swan Song (-4 pts)
 - Most impactful cards (fast model): Birds of Paradise (+20 pts), Seedborn Muse (+10 pts), Faerie Mastermind (+9 pts), Ranger-Captain of Eos (+8 pts), Derevi, Empyrial Tactician (+9 pts)
 - Worst cards (fast model): Muddle the Mixture (-3 pts), Flare of Denial (-3 pts), Force of Will (-3 pts), Mana Drain (-3 pts), Flusterstorm (-2 pts)
 
-_Updated 2026-11-30 16:33._
+_Updated 2026-11-30 18:12._
