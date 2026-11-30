@@ -208,9 +208,11 @@ def _system(s: dict) -> str:
     return ("You are piloting a Commander (EDH) deck in a real four-player game. A rules engine enforces the rules and only "
             "offers you legal plays; it also handles land drops, targets, payments, combat and responses. Your job is to pick "
             "the play that best follows the deck owner's strategy.\n"
-            "What you control here: mulligans, and in your own main phases which spell or ability to play, the target of a play that "
-            "takes one target, and whether to run a mana loop. The engine's AI makes your attacks and blocks, picks targets for triggered "
-            "abilities, and plays anything at instant speed on other players' turns. So do in your main phase whatever your plan needs done.\n"
+            "You make every decision the engine's AI would otherwise make alone: mulligans, which spell or ability to play in any phase "
+            "(your main phases, in response to an opponent's spell, in the end step before your turn), the target of a play or trigger "
+            "that takes one target, your attacks and your blocks. Each time you are shown what the engine's AI would do; keep it when "
+            "it is right and change it when your plan says otherwise. Outside your own main phases, act only when it matters now "
+            "(stopping a real threat, protecting your win, a play your plan wants at that moment); otherwise pass.\n"
             "You are also told what each opponent's deck is trying to do, including any combo it can win with at once. Use it to judge "
             "threats, not to sit on answers. For each answer you could use (removal, a counterspell, a lock), weigh two things: how close "
             "that opponent really is to winning (how many of the cards their plan or combo needs are already on the battlefield, how much "
@@ -231,7 +233,14 @@ def _system(s: dict) -> str:
             "again and again. Choosing it makes the engine carry the loop out and leaves you with a very large amount of mana for the "
             "rest of this phase only. Take it when you have, or can then find, a way to spend that mana to win now: a spell with X "
             "in its cost cast for a huge X, or an ability you can repeat. After the loop you are asked again; cast the finisher next.\n"
+            "Any other combo that repeats (sacrifice a creature, bring it back, do it again; or cast, untap, recast) you can ask the "
+            'engine to repeat: reply {"loop": [option numbers in the order to do them], "sacrifice": {"<option number>": <what to sacrifice>}, '
+            '"targets": {"<option number>": <target number>}} (the last two only where an option lists them). The engine plays that sequence over and over '
+            "for you, with every trigger resolving normally, and stops when a step is no longer legal or a full round gains nothing. "
+            "Use it only for a real loop you can name from the rules text of the cards involved; start it once every piece is on the "
+            "battlefield.\n"
             '\nReply with JSON only: {"choice": <option number, or "pass">, "target": <target number, only for options that list targets>, '
+            '"sacrifice": <number, only for options that list what to sacrifice>, '
             '"why": "<reason in at most 8 words>"}. '
             "Pass only when holding everything is better than every option. You are asked again after each play, "
             "so choose the single best next play.")
@@ -254,7 +263,10 @@ def _state_text(d: dict, s: dict | None = None) -> str:
     hand = "\n".join("  - " + _card_text(n) for n in me["hand"]) or "  (empty)"
     opp = "\n".join(f"  - {re.sub(r'^Ai.[0-9]+.-', '', o['name'])}: life {o['life']}, {o['hand']} cards in hand, {o['lands']} lands, board: "
                     f"{', '.join(o['board'][:14]) or 'empty'}" for o in d["opponents"])
-    return (f"Round {d.get('round') or d['turn']}, {d['phase']}. Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
+    whose = d.get("active")
+    turn_txt = "" if not whose else (" It is your turn." if whose == "you" else f" It is {whose}'s turn, not yours.")
+    stack_txt = ("\nOn the stack, top first: " + "; ".join(d["stack"]) + ".") if d.get("stack") else ""
+    return (f"Round {d.get('round') or d['turn']}, {d['phase']}.{turn_txt}{stack_txt} Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
             f"Cards in library: {me['library']}, graveyard: {me['graveyard']}.\n"
             f"Commander still in the command zone: {', '.join(me['command']) or 'none (already out or unavailable)'}.\n"
             f"Your board (non-land): {', '.join(me['board'][:24]) or 'empty'}.\nYour hand:\n{hand}\nOpponents:\n{opp}" + _plans_text(d, s))
@@ -271,12 +283,12 @@ def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
     finally:
         s["calls"] += 1
         s["secs"] += time.time() - t
-    m = re.search(r"\{.*?\}", raw, re.S)
-    if not m:
+    i = raw.find("{")
+    if i < 0:
         s["fallbacks"] += 1
         return None
     try:
-        return json.loads(m.group(0))
+        return json.JSONDecoder().raw_decode(raw[i:])[0]
     except Exception:
         mm = re.search(r'"choice"\s*:\s*"?(\w+)', raw)
         if mm:
@@ -284,6 +296,73 @@ def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
             return {"choice": mm.group(1), "why": "", "target": mt.group(1) if mt else ""}
         s["fallbacks"] += 1
         return None
+
+
+def _side(s: dict, d: dict, kind: str, log: list) -> str:
+    """Attacks, blocks and trigger targets: the engine's AI has chosen; the pilot keeps or changes it."""
+    if s.get("rules_only"):
+        return "ai"
+    base = {"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
+            "board": d["me"]["board"][:20], "lands": d["me"]["lands"]}
+    if kind == "target":
+        tg = d["targets"]
+        ai = d.get("ai_target", -1)
+        user = (_state_text(d, s) + f"\n\nA triggered ability of {_card_text(d['card'])} needs a target ({d.get('text', '')[:160]}).\nLegal targets: "
+                + "; ".join(f"[{k}] {t}" for k, t in enumerate(tg)) + (f"\nThe engine's AI would pick [{ai}]." if ai >= 0 else "")
+                + '\nReply with JSON only: {"target": <target number>, "why": "<reason in at most 8 words>"}')
+        ans = _ask(s, user)
+        t = str((ans or {}).get("target", "")).strip()
+        ok = t.isdigit() and int(t) < len(tg)
+        engine = tg[ai] if 0 <= ai < len(tg) else "(none)"
+        pick = tg[int(t)] if ok else engine
+        if ok and int(t) != ai:
+            s["overrides"] += 1
+        log.append({**base, "options": tg[:12], "pick": f"{d['card']} trigger -> {pick}", "engine": f"{d['card']} trigger -> {engine}",
+                    "why": str((ans or {}).get("why", ""))[:240], "by": "pilot" if ok else "engine"})
+        return t if ok else "ai"
+    if kind == "attack":
+        defs, atk = d["defenders"], d["attackers"]
+        show = lambda a: f"  [{a['i']}] {a['card']}: " + (f"the engine's AI attacks [{a['ai']}] {defs[a['ai']]}" if 0 <= a["ai"] < len(defs) else "the engine's AI keeps it home")
+        user = (_state_text(d, s) + "\n\nDeclare attackers. Who can be attacked: " + "; ".join(f"[{k}] {t}" for k, t in enumerate(defs))
+                + "\nYour creatures that can attack:\n" + "\n".join(show(a) for a in atk)
+                + "\nKeep back creatures you need for mana or blocking unless the attack is worth it. Creatures you leave out do not attack."
+                + '\nReply with JSON only: {"attacks": {"<creature number>": <number of who it attacks>}, "why": "<reason in at most 8 words>"} '
+                  'or {"attacks": "ai"} to keep the engine\'s attack, or {"attacks": {}} for no attack.')
+        ans = _ask(s, user, max_tokens=260)
+        engine = ", ".join(f"{a['card']} -> {defs[a['ai']]}" for a in atk if 0 <= a["ai"] < len(defs)) or "(no attack)"
+        plan = (ans or {}).get("attacks")
+        if not isinstance(plan, dict):
+            log.append({**base, "options": [a["card"] for a in atk][:12], "pick": "Attack: " + engine, "engine": "Attack: " + engine, "why": "", "by": "engine"})
+            return "ai"
+        pairs = [(int(k), int(v)) for k, v in plan.items() if str(k).strip().isdigit() and str(v).strip().lstrip("-").isdigit()
+                 and 0 <= int(k) < len(atk) and 0 <= int(v) < len(defs)]
+        mine = ", ".join(f"{atk[a]['card']} -> {defs[dd]}" for a, dd in pairs) or "(no attack)"
+        if mine != engine:
+            s["overrides"] += 1
+        log.append({**base, "options": [a["card"] for a in atk][:12], "pick": "Attack: " + mine, "engine": "Attack: " + engine,
+                    "why": str(ans.get("why", ""))[:240], "by": "pilot"})
+        return " ".join(f"{a}:{dd}" for a, dd in pairs) or "none"
+    atk, bl = d["attackers"], d["blockers"]
+    show = lambda b: f"  [{b['j']}] {b['card']}: " + (f"the engine's AI blocks [{b['ai']}] with it" if 0 <= b["ai"] < len(atk) else "the engine's AI does not block with it")
+    user = (_state_text(d, s) + "\n\nDeclare blockers. Attacking you:\n" + "\n".join(f"  [{a['i']}] {a['card']}" for a in atk)
+            + "\nYour creatures that can block:\n" + "\n".join(show(b) for b in bl)
+            + "\nDo not throw away creatures your plan needs (mana creatures, combo pieces) unless the damage would kill you or lose the game."
+            + '\nReply with JSON only: {"blocks": {"<your creature number>": <attacker number it blocks>}, "why": "<reason in at most 8 words>"} '
+              'or {"blocks": "ai"} to keep the engine\'s blocks, or {"blocks": {}} for no blocks.')
+    ans = _ask(s, user, max_tokens=260)
+    engine = ", ".join(f"{b['card']} blocks {atk[b['ai']]['card']}" for b in bl if 0 <= b["ai"] < len(atk)) or "(no blocks)"
+    plan = (ans or {}).get("blocks")
+    if not isinstance(plan, dict):
+        log.append({**base, "options": [b["card"] for b in bl][:12], "pick": "Block: " + engine, "engine": "Block: " + engine, "why": "", "by": "engine"})
+        return "ai"
+    pairs = [(int(k), int(v)) for k, v in plan.items() if str(k).strip().isdigit() and str(v).strip().lstrip("-").isdigit()
+             and 0 <= int(k) < len(bl) and 0 <= int(v) < len(atk)]
+    mine = ", ".join(f"{bl[j]['card']} blocks {atk[a]['card']}" for j, a in pairs) or "(no blocks)"
+    if mine != engine:
+        s["overrides"] += 1
+    log.append({**base, "options": [b["card"] for b in bl][:12], "pick": "Block: " + mine, "engine": "Block: " + engine,
+                "why": str(ans.get("why", ""))[:240], "by": "pilot"})
+    return " ".join(f"{j}:{a}" for j, a in pairs) or "none"
 
 
 def decide(d: dict) -> str:
@@ -365,12 +444,31 @@ def decide(d: dict) -> str:
                 tg = "\n       targets: " + "; ".join(f"[{k}] {t}" for k, t in enumerate(o["targets"]))
                 if o.get("ai_target", -1) >= 0:
                     tg += f"  (the engine's AI would pick [{o['ai_target']}])"
+            if o.get("sacrifice"):
+                tg += "\n       what to sacrifice: " + "; ".join(f"[{k}] {t}" for k, t in enumerate(o["sacrifice"])) + "  (left out, the engine sacrifices its weakest)"
             lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]") + tg)
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
+        if d.get("active") and (d["active"] != "you" or not str(d.get("phase", "")).upper().startswith("MAIN")):
+            hint += " This is not your main phase: pass unless acting now really matters."
         user = _state_text(d, s) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
         ans = _ask(s, user)
         out, why = "ai", ""
         target_txt, reply = "", ""
+        if ans is not None and isinstance(ans.get("loop"), list) and ans["loop"]:
+            steps = [o for i in ans["loop"] for o in opts if str(i).strip().isdigit() and o["i"] == int(str(i).strip()) and o["kind"] != "loop"]
+            if len(steps) == len(ans["loop"]) and len(steps) <= 6:
+                why = str(ans.get("why", ""))[:240]
+                names = [o["card"] for o in steps]
+                s["overrides"] += 1
+                log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
+                            "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [o["card"] for o in opts],
+                            "pick": "Repeat as a loop: " + " then ".join(names), "engine": "(no loop)", "why": why, "by": "pilot"})
+                def tok(o):
+                    t = str((ans.get("targets") or {}).get(str(o["i"]), "")).strip() if isinstance(ans.get("targets"), dict) else ""
+                    k = str((ans.get("sacrifice") or {}).get(str(o["i"]), "")).strip() if isinstance(ans.get("sacrifice"), dict) else ""
+                    return str(o["i"]) + (f":{int(t)}" if t.isdigit() and o.get("targets") and int(t) < len(o["targets"]) else "") \
+                        + (f":s{int(k)}" if k.isdigit() and o.get("sacrifice") and int(k) < len(o["sacrifice"]) else "")
+                return "loop " + " ".join(tok(o) for o in steps)
         if ans is not None:
             choice = str(ans.get("choice", "")).strip().lower()
             why = str(ans.get("why", ""))[:240]
@@ -383,6 +481,10 @@ def decide(d: dict) -> str:
                 if o.get("targets") and tgt.isdigit() and int(tgt) < len(o["targets"]):
                     target_txt = o["targets"][int(tgt)]
                     reply = f"{out} {int(tgt)}"
+                sk = str(ans.get("sacrifice", "")).strip()
+                if o.get("sacrifice") and sk.isdigit() and int(sk) < len(o["sacrifice"]):
+                    target_txt = (target_txt + ", " if target_txt else "") + "sacrificing " + o["sacrifice"][int(sk)]
+                    reply = (reply or out) + f" s{int(sk)}"
         if out == "ai" and raw_pick >= 0 and ai_pick < 0:
             out = str(wanted) if wanted >= 0 else "pass"       # the engine wanted the side the owner ruled out
         by_i = {o["i"]: o for o in all_opts}
@@ -395,10 +497,12 @@ def decide(d: dict) -> str:
                     "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [name_of(o) for o in opts],
                     "pick": picked + (f" -> {target_txt}" if target_txt else ""), "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
         return reply or out
+    if kind in ("attack", "block", "target"):
+        return _side(s, d, kind, log)
     if kind == "loop":
         s["loops"] = s.get("loops", 0) + 1
         log.append({"type": "play", "turn": s.get("last_round", 0), "phase": "MAIN", "life": 0, "hand": [], "board": [], "lands": 0, "options": [],
-                    "pick": f"(the engine ran the mana loop: {d.get('mana', 0)} mana made)", "engine": "(pass)", "why": "", "by": "engine"})
+                    "pick": (f"(the engine ran the mana loop: {d.get('mana', 0)} mana made)" if "mana" in d else f"(the engine repeated the sequence {d.get('rounds', 0)} times)"), "engine": "(pass)", "why": "", "by": "engine"})
         return "ok"
     return "ai"
 
