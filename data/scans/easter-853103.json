@@ -1,74 +1,66 @@
 {
- "t": 1795992603.7143147,
+ "t": 1796020885.0168846,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "f52f7e8d702b",
  "deck_id": "easter-853103",
- "archetype": "Egg Swarm Midrange",
- "overview": "The deck revolves around Atla Palani, Nest Tender creating Egg tokens and flipping them into creatures. Early turns focus on ramp and token generation, then the deck uses cheap creatures, changelings, and token synergies to build a board. Once a sizable army is present, the deck drops Primal Surge or other big spells to finish the game, while the eggs provide free creatures and mana acceleration.",
+ "archetype": "Egg Swarm",
+ "overview": "The deck revolves around Atla Palani, Nest Tender's ability to turn sacrificed Egg tokens into powerful creature drops. Early turns focus on ramp and token generation, then the deck repeatedly sacrifices Eggs to flood the board with creatures and to fuel Atla's triggers. Once a sizable army is built, the commander can be flipped into a larger creature, and the deck can finish with Primal Surge or a big creature like Verdant Sun's Avatar. The plan is to stay ahead by constantly adding creatures while using cheap ramp and token generators to keep the board growing.",
  "core_strategy": [
-  "Cast Atla Palani and generate Egg tokens while ramping with cards like Cultivate, Rampant Growth, and mana artifacts.",
-  "Play cheap creatures, changelings, and token generators (e.g., Mirror Entity, Chomping Changeling) to build a board and trigger Atla Palani's flip ability.",
-  "Use ramp and card draw (e.g., Return of the Wildspeaker, Rishkar's Expertise) to accelerate into midrange threats such as Verdant Sun's Avatar, Zetalpa, Primal Dawn, or Apex Altisaur.",
-  "Cast Primal Surge or other big spells to flood the board with permanents and then finish with creatures or combat.",
-  "Play a few lands and token generators to maintain mana flow and protect the board.",
-  "Finish with a turn of combat using your swarm and large creatures."
+  "Play early ramp (Farseek, Cultivate, Rampant Growth, basic lands) to hit your colors and enable token creation.",
+  "Cast Atla Palani, Nest Tender and start creating Egg tokens with her {2}, {T} ability.",
+  "Use token\u2011making enablers (Maskwood Nexus, Shuttlecraft Galileo, Atla herself) to produce additional Egg or token creatures.",
+  "Sacrifice Eggs via Ashnod's Altar or Goblin Bombardment, gaining colorless mana and triggering Atla to flip into a creature or reveal a creature card.",
+  "When you have enough permanents, cast Primal Surge or a big creature (e.g., Verdant Sun's Avatar) to close the game."
  ],
  "mulligan": {
-  "keep": "A hand with at least two lands, Atla Palani or a token generator, and a ramp card (e.g., Cultivate, Rampant Growth).",
-  "avoid": "Hands lacking any lands, ramp, or token creation, or those with only high\u2011cost spells without early mana sources."
+  "keep": "A hand with at least two mana sources (one green, one white/red) and an early token generator or ramp spell.",
+  "avoid": "Hands lacking any ramp (no land, Farseek, Cultivate, etc.) or without a way to create or sacrifice Eggs."
  },
  "key_tips": [
-  "Use Atla Palani's ability to create Egg tokens and sacrifice them for value; the flip effect can generate powerful creatures for free.",
-  "Prioritize mana acceleration (Cultivate, Rampant Growth, Sol Ring, Arcane Signet) to get Atla Palani online by turn 5.",
-  "Play changelings like Mirror Entity and Chomping Changeling early to benefit from their universal creature type and token synergies.",
-  "When you have a few lands, cast Primal Surge to cascade a wave of permanents and overwhelm opponents.",
-  "Use cheap removal (Path to Exile, Goblin Bombardment) to keep the board safe while you build your swarm.",
-  "Draw cards with Skullclamp on token creatures and with Return of the Wildspeaker when you have non\u2011Human creatures."
+  "Maskwood Nexus makes all your creatures (including Eggs) every creature type, allowing you to sacrifice any creature safely for Atla's trigger.",
+  "Play Urabrask the Hidden early to give your creatures haste, ensuring you can sacrifice Eggs immediately after creation.",
+  "When you have a turn with multiple Eggs on the battlefield, sacrifice them all at once to flood the board with Atla\u2011revealed creatures.",
+  "Use cheap removal (Path to Exile, Swords to Plowshares) to clear blockers before you swing with a large Atla\u2011flipped creature."
  ],
  "weaknesses": {
   "critical": [
-   "When you fall behind on mana, you cannot generate enough Eggs to sustain the board."
+   "A lack of early ramp will stall the token engine and delay Atla's flip."
   ],
   "moderate": [
-   "Opponents with board wipes (e.g., mass removal) can destroy your token swarm.",
-   "High\u2011cost threats like Zetalpa or Apex Altisaur may be hard to cast without sufficient ramp."
+   "Insufficient token generation can leave you with few sacrifices, limiting your mana and board presence."
   ],
   "minor": [
-   "Cards that target tokens specifically can hinder your Egg strategy."
+   "Opponents using mass removal (e.g., a board wipe) can temporarily halt the token pipeline."
   ]
  },
  "key_cards": [
   {
    "card": "Atla Palani, Nest Tender",
-   "why": "Core token generator and flip mechanic for free creatures."
+   "why": "Central to the deck; creates Eggs and flips them into powerful creatures."
   },
   {
-   "card": "Cultivate",
-   "why": "Provides essential ramp and land fixing."
-  },
-  {
-   "card": "Mirror Entity",
-   "why": "Allows you to set creature power/toughness and gain universal creature type."
-  },
-  {
-   "card": "Primal Surge",
-   "why": "Potential win\u2011condition by flooding the board with permanents."
+   "card": "Maskwood Nexus",
+   "why": "Makes all creatures every type, enabling safe sacrifice of any creature for Atla's trigger."
   },
   {
    "card": "Ashnod's Altar",
-   "why": "Enables cheap sacrifice for mana to accelerate token play."
+   "why": "Provides unlimited colorless mana from sacrificed Eggs, fueling big spells."
   },
   {
-   "card": "Skullclamp",
-   "why": "Turns token deaths into card draws, keeping you fed."
+   "card": "Farseek",
+   "why": "Early ramp that helps you hit all three colors quickly."
+  },
+  {
+   "card": "Urabrask the Hidden",
+   "why": "Grants haste to your creatures, letting you sacrifice Eggs immediately."
   }
  ],
  "speed": {
-  "engine_turn": 5,
-  "threat_turn": 7,
-  "win_turn": 9
+  "engine_turn": 2,
+  "threat_turn": 4,
+  "win_turn": 6
  },
- "pilot_strategy": "Get Atla Palani onto the battlefield by turn 5 using ramp and mana artifacts, then flood the board with Egg tokens and cheap creatures. Use those tokens to fuel your early game and trigger Atla Palani's flip for free threats. Once you have a solid board, drop Primal Surge or a big creature to close out the game, and keep the momentum with draw engines like Skullclamp.",
+ "pilot_strategy": "Prioritize getting Atla and a token generator on the battlefield by turn 2, then start producing Eggs. Use Ashnod's Altar or Goblin Bombardment to sacrifice Eggs while Atla flips, keeping the board growing. Once you have enough mana and creatures, cast Primal Surge or a large creature to finish. Stay ahead by always having a token source and a ramp spell ready; otherwise, the deck stalls.",
  "bracket": {
   "bracket": 4,
   "label": "Optimized",
@@ -83,28 +75,142 @@
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
  "record": {
-  "games": 695,
-  "win_rate": 0.4432,
-  "avg_win_round": 12.6,
-  "avg_game_rounds": 12.2,
-  "covers": "real engine games",
+  "games": 668,
+  "win_rate": 0.4386,
+  "avg_win_round": 12.2,
+  "avg_game_rounds": 11.8,
+  "covers": "AI-piloted games",
   "commander_dependence": {
    "commander": "Atla Palani, Nest Tender",
-   "games_cast": 649,
-   "win_rate_when_cast": 0.471,
-   "games_not_cast": 46,
-   "win_rate_when_not_cast": 0.043,
-   "avg_round_cast": 5.0
+   "games_cast": 624,
+   "win_rate_when_cast": 0.468,
+   "games_not_cast": 44,
+   "win_rate_when_not_cast": 0.023,
+   "avg_round_cast": 5.2
   },
   "loses_most_to": {
    "Nates Borg Deck": 71,
    "Gods": 32,
    "Goblin Storm": 13,
-   "Enduring Enchantments": 7
+   "Lathiel": 2
   }
  },
+ "packages": {
+  "lock_pieces": [
+   "Urabrask the Hidden",
+   "Kinjalli's Sunwing"
+  ],
+  "parity_breakers": [
+   "Zacama, Primal Calamity"
+  ],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Mysterious Egg",
+     "Turntimber Symbiosis",
+     "Ravenous Tyrannosaurus",
+     "Dinosaur Egg"
+    ],
+    "defining": false
+   },
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Atla Palani, Nest Tender",
+     "Maskwood Nexus",
+     "Shuttlecraft Galileo"
+    ],
+    "defining": false
+   },
+   "sacrifice outlets": {
+    "label": "sacrifice outlets",
+    "cards": [
+     "Ashnod's Altar",
+     "Goblin Bombardment"
+    ],
+    "defining": false
+   },
+   "tutors": {
+    "label": "tutors",
+    "cards": [
+     "Farseek",
+     "Tooth and Nail"
+    ],
+    "defining": false
+   },
+   "untap engines": {
+    "label": "untap engines",
+    "cards": [
+     "Insurrection",
+     "Zacama, Primal Calamity"
+    ],
+    "defining": false
+   },
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Urabrask the Hidden",
+     "Kinjalli's Sunwing"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Atla Palani, Nest Tender",
+    "Ashnod's Altar",
+    "Maskwood Nexus"
+   ],
+   "does": "Near-infinite creature ETB, Near-infinite creature LTB, Near-infinite colorless mana, Near-infinite death triggers",
+   "needs": "You control another creature.",
+   "mana": "",
+   "steps": "Activate Ashnod's Altar by sacrificing another creature. When the creature dies as an Egg due to Maskwood Nexus, Atla triggers, revealing a creature card from your library and putting it onto the battlefield. Repeat as desired / able.",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "Atla Palani, Nest Tender",
+    "Goblin Bombardment",
+    "Maskwood Nexus"
+   ],
+   "does": "Near-infinite creature ETB, Near-infinite creature LTB, Near-infinite damage, Near-infinite death triggers",
+   "needs": "You control another creature.",
+   "mana": "",
+   "steps": "Activate Goblin Bombardment by sacrificing another creature. When the creature dies as an Egg due to Maskwood Nexus, Atla triggers, revealing a creature card from your library and putting it onto the battlefield. Resolve the Goblin Bombardment ability. Repeat as desired / able.",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Atla Palani, Nest Tender",
+    "Ashnod's Altar",
+    "Maskwood Nexus"
+   ],
+   "how": "Create Egg tokens, sacrifice them with Ashnod's Altar for colorless mana while Atla flips each Egg into a creature, then repeat to flood the board."
+  },
+  {
+   "cards": [
+    "Atla Palani, Nest Tender",
+    "Goblin Bombardment",
+    "Maskwood Nexus"
+   ],
+   "how": "Create Egg tokens, sacrifice them with Goblin Bombardment for damage and Atla's flip, then sacrifice again to build a board of creatures."
+  }
+ ],
  "checked": {
-  "removed": [],
-  "statements": 22
+  "removed": [
+   {
+    "statement": "Use Ashnod's Altar or Goblin Bombardment to turn each sacrificed Egg into two colorless mana; this fuels larger spells like Primal Surge.",
+    "why": "doesn't grant mana",
+    "card": "Goblin Bombardment"
+   }
+  ],
+  "statements": 18
  }
 }

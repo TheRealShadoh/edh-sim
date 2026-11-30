@@ -1,71 +1,68 @@
 {
- "t": 1795992410.7677088,
+ "t": 1796020636.1427305,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "a5d50669da1a",
  "deck_id": "gods-ec8f04",
  "archetype": "God tribal ramp",
- "overview": "The deck is built around Esika, God of the Tree and a suite of God creatures. It accelerates mana with artifacts (Mana Vault, Grim Monolith, Basalt Monolith, Chromatic Lantern, etc.) and lands that become powerful mana sources (The World Tree, The World Tree, The World Tree). Once enough mana is online, the deck drops high\u2011cost Gods and other threats, then uses their abilities to generate additional mana, creatures, or combat damage. The game plan is to establish a mana engine by turn 2\u20113, play Esika and other Gods by turn 4\u20115, and finish with a swarm of token Gods or a big spell cascade.",
+ "overview": "The deck is built around accelerating mana with powerful artifacts such as Mana Vault, Grim Monolith and Basalt Monolith, then using Esika, God of the Tree to grant vigilance and mana generation to all legendary creatures. Early turns focus on getting a mana engine online, after which the commander and other Gods flood the board with tokens or big threats. The deck wins by either overwhelming opponents with a swarm of tokens or by dealing massive damage through a near\u2011infinite mana loop that fuels big spells.",
  "core_strategy": [
-  "Ramp aggressively using Mana Vault, Grim Monolith, Basalt Monolith, Chromatic Lantern, and mana dorks; tap them for colorless mana and later convert to any color.",
-  "Play Esika, God of the Tree early (turn 2\u20113) to grant vigilance and mana\u2011add abilities to all legendary creatures you control.",
-  "Drop additional Gods (Purphoros, The Scarab God, etc.) and token generators (Maja, Bretagard Protector; Svella, Ice Shaper) to flood the board.",
-  "Use token generators and landfall effects (The World Tree, The World Tree) to keep mana flowing while you cast more threats.",
-  "Finish the opponent with a large swarm of creatures or a big spell that you can cast for free using your mana base."
+  "Play a land and a mana accelerator (Mana Vault, Grim Monolith or Basalt Monolith) by turn 1.",
+  "Cast the second accelerator on turn 2 to lock in a two\u2011artifact mana engine.",
+  "Use Rings of Brighthearth to copy any mana\u2011producing ability, keeping the engine untapped.",
+  "Drop Esika, God of the Tree on turn 3 (or as soon as you have mana) to give all legendary creatures vigilance and a mana tap ability.",
+  "Play additional Gods and token generators, using the abundant mana to create a token army or cast big God spells.",
+  "Finish the game by tapping the engine for mana and then casting a large spell or creating tokens that your opponents cannot answer."
  ],
  "mulligan": {
-  "keep": "A hand containing at least two mana acceleration cards (e.g., Mana Vault, Basalt Monolith, Chromatic Lantern) and a low\u2011cost God or token generator.",
-  "avoid": "Hands with only basic lands, high\u2011cost spells, or no mana sources."
+  "keep": "A hand containing at least one land, a mana accelerator (Mana Vault, Grim Monolith, Basalt Monolith, or Rings of Brighthearth), and a low\u2011cost token generator or God.",
+  "avoid": "Hands with only lands, no ramp, or only high\u2011cost spells that cannot be cast before turn 3."
  },
  "key_tips": [
-  "Pair Mana Vault with Basalt Monolith or Grim Monolith and tap them together to generate large amounts of colorless mana quickly.",
-  "Use Rings of Brighthearth to copy any activated ability (e.g., Esika's mana ability) for extra mana.",
-  "Play The World Tree after you control six lands; it then makes all your lands free mana sources, dramatically increasing acceleration.",
-  "Use Svella, Ice Shaper's token (Icy Manalith) to add any color of mana, helping you meet color requirements for your Gods."
+  "Use Rings of Brighthearth to copy the untap ability of Basalt Monolith or Grim Monolith, effectively keeping your mana engine running without extra actions.",
+  "When you control Esika, all your legendary creatures gain vigilance, allowing you to attack with them while still tapping for mana.",
+  "Play token generators (e.g., Maja, Bretagard Protector, Heliod, God of the Sun) after the engine is online to maximize board presence.",
+  "Tap snow permanents only when needed; snow lands can be untapped by Jorn, God of Winter if you ever need extra mana.",
+  "Use your mana acceleration to cast high\u2011CMc Gods early, leveraging their abilities before opponents can react."
  ],
  "weaknesses": {
   "critical": [
-   "Turn\u20111 or early mana acceleration is essential; without Vault/Monolith the deck falls behind."
+   "Untap\u2011based engines are vulnerable to board wipes and artifact removal."
   ],
   "moderate": [
-   "Limited card draw; only 7 draw spells and 1 tutor, so running out of resources is a risk.",
-   "Few removal options beyond a single wipe (Decimate) and some spot removals."
+   "Token generators can be shut down by mass removal or exile effects."
   ],
   "minor": [
-   "Heavy reliance on token generation; opponents can target tokens with board wipes."
+   "High\u2011cost spells may be uncastable if the engine is disrupted."
   ]
  },
  "key_cards": [
   {
    "card": "Mana Vault",
-   "why": "Provides massive mana acceleration when paired with a turn\u2011based untap source."
+   "why": "Provides a huge burst of mana early; essential for the engine."
   },
   {
-   "card": "Basalt Monolith",
-   "why": "Generates three colorless mana per tap, essential for early acceleration."
+   "card": "Grim Monolith",
+   "why": "Another powerful mana source that works with Rings of Brighthearth."
   },
   {
    "card": "Rings of Brighthearth",
-   "why": "Allows copying of mana\u2011adding abilities, effectively multiplying your mana output."
-  },
-  {
-   "card": "The World Tree",
-   "why": "Turns all lands into free mana sources once you control six lands, cementing your engine."
-  },
-  {
-   "card": "Maja, Bretagard Protector",
-   "why": "Creates a token on every landfall, helping you maintain board presence and mana flow."
+   "why": "Allows you to copy and reuse mana abilities, keeping the engine alive."
   },
   {
    "card": "Esika, God of the Tree",
-   "why": "Grants vigilance and mana\u2011add ability to all legendary creatures, synergizing with the God tribal theme."
+   "why": "Grants vigilance and mana abilities to all legendary creatures, expanding the engine."
+  },
+  {
+   "card": "Maja, Bretagard Protector",
+   "why": "Creates token creatures on landfall, helping you build a board presence."
   }
  ],
  "speed": {
-  "engine_turn": 3,
-  "threat_turn": 5,
-  "win_turn": 7
+  "engine_turn": 2,
+  "threat_turn": 3,
+  "win_turn": 5
  },
- "pilot_strategy": "Prioritize getting Mana Vault and a Monolith online by turn 2, then cast Esika to unlock legendary creature mana abilities. Drop additional Gods and token generators as soon as you have enough mana, and use Rings of Brighthearth to duplicate any mana ability. Finish with a swarm of tokens or a big God spell, but keep an eye on your mana sources and protect them from removal.",
+ "pilot_strategy": "Prioritize establishing the mana engine by turn 2 with Mana Vault and a monolith, then protect it with a quick tap of Rings of Brighthearth. Once the engine is online, cast Esika immediately to grant vigilance and mana abilities to all your legendary creatures, expanding your resource pool. Deploy token generators and additional Gods as soon as you have safe mana, then use the engine to cast a large spell or create a token swarm that forces opponents to concede. Finally, keep an eye on your mana sources and protect them with removal or counters to avoid engine disruption.",
  "bracket": {
   "bracket": 3,
   "label": "Upgraded",
@@ -80,11 +77,11 @@
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
  "record": {
-  "games": 647,
-  "win_rate": 0.1267,
+  "games": 657,
+  "win_rate": 0.1263,
   "avg_win_round": 11.9,
   "avg_game_rounds": 11.6,
-  "covers": "real engine games",
+  "covers": "AI-piloted games",
   "commander_dependence": null,
   "loses_most_to": {
    "Easter": 94,
@@ -92,14 +89,103 @@
    "Goblin Storm": 17
   }
  },
- "checked": {
-  "removed": [
-   {
-    "statement": "Drop a token\u2011creating God (Maja, Bretagard Protector) early to create 1/1 Human Warrior tokens whenever a land enters.",
-    "why": "Maja is not a God; statement mislabels her.",
-    "card": "Maja, Bretagard Protector"
-   }
+ "packages": {
+  "lock_pieces": [
+   "Reidane, God of the Worthy"
   ],
-  "statements": 20
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Artifact Mutation",
+     "The Scarab God",
+     "Maja, Bretagard Protector",
+     "Svella, Ice Shaper",
+     "Heliod, God of the Sun",
+     "Gisa's Favorite Shovel",
+     "Kaya the Inexorable",
+     "Path to the World Tree"
+    ],
+    "defining": false
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Thraximundar",
+     "Ajani, the Greathearted"
+    ],
+    "defining": false
+   },
+   "graveyard as a resource": {
+    "label": "graveyard as a resource",
+    "cards": [
+     "Jorn, God of Winter",
+     "Kaya the Inexorable"
+    ],
+    "defining": false
+   },
+   "theft": {
+    "label": "theft",
+    "cards": [
+     "Nicol Bolas, Planeswalker",
+     "Sower of Temptation"
+    ],
+    "defining": false
+   },
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Reidane, God of the Worthy"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Rings of Brighthearth",
+    "Basalt Monolith"
+   ],
+   "does": "Infinite colorless mana",
+   "needs": "",
+   "mana": "{2}",
+   "steps": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}. Activate Basalt Monolith's last ability by paying {3}. Rings of Brighthearth triggers, causing you to pay {2} to copy Basalt Monolith's last ability. Resolve the copy of Basalt Monolith's last ability, untapping it. Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "The World Tree",
+    "Purphoros, God of the Forge"
+   ],
+   "does": "Near-infinite damage",
+   "needs": "",
+   "mana": "{W}{W}{U}{U}{B}{B}{R}{R}{G}{G}",
+   "steps": "Activate The World Tree's second ability by paying {W}{W}{U}{U}{U}{B}{B}{R}{R}{G}{G}, tapping and sacrificing it, searching your library for Purphoros, if needed, and every other God and/or creature with changeling in your library and put them onto the battlefield. When the Gods enter the battlefield, Purphoros triggers for each God that entered except itsel",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Rings of Brighthearth",
+    "Basalt Monolith"
+   ],
+   "how": "Use Rings of Brighthearth to copy Basalt Monolith's untap ability, creating infinite colorless mana that fuels your big spells."
+  },
+  {
+   "cards": [
+    "The World Tree",
+    "Purphoros, God of the Forge"
+   ],
+   "how": "Sacrifice The World Tree to bring Purphoros onto the battlefield, then use Purphoros' trigger to generate near\u2011infinite damage."
+  }
+ ],
+ "checked": {
+  "removed": [],
+  "statements": 19
  }
 }

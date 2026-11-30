@@ -1,66 +1,74 @@
 {
- "t": 1795992508.911676,
+ "t": 1796020779.9669735,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "74382239926b",
  "deck_id": "nates-borg-deck-9d37bf",
- "archetype": "Esper Artifact Aggro",
- "overview": "The deck revolves around The Borg Queen, an anthem and assimilation engine. By flooding the board with cheap artifact creatures and Borg tokens, the Queen\u2019s +2/+2 boost makes the whole army dangerous. Each time the Queen enters the battlefield or attacks, an opponent's library is searched for the first creature card, which you assimilate as a buffed artifact creature. The plan is to ramp quickly, drop the Queen around turn\u202f8, then attack each turn while the board fills with tokens and stolen creatures, using Skullclamp and draw engines to stay ahead on cards.",
+ "archetype": "Esper Borg Artifact Aggro",
+ "overview": "The Borg Queen leads an Esper (white\u2011blue\u2011black) army of artifact creatures. Early ramp and token generators fill the board with cheap 1/1 Borg tokens that become 3/3 once the Queen is on the field. The Queen\u2019s anthem buffs all artifact creatures +2/+2 and each time she enters or attacks she assimilates the top creature card from an opponent\u2019s library, turning it into a Borg token with a +1/+1 counter. The deck wins by overwhelming opponents with a swarm of buffed tokens and then finishing with a few large artifact creatures.",
  "core_strategy": [
-  "1\ufe0f\u20e3 Accelerate with mana rocks, talismans, and free mana artifacts (Sol Ring, Everflowing Chalice, Arcane Signet, etc.) to reach seven mana safely.",
-  "2\ufe0f\u20e3 Populate the board with cheap artifact creatures and token generators (Borg Incursion, Ambulatory Reactor, Primary Unimatrix Adjunct, etc.) while the Queen is still in hand.",
-  "3\ufe0f\u20e3 Cast The Borg Queen as soon as you can afford seven mana, letting her anthem boost all existing artifact creatures.",
-  "4\ufe0f\u20e3 Attack with the Queen each combat, using her entry/attack trigger to assimilate opponent creatures, then cast Skullclamp on 1/1 tokens for card draw.",
-  "5\ufe0f\u20e3 Use draw engines (Skullclamp, Thoughtcast, Fateful Discovery) to maintain card advantage and keep the pressure.",
-  "6\ufe0f\u20e3 Finish the game by overwhelming opponents with boosted tokens and a few assimilated creatures, then attack each turn until they cannot keep up."
+  "Ramp aggressively with Sol Ring, Everflowing Chalice, Basalt Monolith, and other artifacts to reach seven mana as quickly as possible.",
+  "Cast The Borg Queen as soon as you can afford her, then attack every turn to assimilate opponents' creatures.",
+  "Use Skullclamp on the 1/1 tokens (and other small artifact creatures) to draw cards and keep pressure.",
+  "Play anthem\u2011boosting creatures (Urza, Chief Artificer, One, Borg Evolved) to further increase token power.",
+  "Finish the game by attacking with a board of 3/3+ tokens and any large artifact creatures you have."
  ],
  "mulligan": {
-  "keep": "A hand containing at least two ramp sources (e.g., Sol Ring, Everflowing Chalice, Arcane Signet) and one or more cheap artifact creatures or token makers.",
-  "avoid": "Hands with only the Queen and no acceleration, or hands lacking any artifact creatures to benefit from the anthem."
+  "keep": "A hand containing at least one ramp artifact (Sol Ring, Everflowing Chalice, Basalt Monolith) and a token\u2011making or anthem card.",
+  "avoid": "Hands with only high\u2011cost cards and no ramp, or only removal without any way to build a board."
  },
  "key_tips": [
-  "Use the Queen\u2019s anthem early: any 1/1 Borg token becomes a 3/3, so play token makers before she arrives.",
-  "Tap artifact creatures for mana with Ambulatory Reactor; it only adds colorless mana, preserving your colored mana for later spells.",
-  "When you have three or more artifacts, Metalcraft\u2011based cards like Stoic Rebuttal become cheaper, letting you counter threats that could stop the Queen.",
-  "Use cheap draw spells (Thoughtcast, Fateful Discovery) after the Queen\u2019s first attack to replace the cards you spent on ramp."
+  "Prioritize playing token generators before the Queen; the Queen\u2019s +2/+2 anthem is useless without bodies to buff.",
+  "Use Skullclamp on any 1/1 artifact token you control to turn them into free card draw.",
+  "Tap artifact creatures for mana only when you need to accelerate; otherwise let them stay on the battlefield to benefit from the Queen\u2019s anthem.",
+  "When you have three or more artifacts, Metalcraft triggers (e.g., Stoic Rebuttal) become cheaper, so keep your artifact count high.",
+  "Use Disallow pre\u2011emptively to protect the Queen from removal, as losing her ends the engine."
  ],
  "weaknesses": {
   "critical": [
-   "Ramp failure \u2013 without enough mana sources you cannot cast the Queen on time, leaving you vulnerable.",
-   "Token suppression \u2013 a board wipe or artifact removal will cripple the deck, as most of its army is artifact\u2011based."
+   "artifacts",
+   "board wipes"
   ],
   "moderate": [
-   "Random assimilation \u2013 the stolen creature may be weak or a mana dork, providing limited value.",
-   "Late\u2011game pressure \u2013 if opponents survive past turn\u202f8, they may have enough resources to outpace the deck."
+   "high\u2011cost Queen",
+   "random assimilation"
   ],
   "minor": [
-   "Mana\u2011color constraints \u2013 the Queen\u2019s anthem works for all artifact creatures, but you still need white, blue, and black mana for optimal play.",
-   "Equipment abuse \u2013 Skullclamp can be misused; equipping a 1/1 token gives a +1/-1, but if you forget to equip, you lose a draw opportunity."
+   "mana\u2011dork cards from assimilation",
+   "minor card loss from discarding for draw"
   ]
  },
  "key_cards": [
   {
    "card": "The Borg Queen",
-   "why": "Core engine: anthem, assimilation trigger, and win\u2011condition."
+   "why": "Central anthem and assimilation mechanic; without her the deck cannot win."
   },
   {
    "card": "Everflowing Chalice",
-   "why": "Scalable mana rock that accelerates to seven mana quickly."
+   "why": "Provides scalable mana acceleration without using up your turn."
+  },
+  {
+   "card": "Borg Incursion",
+   "why": "Creates two 1/1 Borg tokens and gives protection, jump\u2011starting the board."
   },
   {
    "card": "Skullclamp",
-   "why": "Turns otherwise dead 1/1 tokens into free card draw."
+   "why": "Turns the many 1/1 tokens into free card draw, keeping you supplied."
   },
   {
-   "card": "Primary Unimatrix Adjunct",
-   "why": "Grants double strike to all artifact creatures, making early aggression lethal."
+   "card": "Basalt Monolith",
+   "why": "Enables infinite colorless mana when paired with Forsaken Monument."
+  },
+  {
+   "card": "Forsaken Monument",
+   "why": "Provides the second half of the infinite mana combo and buffs colorless creatures."
   }
  ],
  "speed": {
-  "engine_turn": 8,
-  "threat_turn": 9,
-  "win_turn": 10
+  "engine_turn": 4,
+  "threat_turn": 5,
+  "win_turn": 7
  },
- "pilot_strategy": "Prioritize safe ramp and get the Queen onto the battlefield by turn\u202f8. Fill the board with artifact creatures and Borg tokens before she arrives, then attack with the Queen every combat to assimilate opponents. Use Skullclamp and draw spells to stay ahead on cards, and keep the Queen alive with vigilance and haste equipment. Attack relentlessly, letting the anthem and token swarm overwhelm any remaining resistance.",
+ "pilot_strategy": "Ramp first and never let the Queen be left undefended. Get a token generator on the board before the Queen ever arrives, then cast the Queen at the earliest safe opportunity and attack every turn to assimilate. Use Skullclamp on the resulting 1/1 tokens for card draw, and keep a few artifacts in hand to maintain Metalcraft discounts. Finally, finish the game by overwhelming opponents with the boosted token army and any large artifact creatures you have.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -72,39 +80,90 @@
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
  "record": {
-  "games": 692,
-  "win_rate": 0.3815,
-  "avg_win_round": 11.2,
-  "avg_game_rounds": 11.7,
-  "covers": "real engine games",
+  "games": 662,
+  "win_rate": 0.3716,
+  "avg_win_round": 10.9,
+  "avg_game_rounds": 11.5,
+  "covers": "AI-piloted games",
   "commander_dependence": {
    "commander": "The Borg Queen",
-   "games_cast": 516,
-   "win_rate_when_cast": 0.479,
-   "games_not_cast": 176,
-   "win_rate_when_not_cast": 0.097,
+   "games_cast": 492,
+   "win_rate_when_cast": 0.468,
+   "games_not_cast": 170,
+   "win_rate_when_not_cast": 0.094,
    "avg_round_cast": 7.9
   },
   "loses_most_to": {
    "Easter": 89,
    "Gods": 26,
    "Goblin Storm": 13,
-   "Tramplesaurus Rex": 1
+   "Bombadil": 2
   }
  },
+ "packages": {
+  "lock_pieces": [],
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Auton Soldier",
+     "Borg Incursion",
+     "Conquest Mission",
+     "Cybermen Squadron",
+     "Jurati, Cordial Queen",
+     "Locutus of Borg",
+     "Simulacrum Synthesizer",
+     "Type-03 Borg Vessel",
+     "Urza, Chief Artificer",
+     "Urza, Prince of Kroog"
+    ],
+    "defining": true
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "The Borg Queen",
+     "Death Is Irrelevant",
+     "Kappa Cannoneer",
+     "Supplementation Node"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Basalt Monolith",
+    "Forsaken Monument"
+   ],
+   "does": "Infinite colorless mana",
+   "needs": "",
+   "mana": "",
+   "steps": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}. Activate Basalt Monolith's last ability by paying {3}, untapping it. Repeat.",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Basalt Monolith",
+    "Forsaken Monument"
+   ],
+   "how": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}{C}. Activate Basalt Monolith's last ability by paying {3}, untapping it. Repeat."
+  }
+ ],
  "checked": {
   "removed": [
    {
-    "statement": "Play Skullclamp on any 1/1 token you control; the +1/-1 equipment will die, drawing two cards and fueling the engine.",
-    "why": "equipment doesn't die, creature does",
-    "card": "Skullclamp"
-   },
-   {
-    "statement": "Borg Incursion: Creates two 1/1 Borg tokens that become 3/3 after the Queen is on board.",
-    "why": "token size not changed by IncIncursion",
-    "card": "Borg Incursion"
+    "statement": "Play token\u2011making spells and creatures (Borg Incursion, Conquest Mission, Auton Soldier, etc.) to give the Queen a body to buff.",
+    "why": "doesn't create tokens, only copies",
+    "card": "Auton Soldier"
    }
   ],
-  "statements": 22
+  "statements": 23
  }
 }

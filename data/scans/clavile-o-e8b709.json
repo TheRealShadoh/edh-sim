@@ -1,69 +1,71 @@
 {
- "t": 1795991569.2285738,
+ "t": 1796019252.1515722,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "d119f3ebebfa",
  "deck_id": "clavile-o-e8b709",
- "archetype": "White-Black Vampire Swarm",
- "overview": "The deck builds a fast, aggressive vampire swarm. It establishes a reliable mana base with low\u2011cost ramp and mana rocks, then drops a low\u2011cost vampire or token generator by turn 2. Accelerators, early counters, and self\u2011buffing effects grow the board while you equip powerful equipment, granting deathtouch and lifelink. By turn 5\u20116 you have a swarm of boosted vampires that you attack with, and you finish the game with a few extra counters or tokens.",
+ "archetype": "White-Black Vampire Tribal",
+ "overview": "The deck accelerates with early mana rocks and quickly establishes a vampire token engine. By turn 2 you should have a token generator and a source of +1/+1 counters, then swarm the board with boosted vampires, using sacrifice outlets and equipment to grow threats. The plan is to attack aggressively while maintaining life\u2011gain and counters, and finish the game once a swarm of boosted vampires is in place by turn\u202f5\u20116.",
  "core_strategy": [
-  "1. Play mana rocks and ramp (Arcane Signet, Orzhov Signet, Commander's Sphere, etc.) to hit two mana by turn 1.",
-  "2. Cast a cheap vampire or token generator (e.g., Bloodghast, Welcoming Vampire, or Clavile\u00f1o's own ability) by turn 2.",
-  "4. Drop additional vampires and token generators (Carmen, Cruel Skymarcher, Elenda, the Dusk Rose) while maintaining board control.",
-  "5. Attack with the swarm, using deathtouch and lifelink to pressure opponents and gain life.",
-  "6. Finish the game once you have a sizable boosted swarm (turn 5\u20116)."
+  "Play two mana rocks (e.g., Arcane Signet, Commander's Sphere) and a land on turn\u202f1.",
+  "On turn\u202f2, cast a token generator (e.g., Elenda, the Dusk Rose or Charismatic Conqueror) and a low\u2011cost ramp artifact to keep mana flowing.",
+  "Use a +1/+1 counter engine (e.g., Bartolom\u00e9 del Presidio, Indulgent Aristocrat) and equip Blade of the Bloodchief to start growing your vampires.",
+  "Play additional equipment (Swiftfoot Boots, Heirloom Blade) to protect key threats and keep the pressure.",
+  "By turn\u202f5\u20116, attack with a swarm of +1/+1\u2011enhanced vampires, then finish the opponent."
  ],
  "mulligan": {
-  "keep": "A hand containing at least one low\u2011cost mana source (artifact or land) and a vampire or token generator, plus a piece of equipment or a ramp card.",
-  "avoid": "Hands with only high\u2011cost spells, no mana rocks, or no early vampire presence."
+  "keep": "A hand containing at least two mana rocks and any token generator or +1/+1 counter source.",
+  "avoid": "Hands lacking mana rocks, token generators, or any way to add counters to vampires."
  },
  "key_tips": [
-  "Play Arcane Signet, Orzhov Signet, or Commander's Sphere first to ensure you have two colors of mana early.",
-  "Equip Blade of the Bloodchief on a vampire; it adds two counters when the vampire is a vampire, accelerating the swarm.",
-  "Use Blood Artist and Cordial Vampire to turn any creature death into extra counters and life gain.",
-  "Tap Bloodtracker only after paying the life cost; its counters translate into card draws when it leaves the battlefield.",
-  "Use Vampires that grant persist (Dusk Legion Sergeant) to keep threats alive through combat."
+  "Use sacrifice outlets like Bartolom\u00e9 del Presidio and Viscera Seer to trigger +1/+1 counters and scry safely.",
+  "Equip Blade of the Bloodchief early; it doubles the counter gain when the equipped creature is a vampire.",
+  "Play Swiftfoot Boots on a key vampire to give it hexproof and haste, protecting it from removal.",
+  "When you have multiple vampires, let Clavile\u00f1o, First of the Blessed turn them into Demons, granting extra attack options.",
+  "Use Bloodtracker's life\u2011payment mechanic only when you can afford the cost; it provides a safe card draw."
  ],
  "weaknesses": {
   "critical": [
-   "turn 1: not enough mana to cast a vampire, leaving you behind."
+   "turn\u202f1 aggression is limited without two mana rocks; losing a mana rock ends the engine."
   ],
   "moderate": [
-   "lack of removal against large non\u2011vampire threats.",
-   "insufficient card draw if many vampires die early."
+   "token reliance makes you vulnerable to mass removal (your single wipe is Austere Command)."
   ],
   "minor": [
-   "reliance on token generators can be throttled by board\u2011wipe.",
-   "equipment can be disabled by artifact removal."
+   "few direct removal options; rely on combat and life\u2011gain to stay ahead."
   ]
  },
  "key_cards": [
   {
    "card": "Arcane Signet",
-   "why": "Provides fast, color\u2011safe mana to enable early plays."
+   "why": "Provides fast, color\u2011compliant mana on turn\u202f1."
+  },
+  {
+   "card": "Commander's Sphere",
+   "why": "Another early mana rock that also offers card draw when sacrificed."
+  },
+  {
+   "card": "Elenda, the Dusk Rose",
+   "why": "Creates vampire tokens when it dies and gains counters on other vampires."
+  },
+  {
+   "card": "Bartolom\u00e9 del Presidio",
+   "why": "Allows you to sacrifice a creature or artifact to add a +1/+1 counter, fueling the swarm."
   },
   {
    "card": "Blade of the Bloodchief",
-   "why": "Adds extra +1/+1 counters to vampires and powers the swarm."
+   "why": "Places +1/+1 counters on equipped creature, double when the creature is a vampire."
   },
   {
-   "card": "Bloodghast",
-   "why": "Cheap vampire with landfall recursion, keeping pressure alive."
-  },
-  {
-   "card": "Carmen, Cruel Skymarcher",
-   "why": "Creates counters and life on opponent sacrifice, boosting vampires."
-  },
-  {
-   "card": "Heirloom Blade",
-   "why": "Provides a strong equipment boost and a safe card draw on death."
+   "card": "Viscera Seer",
+   "why": "Sacrifice outlet that also provides scry, helping deck consistency."
   }
  ],
  "speed": {
   "engine_turn": 2,
   "threat_turn": 4,
-  "win_turn": 6
+  "win_turn": 5
  },
- "pilot_strategy": "Prioritize getting two mana rocks online on turn 1 and a cheap vampire or token generator on turn 2. Build the swarm quickly with self\u2011buffs, equipment, and token generators, then attack aggressively while maintaining board presence. Use your counters and life\u2011gain effects to stay ahead, and finish the game once you have a swarm of boosted vampires by turn 5\u20116.",
+ "pilot_strategy": "Prioritize getting two mana rocks online on turn\u202f1 and never trade them away. Bring a token generator and a counter engine on turn\u202f2, then start sacrificing to grow your vampires while equipping Blade of the Bloodchief. Keep the board filled with tokens and +1/+1 counters, and attack aggressively from turn\u202f4 onward. Use your small suite of draw and scry tools to stay ahead of any removal.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -74,25 +76,108 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null,
+ "record": {
+  "games": 50,
+  "win_rate": 0.28,
+  "avg_win_round": 14.6,
+  "avg_game_rounds": 14.7,
+  "covers": "AI-piloted and Forge games",
+  "commander_dependence": null,
+  "loses_most_to": {
+   "Easter": 19,
+   "Lathiel": 6,
+   "Goreclaw": 4
+  }
+ },
+ "packages": {
+  "lock_pieces": [],
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Clavile\u00f1o, First of the Blessed",
+     "Charismatic Conqueror",
+     "Elenda's Hierophant",
+     "Elenda, the Dusk Rose",
+     "Glass-Cast Heart",
+     "March of the Canonized",
+     "Martyr of Dusk",
+     "Mavren Fein, Dusk Apostle",
+     "Promise of Aclazotz",
+     "Sorin, Lord of Innistrad",
+     "Timothar, Baron of Bats"
+    ],
+    "defining": true
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Bartolom\u00e9 del Presidio",
+     "Blade of the Bloodchief",
+     "Bloodtracker",
+     "Carmen, Cruel Skymarcher",
+     "Cordial Vampire",
+     "Drana, Liberator of Malakir",
+     "Elenda's Hierophant",
+     "Elenda, the Dusk Rose",
+     "Indulgent Aristocrat",
+     "Patron of the Vein",
+     "Yahenni, Undying Partisan"
+    ],
+    "defining": true
+   },
+   "death payoffs (aristocrats)": {
+    "label": "death payoffs (aristocrats)",
+    "cards": [
+     "Blade of the Bloodchief",
+     "Blood Artist",
+     "Butcher of Malakir",
+     "Cordial Vampire",
+     "Elenda, the Dusk Rose",
+     "Falkenrath Noble",
+     "Patron of the Vein",
+     "Yahenni, Undying Partisan"
+    ],
+    "defining": true
+   },
+   "sacrifice outlets": {
+    "label": "sacrifice outlets",
+    "cards": [
+     "Bartolom\u00e9 del Presidio",
+     "Etchings of the Chosen",
+     "Indulgent Aristocrat",
+     "Master of Dark Rites",
+     "Viscera Seer",
+     "Yahenni, Undying Partisan"
+    ],
+    "defining": true
+   },
+   "graveyard as a resource": {
+    "label": "graveyard as a resource",
+    "cards": [
+     "Bloodghast",
+     "Bloodline Necromancer",
+     "Carmen, Cruel Skymarcher",
+     "Oathsworn Vampire",
+     "Redemption Choir"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [],
+ "win_lines": [],
  "checked": {
   "removed": [
    {
-    "statement": "3. Use self\u2011buffs and equipment (Blade of the Bloodchief, Heirloom Blade, Swiftfoot Boots) to increase vampire power and grant deathtouch/lifelink.",
-    "why": "does not mention deathtouch or lifelink",
-    "card": "Blade of the Bloodchief"
-   },
-   {
-    "statement": "When you have a vampire on the battlefield, cast Welcoming Vampire or Elenda, the Dusk Rose to generate additional token vampires.",
-    "why": "does not create vampire tokens",
-    "card": "Welcoming Vampire"
-   },
-   {
-    "statement": "Elenda, the Dusk Rose: Turns any creature death into more vampire tokens.",
-    "why": "only creates tokens when Elenda dies",
-    "card": "Elenda, the Dusk Rose"
+    "statement": "From turn\u202f3 onward, sacrifice creatures to outlets (Viscera Seer, Bartolom\u00e9 del Presidio) to add counters, generate more tokens, and attack with a growing swarm.",
+    "why": "does not add counters",
+    "card": "Viscera Seer"
    }
   ],
-  "statements": 23
+  "statements": 20
  }
 }

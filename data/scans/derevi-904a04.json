@@ -1,74 +1,66 @@
 {
- "t": 1796017102.0593207,
+ "t": 1796019055.218207,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "f7d3f9973856",
  "deck_id": "derevi-904a04",
- "archetype": "Stax Lock Prison",
- "overview": "The deck is a classic stax prison that seeks to lock the table down with a cascade of lock pieces while staying functional under those locks. Early turns prioritize mana creatures and cheap ramp to establish a mana base. From turn\u202f2 onward the pilot drops a lock each turn (Root Maze, Thalia, Archon of Emeria, Collector Ouphe, Deafening Silence, Trinisphere, Back to Basics, Winter Orb, Static Orb, Stasis). Parity\u2011breakers such as Derevi, Seedborn Muse, Nature's Will, Wilderness Reclamation and Minamo keep the pilot ahead of the restrictions. Once the locks are in place the pilot attacks with small evasive creatures to trigger Derevi, untaps lands, and eventually finishes with a combo win (e.g., Walking\u202fBallista or Finale of Devastation).",
+ "archetype": "Stax Prison",
+ "overview": "The deck is built around a classic stax strategy: early game ramp with mana creatures and land enchantments, then a rapid deployment of lock pieces that restrict opponents' resources. Untap engines such as Derevi, Seedborn Muse, and Wilderness Reclamation keep the crew functional under the locks. The plan is to stay ahead with mana while the table is locked down, then use small evasive threats and card draw to maintain momentum, finishing with infinite\u2011mana combos that can power a Walking Ballista or Finale of Devastation.",
  "core_strategy": [
-  "1\ufe0f\u20e3 Establish a solid mana base with mana creatures (Birds of Paradise, Bloom Tender, Devoted Druid, etc.) and cheap ramp (Sol Ring, Arcane Signet, Lotus Petal).",
-  "2\ufe0f\u20e3 Begin the lock chain: play a lock piece each turn, prioritising those that restrict untap or entry (Root Maze \u2192 Thalia \u2192 Archon of Emeria \u2192 Collector Ouphe \u2192 Deafening Silence \u2192 Trinisphere \u2192 Back to Basics \u2192 Winter Orb \u2192 Static Orb \u2192 Stasis).",
-  "3\ufe0f\u20e3 Deploy parity\u2011breakers before or immediately after a hard lock to stay ahead: Derevi for targeted untap/tap, Seedborn Muse to untap all permanents each turn, Nature's Will to tap opponent lands, Wilderness Reclamation to untap lands at end step, Minamo to unt\u6253 legendary permanents.",
-  "4\ufe0f\u20e3 Use Derevi\u2019s combat triggers to untap lands or tap opponents, and attack with evasive creatures each turn to keep the board active.",
-  "5\ufe0f\u20e3 Finish with a win\u2011condition (Walking Ballista, Finale of Devastation, or a combo with Freed from the Real + Bloom Tender) once you have enough mana under the lock."
+  "Play mana creatures or land\u2011based ramp (e.g., Bloom Tender, Birds of Paradise, Utopia Sprawl) and untap engines (Derevi, Seedborn Muse) on turns 1\u20113.",
+  "Begin laying lock pieces as soon as you have a reliable mana source, prioritizing cheap locks (Root Maze, Thalia, Archon of Emeria, Collector Ouphe, Deafening Silence, Trinisphere, Back to Basics).",
+  "Deploy the hard locks (Winter Orb, Static Orb, Stasis) once three or more mana sources are online, using them to limit opponents' untap and land capabilities.",
+  "Maintain advantage with Derevi triggers and untap engines, tapping opponents' permanents while keeping your own lands untapped.",
+  "As soon as you have the combo pieces, assemble an infinite\u2011mana loop (e.g., Bloom Tender + Freed from the Real) to accelerate a win condition like Walking Ballista or a turn\u2011four finish.",
+  "Finish the game by tapping opponents' resources and casting a big spell or creature that they cannot answer due to the lock."
  ],
  "mulligan": {
-  "keep": "A hand containing at least one mana creature or ramp (e.g., Birds of Paradise, Bloom Tender, Sol Ring, Arcane Signet) plus a low\u2011cost lock piece (e.g., Root Maze or Thalia).",
-  "avoid": "Hands with only lands, no mana creatures, or only high\u2011cost spells that delay the lock chain."
+  "keep": "A hand containing at least one mana creature or ramp enchantment and a cheap lock piece or untap engine.",
+  "avoid": "Hands with only lands, high\u2011cost spells, or no source of untap protection."
  },
  "key_tips": [
-  "\ud83d\udd04 Play Seedborn Muse **before** Static Orb or Winter Orb goes online; its untap ability offsets the two\u2011permanent limit.",
-  "\ud83e\ude84 Use Derevi\u2019s \u201ctap or untap target permanent\u201d to untap your own lands after a lock like Winter Orb tries to freeze your mana.",
-  "\u26a1 When you have a hard lock (Static Orb/Winter Orb), cast Wilderness Reclamation **early** so you can untap all lands each end step and keep mana flowing.",
-  "\ud83d\udcda Keep a small toolbox of tutors (Enlightened Tutor, Idyllic Tutor) ready to fetch missing lock pieces or parity\u2011breakers when the board state demands it."
+  "Derevi's trigger untaps your lands or taps an opponent's whenever a creature you control deals combat damage \u2013 use small evasive creatures to generate constant untap pressure.",
+  "Seedborn Muse works best before Stasis is in play; if Stasis is on the table, Muse still untaps your permanents on other players' turns, giving you extra mana.",
+  "When you have Winter Orb or Static Orb, keep your own lands untapped by tapping them for mana before they become locked, and use Wilderness Reclamation to regain them at end step.",
+  "Play your lock pieces in order of increasing impact \u2013 start with non\u2011basic land locks (Root Maze, Back to Basics) before moving to hard locks (Winter Orb, Static Orb)."
  ],
  "weaknesses": {
   "critical": [
-   "Turn\u202f2\u20113 lock missing: without a lock early, the opponent can establish board control and the deck falls behind."
+   "Untap engines are vulnerable to board wipes; a single wipe can shut down Muse, Derevi, and Wilderness Reclamation.",
+   "If opponents can generate mana faster than you, they may break the lock before you can establish it."
   ],
   "moderate": [
-   "Limited card draw: only 4 draw spells and 7 counters; long games can starve the deck of resources."
+   "High reliance on card draw (Rhystic Study, Mystic Remora) \u2013 loss of draw sources weakens the ability to find needed lock pieces.",
+   "Limited removal \u2013 the deck cannot reliably deal with large creatures or artifacts that could threaten the lock."
   ],
   "minor": [
-   "Small creatures can be removed by board\u2011wipes (though none are in the deck) or targeted removal; keep them protected with combat tricks."
+   "The deck's win rate is low; many games end before the combo can be assembled.",
+   "Mana curve is low, making it hard to answer high\u2011cost threats if the lock is not yet in place."
   ]
  },
  "key_cards": [
   {
    "card": "Derevi, Empyrial Tactician",
-   "why": "Primary parity\u2011breaker; provides untap/tap control and cheap combat triggers."
+   "why": "Provides untap/tap control on combat and fuels the lock with constant triggers."
   },
   {
    "card": "Seedborn Muse",
-   "why": "Untaps all permanents each turn, essential to stay ahead of Static Orb and Winter Orb."
-  },
-  {
-   "card": "Root Maze",
-   "why": "First lock; forces all artifacts and lands to enter tapped, buying time."
+   "why": "Keeps all your permanents untapped on every other player's turn, essential for staying ahead under lock."
   },
   {
    "card": "Winter Orb",
-   "why": "Hard lock that limits land untaps, creating the classic stax pressure."
-  },
-  {
-   "card": "Static Orb",
-   "why": "Hard lock that caps untaps to two permanents, tightening the prison."
+   "why": "Limits opponents to one land per turn, solidifying the lock once other pieces are in place."
   },
   {
    "card": "Nature's Will",
-   "why": "Taps opponent\u2019s lands whenever you deal combat damage, reinforcing the lock."
-  },
-  {
-   "card": "Wilderness Reclamation",
-   "why": "Untaps all lands each end step, mitigating the effects of land\u2011untap locks."
+   "why": "Allows you to tap opponents' lands after they deal combat damage, giving you extra mana while they are locked."
   }
  ],
  "speed": {
   "engine_turn": 3,
-  "threat_turn": 5,
-  "win_turn": 7
+  "threat_turn": 4,
+  "win_turn": 5
  },
- "pilot_strategy": "Prioritize getting a mana creature or ramp spell on turn\u202f1, then drop a lock piece each turn. Play Seedborn Muse or Wilderness Reclamation before the first hard lock (Static Orb/Winter Orb) to stay ahead. Use Derevi\u2019s combat triggers to untap lands and keep your mana flowing. Once you have three or four lock pieces, focus on deploying parity\u2011breakers and protecting the lock, then finish with a combo win condition when you have enough mana.",
+ "pilot_strategy": "Prioritize getting an untap engine online (Seedborn Muse or Derevi) and a mana creature as early as possible. Once you have a reliable mana source, start dropping lock pieces in order of low to high impact, always keeping an eye on your own untap capacity. When the lock is established, use Derevi's combat triggers and Nature's Will to stay ahead, and assemble the Bloom Tender + Freed from the Real combo as soon as both pieces are in hand to finish the game.",
  "bracket": {
   "bracket": 4,
   "label": "Optimized",
@@ -134,16 +126,129 @@
    "Wilderness Reclamation",
    "Minamo, School at Water's Edge"
   ],
-  "is_stax": true
+  "is_stax": true,
+  "win_cards": [],
+  "groups": {
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Archon of Emeria",
+     "Aven Mindcensor",
+     "Collector Ouphe",
+     "Grand Abolisher",
+     "Lavinia, Azorius Renegade",
+     "Ranger-Captain of Eos",
+     "Thalia, Heretic Cathar",
+     "Static Orb",
+     "Trinisphere",
+     "Winter Orb",
+     "Back to Basics",
+     "Deafening Silence",
+     "Opposition",
+     "Root Maze",
+     "Stasis",
+     "Silence",
+     "Teferi, Time Raveler"
+    ],
+    "defining": true
+   },
+   "tutors": {
+    "label": "tutors",
+    "cards": [
+     "Ranger-Captain of Eos",
+     "Recruiter of the Guard",
+     "Spellseeker",
+     "Sterling Grove",
+     "Enlightened Tutor",
+     "Muddle the Mixture",
+     "Green Sun's Zenith",
+     "Idyllic Tutor",
+     "Wargate"
+    ],
+    "defining": true
+   },
+   "untap engines": {
+    "label": "untap engines",
+    "cards": [
+     "Derevi, Empyrial Tactician",
+     "Scryb Ranger",
+     "Seedborn Muse",
+     "Freed from the Real",
+     "Nature's Will",
+     "Wilderness Reclamation"
+    ],
+    "defining": true
+   }
+  }
  },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Bloom Tender",
+    "Freed from the Real"
+   ],
+   "does": "Infinite non-blue mana of colors among permanents you control, Infinite mana of colors among permanents you control",
+   "needs": "Freed from the Real attached to Bloom Tender.\nBloom Tender does not have summoning sickness.",
+   "mana": "",
+   "steps": "Activate Bloom Tender by tapping it, adding at least {G}{U}. Activate Freed from the Real's second ability by paying {U}, untapping Bloom Tender. Repeat.",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "Devoted Druid",
+    "Swift Reconfiguration"
+   ],
+   "does": "Infinite green mana",
+   "needs": "Swift Reconfiguration attached to Devoted Druid.",
+   "mana": "",
+   "steps": "Activate Devoted Druid's first ability by tapping it, adding {G}. Activate Devoted Druid's second ability by putting a -1/-1 counter on it, untapping itself. Repeat.",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "Faeburrow Elder",
+    "Freed from the Real"
+   ],
+   "does": "Infinite non-blue mana of colors among permanents you control, Infinite mana of colors among permanents you control",
+   "needs": "Freed from the Real attached to Faeburrow Elder.\nFaeburrow Elder does not have summoning sickness.",
+   "mana": "",
+   "steps": "Activate Faeburrow Elder by tapping it, adding {W}{U}{G}. Activate Freed from the Real's second ability by paying {U}, untapping Faeburrow Elder. Repeat.",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "Sanctum Weaver",
+    "Freed from the Real"
+   ],
+   "does": "Infinite colored mana",
+   "needs": "Freed from the Real attached to Sanctum Weaver.\nSanctum Weaver does not have summoning sickness.",
+   "mana": "",
+   "steps": "Activate Sanctum Weaver by tapping it, adding {U}{U}. Activate Freed from the Real's second ability by paying {U}, untapping Sanctum Weaver. Repeat for infinite blue mana. Once you have infinite blue mana, you may activate Sanctum Weaver an infinitely large number of times, adding infinite colored mana.",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Bloom Tender",
+    "Freed from the Real"
+   ],
+   "how": "Cast Freed from the Real on Bloom Tender, then repeatedly tap Bloom Tender for mana and untap it with Freed from the Real's ability, generating infinite non\u2011blue mana."
+  }
+ ],
  "checked": {
   "removed": [
    {
-    "statement": "\ud83e\udde9 If an opponent tries to search their library, drop Aven Mindcensor or Archon of Emeria to limit their options before they can find answers.",
-    "why": "doesn't affect library searches",
-    "card": "Archon of Emeria"
+    "statement": "Use Nature's Will to tap all lands of a player who tries to cast a spell during your lock, then untap your own lands for a mana surge.",
+    "why": "Trigger is combat damage, not spell casting.",
+    "card": "Nature's Will"
+   },
+   {
+    "statement": "Root Maze: Early lock that prevents artifacts and lands from entering the battlefield, buying time for further ramp.",
+    "why": "Does not prevent artifacts/lands from entering.",
+    "card": "Root Maze"
    }
   ],
-  "statements": 20
+  "statements": 22
  }
 }

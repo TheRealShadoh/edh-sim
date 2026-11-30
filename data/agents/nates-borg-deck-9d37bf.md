@@ -36,19 +36,15 @@ Borg creature type / Artifacts / Steal opponents creatures with Assimilate
 
 ## Plan
 
-Ramp, flood the board with artifact creatures and Borg tokens, then use The Borg Queen’s anthem and assimilation to dominate and win.
-- Win cards: The Borg Queen, Borg Incursion, Conquest Mission
-- Key pieces: Master of Etherium, One, Borg Evolved, Locutus of Borg, Jurati, Cordial Queen, Primary Unimatrix Adjunct, Ambulatory Reactor, Sol Ring, Disallow, Everflowing Chalice, Skullclamp
-- Enablers: Arcane Signet, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Forsaken Monument, Urza, Chief Artificer, Urza, Prince of Kroog, Thoughtcast, Thirst for Knowledge, Thought Monitor, Swiftfoot Boots, Supplementation Node, Reclamation Specialist, Borg Scout Sphere, Transwarp Hub, Type-03 Borg Vessel, Unwinding Clock, Death Is Irrelevant, Clever Concealment
+Wide artifact swarm, drop The Borg Queen as anthem and thief, and use token generators to flood the board while assimilating opponents' creatures.
+- Win cards: The Borg Queen, Borg Incursion, Skullclamp, Conquest Mission
+- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Co-Option Adjutant, Locutus of Borg, Master of Etherium, Urza, Chief Artificer, Võx, Child of the Collective, Disallow, Everflowing Chalice
+- Enablers: Arcane Signet, Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Sol Ring, Springleaf Drum, Ambulatory Reactor, Auton Soldier, Borg Scout Sphere, Clever Concealment, Death Is Irrelevant, Extraction Integrant, Forsaken Monument, Jurati, Cordial Queen, Kappa Cannoneer, Locutus, the One Who Speaks, One, Borg Evolved, Reclamation Specialist, Shuri, Wakandan Inventor, Simulacrum Synthesizer, Swiftfoot Boots, Tempered Steel, Thoughtcast, Thought Monitor, Transwarp Hub, Type-03 Borg Vessel, Urza, Prince of Kroog
 
 _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Protect The Borg Queen with removal like Disallow.
-- Cast The Borg Queen when you have multiple artifact creatures for the anthem.
-- Cast The Borg Queen as early as mana allows to maximize token buffs.
-- Use Skullclamp on 1/1 tokens to generate card draw and maintain momentum.
 - Cast Urza, Chief Artificer before the Queen to maximize artifact anthem value.
 - Play Springleaf Drum to turn artifacts into mana for cheap spells.
 - Play Padeem, Consul of Innovation early for artifact protection and card draw.
@@ -58,14 +54,11 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Tezzeret, Master of the Bridge early to accelerate artifact deployment.
 - Cast The Borg Queen and attack immediately to trigger assimilation.
 - Play Arcane Signet early to secure reliable mana for artifact costs.
-- Prioritize token generators (e.g., Conquest Mission, Skullclamp) to maximize the anthem's value.
 - Combine Urza, Chief Artificer with other artifact creatures for exponential growth.
 - Play Conquest Mission early to generate tokens before sacrificing.
 - Equip Swiftfoot Boots on your key artifact creature for protection.
 - Use Simulacrum Synthesizer early to create extra tokens for the anthem.
 - Sacrifice tokens with Reclamation Specialist only after the Queen’s anthem is active.
-- Use Shuri, Wakandan Inventor before expensive artifact spells.
-- Never let The Borg Queen attack without first tapping Basalt Monolith for extra mana.
 - Cast Shuri, Wakandan Inventor before any other artifact spell to lower costs.
 - Use Reclamation Specialist only when you have excess tokens; otherwise spend mana on ramp.
 - Play Forsaken Monument early to maximize artifact anthem.
@@ -74,97 +67,94 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Roaming Throne before the Queen to give her a creature to buff.
 - Play Thought Monitor early to maintain card advantage.
 - Play Talisman of Progress early to secure mana for The Borg Queen.
-- Play lands before casting non‑essential artifacts like Tempered Steel.
 - Use Urza, Prince of Kroog on larger artifact creatures for maximum value.
 - Play artifact creatures before anthem effects like Forsaken Monument.
 - Prioritize token generators early to maximize the Queen's +2/+2 anthem.
-- Always drop a land each turn; missing land drops cripple the Borg Queen's mana curve.
 - Prioritize Transwarp Hub activations before casting expensive spells like Jurati.
 - Use Master of Etherium early to boost token attacks when possible.
 - Use token generators to flood the board, giving the Queen more bodies to buff.
-- Equip Swiftfoot Boots early to protect and enable haste on your creatures.
 - Time Urza, Prince of Kroog after the Bridge resolves to keep the anthem effect.
 - Use Reclamation Specialist on expendable artifacts for optimal card draw.
 - Use artifact draw spells (Thoughtcast, Fateful Discovery) to maintain card flow.
-- Play token generators (Skullclamp, Conquest Mission) after establishing a board of artifact creatures.
-- Play Wayfarer's Bauble only for ramp, never for early game acceleration
 - Cast a token‑making artifact before the Queen to maximize the anthem
-- Play Co-Option Adjutant early to gain cards and build artifact board.
-- Use The Borg Queen early; her anthem protects all artifact creatures.
-- Swiftfoot Boots should never be used on your own tokens; keep them for creatures you intend to attack with.
-- Talisman of Hierarchy is essential for early mana acceleration; play it before costly spells.
 - Use Master of Etherium early for anthem and mana.
 - Play Type-03 Borg Vessel before ramping to reduce costs.
 - Cast token makers before the Queen to maximize her anthem.
-- Always prioritize land drops when playing The Borg Queen to keep mana open for anthem effects.
 - Cast Organic Extinction only when it targets non‑artifact threats to preserve artifact synergy.
-- Play Springleaf Drum early to accelerate artifact casting.
-- Use Type‑03 Borg Vessel after you have a creature to benefit from cost reduction.
-- Prioritize mana acceleration (Arcane Signet, Transwarp Hub) over non‑essential artifacts.
-- Cast anthem creatures (Urza, Prince of Kroog) before other artifact creatures.
 - Play token generators like Borg Incursion early to fuel the Queen's anthem.
-- Use Talisman of Dominance before high‑cost creatures for better mana flow.
-- Prioritize Simulacrum Synthesizer triggers for card draw and scry.
 - Cast The Borg Queen as soon as affordable to start assimilation.
-- Use Wayfarer's Bauble activation early to reduce artifact costs.
-- Play The Borg Queen only after you have at least one artifact creature for the anthem.
 - Cast Conquest Mission when you have tokens to gain quest counters.
-- Play Everflowing Chalice before any attacks to accelerate mana safely.
 - Cast Primary Unimatrix Adjunct before attacking to maximize double‑strike damage.
 - Use Etherium Sculptor early to lower artifact costs.
 - Activate Type‑03 Borg Vessel before any other artifact spells for maximum token gain.
 - Play artifact creatures before the Queen to let her anthem apply.
-- Use Talisman of Hierarchy early to accelerate artifact casting.
-- Cast Primary Unimatrix Adjunct only when a creature can benefit.
 - Use Talisman of Hierarchy early to accelerate blue mana for your artifact synergies.
 - Cast Borg Incursion only after the Queen is present for token buffs.
-- Win cards: The Borg Queen, Borg Incursion, Conquest Mission, Skullclamp
-- Key pieces: Primary Unimatrix Adjunct, Command Subadjunct, Locutus of Borg, One, Borg Evolved, Urza, Chief Artificer, Arcane Signet, Sol Ring, Disallow, Everflowing Chalice
-- Enablers: Talisman of Dominance, Talisman of Hierarchy, Talisman of Progress, Springleaf Drum, Ambulatory Reactor, Urza, Prince of Kroog, Master of Etherium, Fateful Discovery, Thoughtcast, Thirst for Knowledge, Thought Monitor, Tempered Steel, Borg Scout Sphere, Clever Concealment, Stoic Rebuttal
 - Cast Urza, Prince of Kroog before The Borg Queen to boost early anthem
 - Play One, Borg Evolved early only after the queen is on the battlefield
 - Runs: 45 as the tested deck, 86 as an opponent
 - AI pilot: 240 wins in 645 games (37%)
 - Most impactful cards (real games): The Borg Queen (+29 pts), One, Borg Evolved (+32 pts), Cyberdrive Awakener (+28 pts), Death Is Irrelevant (+28 pts), Organic Extinction (+28 pts)
 - Worst cards (real games): Skullclamp (-11 pts), Toxic Deluge (-12 pts), Swiftfoot Boots (-10 pts), Ambulatory Reactor (-10 pts), Locutus, the One Who Speaks (-9 pts)
-- Play Tempered Steel before Urza to benefit from both +2/+2 effects.
-- Use Etherium Sculptor early to reduce costs of all artifact spells.
 - Play token generators before the Borg Queen to benefit from her +2/+2 anthem.
-- Use Springleab Drum to turn artifact creatures into mana for early acceleration.
-- Tap Jurati with Springleaf Drum for mana before dealing combat damage.
 - Play Urza only after you control an artifact creature to trigger menace and construct creation.
 - Use tokens for mana before sacrificing them with Reclamation Specialist.
 - Tap artifact creatures for mana when possible to preserve ramp sources.
 - Play Wayfarer's Bauble early to gain a land and accelerate artifact mana.
 - Cast The Borg Queen as soon as you can afford seven mana to apply the anthem.
 - Cast The Borg Queen as soon as you have seven mana to trigger her anthem.
-- Use Basalt Monolith for fast colorless mana to reach the Queen's cost.
 - Play Conquest Mission early to generate Borg tokens and quest counters.
 - Tap a creature when activating Borg Scout Sphere to add charge counters
 - Use Unwinding Clock to untap artifacts for extra mana each turn
 - Play Sol Ring before any other artifact to maximize early mana.
 - Cast Supplementation Node only after you have tokens to benefit from its combat trigger.
 - Use Padeem, Consul of Innovation early for hexproof on all artifacts.
-- Play token generators before The Borg Queen to maximize anthem benefit.
-- Use Springleaf Drum with artifact creatures for extra mana early.
-- Cast Urza, Chief Artificer before the Queen to boost early board presence.
 - Use The Borg Queen's anthem only after you have multiple artifact creatures on board.
 - Cast Tezzeret, Master of the Bridge early to leverage affinity for artifacts.
 - Play The Borg Queen early; her +2/+2 anthem protects the board.
-- Use Springleaf Drum with any artifact creature to generate extra mana.
 - Cast Jurati, Cordial Queen before drawing spells to maximize token creation.
 - Cast The Borg Queen before creating new tokens to let her anthem boost them immediately.
-- Use Springleaf Drum only when you need mana; avoid wasting it on already abundant colorless sources.
+- Use Swiftfoot Boots on a creature that can survive longer than a token.
+- Cast Master of Etherium only when you control many artifacts for maximum power.
+- Tap artifact creatures for mana only when necessary; keep them on the battlefield to benefit from the Queen’s +2/+2.
+- Use Toxic Deluge only when opponents have multiple creatures; otherwise conserve mana.
+- Equip Swiftfoot Boots on a creature that can attack to gain haste and hexproof.
+- Play Sol Ring or similar early to accelerate to seven mana quickly.
+- Use Reclamation Specialist before any mana‑generating creatures to draw cards safely.
+- Cast Locutus of Borg after the Borg Queen to benefit from the +2/+2 anthem.
+- Equip Swiftfoot Boots on The Borg Queen for protection.
+- Tap Basalt Monolith for mana before casting high‑cost spells.
+- Play Urza, Chief Artificer early to gain menace and affinity for artifact creatures.
+- Keep Unwinding Clock on the battlefield to retain untap ability for all artifacts.
+- Use Skullclamp on 1/1 tokens before equipping other artifacts for maximum card draw.
+- Cast Organic Extinction early to neutralize non‑artifact threats before the Queen enters.
+- Activate Type‑03 Borg Vessel's charge ability only after you have enough artifacts to benefit from its anthem.
+- Play mana artifacts before anthem creatures to ensure sufficient resources for The Borg Queen.
+- Use Toxic Deluge early against opponent's threats, not as a last resort.
+- Use Urza's copy ability on a non‑essential artifact like Monolith.
+- Cast Supplementation Node early to grow its +1/+1 counter.
+- Use Primary Unimatrix Adjunct only when you have artifact creatures to benefit from double strike.
+- Activate Transwarp Hub after you have at least one token or artifact creature on board.
+- Use double‑strike creatures only when you have enough artifacts to offset the risk.
+- Cast Urza, Chief Artificer after the Queen to maximize his construct creation.
+- Play Sol Ring or Everflowing Chalice early to hit seven mana quickly.
+- Cast Conquest Mission before any other spells to start token generation.
+- Use Swiftfoot Boots on a permanent creature, not a token.
+- Play token generators before The Borg Queen to avoid wasted anthem.
+- Use Basalt Monolith early to accelerate to seven mana for the commander.
+- Tap artifact creatures only when necessary; keep them on the battlefield for the anthem.
+- Play The Borg Queen as soon as you can afford her to activate the anthem.
+- Use Extraction Integrant's menace to attack, not just to sit on the board.
 
 ## Track record
 
-- Runs: 49 as the tested deck, 94 as an opponent
+- Runs: 51 as the tested deck, 95 as an opponent
 - Fast model: 23455 wins in 62000 games (38%)
 - Forge engine: 102 wins in 240 games (42%)
-- AI pilot: 246 wins in 662 games (37%)
-- Most impactful cards (real games): The Borg Queen (+29 pts), One, Borg Evolved (+32 pts), Death Is Irrelevant (+24 pts), Organic Extinction (+27 pts), Cyberdrive Awakener (+25 pts)
-- Worst cards (real games): Urza, Prince of Kroog (-13 pts), Skullclamp (-10 pts), Toxic Deluge (-13 pts), Tempered Steel (-9 pts), Stoic Rebuttal (-11 pts)
+- AI pilot: 252 wins in 677 games (37%)
+- Most impactful cards (real games): The Borg Queen (+29 pts), One, Borg Evolved (+33 pts), Organic Extinction (+27 pts), Death Is Irrelevant (+23 pts), Cyberdrive Awakener (+26 pts)
+- Worst cards (real games): Urza, Prince of Kroog (-13 pts), Toxic Deluge (-14 pts), Skullclamp (-9 pts), Swiftfoot Boots (-9 pts), Tempered Steel (-9 pts)
 - Most impactful cards (fast model): The Borg Queen (+32 pts), Thought Monitor (+20 pts), One, Borg Evolved (+16 pts), Urza, Chief Artificer (+13 pts), Locutus of Borg (+10 pts)
 - Worst cards (fast model): Toxic Deluge (-16 pts), Ephemerate (-6 pts), Swiftfoot Boots (-6 pts), Dispatch (-6 pts), Organic Extinction (-13 pts)
 
-_Updated 2026-11-30 03:50._
+_Updated 2026-11-30 14:01._

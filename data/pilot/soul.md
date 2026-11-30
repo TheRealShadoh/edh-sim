@@ -6,15 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Early ramp: secure two mana sources by turn 1 via ramp, fixing, land search; activate mana artifacts immediately.
-- Use all available mana each turn; reserve only for required actions, then cast spells.
-- Play token generators early, picking the option with greatest immediate board impact.
-- Prioritize token spells when you have board control; tokens enable anthem and equipment usage.
-- Attack with all untapped creatures, leveraging trample and +1/+1 counters for damage.
-- Use flash or instant spells for advantage; keep mana for combat and later actions.
-- Maintain at least four total power, including a 4+ power creature, to trigger abilities.
-- Apply anthem buffs only with many tokens; equip equipment after sufficient tokens justify cost.
-- Use Fangs of Kalonia only when multiple valid targets exist to double counters.
-- Use Nighthawk Scavenger’s deathtouch to block aggressively without losing life.
-- Draw with Stocking the Pantry only when no safe actions exist; prioritize Lathiel.
-- Follow the deck owner's stated strategy before generic good‑stuff plays.
+- Early ramp with Sol Ring, signets, fast lands, and mana‑fixing artifacts; achieve safe mana by turn three.
+- Prioritize card draw before big spells; use draw loops, scry, pre‑ordain, and engines like Elemental Bond.
+- Follow the deck owner's stated strategy; avoid generic “good‑stuff” when the commander’s plan is clear.
+- Establish board early with token generators, entry‑effect creatures, and sacrifice outlets for batch sacrifices.
+- Play token generators before attacking; after turn four attack with all creatures to maximize damage.
+- Use cheap untap engines and lock pieces first; reserve stronger locks for later stages.
+- Maintain balanced lands and mana artifacts; tap extra lands (e.g., Utopia Sprawl) to prevent mana stalls.
+- Balance ramp and aggression; over‑aggression allows opponents to stabilize.
+- Cast combat‑boosting enchantments before attacking to ensure damage is maximized.
+- When commanding a double‑strike commander, prioritize early token creation for maximum card draw.
+- Equip only after you have a suitable creature; early equipment is wasteful.
+- Track lore counters each turn for Bombadil and Satsuki to time abilities accurately.

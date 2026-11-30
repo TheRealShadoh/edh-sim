@@ -1,78 +1,70 @@
 {
- "t": 1795991854.5599952,
+ "t": 1796019628.1044083,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "3a0fe085ec79",
  "deck_id": "untitled-deck-60843c",
- "archetype": "Blue\u2011White Token Swarm",
- "overview": "The deck rapidly builds a massive army of creature tokens using Bard, King of Dale's draw engine, Bard's Company, Battle Screech, and other token generators. Early mana acceleration from Arcane Signet, Sol Ring, and other rocks lets you cast the token engine on turn 2\u20113, while draw\u2011triggered cards like Bard the Bowman and Emrakul's Messenger add counters and extra tokens. Anthem effects such as Intangible Virtue, Kinbinding, and Knowledge Is Power boost the swarm, and a single big boost spell finishes the opponent off. The plan is to flood the board, then attack with a token horde before the opponent can wipe.",
+ "archetype": "Token Anthem Midrange",
+ "overview": "The deck revolves around Bard, King of Dale's card\u2011draw engine and a suite of token generators. Early turns focus on establishing Bard and a cheap mana rock, then flooding the board with creature tokens. Anthem effects and +1/+1 counter synergies quickly turn the token army into a massive threat, while a single large boost spell finishes the opponent. The plan is to stay ahead of opponents by constantly drawing cards and creating tokens, using cheap artifacts for ramp and protection.",
  "core_strategy": [
-  "Accelerate mana with Arcane Signet, Sol Ring, and other cheap artifacts to cast Bard, King of Dale and token spells by turn 2.",
-  "Cast token generators (Bard's Company, Battle Screech, Belladonna Took, etc.) and draw\u2011trigger cards to flood the board and grow tokens.",
-  "Layer anthem effects (Intangible Virtue, Kinbinding, Knowledge Is Power) as soon as you have a sizable token count.",
-  "Play a single large pump or anthem spell to finish the opponent, then attack with the boosted token army.",
-  "Use mid\u2011range threats only when the board is safe and you have enough mana to protect against wipes."
+  "1. Play Bard, King of Dale and a mana rock (e.g., Arcane Signet, Talisman of Progress) by turn 2.",
+  "2. Drop token generators such as Battle Screech, Bard's Company, or Emrakul's Messenger to build a token army.",
+  "3. Activate anthem effects (Intangible Virtue, Knowledge Is Power, Kinbinding) as soon as you have a respectable token count.",
+  "6. Finish with a boost spell or a token surge, then cast a token\u2011making combo if available."
  ],
  "mulligan": {
-  "keep": "At least two mana rocks (e.g., Arcane Signet, Sol Ring) and one token generator or draw engine card.",
-  "avoid": "Hands lacking any low\u2011cost mana acceleration or token\u2011creating spells, as they delay the engine."
+  "keep": "A hand containing Bard, a low\u2011cost mana rock, and at least one token generator or draw spell.",
+  "avoid": "Hands lacking any token source, a mana rock, or a way to draw extra cards early."
  },
  "key_tips": [
-  "Play Bard, King of Dale early; his draw\u2011doubling triggers Bard the Bowman and Emrakul's Messenger, creating extra tokens and counters.",
-  "Use Belladonna Took's first\u2011time life gain and second\u2011time card draw to stay ahead on resources.",
-  "Cast Intangible Virtue before your tokens attack; the vigilance prevents them from being blocked.",
-  "When you have a token surge, drop Kinbinding or Knowledge Is Power to give a massive temporary boost.",
-  "Use your draw spells (e.g., Plunder the Trollshaws) to trigger the second\u2011card draw engine without spending mana."
+  "Never cast a token spell without first having a mana rock; the early token surge is your engine.",
+  "Play Intangible Virtue before you have many tokens; it gives them vigilance and a +1/+1 boost.",
+  "When you have Smothering Tithe on the battlefield, draw extra cards and create Treasure tokens to accelerate further.",
+  "Cast Gleaming Splendor early; its ability to generate Treasures when opponents draw helps you stay ahead on mana."
  ],
  "weaknesses": {
   "critical": [
-   "turn 2\u20113 token engine delay allows opponents to set up early removal or control",
-   "lack of early removal means you cannot stop early aggressive decks"
+   "Untap timing: many token generators have flashback or tap costs that can be blocked by aggressive opponents."
   ],
   "moderate": [
-   "the deck relies on card draw; decks with heavy discard or hand\u2011size limits can hinder the engine",
-   "mid\u2011range threats are weak; you must wait for a safe board before using them"
+   "Low removal: only three removal spells and two wipes, making it hard to deal with large threats.",
+   "Limited mid\u2011range threats: the deck relies on tokens and anthem, so it can be outpaced by decks with efficient creatures."
   ],
   "minor": [
-   "few direct answers to board wipes; a wipe ends the token army",
-   "limited counter\u2011magic; only two counters are available"
+   "Dependence on card draw: if opponents can limit drawing, the engine stalls."
   ]
  },
  "key_cards": [
   {
    "card": "Bard, King of Dale",
-   "why": "Enables the draw\u2011engine that fuels token creation and counters."
-  },
-  {
-   "card": "Bard's Company",
-   "why": "Creates tokens and gives a permanent +1/+1 boost to all your creatures."
-  },
-  {
-   "card": "Battle Screech",
-   "why": "Provides two flying tokens and can be flashbacked using three untapped white creatures."
+   "why": "Provides infinite draw and token generation, forming the core engine."
   },
   {
    "card": "Intangible Virtue",
-   "why": "Gives all tokens vigilance and a +1/+1 boost, strengthening the swarm."
+   "why": "Gives all tokens +1/+1 and vigilance, turning the token army into a lethal force."
+  },
+  {
+   "card": "Battle Screech",
+   "why": "Creates two 1/1 flying tokens and can be flashbacked, expanding the board quickly."
   },
   {
    "card": "Arcane Signet",
-   "why": "Fast, flexible mana acceleration for early game acceleration."
+   "why": "Fast, color\u2011safe mana rock essential for early game acceleration."
   },
   {
-   "card": "Bard the Bowman",
-   "why": "Adds +1/+1 counters on the second card draw each turn, growing tokens."
+   "card": "Smothering Tithe",
+   "why": "Generates Treasure tokens on opponent draws, providing ramp and card\u2011draw synergy."
   },
   {
-   "card": "Emrakul's Messenger",
-   "why": "Creates Eldrazi Spawn tokens on the second card draw, adding to the token count."
+   "card": "Gleaming Splendor",
+   "why": "Works with Smothering Tithe to create near\u2011infinite Treasure tokens and mana."
   }
  ],
  "speed": {
-  "engine_turn": 2,
+  "engine_turn": 3,
   "threat_turn": 5,
   "win_turn": 7
  },
- "pilot_strategy": "Prioritize getting Bard, King of Dale and a mana rock on the table by turn 2, then unleash token generators and draw\u2011trigger cards to flood the board. Layer anthem effects as soon as you have a respectable token count, and use a single large boost spell to finish the opponent. Keep the board safe before playing mid\u2011range threats, and always be ready to accelerate with your cheap artifacts.",
+ "pilot_strategy": "Prioritize getting Bard and a mana rock on the table by turn\u202f2, then immediately play token generators to start the draw engine. Keep the board safe with cheap removal and use anthem effects as soon as you have enough tokens, protecting the engine with your own artifacts. When you have a solid token base, boost their power and finish with a single large spell or the token\u2011making combo.",
  "bracket": {
   "bracket": 3,
   "label": "Upgraded",
@@ -87,25 +79,150 @@
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
  "record": {
-  "games": 4,
-  "win_rate": 0.25,
-  "avg_win_round": 17.0,
-  "avg_game_rounds": 17.2,
-  "covers": "every engine, including a rough statistical model",
-  "commander_dependence": null,
+  "games": 179,
+  "win_rate": 0.162,
+  "avg_win_round": 14.7,
+  "avg_game_rounds": 13.5,
+  "covers": "AI-piloted and Forge games",
+  "commander_dependence": {
+   "commander": "Bard, King of Dale",
+   "games_cast": 144,
+   "win_rate_when_cast": 0.181,
+   "games_not_cast": 35,
+   "win_rate_when_not_cast": 0.086,
+   "avg_round_cast": 7.3
+  },
   "loses_most_to": {
-   "Bombadil": 2,
-   "Lathiel": 1
+   "Gods": 14,
+   "Marneus": 11,
+   "Goreclaw": 10,
+   "Nates Borg Deck": 3
   }
  },
+ "packages": {
+  "lock_pieces": [
+   "Bilbo's Gambit"
+  ],
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Bard's Company",
+     "Battle Screech",
+     "Bilbo's Gambit",
+     "Celebrate the Mountain-king",
+     "Defenders of Humanity",
+     "Emrakul's Messenger",
+     "Esgaroth Garrison",
+     "Faramir, Prince of Ithilien",
+     "F\u00edli the Pathfinder",
+     "Gleaming Splendor",
+     "Horn of Gondor",
+     "Idol of Oblivion",
+     "Kinbinding",
+     "Mischievous Mystic",
+     "Monument to Endurance",
+     "Nadir Kraken",
+     "Orcrist, Goblin-cleaver",
+     "Patient Instructor",
+     "Retreat to Emeria",
+     "Rosie Cotton of South Lane",
+     "Smothering Tithe",
+     "The Mountain-king's Return"
+    ],
+    "defining": true
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Bard the Bowman",
+     "Belladonna Took",
+     "Lakeshore Apothecary",
+     "Nadir Kraken",
+     "Ravenhill Flock",
+     "Rosie Cotton of South Lane",
+     "The Mountain-king's Return"
+    ],
+    "defining": false
+   },
+   "graveyard as a resource": {
+    "label": "graveyard as a resource",
+    "cards": [
+     "Battle Screech",
+     "Eagle's Rescue",
+     "Plunder the Trollshaws",
+     "Saving Grasp",
+     "The Mountain-king's Return"
+    ],
+    "defining": false
+   },
+   "tutors": {
+    "label": "tutors",
+    "cards": [
+     "The Arkenstone",
+     "War of the Last Alliance"
+    ],
+    "defining": false
+   },
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Bilbo's Gambit"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Gleaming Splendor",
+    "Smothering Tithe",
+    "Bard, King of Dale"
+   ],
+   "does": "Infinite card draw for any number of players, Infinite draw triggers for any number of players, Near-infinite Treasure tokens, Near-infinite colored mana",
+   "needs": "At least two opponents cannot pay for Smothering Tithe's trigger.",
+   "mana": "{2}{W}",
+   "steps": "Activate Gleaming Splendor by paying {2}{W}, causing two opponents to each draw a card. Smothering Tithe triggers twice, creating four Treasure tokens due to Bard Activate three Treasures by tapping and sacrificing them, adding {2}{W}. Repeat any number of times. Once you have near-infinite Treasure tokens, you may repeat the loop targeting yourself as one o",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Gleaming Splendor",
+    "Smothering Tithe",
+    "Bard, King of Dale"
+   ],
+   "how": "Activate Gleaming Splendor (pay {2}{W}) to trigger Smothering Tithe twice, creating Treasure tokens; Bard then converts Treasures into mana, allowing repeated loops for infinite draw and token generation."
+  }
+ ],
  "checked": {
   "removed": [
    {
-    "statement": "Kinbinding: Massively boosts all your creatures based on the number of tokens that entered that turn.",
-    "why": "Boost based on creatures, not tokens",
-    "card": "Kinbinding"
+    "statement": "4. Use a boost spell (e.g., Stone by Sunlight) to increase power, then draw\u2011trigger cards to keep the board growing.",
+    "why": "Not a boost spell; doesn't increase power.",
+    "card": "Stone by Sunlight"
+   },
+   {
+    "statement": "5. Play cheap artifacts for ramp and token\u2011related triggers (Smothering Tithe, Gleaming Splendor).",
+    "why": "Mislabelled as cheap artifact.",
+    "card": "Smothering Tithe"
+   },
+   {
+    "statement": "5. Play cheap artifacts for ramp and token\u2011related triggers (Smothering Tithe, Gleaming Splendor).",
+    "why": "Mislabelled as cheap artifact.",
+    "card": "Gleaming Splendor"
+   },
+   {
+    "statement": "Use Bard's draw trigger (second card each turn) to fuel +1/+1 counters on creatures like Nadir Kraken and Ravenhill Flock.",
+    "why": "Second\u2011card draw misdescribed.",
+    "card": "Bard, King of Dale"
    }
   ],
-  "statements": 24
+  "statements": 21
  }
 }

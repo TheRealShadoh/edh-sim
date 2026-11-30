@@ -1,60 +1,67 @@
 {
- "t": 1795992070.3682022,
+ "t": 1796020010.9556458,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "db6d027aed94",
  "deck_id": "untitled-deck-c32aa8",
- "archetype": "Zombie Token Aggro",
- "overview": "The deck revolves around Temmet, Naktamun's Will, using its draw\u2011then\u2011discard ability to fuel a steady stream of Zombie tokens and amass counters. Early turns focus on establishing a reliable mana base and getting a token generator online by turn 2. As the board fills with Zombies, the deck drops larger threats like Grave Titan or God\u2011Eternal Oketra to surge the board, then attacks with menace\u2011granted tokens while drawing to maintain momentum. The plan is to keep the board growing each turn and finish the opponent before they can stabilize.",
+ "archetype": "Zombie token tribal",
+ "overview": "The deck revolves around Temmet, Naktamun's Will, using his draw\u2011and\u2011discard ability to fuel a swarm of Zombies while you gain menace and power boosts. Early game focuses on establishing a fast mana base (signets, Sol Ring, cheap lands) to cast Temmet and a major Zombie generator (Grave Titan, God\u2011Eternal Oketra, or The Scarab God) by turn 2\u20113. From then on you flood the board with Zombie tokens, amass counters, and grow your army, attacking each combat round while drawing and discarding to keep the engine humming. The plan ends with a burst of Zombies and a few high\u2011impact threats that close the game.",
  "core_strategy": [
-  "Play lands and early mana acceleration (signets, sol ring) to cast Temmet on turn 1.",
-  "Bring a token\u2011generating creature (Grave Titan, God\u2011Eternal Oketra, The Scarab God) online by turn 2\u20113 to multiply the Zombie army.",
-  "Attack with menace\u2011granted Zombies, using the draw triggers to refill hand and keep pressure."
+  "1. Play a fast mana base (Sol Ring, signets, basic lands) and cast Temmet on turn 1 or 2.",
+  "2. Use Temmet's attack trigger to draw and discard, turning each draw into +1/+1 for all Zombies for the turn.",
+  "3. Deploy a primary Zombie generator (Grave Titan, God\u2011Eternal Oketra, or The Scarab God) by turn 2\u20113 to create a steady stream of tokens.",
+  "4. Amplify the swarm with token makers (Crowded Crypt, Cryptbreaker, Dreadhorde Invasion, etc.) and amass effects (Dreadhorde Invasion, Gleaming Overseer).",
+  "5. Attack each combat with menace\u2011granted Zombies, using the draw\u2011discard loop to keep your hand full and your board growing.",
+  "6. Finish the opponent with a mass of Zombies and a couple of big threats (e.g., Rot Hulk or The Scarab God) before they can stabilize."
  ],
  "mulligan": {
-  "keep": "A hand containing at least two lands, a mana accelerator (e.g., Sol Ring, Arcane Signet), a discard outlet (Cryptbreaker, Undead Augur, Hashaton) and a token generator or amass enabler (Grave Titan, Dreadhorde Invasion, The Scarab God).",
-  "avoid": "Hands lacking sufficient lands, no discard source, or only high\u2011cost threats without early board presence."
+  "keep": "At least two mana accelerators (Sol Ring, any signet) and a Zombie token generator or a cheap Zombie creature.",
+  "avoid": "Hands lacking any mana fixing or token\u2011making cards, or that contain only high\u2011cost spells without a way to accelerate."
  },
  "key_tips": [
-  "Use Temmet's draw\u2011then\u2011discard each combat to both refill your hand and generate Zombie tokens via discard outlets.",
-  "Play signets and Sol Ring immediately; they provide the mana needed for early token generators and amass effects.",
-  "When you have multiple Zombies, cast God\u2011Eternal Oketra to create extra 4/4 Zombie tokens that also have vigilance.",
-  "Discarding cards is safe because you gain tokens; prioritize discarding low\u2011value cards or cards you can afford to lose."
+  "Use Temmet's attack trigger every combat; even a single attack yields a card draw and a +1/+1 boost for all Zombies that turn.",
+  "When you draw a card, discard a low\u2011cost Zombie or a card that fuels a token maker (e.g., Cryptbreaker) to keep the loop alive.",
+  "Play your signets and Sol Ring early; they let you cast Temmet and a major Zombie generator on turn 2.",
+  "Amass effects (Dreadhorde Invasion, Gleaming Overseer, etc.) stack with each other, so keep amassing to grow a single Army quickly.",
+  "Use Crowded Crypt and Cryptbreaker together: Cryptbreaker draws while you lose life, and Crowded Crypt can be sacrificed for extra Zombies.",
+  "When you have both Warren Soultrader and Gravecrawler, you can generate infinite Treasure loops for a quick mana boost."
  ],
  "weaknesses": {
   "critical": [
-   "Own removal is limited to five cards; use them only on clear, game\u2011breaking threats."
+   "Untyped cards like signets are the only ramp; without them the deck stalls."
   ],
   "moderate": [
-   "The deck relies heavily on Zombies; if the opponent can exile or destroy many Zombies, the engine stalls."
+   "The deck relies heavily on early token generation; removal of Grave Titan or God\u2011Eternal Oketra delays the win.",
+   "If you miss the first attack with Temmet, you lose a valuable draw\u2011discard loop."
   ],
   "minor": [
-   "High\u2011cost threats (Grave Titan, Dreadhorde Invasion) may be hard to cast if the opponent applies early pressure."
+   "The deck has limited removal; a single board wipe can set back the swarm.",
+   "Minor cards like Dusk or Despark are not enough to handle large threats."
   ]
  },
  "key_cards": [
   {
    "card": "Temmet, Naktamun's Will",
-   "why": "Core engine; provides draw, discard, and combat buffs."
-  },
-  {
-   "card": "Cryptbreaker",
-   "why": "Creates Zombie tokens from discard and prevents hand depletion."
+   "why": "Central engine; provides draw, discard, and menace for all Zombies each combat."
   },
   {
    "card": "Grave Titan",
-   "why": "Generates two 2/2 Zombie tokens on entry or attack, boosting board quickly."
+   "why": "Creates two 2/2 Zombie tokens on entry or attack, jump\u2011starting the swarm."
   },
   {
    "card": "Dreadhorde Invasion",
-   "why": "Amasses Zombies each turn, turning counters into additional Zombies."
+   "why": "Amasses Zombies each turn, giving a growing army and extra life loss."
+  },
+  {
+   "card": "Cryptbreaker",
+   "why": "Provides token creation and draws while you lose life, feeding the engine."
   }
  ],
  "speed": {
   "engine_turn": 2,
-  "threat_turn": 4,
-  "win_turn": 5
+  "threat_turn": 3,
+  "win_turn": 6
  },
- "pilot_strategy": "Prioritize casting Temmet immediately and establishing a solid mana base with signets and Sol Ring. Use every combat round to draw and discard, feeding token generators and amass effects. Bring a major Zombie producer (Grave Titan, God\u2011Eternal Oketra, or The Scarab God) online by turn 2\u20113, then swing with menace\u2011granted Zombies while maintaining card flow. Endgames should focus on overwhelming the opponent with a flood of Zombies and a few high\u2011impact threats.",
+ "pilot_strategy": "Prioritize getting Temmet on the battlefield and a fast mana source within the first two turns. Keep the draw\u2011discard loop active each combat, using any token makers or amass effects to grow the Zombie army. When you have a turn with both Warren Soultrader and Gravecrawler, run the infinite Treasure loop to secure extra mana and life before finishing with a mass Zombie attack.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -65,30 +72,149 @@
   "game_changers": [],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null,
- "checked": {
-  "removed": [
-   {
-    "statement": "Use Temmet's draw\u2011then\u2011discard loop, together with discard outlets (Cryptbreaker, Undead Augur, Hashaton) to create Zombie tokens and amass counters.",
-    "why": "doesn't create Zombie tokens",
-    "card": "Undead Augur"
-   },
-   {
-    "statement": "Play supporting cards (e.g., Dreadhorde Invasion, Plague Belcher) to boost Zombie stats and maintain board control.",
-    "why": "doesn't boost Zombie stats",
-    "card": "Plague Belcher"
-   },
-   {
-    "statement": "Amass counters with Dreadhorde Invasion, The Scarab God, or Hashaton; each +1/+1 counter on an Army becomes an additional Zombie.",
-    "why": "amass not mentioned",
-    "card": "The Scarab God"
-   },
-   {
-    "statement": "Tap Zombies with abilities like Binding Mummy or Wayward Servant to control opponent's artifacts or creatures.",
-    "why": "tap zombies? not correct",
-    "card": "Binding Mummy"
-   }
+ "record": {
+  "games": 245,
+  "win_rate": 0.3347,
+  "avg_win_round": 11.7,
+  "avg_game_rounds": 12.1,
+  "covers": "AI-piloted and Forge games",
+  "commander_dependence": {
+   "commander": "Temmet, Naktamun's Will",
+   "games_cast": 228,
+   "win_rate_when_cast": 0.355,
+   "games_not_cast": 17,
+   "win_rate_when_not_cast": 0.059,
+   "avg_round_cast": 5.9
+  },
+  "loses_most_to": {
+   "Edgar Markov": 13,
+   "Easter": 12,
+   "Gods": 6,
+   "Marneus": 4
+  }
+ },
+ "packages": {
+  "lock_pieces": [
+   "Sen Triplets"
   ],
-  "statements": 18
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Angel of Sanctions",
+     "Cemetery Reaper",
+     "Crowded Crypt",
+     "Cryptbreaker",
+     "Dread Summons",
+     "Dreadhorde Invasion",
+     "Eternal Skylord",
+     "Gleaming Overseer",
+     "God-Eternal Oketra",
+     "Grave Titan",
+     "Hashaton, Scarab's Fist",
+     "Lazotep Chancellor",
+     "Liliana, Death's Majesty",
+     "Never",
+     "On Wings of Gold",
+     "Renewed Solidarity",
+     "The Scarab God",
+     "Warren Soultrader"
+    ],
+    "defining": true
+   },
+   "graveyard as a resource": {
+    "label": "graveyard as a resource",
+    "cards": [
+     "Angel of Sanctions",
+     "Dusk",
+     "Eternal Taskmaster",
+     "Fix What's Broken",
+     "Gravecrawler",
+     "Liliana, Death's Majesty",
+     "Lost Monarch of Ifnir",
+     "Never",
+     "Rot Hulk"
+    ],
+    "defining": false
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Dreadhorde Invasion",
+     "Elbrus, the Binding Blade",
+     "Eternal Skylord",
+     "Gleaming Overseer",
+     "Lazotep Chancellor",
+     "Priest of the Crossing"
+    ],
+    "defining": false
+   },
+   "death payoffs (aristocrats)": {
+    "label": "death payoffs (aristocrats)",
+    "cards": [
+     "Crowded Crypt",
+     "Midnight Reaper"
+    ],
+    "defining": false
+   },
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Sen Triplets"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Bontu's Monument"
+   ],
+   "does": "Infinite creature LTB, Infinite creature ETB, Infinite creature sacrifice triggers, Infinite death triggers",
+   "needs": "Your life total is at least 2.",
+   "mana": "",
+   "steps": "Activate Warren Soultrader by paying 1 life and sacrificing Gravecrawler, creating a Treasure token. Activate the Treasure by tapping and sacrificing it, adding {B}. Cast Gravecrawler from your graveyard by paying {B}. Bontu's Monument triggers, causing you to gain 1 life and each opponent to lose 1 life. Repeat.",
+   "source": "Commander Spellbook"
+  },
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Wayward Servant"
+   ],
+   "does": "Infinite creature LTB, Infinite creature ETB, Infinite creature sacrifice triggers, Infinite death triggers",
+   "needs": "Your life total is at least 2.",
+   "mana": "",
+   "steps": "Activate Warren Soultrader by paying 1 life and sacrificing Gravecrawler, creating a Treasure token. Activate the Treasure by tapping and sacrificing it, adding {B}. Cast Gravecrawler from your graveyard by paying {B}. When Gravecrawler enters the battlefield, Wayward Servant triggers, causing each opponent to lose 1 life and you to gain 1 life. Repeat.",
+   "source": "Commander Spellbook"
+  }
+ ],
+ "win_lines": [
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Bontu's Monument"
+   ],
+   "how": "Activate Warren Soultrader (pay 1 life, sacrifice Gravecrawler) to create a Treasure, then sacrifice the Treasure for {B} and cast Gravecrawler from the graveyard; Bontu's Monument triggers, giving you life and draining opponents, and repeat indefinitely."
+  },
+  {
+   "cards": [
+    "Warren Soultrader",
+    "Gravecrawler",
+    "Wayward Servant"
+   ],
+   "how": "Activate Warren Soultrader as above, then sacrifice the Treasure to cast Gravecrawler; when Gravecrawler enters, Wayward Servant triggers, causing each opponent to lose 1 life and you to gain 1 life, repeat for infinite advantage."
+  }
+ ],
+ "checked": {
+  "removed": [],
+  "statements": 21
  }
 }

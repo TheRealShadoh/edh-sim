@@ -1,71 +1,66 @@
 {
- "t": 1795992167.9143827,
+ "t": 1796020180.6559496,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "3831f800c459",
  "deck_id": "untitled-deck-8fe075",
- "archetype": "Saga Tribal Ramp",
- "overview": "The deck focuses on rapidly casting Sagas to accumulate lore counters, using Satsuki, the Living Lore to keep the count high. Early ramp and token-generating Sagas build a protected board, then Tom Bombadil is dropped for hexproof and indestructible. The final blow comes from Clash of the Eikons or Rise of the Witch\u2011king, after which the opponent cannot recover.",
+ "archetype": "Saga Token Ramp",
+ "overview": "The deck is built around accelerating a mana engine, casting multiple Saga cards, and using Satsuki, the Living Lore to add lore counters. Once four lore counters are present, Tom Bombadil becomes a protected, indestructible threat. Meanwhile, token\u2011creating Sagas and anthem effects build a growing army, which is finished off with powerful spells like Clash of the Eikons or Rise of the Witch\u2011king.",
  "core_strategy": [
-  "Ramp with Chromatic Lantern, Arcane Signet, and mana\u2011fixing lands to cast low\u2011cost Sagas as soon as possible.",
-  "Cast early Sagas (e.g., Ascent of the Worthy, Battle for Bretagard, Binding the Old Gods) to add lore counters and generate tokens.",
-  "Activate Satsuki, the Living Lore each turn to add a lore counter to every Saga you control, keeping the count at four or more.",
-  "Play Tom Bombadil once four lore counters are present to gain hexproof and indestructible, then continue token generation and anthem effects (e.g., Strength of the Harvest, Faeburrow Elder).",
-  "Finish with Clash of the Eikons or Rise of the Witch\u2011king, then use your token army to overwhelm the opponent."
+  "Ramp aggressively with lands, Chromatic Lantern, Arcane Signet, and other mana\u2011fixing cards to hit 5\u2011mana sources by turn 2.",
+  "Cast early Sagas (e.g., Battle for Bretagard, Historian's Boon, Ascent of the Worthy) to start accumulating lore counters.",
+  "Activate Satsuki, the Living Lore each turn to add a lore counter to all Sagas you control.",
+  "When four or more lore counters exist, cast Tom Bombadil to gain hexproof and indestructible.",
+  "Deploy token\u2011generating Sagas and anthem effects, then use Clash of the Eikons or Rise of the Witch\u2011king as the finishing blow."
  ],
  "mulligan": {
-  "keep": "A hand containing at least one ramp source (Chromatic Lantern, Arcane Signet, or mana\u2011fixing land) and a low\u2011cost Saga or token generator.",
-  "avoid": "Hands with only high\u2011cost spells and no mana fixing, or hands lacking any Saga or token source."
+  "keep": "A hand containing at least two Saga cards or token generators plus a reliable ramp source (land or mana artifact).",
+  "avoid": "Hands lacking any Saga or token\u2011creating card, or with insufficient mana sources to play a ramp card on turn 1."
  },
  "key_tips": [
-  "Use Satsuki, the Living Lore only as a sorcery; timing it after you have a Saga on the battlefield maximizes lore counters.",
-  "Play Chromatic Lantern early; it turns all lands into universal mana sources and prevents color\u2011locking.",
-  "When you have multiple Sagas, prioritize those that create tokens (Battle for Bretagard, Historian's Boon) to build a board before the finisher.",
-  "Cast Tom Bombadil immediately after the fourth lore counter; his hexproof and indestructible protect you while you finish the game.",
-  "Use Elvish Archivist to grow with artifact entries (e.g., Arcane Signet, Chromatic Lantern) and boost your board."
+  "Use Satsuki's ability each turn; it adds a lore counter to every Saga you control, speeding up the Bombadil drop.",
+  "Play token\u2011making Sagas early (Battle for Bretagard, Historian's Boon, Revival of the Ancestors) to build a board presence while you ramp.",
+  "Cast Chromatic Lantern early to ensure all lands can produce any color, smoothing out the five\u2011color mana base.",
+  "When you have a token army, boost them with Strength of the Harvest (if you have it) or similar anthem effects."
  ],
  "weaknesses": {
   "critical": [
-   "Ramp reliance: without early mana fixing you cannot cast the necessary Sagas on time."
+   "No tutors \u2013 you must rely on drawing Sagas and token generators."
   ],
   "moderate": [
-   "Token dependence: heavy removal or board wipes will cripple the deck."
+   "Limited card draw beyond the Saga engine; early game can stall if you miss key pieces."
   ],
   "minor": [
-   "Limited card draw beyond Sagas; if you run out of Sagas you may stall."
+   "Few direct removal options; opponents can target your early tokens."
   ]
  },
  "key_cards": [
   {
    "card": "Satsuki, the Living Lore",
-   "why": "Allows you to add lore counters to all Sagas, keeping Tom Bombadil protected."
-  },
-  {
-   "card": "Ascent of the Worthy",
-   "why": "Provides a low\u2011cost Saga that adds lore counters and buffs a creature."
+   "why": "Provides a free, repeatable way to add lore counters, enabling the Bombadil win condition."
   },
   {
    "card": "Battle for Bretagard",
-   "why": "Creates early token and adds a lore counter."
+   "why": "Creates a 1/1 Human Warrior token and contributes to the Saga engine."
   },
   {
    "card": "Chromatic Lantern",
-   "why": "Ensures unrestricted mana for casting Sagas and other spells."
+   "why": "Ensures all lands can produce any color, essential for a five\u2011color deck."
   },
   {
    "card": "Tom Bombadil",
-   "why": "Grants hexproof and indestructible once four lore counters exist, protecting the board."
+   "why": "Becomes hexproof and indestructible once four lore counters exist, serving as the primary win condition."
   },
   {
    "card": "Clash of the Eikons",
-   "why": "Finisher that can force a fight and remove a lore counter, ending the game."
+   "why": "A low\u2011cost finish that can end the game once you have a sizable creature army."
   }
  ],
  "speed": {
-  "engine_turn": 4,
-  "threat_turn": 5,
-  "win_turn": 6
+  "engine_turn": 2,
+  "threat_turn": 3,
+  "win_turn": 5
  },
- "pilot_strategy": "Prioritize ramp and get a Saga on the battlefield by turn 2. Keep adding lore counters with Satsuki and early Sagas, then drop Tom Bombadil as soon as you have four counters. Build a token army while maintaining anthem effects, and finish with Clash of the Eikons or Rise of the Witch\u2011king before the opponent can mount a serious threat.",
+ "pilot_strategy": "Prioritize ramp and get a Saga on the battlefield by turn 2. Keep adding lore counters with Satsuki and early Sagas, then drop Tom Bombadil as soon as you have four counters. Build a token army while maintaining anthem effects, and finish with Clash of the EEikon or Rise of the Witch\u2011king before the opponent can mount a serious threat.",
  "bracket": {
   "bracket": 2,
   "label": "Core",
@@ -77,16 +72,129 @@
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
  "record": {
-  "games": 4,
-  "win_rate": 0.5,
+  "games": 24,
+  "win_rate": 0.3333,
   "avg_win_round": null,
   "avg_game_rounds": null,
-  "covers": "every engine, including a rough statistical model",
-  "commander_dependence": null,
+  "covers": "AI-piloted games",
+  "commander_dependence": {
+   "commander": "Tom Bombadil",
+   "games_cast": 14,
+   "win_rate_when_cast": 0.571,
+   "games_not_cast": 10,
+   "win_rate_when_not_cast": 0.0,
+   "avg_round_cast": 10.5
+  },
   "loses_most_to": {}
  },
+ "packages": {
+  "lock_pieces": [
+   "Inventive Iteration"
+  ],
+  "parity_breakers": [],
+  "is_stax": false,
+  "win_cards": [],
+  "groups": {
+   "token making": {
+    "label": "token making",
+    "cards": [
+     "Battle for Bretagard",
+     "Ghostly Dancers",
+     "Historian's Boon",
+     "Revival of the Ancestors",
+     "Song of E\u00e4rendil",
+     "Summon: Good King Mog XII",
+     "The Birth of Meletis",
+     "The Elder Dragon War",
+     "The Huntsman's Redemption",
+     "The Restoration of Eiganjo",
+     "The Weatherseed Treaty",
+     "There and Back Again"
+    ],
+    "defining": true
+   },
+   "graveyard as a resource": {
+    "label": "graveyard as a resource",
+    "cards": [
+     "Ascent of the Worthy",
+     "Ghostly Dancers",
+     "Inventive Iteration",
+     "Rise of the Witch-king",
+     "Satsuki, the Living Lore",
+     "Sevinne's Reclamation",
+     "The Bath Song",
+     "The Binding of the Titans",
+     "The Mending of Dominaria",
+     "The Restoration of Eiganjo",
+     "What Must Be Done"
+    ],
+    "defining": true
+   },
+   "blink": {
+    "label": "blink",
+    "cards": [
+     "Flicker of Fate",
+     "Inventive Iteration",
+     "Michiko's Reign of Truth",
+     "The Long Reach of Night",
+     "The Modern Age",
+     "The Restoration of Eiganjo"
+    ],
+    "defining": true
+   },
+   "+1/+1 counters": {
+    "label": "+1/+1 counters",
+    "cards": [
+     "Elvish Archivist",
+     "Revival of the Ancestors",
+     "Scholar of New Horizons",
+     "Showdown of the Skalds",
+     "Summon: Fenrir",
+     "Summon: Good King Mog XII",
+     "Undying Malice",
+     "Vault 75: Middle School",
+     "What Must Be Done"
+    ],
+    "defining": false
+   },
+   "tutors": {
+    "label": "tutors",
+    "cards": [
+     "Angel of the Ruins",
+     "Binding the Old Gods",
+     "Scholar of New Horizons",
+     "The Huntsman's Redemption",
+     "There and Back Again"
+    ],
+    "defining": false
+   },
+   "mill": {
+    "label": "mill",
+    "cards": [
+     "King Narfi's Betrayal",
+     "The Binding of the Titans"
+    ],
+    "defining": false
+   },
+   "lock pieces": {
+    "label": "lock pieces (stax)",
+    "cards": [
+     "Inventive Iteration"
+    ],
+    "defining": false
+   }
+  }
+ },
+ "confirmed_win_lines": [],
+ "win_lines": [],
  "checked": {
-  "removed": [],
-  "statements": 19
+  "removed": [
+   {
+    "statement": "Use Elvish Archivist's +1/+1 counter ability to grow a creature while still gaining artifact synergy.",
+    "why": "Counters are placed on the Archivist, not another creature.",
+    "card": "Elvish Archivist"
+   }
+  ],
+  "statements": 18
  }
 }
