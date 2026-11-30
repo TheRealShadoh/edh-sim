@@ -12,6 +12,8 @@ import java.util.Set;
 
 import forge.LobbyPlayer;
 import forge.ai.AiPlayDecision;
+import forge.ai.ComputerUtil;
+import forge.game.ability.ApiType;
 import forge.ai.ComputerUtilAbility;
 import forge.ai.ComputerUtilCost;
 import forge.ai.LobbyPlayerAi;
@@ -19,6 +21,7 @@ import forge.ai.PlayerControllerAi;
 import forge.deck.Deck;
 import forge.deck.io.DeckSerializer;
 import forge.game.Game;
+import forge.game.GameEntity;
 import forge.game.GameRules;
 import forge.game.GameType;
 import forge.game.Match;
@@ -31,6 +34,7 @@ import forge.game.phase.PhaseType;
 import forge.game.player.Player;
 import forge.game.player.RegisteredPlayer;
 import forge.game.spellability.SpellAbility;
+import forge.game.spellability.TargetRestrictions;
 import forge.game.zone.ZoneType;
 import forge.model.FModel;
 import forge.player.GamePlayerUtil;
@@ -40,7 +44,9 @@ import forge.view.SimulateMatch;
  * Runs Forge Commander games in which one seat is piloted by an outside decision-maker (an LLM
  * behind an HTTP endpoint). Forge still enforces every rule. The pilot decides: mulligans, and
  * which spell or ability to play in its own main phases. Everything else (land drops, targets,
- * payments, combat, responses) stays with Forge's built-in AI. If the endpoint fails or is slow,
+ * payments, combat, responses) stays with Forge's built-in AI. One exception: when the board holds a mana
+ * source and an ability that untaps it (an infinite-mana loop), the pilot may ask for the loop and the engine
+ * carries it out activation by activation, stopping if it turns out not to gain mana. If the endpoint fails or is slow,
  * the built-in AI's choice is used.
  *
  * Usage: ForgePilot --dir DIR --decks a.dck b.dck ... --hero SEAT [--pilots 1,3] --games N --clock SECONDS --url URL --session ID
@@ -49,6 +55,7 @@ import forge.view.SimulateMatch;
 public class ForgePilot {
     static String url, session;
     static int gameNo = 0;
+    static final boolean DEBUG = System.getenv("PILOT_DEBUG") != null;
     static final HttpClient http = HttpClient.newBuilder().connectTimeout(Duration.ofSeconds(10)).build();
 
     public static void main(String[] args) {
@@ -171,6 +178,111 @@ public class ForgePilot {
         private int lastTurn = -1, asksThisTurn = 0, myTurns = 0, lastOwnTurn = -1;
         private final Set<String> triedThisTurn = new HashSet<>();
         private final Set<Integer> heldLands = new HashSet<>();
+        private boolean loopedThisTurn = false;
+        private SpellAbility repeating = null;      // after a loop: an ability being repeated without asking again
+        private int repeats = 0;
+
+        /** An activated ability on my board that untaps a permanent of mine which also taps for mana. */
+        private SpellAbility[] findLoop() {
+            for (Card c : me.getCardsIn(ZoneType.Battlefield)) {
+                for (SpellAbility sa : c.getSpellAbilities()) {
+                    try {
+                        if (sa == null || !sa.isActivatedAbility() || sa.isManaAbility() || sa.getApi() != ApiType.Untap || sa.usesTargeting()) continue;
+                        String def = sa.hasParam("Defined") ? sa.getParam("Defined") : "Self";
+                        Card src = "Self".equals(def) ? c : "Enchanted".equals(def) ? c.getEnchantingCard() : "Equipped".equals(def) ? c.getEquipping() : null;
+                        if (src == null || src.getController() != me || !src.isInZone(ZoneType.Battlefield)) continue;
+                        SpellAbility mana = manaOf(src);
+                        if (mana == null && !src.isTapped()) continue;       // can't tap for mana now (summoning sick or switched off)
+                        if (src.getManaAbilities().isEmpty()) continue;
+                        boolean safe = true;
+                        if (sa.getPayCosts() != null) {
+                            for (forge.game.cost.CostPart part : sa.getPayCosts().getCostParts()) {
+                                if (part instanceof forge.game.cost.CostPartMana) continue;
+                                if (part instanceof forge.game.cost.CostPutCounter && !src.isCreature()) continue;   // Devoted Druid as a Vehicle
+                                safe = false;
+                            }
+                        }
+                        if (!safe) continue;
+                        sa.setActivatingPlayer(me);
+                        if (!sa.canPlay()) continue;
+                        return new SpellAbility[] { sa, mana };
+                    } catch (RuntimeException e) { /* try the next ability */ }
+                }
+            }
+            return null;
+        }
+
+        /** Legal targets of a play that needs exactly one, so the pilot can pick it; null otherwise. */
+        private List<GameEntity> candidates(SpellAbility sa) {
+            try {
+                if (!sa.usesTargeting()) return null;
+                TargetRestrictions tr = sa.getTargetRestrictions();
+                if (tr == null || tr.getMinTargets(sa.getHostCard(), sa) != 1 || tr.getMaxTargets(sa.getHostCard(), sa) != 1) { if (DEBUG) System.out.println("DBG cand minmax " + sa.getHostCard() + " " + (tr == null ? "null" : tr.getMinTargets() + "/" + tr.getMaxTargets())); return null; }
+                List<GameEntity> all = new ArrayList<>(tr.getAllCandidates(sa, true));
+                if (all.isEmpty()) {            // Auras: Forge lists no candidates this way, so check what can legally be enchanted
+                    for (Card c : game.getCardsIn(ZoneType.Battlefield)) { if (sa.canTarget(c)) all.add(c); }
+                }
+                if (all.isEmpty()) return null;
+                List<GameEntity> mine = new ArrayList<>(), rest = new ArrayList<>();
+                for (GameEntity e : all) {
+                    boolean own = e == me || (e instanceof Card && ((Card) e).getController() == me);
+                    (own ? mine : rest).add(e);
+                }
+                List<GameEntity> out = new ArrayList<>();
+                for (int i = 0; i < Math.max(mine.size(), rest.size()) && out.size() < 18; i++) {     // keep both sides represented
+                    if (i < mine.size()) out.add(mine.get(i));
+                    if (i < rest.size() && out.size() < 18) out.add(rest.get(i));
+                }
+                return out;
+            } catch (RuntimeException e) {
+                if (DEBUG) System.out.println("DBG cand ex " + e);
+                return null;
+            }
+        }
+
+        private String label(GameEntity e) {
+            if (e instanceof Card) {
+                Card c = (Card) e;
+                String who = c.getController() == me ? "yours" : c.getController().getName().replaceFirst("^Ai.[0-9]+.-", "") + "'s";
+                return c.getName() + (c.isCreature() ? " " + c.getNetPower() + "/" + c.getNetToughness() : "") + (c.isTapped() ? ", tapped" : "") + " (" + who + ")";
+            }
+            if (e instanceof Player) return e == me ? "you" : "player " + ((Player) e).getName().replaceFirst("^Ai.[0-9]+.-", "");
+            return String.valueOf(e);
+        }
+
+        private SpellAbility manaOf(Card src) {
+            for (SpellAbility m : src.getManaAbilities()) {
+                try {
+                    m.setActivatingPlayer(me);
+                    if (m.canPlay()) return m;
+                } catch (RuntimeException e) { /* next */ }
+            }
+            return null;
+        }
+
+        /** Carries the loop out for real, one activation at a time. Returns the mana gained (0 if it isn't a loop). */
+        private int runLoop(SpellAbility untap, int want) {
+            String def = untap.hasParam("Defined") ? untap.getParam("Defined") : "Self";
+            Card host = untap.getHostCard();
+            Card src = "Self".equals(def) ? host : "Enchanted".equals(def) ? host.getEnchantingCard() : host.getEquipping();
+            int start = me.getManaPool().totalMana(), last = start;
+            for (int i = 0; i < 700 && me.getManaPool().totalMana() - start < want; i++) {
+                SpellAbility mana = manaOf(src);
+                if (mana != null) ComputerUtil.playNoStack(me, mana, game, false);
+                untap.setActivatingPlayer(me);
+                if (!untap.canPlay() || !ComputerUtilCost.canPayCost(untap, me, false)) { if (DEBUG) System.out.println("DBG loop stop cantplay i=" + i + " canPlay=" + untap.canPlay()); break; }
+                ComputerUtil.playNoStack(me, untap, game, false);
+                game.getAction().checkStateEffects(true);
+                if (!src.isInZone(ZoneType.Battlefield) || src.isTapped()) { if (DEBUG) System.out.println("DBG loop stop src i=" + i + " tapped=" + src.isTapped()); break; }
+                int now = me.getManaPool().totalMana();
+                if (DEBUG && i < 4) System.out.println("DBG loop i=" + i + " pool=" + now + " mana=" + mana);
+                if (now <= last) { if (DEBUG) System.out.println("DBG loop stop nogain i=" + i); break; }            // a round that gains no mana: not a loop
+                last = now;
+            }
+            SpellAbility mana = manaOf(src);
+            if (mana != null) ComputerUtil.playNoStack(me, mana, game, false);
+            return me.getManaPool().totalMana() - start;
+        }
 
         /** The non-land side of a two-sided spell/land card, or null if the card isn't one. */
         private CardState spellSide(Card c) {
@@ -275,6 +387,9 @@ public class ForgePilot {
                     asksThisTurn = 0;
                     triedThisTurn.clear();
                     heldLands.clear();
+                    loopedThisTurn = false;
+                    repeating = null;
+                    repeats = 0;
                 }
                 if (aiSa != null && aiSa.isLandAbility()) {
                     // Land drops stay with Forge, except a spell/land card: the pilot says whether to spend it as a land.
@@ -306,13 +421,31 @@ public class ForgePilot {
                     aiChoice = null;
                     aiSa = null;
                 }
-                if (asksThisTurn >= 12) return aiChoice;
+                // After a loop, an ability the pilot chose (a mana sink such as Walking Ballista) is repeated while the engine's
+                // own AI still wants it, without asking each time.
+                if (repeating != null) {
+                    try {
+                        repeating.setActivatingPlayer(me);
+                        if (repeats < 400 && repeating.getHostCard() != null && repeating.getHostCard().isInZone(ZoneType.Battlefield) && repeating.canPlay()
+                                && getAi().canPlaySa(repeating) == AiPlayDecision.WillPlay && ComputerUtilCost.canPayCost(repeating, me, false)) {
+                            repeats++;
+                            List<SpellAbility> again = new ArrayList<>();
+                            again.add(repeating);
+                            return again;
+                        }
+                    } catch (RuntimeException e) { /* fall through and ask */ }
+                    repeating = null;
+                }
+                if (asksThisTurn >= (loopedThisTurn ? 30 : 16)) return aiChoice;
+                SpellAbility[] loop = loopedThisTurn ? null : findLoop();
 
                 CardCollection cards = ComputerUtilAbility.getAvailableCards(game, me);
                 List<SpellAbility> all = ComputerUtilAbility.getOriginalAndAltCostAbilities(
                         ComputerUtilAbility.getSpellAbilities(cards, me), me);
                 List<SpellAbility> opts = new ArrayList<>();
                 List<Boolean> aiWould = new ArrayList<>();
+                List<List<GameEntity>> targetsOf = new ArrayList<>();
+                List<Integer> aiTarget = new ArrayList<>();
                 Set<String> seen = new HashSet<>();
                 int aiIndex = -1;
                 String aiKey = aiSa == null || aiSa.getHostCard() == null ? null : aiSa.getHostCard().getName() + "|" + aiSa;
@@ -324,10 +457,13 @@ public class ForgePilot {
                             aiIndex = opts.size();
                             opts.add(aiSa);
                             aiWould.add(true);
+                            List<GameEntity> tc = candidates(aiSa);
+                            targetsOf.add(tc);
+                            aiTarget.add(tc == null || aiSa.getTargets() == null ? -1 : Math.max(tc.indexOf(aiSa.getTargets().getFirstTargetedCard()), tc.indexOf(aiSa.getTargets().getFirstTargetedPlayer())));
                         }
                         continue;
                     }
-                    if (triedThisTurn.contains(key) || !seen.add(key)) continue;
+                    if ((triedThisTurn.contains(key) && !(loopedThisTurn && sa.isActivatedAbility())) || !seen.add(key)) continue;
                     sa.setActivatingPlayer(me);
                     boolean would;
                     try {
@@ -337,19 +473,24 @@ public class ForgePilot {
                     } catch (RuntimeException e) {
                         continue;
                     }
-                    // Plays the built-in AI would not make are offered only when they need no targets,
-                    // because target selection stays with Forge.
-                    if (!would && sa.usesTargeting()) continue;
+                    // A play that needs exactly one target is offered with its legal targets so the pilot can choose;
+                    // other targeted plays are offered only when the built-in AI would make them (with its targets).
+                    List<GameEntity> tc = candidates(sa);
+                    if (!would && sa.usesTargeting() && tc == null) continue;
                     opts.add(sa);
                     aiWould.add(would);
+                    targetsOf.add(tc);
+                    aiTarget.add(!would || tc == null || sa.getTargets() == null ? -1 : Math.max(tc.indexOf(sa.getTargets().getFirstTargetedCard()), tc.indexOf(sa.getTargets().getFirstTargetedPlayer())));
                     if (opts.size() >= 16) break;
                 }
                 if (aiSa != null && aiIndex < 0) {
                     aiIndex = opts.size();
                     opts.add(aiSa);
                     aiWould.add(true);
+                    targetsOf.add(null);
+                    aiTarget.add(-1);
                 }
-                if (opts.isEmpty()) return aiChoice;
+                if (opts.isEmpty() && loop == null) return aiChoice;
 
                 StringBuilder b = new StringBuilder("{\"type\":\"play\",").append(state()).append(",\"ai_pick\":").append(aiIndex).append(",\"options\":[");
                 for (int i = 0; i < opts.size(); i++) {
@@ -359,18 +500,58 @@ public class ForgePilot {
                     b.append("{\"i\":").append(i).append(",\"card\":").append(q(sa.getHostCard().getName()))
                      .append(",\"kind\":").append(q(sa.isSpell() ? "cast" : "activate"))
                      .append(",\"cost\":").append(q(cost)).append(",\"text\":").append(q(String.valueOf(sa)))
-                     .append(",\"ai_would\":").append(aiWould.get(i)).append('}');
+                     .append(",\"ai_would\":").append(aiWould.get(i));
+                    List<GameEntity> tc = targetsOf.get(i);
+                    if (tc != null) {
+                        b.append(",\"ai_target\":").append(aiTarget.get(i)).append(",\"targets\":[");
+                        for (int t = 0; t < tc.size(); t++) { if (t > 0) b.append(','); b.append(q(label(tc.get(t)))); }
+                        b.append(']');
+                    }
+                    b.append('}');
+                }
+                if (loop != null) {
+                    Card h = loop[0].getHostCard();
+                    String def = loop[0].hasParam("Defined") ? loop[0].getParam("Defined") : "Self";
+                    Card src = "Self".equals(def) ? h : "Enchanted".equals(def) ? h.getEnchantingCard() : h.getEquipping();
+                    if (!opts.isEmpty()) b.append(',');
+                    b.append("{\"i\":").append(opts.size()).append(",\"card\":").append(q(src.getName())).append(",\"kind\":\"loop\"")
+                     .append(",\"cost\":\"\",\"text\":").append(q("Mana loop: tap " + src.getName() + " for mana, untap it with " + h.getName()
+                             + " (" + String.valueOf(loop[0].getPayCosts()) + "), repeat"))
+                     .append(",\"ai_would\":false}");
                 }
                 b.append("]}");
                 asksThisTurn++;
                 String r = post(b.toString(), 240);
                 if (r == null || r.startsWith("ai")) return aiChoice;
                 if (r.startsWith("pass")) return null;
-                int pick = Integer.parseInt(r.split("\\s+")[0]);
+                if (loop != null && Integer.parseInt(r.split("\\s+")[0]) == opts.size()) {
+                    int life = 0;
+                    for (Player o : game.getPlayers()) { if (o != me) life += Math.max(0, o.getLife()); }
+                    int got = runLoop(loop[0], Math.min(600, 2 * life + 30));
+                    loopedThisTurn = true;
+                    System.out.println("Pilot loop: " + me.getName() + " made " + got + " mana with " + loop[0].getHostCard().getName());
+                    post("{\"type\":\"loop\",\"session\":" + q(session) + ",\"game\":" + gameNo + ",\"mana\":" + got + "}", 20);
+                    return chooseSpellAbilityToPlay();        // now spend it
+                }
+                String[] parts = r.split("\\s+");
+                int pick = Integer.parseInt(parts[0]);
                 if (pick < 0 || pick >= opts.size()) return aiChoice;
                 SpellAbility chosen = opts.get(pick);
+                boolean retargeted = false;
+                List<GameEntity> tc = targetsOf.get(pick);
+                if (tc != null) {
+                    int t = parts.length > 1 && parts[1].matches("\\d+") ? Integer.parseInt(parts[1]) : -1;
+                    if (t >= 0 && t < tc.size() && t != aiTarget.get(pick)) {
+                        chosen.resetTargets();
+                        chosen.getTargets().add(tc.get(t));
+                        retargeted = true;
+                    } else if (!aiWould.get(pick) && aiTarget.get(pick) < 0 && !(t >= 0 && t < tc.size())) {
+                        return aiChoice;          // no usable target named for a play the engine's AI has no target for
+                    }
+                }
                 triedThisTurn.add(chosen.getHostCard().getName() + "|" + chosen);
-                if (chosen == aiSa) return aiChoice;
+                if (loopedThisTurn && chosen.isActivatedAbility()) { repeating = chosen; repeats = 0; }
+                if (chosen == aiSa && !retargeted) return aiChoice;
                 List<SpellAbility> out = new ArrayList<>();
                 out.add(chosen);
                 return out;

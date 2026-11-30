@@ -208,6 +208,9 @@ def _system(s: dict) -> str:
     return ("You are piloting a Commander (EDH) deck in a real four-player game. A rules engine enforces the rules and only "
             "offers you legal plays; it also handles land drops, targets, payments, combat and responses. Your job is to pick "
             "the play that best follows the deck owner's strategy.\n"
+            "What you control here: mulligans, and in your own main phases which spell or ability to play, the target of a play that "
+            "takes one target, and whether to run a mana loop. The engine's AI makes your attacks and blocks, picks targets for triggered "
+            "abilities, and plays anything at instant speed on other players' turns. So do in your main phase whatever your plan needs done.\n"
             "You are also told what each opponent's deck is trying to do, including any combo it can win with at once. Use it to judge "
             "threats, not to sit on answers. For each answer you could use (removal, a counterspell, a lock), weigh two things: how close "
             "that opponent really is to winning (how many of the cards their plan or combo needs are already on the battlefield, how much "
@@ -221,7 +224,15 @@ def _system(s: dict) -> str:
             "\nIf a lesson below contradicts the owner's strategy, the primer or a card's rules text, ignore that lesson.\n"
             f"\nYour own lessons from earlier games (general):\n{s['soul'] or '(none yet)'}\n"
             f"\nYour lessons for this deck:\n{s['deck_notes'] or '(none yet)'}\n"
-            '\nReply with JSON only: {"choice": <option number, or "pass">, "why": "<reason in at most 8 words>"}. '
+            "\nSome options list their legal targets, numbered. For those, also give the target number: put an Aura or a removal spell "
+            "on the permanent your plan needs it on (a combo Aura goes on your own combo piece, never on an opponent's creature). "
+            "If you leave the target out, the engine's AI picks it.\n"
+            "An option called a mana loop means the engine has found a mana source on your board together with a way to untap it "
+            "again and again. Choosing it makes the engine carry the loop out and leaves you with a very large amount of mana for the "
+            "rest of this phase only. Take it when you have, or can then find, a way to spend that mana to win now: a spell with X "
+            "in its cost cast for a huge X, or an ability you can repeat. After the loop you are asked again; cast the finisher next.\n"
+            '\nReply with JSON only: {"choice": <option number, or "pass">, "target": <target number, only for options that list targets>, '
+            '"why": "<reason in at most 8 words>"}. '
             "Pass only when holding everything is better than every option. You are asked again after each play, "
             "so choose the single best next play.")
 
@@ -269,7 +280,8 @@ def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
     except Exception:
         mm = re.search(r'"choice"\s*:\s*"?(\w+)', raw)
         if mm:
-            return {"choice": mm.group(1), "why": ""}
+            mt = re.search(r'"target"\s*:\s*"?(\d+)', raw)
+            return {"choice": mm.group(1), "why": "", "target": mt.group(1) if mt else ""}
         s["fallbacks"] += 1
         return None
 
@@ -336,6 +348,9 @@ def decide(d: dict) -> str:
             return "pass"
         lines = []
         for o in opts:
+            if o["kind"] == "loop":
+                lines.append(f"  {o['i']}: MANA LOOP available. {o['text']}. The engine runs it for you and you keep the mana until this phase ends.")
+                continue
             label = "Cast" if o["kind"] == "cast" else "Activate an ability of"
             extra = "" if o["kind"] == "cast" else f" ({o['text'][:140]})"
             body = _card_text(o["card"])
@@ -345,11 +360,17 @@ def decide(d: dict) -> str:
                 found, _ = cards.lookup([o["card"]], allow_network=False)
                 back = ((found.get(o["card"]) or {}).get("oracle") or "").split("\n//\n")
                 body = f"{side} (the other side of {o['card']}; cost {o.get('cost') or 'as printed'}) " + (back[1].replace("\n", " ")[:230] if len(back) > 1 else "")
-            lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]"))
+            tg = ""
+            if o.get("targets"):
+                tg = "\n       targets: " + "; ".join(f"[{k}] {t}" for k, t in enumerate(o["targets"]))
+                if o.get("ai_target", -1) >= 0:
+                    tg += f"  (the engine's AI would pick [{o['ai_target']}])"
+            lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]") + tg)
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
         user = _state_text(d, s) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
         ans = _ask(s, user)
         out, why = "ai", ""
+        target_txt, reply = "", ""
         if ans is not None:
             choice = str(ans.get("choice", "")).strip().lower()
             why = str(ans.get("why", ""))[:240]
@@ -357,18 +378,28 @@ def decide(d: dict) -> str:
                 out = "pass"
             elif choice.lstrip("-").isdigit() and any(o["i"] == int(choice) for o in opts):
                 out = str(int(choice))
+                o = next(o for o in opts if o["i"] == int(choice))
+                tgt = str(ans.get("target", "")).strip()
+                if o.get("targets") and tgt.isdigit() and int(tgt) < len(o["targets"]):
+                    target_txt = o["targets"][int(tgt)]
+                    reply = f"{out} {int(tgt)}"
         if out == "ai" and raw_pick >= 0 and ai_pick < 0:
             out = str(wanted) if wanted >= 0 else "pass"       # the engine wanted the side the owner ruled out
         by_i = {o["i"]: o for o in all_opts}
-        name_of = lambda o: (o.get("text") or "").strip() if (s.get("face") and _face_of(o, s["face"]) == "back") else o["card"]
+        name_of = lambda o: ("Mana loop with " + o["card"]) if o["kind"] == "loop" else ((o.get("text") or "").strip() if (s.get("face") and _face_of(o, s["face"]) == "back") else o["card"])
         picked = name_of(by_i[int(out)]) if out.isdigit() else ("(pass)" if out == "pass" else (name_of(by_i[ai_pick]) if ai_pick >= 0 else "(pass)"))
         engine_card = name_of(by_i[raw_pick]) if raw_pick >= 0 else "(pass)"
         if out != "ai" and picked != engine_card:
             s["overrides"] += 1
         log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
                     "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": [name_of(o) for o in opts],
-                    "pick": picked, "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
-        return out
+                    "pick": picked + (f" -> {target_txt}" if target_txt else ""), "engine": engine_card, "why": why, "by": "pilot" if out != "ai" else "engine"})
+        return reply or out
+    if kind == "loop":
+        s["loops"] = s.get("loops", 0) + 1
+        log.append({"type": "play", "turn": s.get("last_round", 0), "phase": "MAIN", "life": 0, "hand": [], "board": [], "lands": 0, "options": [],
+                    "pick": f"(the engine ran the mana loop: {d.get('mana', 0)} mana made)", "engine": "(pass)", "why": "", "by": "engine"})
+        return "ok"
     return "ai"
 
 
