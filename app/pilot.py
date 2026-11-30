@@ -172,11 +172,13 @@ def brief(deck: dict, strategy: str | None = None) -> str:
 
 
 def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False,
-                 table: dict[int, str] | None = None) -> dict:
-    """`table`: seat number -> what the deck in that seat is trying to do, for the other seats at this table."""
+                 table: dict[int, str] | None = None, table_only: bool = False) -> dict:
+    """`table`: seat number -> what the deck in that seat is trying to do, for the other seats at this table.
+    `table_only`: no model at all (Forge-engine games): a decision is answered from the deck's learned table when the
+    situation is known, and left to the engine's AI when it is not."""
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
-         "face": face_rule(deck), "rules_only": rules_only, "primer": _primer(deck["id"]), "table": table or {},
+         "face": face_rule(deck), "rules_only": rules_only, "table_only": table_only, "primer": "" if table_only else _primer(deck["id"]), "table": table or {},
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0, "from_table": 0,
          "pol_ver": None if rules_only else policy.version(deck["id"], strategy)}
@@ -288,11 +290,14 @@ def _ask(s: dict, user: str, max_tokens: int = 160, learn: tuple | None = None) 
         except Exception:
             sem, ans, audit = None, None, False
         if ans is not None:
-            if not audit:
+            if not audit or s.get("table_only"):
                 s["from_table"] += 1
                 s["_src"] = "table"
                 return ans
             tabled = (sem, ans)                  # an audit: ask the model too and see whether the table still agrees
+    if s.get("table_only"):
+        s["unknown"] = s.get("unknown", 0) + 1
+        return None                              # not a situation this deck has learned: the engine's AI decides
     out = _ask_model(s, user, max_tokens)
     if learn and s.get("pol_ver") and out is not None:
         try:

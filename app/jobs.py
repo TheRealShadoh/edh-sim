@@ -262,10 +262,16 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                 run["_opp_sessions"].append(others[i + 1])
         ruled: list[int] = []
         if not pilot_ctx and pilot.jar_path():
-            # Engine-only games: a deck that names which side of its two-sided commander to cast still gets that enforced.
+            # Engine-only games: a deck that names which side of its two-sided commander to cast still gets that enforced,
+            # and a deck that has learned answers from AI-piloted games uses them here (no model: unknown situations stay with Forge).
+            learned: set[int] = set()
             for i, st_ in enumerate(seats):
                 dk = hero_res["deck"] if i + 1 == hero_seat else (res_by_id.get(st_[1]) or {}).get("deck")
-                if dk and pilot.face_rule(dk):
+                if not dk:
+                    continue
+                if _has_learned(dk):
+                    learned.add(i + 1)
+                if pilot.face_rule(dk) or i + 1 in learned:
                     ruled.append(i + 1)
             if ruled:
                 with lock:
@@ -273,7 +279,11 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                     session = f"{run['id']}:r{counter['n']}"
                 for seat in ruled:
                     dk = hero_res["deck"] if seat == hero_seat else res_by_id[seats[seat - 1][1]]["deck"]
-                    pilot.open_session(session if seat == hero_seat else f"{session}/s{seat}", dk, "", None, rules_only=True)
+                    if seat in learned:
+                        ts = pilot.open_session(session if seat == hero_seat else f"{session}/s{seat}", dk, (dk.get("strategy") or "").strip(), None, table_only=True)
+                        run.setdefault("_table_sessions", []).append(ts)
+                    else:
+                        pilot.open_session(session if seat == hero_seat else f"{session}/s{seat}", dk, "", None, rules_only=True)
         jar = pilot.jar_path() if (pilot_ctx or ruled) else None
         extra_seats = sorted(others) if pilot_ctx else [x for x in ruled if x != hero_seat]
         b = forge.ForgeBatch([s[0] for s in seats], tmp, k, hero_seat, [info[s[1]] for s in seats],
@@ -408,6 +418,23 @@ def took(run: dict) -> float | None:
     """Seconds a run took from start to finish (None while it runs or if the times weren't saved)."""
     a, b = run.get("created"), run.get("finished")
     return round(b - a, 1) if a and b and b >= a else None
+
+
+_learned_cache: dict[str, tuple[float, bool]] = {}
+
+
+def _has_learned(deck: dict) -> bool:
+    """Does this deck have answers learned from AI-piloted games that are ready to reuse? (checked at most once a minute)"""
+    hit = _learned_cache.get(deck["id"])
+    if hit and time.time() - hit[0] < 60:
+        return hit[1]
+    try:
+        from . import policy
+        ok = policy.summary(deck["id"], (deck.get("strategy") or "").strip())["ready"] > 0
+    except Exception:
+        ok = False
+    _learned_cache[deck["id"]] = (time.time(), ok)
+    return ok
 
 
 def public(run: dict) -> dict:
@@ -651,7 +678,11 @@ def _execute(run: dict):
                   "opp_reviews": sorted(run["_opp_reviews"], key=lambda r: r.get("game", 0)),
                   "opp_pilots": [{"deck": n, "decisions": sum(s["calls"] for s in run["_opp_sessions"] if s["deck_name"] == n),
                                   "overrides": sum(s["overrides"] for s in run["_opp_sessions"] if s["deck_name"] == n)}
-                                 for n in sorted({s["deck_name"] for s in run["_opp_sessions"]})], "pilot": pilot_report, "insights": ins, "cuts": cuts, "adds": adds,
+                                 for n in sorted({s["deck_name"] for s in run["_opp_sessions"]})], "pilot": pilot_report,
+                  "learned_use": ([{"deck": n, "answered": sum(s.get("from_table", 0) for s in run["_table_sessions"] if s["deck_name"] == n),
+                                    "left_to_forge": sum(s.get("unknown", 0) for s in run["_table_sessions"] if s["deck_name"] == n)}
+                                   for n in sorted({s["deck_name"] for s in run["_table_sessions"]})] if run.get("_table_sessions") else None),
+                  "insights": ins, "cuts": cuts, "adds": adds,
                   "combos": combo_report, "notes": notes, "ai": None, "ai_error": None, "deckcheck": dc_view,
                   "list_hash": (meta.get(hero_deck["id"]) or {}).get("ver"), "version_check": bool(p.get("version_check")),
                   "bracket": _bracket(hero_res, combo_report),
