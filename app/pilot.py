@@ -152,6 +152,7 @@ def _primer(deck_id: str) -> str:
 def brief(deck: dict, strategy: str | None = None) -> str:
     """A few lines on what a deck is trying to do, for the pilots facing it: its saved strategy (or its
     scan's, if it has none) and the cards its plan leans on."""
+    combo = ""
     arche, keys, strat = "", [], (strategy if strategy is not None else deck.get("strategy") or "").strip()
     try:
         from . import scan
@@ -159,13 +160,15 @@ def brief(deck: dict, strategy: str | None = None) -> str:
         arche = (sc.get("archetype") or "").strip()
         keys = [k["card"] for k in (sc.get("key_cards") or [])[:6]]
         strat = strat or (sc.get("pilot_strategy") or "").strip()
+        wl = sc.get("win_lines") or (sc.get("confirmed_win_lines") or [])[:2]
+        combo = "; ".join(" + ".join(l["cards"]) for l in wl[:2])
     except Exception:
         pass
     strat = re.sub(r"\s+", " ", strat)
     strat = strat if len(strat) <= 460 else strat[:460].rsplit(" ", 1)[0] + "…"
     cmd = " + ".join(deck.get("commanders") or [])
     head = deck["name"] + (f" (commander {cmd}{'; ' + arche if arche else ''})" if cmd or arche else "")
-    return f"{head}: {strat or 'plan not known'}" + (f" Leans on: {', '.join(keys)}." if keys else "")
+    return f"{head}: {strat or 'plan not known'}" + (f" Leans on: {', '.join(keys)}." if keys else "") + (f" Can win at once with: {combo}." if combo else "")
 
 
 def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False,

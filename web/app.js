@@ -127,7 +127,10 @@ function scanBlock(sc, opts = {}) {
         <h3>Tips</h3><ul class="small">${li(sc.key_tips)}</ul></div>
       <div><h3>Weaknesses</h3>${sev("Critical", w.critical, "w")}${sev("Moderate", w.moderate, "w")}${sev("Minor", w.minor, "")}
         <h3>Key cards</h3>${(sc.key_cards || []).map(k => `<div class="sw s">${thumb(k.card)}<div><b>${cardLink(k.card)}</b><span class="mute small">${esc(k.why)}</span></div></div>`).join("")}
-        ${sc.packages && sc.packages.lock_pieces.length ? `<h3>Lock pieces found (${sc.packages.lock_pieces.length})</h3><p class="small">${sc.packages.lock_pieces.map(cardLink).join(", ")}</p>${sc.packages.parity_breakers.length ? `<p class="small mute">Ways to stay ahead under them: ${sc.packages.parity_breakers.map(cardLink).join(", ")}</p>` : ""}` : ""}</div></div>
+        ${(() => { const P = sc.packages || {}, G = Object.values(P.groups || {}).filter(g => g.defining), W = (sc.win_lines && sc.win_lines.length ? sc.win_lines : (sc.confirmed_win_lines || []).map(l => ({ cards: l.cards, how: l.does })));
+          return (G.length ? `<h3>What the list is built on</h3>${G.map(g => `<p class="small" style="margin:.2rem 0"><b>${esc(g.label)}</b> <span class="mute">(${g.cards.length})</span>: ${g.cards.slice(0, 12).map(cardLink).join(", ")}${g.cards.length > 12 ? "…" : ""}</p>`).join("")}` : "")
+            + (P.parity_breakers && P.parity_breakers.length && P.is_stax ? `<p class="small mute">Ways to stay ahead under its own locks: ${P.parity_breakers.map(cardLink).join(", ")}</p>` : "")
+            + (W.length ? `<h3>Ways to win outright</h3>${W.slice(0, 6).map(l => `<p class="small" style="margin:.2rem 0"><b>${l.cards.map(cardLink).join(" + ")}</b>${l.how ? `: <span class="mute">${esc(l.how)}</span>` : ""}</p>`).join("")}<p class="small mute">Combos are confirmed against Commander Spellbook; the pilot is told to assemble them.</p>` : ""); })()}</div></div>
     <div id="scanMsg" class="mute small"></div></div>`;
 }
 async function runScan(id, after) {

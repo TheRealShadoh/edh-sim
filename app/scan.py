@@ -23,10 +23,17 @@ SYSTEM = (
     "Work only from the data given: the full list with each card's mana value, type and rules text, the deck's statistics, and, when present, "
     "its record from simulated games. Rules: name only cards that are in the list, spelled exactly as given; take every mana value and count from the data, "
     "never from memory; describe what a card does only from its rules text; if the owner gave a strategy, the scan must serve it, not replace it. "
-    "detected_packages lists cards found by matching rules text, so trust it over your own impression of the list. When its lock_pieces has five or more "
-    "cards this is a stax (prison) deck, whatever else it also does: say so in the archetype, and build core_strategy, key_tips, mulligan and "
-    "pilot_strategy around landing lock pieces early, staying ahead under them with the parity_breakers (say which breaker works with which lock, "
-    "from their rules text), and protecting the lock; ramp is only the means to get there. Also say which of the deck's own cards its locks shut off. "
+    "detected_packages is built by matching rules text, not by impression, so trust it over your own read of the list: decks often have a plan that "
+    "isn't obvious from the commander. Each entry in its groups has a label, the cards and 'defining': true when there are enough of them to be a real "
+    "part of the deck; every defining group must show in the archetype and in the plan. When lock_pieces has five or more cards this is a stax (prison) "
+    "deck, whatever else it also does: build core_strategy, key_tips, mulligan and pilot_strategy around landing lock pieces early, staying ahead under "
+    "them with the parity_breakers (say which breaker works with which lock, from their rules text) and protecting the lock, with ramp only as the means; "
+    "also say which of the deck's own cards its locks shut off. "
+    "confirmed_win_lines lists combos that are fully in this list (from the Commander Spellbook database) and cards that win the game outright. When "
+    "there are any, the deck should use them: core_strategy must name the best one or two (fewest cards, least mana), say which tutors or draw in the "
+    "list find the missing piece, and pilot_strategy must tell the pilot to assemble one whenever its pieces are within reach and to protect it, and "
+    "otherwise to follow the fair plan. Copy the lines you rely on into win_lines, using only cards from confirmed_win_lines. Never invent a combo that "
+    "is not listed there. "
     "Be concrete and specific to this list. Reply with JSON only, in this shape:\n"
     '{"archetype": "<3-6 words>", "overview": "<one paragraph: what the deck does, how it wins, typical turns>", '
     '"core_strategy": ["<4-6 ordered steps of the game plan>"], '
@@ -35,6 +42,7 @@ SYSTEM = (
     '"weaknesses": {"critical": ["..."], "moderate": ["..."], "minor": ["..."]}, '
     '"key_cards": [{"card": "<exact name>", "why": "<one sentence>"}], '
     '"speed": {"engine_turn": <turn the engine is usually online>, "threat_turn": <turn of the first must-answer threat>, "win_turn": <typical winning turn>}, '
+    '"win_lines": [{"cards": ["<exact names>"], "how": "<one sentence: how to assemble it and what it does>"}], '
     '"pilot_strategy": "<2-4 sentences telling a pilot how to play this deck, in order of priority>"}'
 )
 
@@ -90,19 +98,97 @@ RE_LOCK = [re.compile(p, re.I) for p in (
 RE_BREAK = re.compile(r"untap all (?:permanents|lands|nonland permanents|creatures)[^.\n]* you control|tap or untap target|untap target (?:legendary )?(?:permanent|land|artifact)", re.I)
 
 
+# label, rules-text pattern, how many cards make it a real part of the deck
+GROUPS = [
+    ("sacrifice outlets", r"sacrifice (?:a|an|another) (?:creature|artifact|permanent)[^.\n]*:", 3),
+    ("death payoffs (aristocrats)", r"whenever [^.\n]*\b(?:a|another|one or more) (?:nontoken )?creatures?(?: you control| an opponent controls)? dies?\b", 4),
+    ("reanimation", r"(?:return|put) (?:target|a|up to \w+ target) [^.\n]*creature cards? from (?:your|a|any) graveyard (?:on)?to the battlefield", 4),
+    ("spell triggers (spellslinger or storm)", r"whenever you cast (?:an instant or sorcery|a noncreature|an instant|a sorcery|your \w+) spell|\bstorm\b|magecraft", 6),
+    ("token making", r"create [^.\n]*tokens?", 10),
+    ("+1/+1 counters", r"\+1/\+1 counter", 10),
+    ("life gain payoffs", r"whenever you gain life|for each (?:1 )?life you gained", 4),
+    ("mill", r"(?:target player|target opponent|each opponent|each player|that player) mills", 5),
+    ("poison and proliferate", r"\binfect\b|\btoxic \d|poison counter|proliferate", 6),
+    ("blink", r"exile [^.\n]*(?:then return|return (?:it|that card|them|those cards)) [^.\n]*to the battlefield", 5),
+    ("landfall", r"landfall|whenever a land (?:you control )?enters", 6),
+    ("wheels", r"each player discards (?:their|his or her) hand,? then draws", 3),
+    ("extra turns", r"take an extra turn", 3),
+    ("theft", r"gain control of target", 5),
+    ("land destruction", r"destroy all lands|each player sacrifices [^.\n]*lands", 2),
+    ("group hug", r"each player (?:draws|may draw|may put|adds)", 5),
+    ("pillow fort", r"can't attack you|creatures can't attack unless", 3),
+    ("graveyard as a resource", r"from your graveyard|\bflashback\b|\bdredge\b|\bescape\b|\bdelve\b", 10),
+    ("tutors", r"search your library for (?:a|an|up to \w+) (?!basic)[^.\n]*card", 6),
+    ("untap engines", r"untap (?:target|enchanted|another target|all) (?:creature|permanent|land|artifact|nonland)", 4),
+]
+GROUPS = [(label, re.compile(rx, re.I), n) for label, rx, n in GROUPS]
+RE_WIN = re.compile(r"you win the game|(?:target|each|that) (?:player|opponent)s? loses? the game", re.I)
+
+
 def packages(res: dict) -> dict:
-    """Card groups found by rules text rather than by the model's impression: lock (stax) pieces, and the
-    cards that let this deck keep operating under its own locks."""
-    locks, breakers = [], []
+    """Card groups found by rules text rather than by the model's impression: lock (stax) pieces and the cards
+    that keep this deck running under its own locks, the other strategy groups in GROUPS, a creature-type
+    concentration, equipment and auras, and cards that win the game outright."""
+    locks, breakers, wins, groups = [], [], [], {}
+    tribes: dict[str, list[str]] = {}
+    gear, creatures = [], 0
     for e in res["entries"]:
         c = e["card"]
         name, text = c.get("front") or c["name"], (c.get("oracle") or "")
-        is_land = "Land" in (c.get("type_line") or "").split(" — ")[0]
+        tl = (c.get("type_line") or "").split(" // ")[0]
+        main, _, sub = tl.partition(" — ")
+        is_land = "Land" in main
         if not is_land and any(rx.search(text) for rx in RE_LOCK):
             locks.append(name)
         elif RE_BREAK.search(text):
             breakers.append(name)
-    return {"lock_pieces": locks, "parity_breakers": breakers, "is_stax": len(locks) >= 5}
+        if is_land:
+            continue
+        if RE_WIN.search(text):
+            wins.append(name)
+        for label, rx, _ in GROUPS:
+            if rx.search(text):
+                groups.setdefault(label, []).append(name)
+        if "Creature" in main:
+            creatures += 1
+            for t in sub.split():
+                tribes.setdefault(t, []).append(name)
+        if "Equipment" in sub or ("Aura" in sub and re.search(r"enchant creature", text, re.I)):
+            gear.append(name)
+    need = dict((label, n) for label, _, n in GROUPS)
+    out = {label: {"label": label, "cards": names, "defining": len(names) >= need[label]} for label, names in groups.items() if len(names) >= 2}
+    if gear:
+        out["equipment and auras"] = {"label": "equipment and auras (voltron)", "cards": gear, "defining": len(gear) >= 8}
+    if tribes:
+        t, names = max(tribes.items(), key=lambda kv: len(kv[1]))
+        if len(names) >= 8 and (len(names) >= 14 or len(names) >= 0.4 * max(1, creatures)):
+            out["creature type"] = {"label": f"{t} creature type", "cards": names, "defining": True}
+    if locks:
+        out["lock pieces"] = {"label": "lock pieces (stax)", "cards": locks, "defining": len(locks) >= 5}
+    return {"lock_pieces": locks, "parity_breakers": breakers, "is_stax": len(locks) >= 5, "win_cards": wins,
+            "groups": dict(sorted(out.items(), key=lambda kv: (not kv[1]["defining"], -len(kv[1]["cards"]))))}
+
+
+def win_lines(res: dict, pk: dict | None = None) -> list[dict]:
+    """Combos that are completely in the list (Commander Spellbook) and cards that win outright, shortest first."""
+    out, seen = [], set()
+    try:
+        from . import combos
+        found = combos.find(res)
+        for v in sorted(found.get("included") or [], key=lambda v: (len(v["cards"]), v.get("extra_requirements", 0))):
+            key = frozenset(c.lower() for c in v["cards"])
+            if not v.get("infinite") or len(v["cards"]) > 4 or key in seen or any(key > k for k in seen):
+                continue
+            seen.add(key)
+            out.append({"cards": v["cards"], "does": ", ".join(v["results"][:4]), "needs": (v.get("prerequisites") or "")[:220],
+                        "mana": v.get("mana_needed") or "", "steps": re.sub(r"\s+", " ", v.get("description") or "")[:360], "source": "Commander Spellbook"})
+            if len(out) >= 10:
+                break
+    except Exception:
+        pass
+    for n in (pk or {}).get("win_cards") or []:
+        out.append({"cards": [n], "does": "wins the game when its condition is met (see its rules text)", "source": "rules text"})
+    return out
 
 
 def commander_dependence(sim: dict | None, commanders: list[str]) -> dict | None:
@@ -144,12 +230,14 @@ def run(deck_id: str) -> dict:
         br = brackets.estimate(res, None, allow_network=False)
     except Exception:
         br = None
+    pk = packages(res)
+    lines = win_lines(res, pk)
     payload = {"deck": deck["name"], "commanders": st["commanders"], "colour_identity": st["identity"],
                "owner_strategy": (deck.get("strategy") or "").strip() or "none given", "owner_theme": (deck.get("theme") or "").strip() or "none given",
                "counts": {"cards": st["total"], "lands": st["lands"], "spell_land_cards": st.get("flex_lands", 0), "avg_mana_value": st["avg_cmc"],
                           "creatures": sum(1 for e in res["entries"] if "Creature" in (e["card"].get("type_line") or "")), **{k: v for k, v in st["role_counts"].items()}},
                "bracket_estimate": br and {"bracket": br["bracket"], "reasons": br["reasons"]},
-               "detected_packages": packages(res),
+               "detected_packages": pk, "confirmed_win_lines": lines,
                "simulation_record": record, "list": card_facts(res)}
     raw = llm.chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": json.dumps(payload, default=str)}],
                    max_tokens=2600, timeout=600, temperature=0.2)
@@ -177,7 +265,14 @@ def run(deck_id: str) -> dict:
             "key_tips": strs(out.get("key_tips"), 7),
             "weaknesses": {"critical": strs(w.get("critical"), 4), "moderate": strs(w.get("moderate"), 4), "minor": strs(w.get("minor"), 4)},
             "key_cards": keys[:14], "speed": {k: num(sp.get(k)) for k in ("engine_turn", "threat_turn", "win_turn")},
-            "pilot_strategy": str(out.get("pilot_strategy", ""))[:700], "bracket": br, "record": record, "packages": payload["detected_packages"]}
+            "pilot_strategy": str(out.get("pilot_strategy", ""))[:700], "bracket": br, "record": record, "packages": pk, "confirmed_win_lines": lines}
+    confirmed = [frozenset(c.lower() for c in l["cards"]) for l in lines]
+    chosen = []
+    for l in out.get("win_lines") or []:
+        cs = [have.get(str(c).strip().lower()) for c in ((l or {}).get("cards") or [])]
+        if cs and all(cs) and frozenset(c.lower() for c in cs) in confirmed:      # only lines that really are in the list
+            chosen.append({"cards": cs, "how": str(l.get("how", ""))[:320]})
+    scan["win_lines"] = chosen[:4]
     try:
         scan["checked"] = _verify(scan, res)
     except Exception:
@@ -253,6 +348,12 @@ def primer_text(deck_id: str) -> str:
     if not s:
         return ""
     parts = []
+    if s.get("archetype"):
+        defining = [g["label"] for g in ((s.get("packages") or {}).get("groups") or {}).values() if g.get("defining")]
+        parts.append(f"Deck type: {s['archetype']}" + (f" (built on: {', '.join(defining[:5])})" if defining else "") + ".")
+    wl = s.get("win_lines") or [{"cards": l["cards"], "how": l.get("does", "")} for l in (s.get("confirmed_win_lines") or [])[:3]]
+    if wl:
+        parts.append("Ways to win outright, when the pieces are within reach: " + " ".join(f"[{' + '.join(l['cards'])}: {l['how']}]" for l in wl[:4]))
     if s.get("core_strategy"):
         parts.append("Game plan: " + " ".join(f"({i + 1}) {x}" for i, x in enumerate(s["core_strategy"])))
     m = s.get("mulligan") or {}
@@ -260,7 +361,7 @@ def primer_text(deck_id: str) -> str:
         parts.append(f"Mulligans: keep {m['keep']} Send back {m.get('avoid', '')}")
     if s.get("key_tips"):
         parts.append("Tips: " + " ".join("- " + x for x in s["key_tips"]))
-    return "\n".join(parts)[:2200]
+    return "\n".join(parts)[:2800]
 
 
 def _work():
