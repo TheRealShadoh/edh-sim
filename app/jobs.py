@@ -808,6 +808,111 @@ def history() -> list[dict]:
     return sorted(out.values(), key=lambda r: -r["created"])[:50]
 
 
+def strip_engine(run_id: str, engine: str) -> str:
+    """Take one engine's games out of a finished run. Returns "deleted" when nothing else was in the run,
+    "trimmed" when other engines' games remain, "busy" for a run still playing, "missing" if there is no such run."""
+    rid = Path(run_id).name
+    live_run = RUNS.get(rid)
+    if live_run and live_run.get("status") == "running":
+        return "busy"
+    p = config.RUNS_DIR / f"{rid}.json"
+    if not p.exists():
+        hist.delete_engine(rid, engine)
+        return "missing"
+    r = json.loads(p.read_text("utf-8"))
+    rep = r.get("report") or {}
+    sims = rep.get("sims") or {}
+    have = set(sims) or {(r.get("params") or {}).get("engine")}
+    if not rep or have <= {engine}:
+        delete(rid)
+        return "deleted"
+    if engine not in have:
+        hist.delete_engine(rid, engine)
+        return "missing"
+    hist.delete_engine(rid, engine)
+    sims.pop(engine, None)
+    rep["sim"] = sims.get("pilot") or sims.get("forge") or sims.get("fast") or rep.get("sim")
+    rp = config.RUNS_DIR / f"{rid}.replays"
+    if rp.exists():
+        items = [x for x in json.loads(rp.read_text("utf-8")) if x.get("engine") != engine]
+        rp.write_text(json.dumps(items, default=list), "utf-8")
+        rep["replays"] = [{"n": i, "engine": x["engine"], "won": x.get("won"), "rounds": x.get("rounds"),
+                           "winner": (x["seats"][x["winner_seat"] - 1]["name"] if x.get("winner_seat") else None)} for i, x in enumerate(items)]
+    else:
+        rep["replays"] = [x for x in rep.get("replays") or [] if x.get("engine") != engine]
+    for k in ("reviews", "opp_reviews"):
+        rep[k] = [x for x in rep.get(k) or [] if x.get("engine", "pilot") != engine]
+    if engine == "pilot":
+        rep["pilot"], rep["opp_pilots"] = None, []
+    rep.setdefault("notes", []).append(f"The {engine} games were cleared from this run on {time.strftime('%Y-%m-%d')}.")
+    p.write_text(json.dumps(r, default=list), "utf-8")
+    RUNS.pop(rid, None)
+    return "trimmed"
+
+
+CLEAR = {"pilot": ("pilot",), "forge": ("forge",), "fast": ("fast",), "all": ("pilot", "forge", "fast")}
+
+
+def clear_plan(deck_id: str | None, which: str) -> dict:
+    """What clearing would remove: runs, games per engine, and which other decks lose games with it."""
+    engines = CLEAR.get(which)
+    if not engines:
+        raise ValueError("Unknown kind of run.")
+    found = hist.run_engines(deck_id, engines)
+    games = {e: 0 for e in engines}
+    others: dict[str, int] = {}
+    for (rid, eng), v in found.items():
+        games[eng] += v["decks"].get(deck_id, v["games"]) if deck_id else v["games"]
+        for d, g in v["decks"].items():
+            if d != deck_id:
+                others[d] = others.get(d, 0) + g
+    names = {}
+    for d in others:
+        dk = decks.get_deck(d)
+        names[d] = dk["name"] if dk else d.replace("precon:", "")
+    stray = 0
+    if not deck_id:                       # run files with no record in the results store (failed or very old runs)
+        known = {rid for rid, _ in found}
+        for p in config.RUNS_DIR.glob("*.json"):
+            if p.stem in known or p.stem in RUNS:
+                continue
+            try:
+                e = (json.loads(p.read_text("utf-8")).get("params") or {}).get("engine")
+            except Exception:
+                e = None
+            if which == "all" or e in engines:
+                stray += 1
+    return {"which": which, "deck": deck_id, "runs": len({rid for rid, _ in found}) + stray, "games": games,
+            "other_decks": sorted(({"deck": names[d], "games": g} for d, g in others.items()), key=lambda x: -x["games"]) if deck_id else [],
+            "decks_affected": len(others) + (1 if deck_id else 0), "keys": sorted(found), "stray": stray}
+
+
+def clear_data(deck_id: str | None, which: str) -> dict:
+    """Delete results. For one deck: every run it took part in on these engines goes, so the other decks in those games
+    lose them too. With no deck: every deck's results on these engines."""
+    plan = clear_plan(deck_id, which)
+    done = {"deleted": 0, "trimmed": 0, "busy": 0, "missing": 0}
+    for rid, eng in plan["keys"]:
+        done[strip_engine(rid, eng)] += 1
+    if not deck_id:
+        engines = CLEAR[which]
+        for p in list(config.RUNS_DIR.glob("*.json")):
+            live_run = RUNS.get(p.stem)
+            if live_run and live_run.get("status") == "running":
+                continue
+            try:
+                r = json.loads(p.read_text("utf-8"))
+            except Exception:
+                continue
+            if r.get("report"):
+                continue                               # still holds other engines' games
+            if which == "all" or (r.get("params") or {}).get("engine") in engines:
+                delete(p.stem)
+                done["deleted"] += 1
+    plan.pop("keys", None)
+    return {**plan, **done}
+
+
 def delete(run_id: str) -> bool:
     p = config.RUNS_DIR / f"{Path(run_id).name}.json"
     RUNS.pop(run_id, None)

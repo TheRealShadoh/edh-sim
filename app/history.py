@@ -182,6 +182,38 @@ def delete_run(run_id: str):
             con.close()
 
 
+def delete_engine(run_id: str, engine: str):
+    """Remove one engine's games from a run, for every deck that was in it."""
+    with _lock:
+        con = _db()
+        try:
+            con.execute("DELETE FROM run_decks WHERE run_id=? AND engine=?", (run_id, engine))
+            con.execute("DELETE FROM run_cards WHERE run_id=? AND engine=?", (run_id, engine))
+            con.commit()
+        finally:
+            con.close()
+
+
+def run_engines(deck_id: str | None, engines: tuple[str, ...]) -> dict[tuple[str, str], dict]:
+    """{(run_id, engine): {"games": games in that run on that engine, "decks": {deck_id: games}}} for the runs
+    this deck took part in on these engines (as the tested deck or in any other seat); every run when deck_id is None."""
+    marks = ",".join("?" * len(engines))
+    with _lock:
+        con = _db()
+        try:
+            if deck_id:
+                keys = con.execute(f"SELECT DISTINCT run_id, engine FROM run_decks WHERE deck_id=? AND engine IN ({marks})", (deck_id, *engines)).fetchall()
+            else:
+                keys = con.execute(f"SELECT DISTINCT run_id, engine FROM run_decks WHERE engine IN ({marks})", engines).fetchall()
+            out = {}
+            for rid, eng in keys:
+                rows = con.execute("SELECT deck_id, games FROM run_decks WHERE run_id=? AND engine=?", (rid, eng)).fetchall()
+                out[(rid, eng)] = {"games": max((g for _, g in rows), default=0), "decks": {d: g for d, g in rows}}
+            return out
+        finally:
+            con.close()
+
+
 def _engines(which: str) -> tuple[str, ...]:
     return {"real": REAL, "forge": ("forge",), "pilot": ("pilot",), "fast": ("fast",)}.get(which, REAL + ("fast",))
 

@@ -324,6 +324,29 @@ def lessons_removed(deck: str):
     return {"removed": agent.removed_lessons(deck)}
 
 
+@app.get("/api/data/clear")
+def data_clear_preview(which: str, deck: str = ""):
+    """What a clear would remove, for the confirmation step."""
+    try:
+        plan = jobs.clear_plan(deck or None, which)
+    except ValueError as ex:
+        raise HTTPException(400, str(ex))
+    plan.pop("keys", None)
+    return plan
+
+
+@app.post("/api/data/clear")
+def data_clear(body: dict = Body(...)):
+    """Delete results for one deck (and the same games from every other deck that was in them) or for all decks.
+    Needs {"confirm": "delete"}."""
+    if str(body.get("confirm", "")).strip().lower() != "delete":
+        raise HTTPException(400, 'Type "delete" to confirm.')
+    try:
+        return jobs.clear_data((body.get("deck") or "").strip() or None, str(body.get("which", "")))
+    except ValueError as ex:
+        raise HTTPException(400, str(ex))
+
+
 @app.get("/api/policy")
 def policy_get(deck: str):
     from . import policy

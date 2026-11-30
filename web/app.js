@@ -967,7 +967,11 @@ views.all = async id => {
     ${d.games < 100 ? `<div class="note warn">Only ${d.games} games so far: the win rate could plausibly be anywhere from ${pct(d.ci[0])} to ${pct(d.ci[1])}.</div>` : ""}
   </div>`}
   <div class="tabs" id="aTabs" style="margin-top:1rem">${tabList.map(([k, label]) => `<button data-t="${k}" class="${k === cur ? "on" : ""}">${label}</button>`).join("")}</div>
-  <div id="aBody"></div>`;
+  <div id="aBody"></div>
+  <div class="card" style="margin-top:1.2rem"><h2>Clear this deck's data</h2>
+    <p class="small mute">Removes the runs this deck took part in, as the tested deck or in another seat, for one kind of run or all of them. The same games are removed from every other deck that played in them, so no deck keeps half a game. Lessons, strategy, scan and decklist are kept. You will be shown what goes and asked to type "delete".</p>
+    <div class="row" id="clearDeck" style="flex-wrap:wrap;gap:.4rem">${clearButtons(d.available)}</div></div>`;
+  $$("#clearDeck [data-clear]").forEach(b => b.onclick = async () => { if (await clearData(id, d.name, b.dataset.clear)) { S.cEng = null; route(); } });
   const PB = L && L.pooled;
   const poolTxt = PB ? `Strengths, weaknesses and cuts are worked out from this deck's whole record: ${PB.games.toLocaleString()} ${basisTxt(PB)}${basisWhy(PB)}, ${PB.rated_cards} cards with enough games to rate. They update with every run.` : "";
   const recNote = !L ? "" : L.run ? `<p class="mute small">${poolTxt} Additions and the combo check depend on the list, not on results, and come from the newest run that tested the deck (<a href="#run=${L.run}">${new Date(L.created * 1000).toLocaleString([], { dateStyle: "medium", timeStyle: "short" })}</a>).</p>`
@@ -1218,6 +1222,28 @@ views.dresults = async () => {
 
 /* ------------------------------------------------------------------ history */
 const took = s => { if (s == null) return "–"; s = Math.max(0, Math.round(s)); const h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60); return h ? `${h} h ${m} min` : m ? `${m} min ${s % 60} s` : `${s} s`; };
+// Clearing results: show what goes, then require the word "delete".
+async function clearData(deckId, deckName, which) {
+  const label = which === "all" ? "every kind of run" : ENG_GAMES[which];
+  const p = await api(`/api/data/clear?which=${which}${deckId ? "&deck=" + encodeURIComponent(deckId) : ""}`);
+  const total = Object.values(p.games).reduce((a, b) => a + b, 0);
+  if (!p.runs) { toast("Nothing to clear."); return false; }
+  const parts = Object.entries(p.games).filter(([, g]) => g).map(([e, g]) => `${g.toLocaleString()} ${ENG_GAMES[e]}`).join(", ");
+  const others = (p.other_decks || []).slice(0, 8).map(x => `${x.deck} (${x.games.toLocaleString()})`).join(", ");
+  const msg = (deckId ? `Clear ${label} for ${deckName}?\n\n${p.runs} run(s) go: ${parts || total + " games"}.`
+      + (others ? `\n\nThese games are also removed from the other decks that played in them: ${others}${p.other_decks.length > 8 ? ", and more" : ""}.` : "")
+    : `Delete ${label} for ALL decks?\n\n${p.runs} run(s) go: ${parts || total + " games"}.`)
+    + `\n\nLessons, strategies, scans and decklists are kept. This cannot be undone.\n\nType delete to confirm.`;
+  const typed = prompt(msg);
+  if (typed === null) return false;
+  if (typed.trim().toLowerCase() !== "delete") { toast('Nothing was cleared: you have to type "delete".'); return false; }
+  const r = await api("/api/data/clear", { method: "POST", body: { deck: deckId || "", which, confirm: typed.trim() } });
+  toast(`Cleared ${r.deleted} run(s)` + (r.trimmed ? `, trimmed ${r.trimmed}` : "") + (r.busy ? `; ${r.busy} still playing were left alone` : "") + ".");
+  return true;
+}
+const clearButtons = (avail) => [["pilot", "AI piloted"], ["forge", "Forge engine"], ["fast", "Fast model"], ["all", "All of it"]]
+  .filter(([k]) => !avail || k === "all" || avail.includes(k))
+  .map(([k, n]) => `<button class="sm ghost danger" data-clear="${k}">Clear ${n}</button>`).join(" ");
 const ENG_NAME = { pilot: "AI piloted", forge: "Forge engine", fast: "Fast model", all: "Everything", real: "AI piloted + Forge" };
 const ENG_GAMES = { pilot: "AI-piloted games", forge: "Forge engine games", fast: "fast-model games", all: "games on every engine", real: "AI-piloted and Forge games" };
 const ENG_ORDER = ["pilot", "forge", "fast"];      // most to least like a real game
@@ -1253,6 +1279,9 @@ views.settings = async () => {
     <div class="card"><h2>Deck strategies and themes</h2><div id="fillBox"><p class="mute">Checking…</p></div></div>
     <div class="card"><h2>Lessons per deck</h2><p class="small mute">How many lessons each deck keeps from its game reviews. The AI pilot reads all of them before every decision. Past about 15% over this number, the linked AI merges duplicates and trims back down to it.</p>
       <div class="row"><input id="lKeep" type="number" min="5" max="400" value="${s.lessons_keep || 100}" style="width:8rem"><button class="primary" id="saveL">Save</button></div></div>
+    <div class="card" style="margin-top:1rem"><h2>Delete data for all decks</h2>
+      <p class="small mute">Removes results for every deck, yours and the precons: runs, win rates, card stats, replays and game reviews. Pick one kind of run or all of them. Decklists, strategies, lessons, scans and learned answers are kept. You will be shown what goes and asked to type "delete".</p>
+      <div class="row" id="clearAll" style="flex-wrap:wrap;gap:.4rem">${clearButtons(null)}</div></div>
     <div class="card" style="margin-top:1rem"><h2>Learned answers</h2>
       <p class="small mute">The AI pilot reuses its own answer, without asking the model again, once it has given the same answer to the exact same situation this many times. Higher is more cautious; 0 always asks.</p>
       <div class="row"><input id="polMin" type="number" min="0" max="50" value="${s.policy_min ?? 3}" style="width:8rem"><button class="primary" id="savePol">Save</button></div></div>
@@ -1299,6 +1328,7 @@ views.settings = async () => {
   };
   $("#listModels").onclick = async () => { await save(); try { const r = await api("/api/settings/models"); $("#modelList").innerHTML = r.models.map(x => `<option value="${esc(x)}">`).join(""); $("#aiMsg").textContent = "Models: " + r.models.join(", "); } catch (e) { $("#aiMsg").textContent = "Couldn't list models: " + e.message; } };
   $("#saveF").onclick = async () => { await api("/api/settings", { method: "PUT", body: { forge_dir: $("#fDir").value.trim(), forge_heap_mb: +$("#fHeap").value, forge_game_timeout: +$("#fTime").value } }); toast("Saved."); route(); };
+  $$("#clearAll [data-clear]").forEach(b => b.onclick = async () => { if (await clearData(null, null, b.dataset.clear)) route(); });
   if ($("#savePol")) $("#savePol").onclick = async () => { await api("/api/settings", { method: "PUT", body: { policy_min: Math.max(0, +$("#polMin").value || 0) } }); toast("Saved."); route(); };
   if ($("#saveL")) $("#saveL").onclick = async () => { await api("/api/settings", { method: "PUT", body: { lessons_keep: +$("#lKeep").value || 100 } }); toast("Saved."); route(); };
 };
