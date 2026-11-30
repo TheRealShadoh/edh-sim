@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize ramp and land drops above all else; get Goreclaw onto the battlefield by turn three. Follow with a 4+ power creature, buff it with Audacity or Trash the Town, and then attack. Keep the board safe with trample creatures and use draw engines to stay ahead. Endgame: drop a massive creature like Ghalta or Rampaging Brontodon and swing for lethal.

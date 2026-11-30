@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize getting Bard, King of Dale and a mana rock on the table by turn 2, then unleash token generators and draw‑trigger cards to flood the board. Layer anthem effects as soon as you have a respectable token count, and use a single large boost spell to finish the opponent. Keep the board safe before playing mid‑range threats, and always be ready to accelerate with your cheap artifacts.

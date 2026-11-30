@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize getting two mana rocks online on turn 1 and a cheap vampire or token generator on turn 2. Build the swarm quickly with self‑buffs, equipment, and token generators, then attack aggressively while maintaining board presence. Use your counters and life‑gain effects to stay ahead, and finish the game once you have a swarm of boosted vampires by turn 5‑6.
@@ -52,16 +54,31 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Bloodline Necromancer to resurrect vampires and boost the swarm.
 - Play Sanctum Seeker only when the board can safely benefit from its attack triggers.
 - Tap Vault of the Archangel before combat to protect attackers.
+- Play two mana rocks by turn 1 to ensure early ramp.
+- Cast Sanctum Seeker early; it adds a vampire and life gain on attack.
+- Use March of the Canonized early to create token swarm.
+- Play Arcane Signet or Orzhov Signet early to secure two colors of mana.
+- Use Charismatic Conqueror only after you have ramped, as it isn’t a vampire.
+- Cast Champion of Dusk only when you have enough mana for later draws.
+- Play two mana rocks early; Arcane Signet and Orzhov Signet give safe ramp.
+- Equip Blade of the Bloodchief on a vampire immediately for double counters.
+- Use Viscera Seer to scry and improve early draws.
+- Never sacrifice Dusk Legion Sergeant; its persist ability can protect your vampires.
+- Use Bloodghast's landfall return early; land drops should trigger it whenever possible.
+- Prioritize casting equipment like Blade of the Bloodchief after you have a vampire on the battlefield.
+- Play a land before any mana rock to guarantee two mana sources on turn 1.
+- Use Bartolomé del Presidio's sacrifice ability on a token or expendable artifact, not on your own creatures.
+- Cast Welcoming Vampire early; its draw trigger is valuable for maintaining card advantage.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 3 as an opponent
+- Runs: 2 as the tested deck, 4 as an opponent
 - Fast model: 33982 wins in 60000 games (57%)
 - Forge engine: 11 wins in 40 games (28%)
-- AI pilot: 5 wins in 10 games (50%)
-- Most impactful cards (real games): Legion Lieutenant (+40 pts), Nighthawk Scavenger (+36 pts), Welcoming Vampire (+25 pts), Crossway Troublemakers (+25 pts), Cordial Vampire (+26 pts)
-- Worst cards (real games): Village Rites (-33 pts), Timothar, Baron of Bats (-25 pts), Utter End (-22 pts), Sanctum Seeker (-22 pts), Drana, Liberator of Malakir (-22 pts)
+- AI pilot: 3 wins in 10 games (30%)
+- Most impactful cards (real games): Nighthawk Scavenger (+34 pts), Olivia's Wrath (+29 pts), Yahenni, Undying Partisan (+29 pts), Crossway Troublemakers (+29 pts), Dusk Legion Sergeant (+30 pts)
+- Worst cards (real games): Utter End (-36 pts), Drana, Liberator of Malakir (-34 pts), Bartolomé del Presidio (-26 pts), Oathsworn Vampire (-21 pts), Champion of Dusk (-21 pts)
 - Most impactful cards (fast model): Sorin, Lord of Innistrad (+12 pts), Clavileño, First of the Blessed (+37 pts), Bartolomé del Presidio (+7 pts), Twilight Prophet (+8 pts), Cordial Vampire (+6 pts)
 - Worst cards (fast model): Austere Command (-30 pts), Viscera Seer (-7 pts), Promise of Aclazotz (-7 pts), Talisman of Hierarchy (-7 pts), Indulgent Aristocrat (-6 pts)
 
-_Updated 2026-11-30 03:29._
+_Updated 2026-11-30 06:09._

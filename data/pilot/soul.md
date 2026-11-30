@@ -6,15 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the deck owner's intended strategy, prioritizing its core plan over generic “good stuff.”
-- Ramp and draw early; prioritize land‑search spells and mana acceleration before playing non‑essential creatures.
-- Use all available mana each turn, tapping every source unless a specific legal exception applies.
-- Use flash or instant spells for advantage, reserving mana for combat and later actions.
-- Generate tokens only after securing sufficient mana; tokens provide mana, card draw, and board presence.
-- Apply +1/+1 counters before attacking; attack with all untapped creatures for safe damage.
-- Use trample to push damage past blockers whenever possible.
-- Cast anthem‑type buffs only when many tokens are present to maximize benefit.
-- Equip equipment after paying its cost and when enough tokens exist to benefit.
-- Keep a 4‑plus power creature on board to trigger abilities like Goreclaw’s bonus.
-- Maintain at least 4 total power to activate draw engines such as Owlbear Shepherd.
-- Use Mana Vault only when you can safely afford its upkeep damage.
+- Early ramp: secure two mana sources by turn 1 via ramp, fixing, land search; activate mana artifacts immediately.
+- Use all available mana each turn; reserve only for required actions, then cast spells.
+- Play token generators early, picking the option with greatest immediate board impact.
+- Prioritize token spells when you have board control; tokens enable anthem and equipment usage.
+- Attack with all untapped creatures, leveraging trample and +1/+1 counters for damage.
+- Use flash or instant spells for advantage; keep mana for combat and later actions.
+- Maintain at least four total power, including a 4+ power creature, to trigger abilities.
+- Apply anthem buffs only with many tokens; equip equipment after sufficient tokens justify cost.
+- Use Fangs of Kalonia only when multiple valid targets exist to double counters.
+- Use Nighthawk Scavenger’s deathtouch to block aggressively without losing life.
+- Draw with Stocking the Pantry only when no safe actions exist; prioritize Lathiel.
+- Follow the deck owner's stated strategy before generic good‑stuff plays.

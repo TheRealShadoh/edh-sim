@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize getting Marneus Calgar onto the battlefield by turn 4 with a few tokens already on the field. Once Marneus is in play, flood the board with tokens, sacrifice them to Hardened Tactician for card draw, and continuously buff the army with Intangible Virtue, Kinbinding, and Knowledge Is Power before each attack. Use Bident of Thassa to force opponent attacks and gain extra draws, keeping the tempo advantage.

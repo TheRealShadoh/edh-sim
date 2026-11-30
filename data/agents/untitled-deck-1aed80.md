@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize casting Edgar Markov and a cheap vampire token generator by turn 2. Immediately follow with anthem effects and Blade of the Bloodchief to grow the swarm. Use token‑based draw cards to stay stocked, then attack each turn with the full swarm. Only cast removal or wipes when an opponent builds a threatening non‑vampire board.

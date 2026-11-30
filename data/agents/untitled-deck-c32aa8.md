@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize casting Temmet immediately and establishing a solid mana base with signets and Sol Ring. Use every combat round to draw and discard, feeding token generators and amass effects. Bring a major Zombie producer (Grave Titan, God‑Eternal Oketra, or The Scarab God) online by turn 2‑3, then swing with menace‑granted Zombies while maintaining card flow. Endgames should focus on overwhelming the opponent with a flood of Zombies and a few high‑impact threats.

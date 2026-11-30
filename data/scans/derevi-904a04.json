@@ -1,52 +1,66 @@
 {
- "t": 1795991521.342514,
+ "t": 1796017102.0593207,
  "model": "openai/gpt-oss-120b-abliterated",
  "list_hash": "f7d3f9973856",
  "deck_id": "derevi-904a04",
- "archetype": "Green-Blue-White Ramp Control",
- "overview": "The deck uses Derevi, Empyrial Tactician and a suite of ramp, tutoring, and low-cost creatures to accelerate into powerful midrange threats like Archon of Emeria, Seedborn Muse, and The Queen of Dale. Early turns focus on mana acceleration with cards such as Bloom Tender, Birds of Paradise, and Utopia Sprawl, while Derevi's tap/untap ability and Seedborn Muse keep your permanents active. Once you have enough mana, you drop your key creatures, generate card advantage with Rhystic Study and Mystic Remora, and then develop a board that can be protected with counterspells. The win condition is a combination of combat damage from your creatures and a late-game finisher like Walking Ballista or a well\u2011timed buff from cards like Nature's Will.",
+ "archetype": "Stax Lock Prison",
+ "overview": "The deck is a classic stax prison that seeks to lock the table down with a cascade of lock pieces while staying functional under those locks. Early turns prioritize mana creatures and cheap ramp to establish a mana base. From turn\u202f2 onward the pilot drops a lock each turn (Root Maze, Thalia, Archon of Emeria, Collector Ouphe, Deafening Silence, Trinisphere, Back to Basics, Winter Orb, Static Orb, Stasis). Parity\u2011breakers such as Derevi, Seedborn Muse, Nature's Will, Wilderness Reclamation and Minamo keep the pilot ahead of the restrictions. Once the locks are in place the pilot attacks with small evasive creatures to trigger Derevi, untaps lands, and eventually finishes with a combo win (e.g., Walking\u202fBallista or Finale of Devastation).",
  "core_strategy": [
-  "Ramp aggressively using mana dorks (Bloom Tender, Birds of Paradise, Utopia Sprawl, Wild Growth) and cheap mana rocks (Arcane Signet, Sol Ring).",
-  "Stabilize with early draw and counter tools (Esper Sentinel, Mystic Remora, Force of Will) while setting up your engine with Seedborn Muse and Derevi.",
-  "Tutor for key threats (Ranger\u2011Captain of Eos, Recruiter of the Guard, The Queen of Dale) and assemble a board of low\u2011cost creatures that gain value from colors present.",
-  "Play your midrange threats (Archon of Emeria, Faeburrow Elder, Walking Ballista) and protect them with counterspells, then use combat damage triggers to finish opponents.",
-  "Finish with a burst of damage from Walking Ballista or a well\u2011timed combat swing, then repeat the ramp\u2011tutor loop for additional threats."
+  "1\ufe0f\u20e3 Establish a solid mana base with mana creatures (Birds of Paradise, Bloom Tender, Devoted Druid, etc.) and cheap ramp (Sol Ring, Arcane Signet, Lotus Petal).",
+  "2\ufe0f\u20e3 Begin the lock chain: play a lock piece each turn, prioritising those that restrict untap or entry (Root Maze \u2192 Thalia \u2192 Archon of Emeria \u2192 Collector Ouphe \u2192 Deafening Silence \u2192 Trinisphere \u2192 Back to Basics \u2192 Winter Orb \u2192 Static Orb \u2192 Stasis).",
+  "3\ufe0f\u20e3 Deploy parity\u2011breakers before or immediately after a hard lock to stay ahead: Derevi for targeted untap/tap, Seedborn Muse to untap all permanents each turn, Nature's Will to tap opponent lands, Wilderness Reclamation to untap lands at end step, Minamo to unt\u6253 legendary permanents.",
+  "4\ufe0f\u20e3 Use Derevi\u2019s combat triggers to untap lands or tap opponents, and attack with evasive creatures each turn to keep the board active.",
+  "5\ufe0f\u20e3 Finish with a win\u2011condition (Walking Ballista, Finale of Devastation, or a combo with Freed from the Real + Bloom Tender) once you have enough mana under the lock."
  ],
  "mulligan": {
-  "keep": "A hand with at least two sources of mana (any combination of lands, mana dorks, or artifacts) and one low\u2011cost creature or tutor.",
-  "avoid": "Hands that contain only lands, only high\u2011cost spells, or no mana sources at all."
+  "keep": "A hand containing at least one mana creature or ramp (e.g., Birds of Paradise, Bloom Tender, Sol Ring, Arcane Signet) plus a low\u2011cost lock piece (e.g., Root Maze or Thalia).",
+  "avoid": "Hands with only lands, no mana creatures, or only high\u2011cost spells that delay the lock chain."
  },
  "key_tips": [
-  "Use Derevi's ability to untap Seedborn Muse or your mana dorks if they become tapped by opponent actions.",
-  "Tap Bloom Tender only after you have permanents of all three colors to maximize its mana output.",
-  "When playing Archon of Emeria, ensure you have enough lands of each color to keep your own mana flowing.",
-  "Tap Utopia Sprawl or Wild Growth only when you need the extra mana, preserving them for later turns.",
-  "Play your tutors (Ranger\u2011Captain of Eos, Recruiter of the Guard) early to fetch low\u2011cost creatures that can be used as fodder for later combos."
+  "\ud83d\udd04 Play Seedborn Muse **before** Static Orb or Winter Orb goes online; its untap ability offsets the two\u2011permanent limit.",
+  "\ud83e\ude84 Use Derevi\u2019s \u201ctap or untap target permanent\u201d to untap your own lands after a lock like Winter Orb tries to freeze your mana.",
+  "\u26a1 When you have a hard lock (Static Orb/Winter Orb), cast Wilderness Reclamation **early** so you can untap all lands each end step and keep mana flowing.",
+  "\ud83d\udcda Keep a small toolbox of tutors (Enlightened Tutor, Idyllic Tutor) ready to fetch missing lock pieces or parity\u2011breakers when the board state demands it."
  ],
  "weaknesses": {
   "critical": [
-   "Untap effects are nullified if you lose Seedborn Muse or Derevi early."
+   "Turn\u202f2\u20113 lock missing: without a lock early, the opponent can establish board control and the deck falls behind."
   ],
   "moderate": [
-   "Heavy reliance on low\u2011mana creatures means the deck can be pressured by early aggression.",
-   "If the opponent can lock you out of colors (e.g., with Stasis or a color\u2011specific lock), your ramp stalls."
+   "Limited card draw: only 4 draw spells and 7 counters; long games can starve the deck of resources."
   ],
   "minor": [
-   "The deck has no dedicated board wipe; multiple threats can be removed by a single strong removal spell."
+   "Small creatures can be removed by board\u2011wipes (though none are in the deck) or targeted removal; keep them protected with combat tricks."
   ]
  },
  "key_cards": [
   {
+   "card": "Derevi, Empyrial Tactician",
+   "why": "Primary parity\u2011breaker; provides untap/tap control and cheap combat triggers."
+  },
+  {
    "card": "Seedborn Muse",
-   "why": "Allows you to untap all permanents on every other player's turn, maximizing value."
+   "why": "Untaps all permanents each turn, essential to stay ahead of Static Orb and Winter Orb."
   },
   {
-   "card": "Faeburrow Elder",
-   "why": "Grows stronger with each color you control and can add mana for each color."
+   "card": "Root Maze",
+   "why": "First lock; forces all artifacts and lands to enter tapped, buying time."
   },
   {
-   "card": "Noble Hierarch",
-   "why": "Provides free mana and exalted protection for solo attackers."
+   "card": "Winter Orb",
+   "why": "Hard lock that limits land untaps, creating the classic stax pressure."
+  },
+  {
+   "card": "Static Orb",
+   "why": "Hard lock that caps untaps to two permanents, tightening the prison."
+  },
+  {
+   "card": "Nature's Will",
+   "why": "Taps opponent\u2019s lands whenever you deal combat damage, reinforcing the lock."
+  },
+  {
+   "card": "Wilderness Reclamation",
+   "why": "Untaps all lands each end step, mitigating the effects of land\u2011untap locks."
   }
  ],
  "speed": {
@@ -54,7 +68,7 @@
   "threat_turn": 5,
   "win_turn": 7
  },
- "pilot_strategy": "Prioritize ramp and mana acceleration while keeping the board safe with early counters. Get Seedborn Muse and Derevi online by turn 3, then use tutors to fetch your key threats. Build a midrange board, protect it with counterspells, and aim to finish by turn 7 with Walking Ballista or a combat swing.",
+ "pilot_strategy": "Prioritize getting a mana creature or ramp spell on turn\u202f1, then drop a lock piece each turn. Play Seedborn Muse or Wilderness Reclamation before the first hard lock (Static Orb/Winter Orb) to stay ahead. Use Derevi\u2019s combat triggers to untap lands and keep your mana flowing. Once you have three or four lock pieces, focus on deploying parity\u2011breakers and protecting the lock, then finish with a combo win condition when you have enough mana.",
  "bracket": {
   "bracket": 4,
   "label": "Optimized",
@@ -72,15 +86,64 @@
   ],
   "note": "An estimate from what's in the list. Brackets 1 and 5 depend on intent and are never guessed."
  },
- "record": null,
+ "record": {
+  "games": 280,
+  "win_rate": 0.0179,
+  "avg_win_round": 15.0,
+  "avg_game_rounds": 13.5,
+  "covers": "AI-piloted and Forge games",
+  "commander_dependence": {
+   "commander": "Derevi, Empyrial Tactician",
+   "games_cast": 271,
+   "win_rate_when_cast": 0.018,
+   "games_not_cast": 9,
+   "win_rate_when_not_cast": 0.0,
+   "avg_round_cast": 4.2
+  },
+  "loses_most_to": {
+   "Easter": 30,
+   "Nates Borg Deck": 18,
+   "Edgar Markov": 11,
+   "Goreclaw": 10
+  }
+ },
+ "packages": {
+  "lock_pieces": [
+   "Archon of Emeria",
+   "Aven Mindcensor",
+   "Collector Ouphe",
+   "Grand Abolisher",
+   "Lavinia, Azorius Renegade",
+   "Ranger-Captain of Eos",
+   "Thalia, Heretic Cathar",
+   "Static Orb",
+   "Trinisphere",
+   "Winter Orb",
+   "Back to Basics",
+   "Deafening Silence",
+   "Opposition",
+   "Root Maze",
+   "Stasis",
+   "Silence",
+   "Teferi, Time Raveler"
+  ],
+  "parity_breakers": [
+   "Derevi, Empyrial Tactician",
+   "Seedborn Muse",
+   "Nature's Will",
+   "Wilderness Reclamation",
+   "Minamo, School at Water's Edge"
+  ],
+  "is_stax": true
+ },
  "checked": {
   "removed": [
    {
-    "statement": "Bloom Tender: Provides mana of any color for each permanent you control, fueling the three\u2011color engine.",
-    "why": "doesn't say 'any color', only each color you control",
-    "card": "Bloom Tender"
+    "statement": "\ud83e\udde9 If an opponent tries to search their library, drop Aven Mindcensor or Archon of Emeria to limit their options before they can find answers.",
+    "why": "doesn't affect library searches",
+    "card": "Archon of Emeria"
    }
   ],
-  "statements": 18
+  "statements": 20
  }
 }

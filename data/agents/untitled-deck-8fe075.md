@@ -3,6 +3,8 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
+_The strategy below was written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
+
 ## Strategy
 
 Prioritize ramp and get a Saga on the battlefield by turn 2. Keep adding lore counters with Satsuki and early Sagas, then drop Tom Bombadil as soon as you have four counters. Build a token army while maintaining anthem effects, and finish with Clash of the Eikons or Rise of the Witch‑king before the opponent can mount a serious threat.
@@ -75,16 +77,29 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play early sagas like The Restoration of Eiganjo to start lore counters quickly.
 - Use Faeburrow Elder's ability before it leaves the battlefield.
 - Cast Starnheim Courser before multiple sagas to reduce their costs.
+- Cast Tom Bombadil as soon as four lore counters exist to gain hexproof and indestructible.
+- Prioritize Chromatic Lantern or Arcane Signet for early universal mana fixing.
+- Play Strength of the Harvest as a spell, not a land, to create tokens early.
+- Prioritize Historian's Boon to generate tokens before casting big sagas.
+- Cast cost‑reduction creatures like Starnheim Courser before expensive spells.
+- Play Satsuki only after a Saga is on the battlefield to add lore counters.
+- Cast Chromatic Lantern as early as possible to avoid color‑locking.
+- Use Elvish Archivist's artifact trigger to grow before playing big spells.
+- Play token‑creating sagas early to boost lore counters and board presence.
+- Use Ghostly Dancers after securing mana, not to waste a turn.
+- Cast Perilous Landscape before any enchantment cost‑reduction creatures.
+- Play Chromatic Lantern immediately to avoid color‑locking.
+- Cast early token‑creating sagas before the final Bombadil drop.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 7 as an opponent
+- Runs: 2 as the tested deck, 8 as an opponent
 - Fast model: 7550 wins in 40000 games (19%)
 - Forge engine: 22 wins in 120 games (18%)
-- AI pilot: 8 wins in 19 games (42%)
-- Most impactful cards (real games): Ghostly Dancers (+42 pts), Summon: Shiva (+22 pts), King Narfi's Betrayal (+21 pts), Summon: Kujata (+17 pts), There and Back Again (+21 pts)
-- Worst cards (real games): Rise of the Witch-king (-23 pts), Sol Ring (-23 pts), Restricted Office (-25 pts), Jukai Naturalist (-14 pts), Arcane Signet (-15 pts)
+- AI pilot: 8 wins in 24 games (33%)
+- Most impactful cards (real games): Summon: Shiva (+22 pts), Ghostly Dancers (+35 pts), King Narfi's Betrayal (+20 pts), Summon: Kujata (+15 pts), The Weatherseed Treaty (+14 pts)
+- Worst cards (real games): Rise of the Witch-king (-20 pts), Sol Ring (-21 pts), Restricted Office (-24 pts), Arcane Signet (-14 pts), Jukai Naturalist (-13 pts)
 - Most impactful cards (fast model): Satsuki, the Living Lore (+12 pts), Tom Bombadil (+12 pts), Clash of the Eikons (+10 pts), Revival of the Ancestors (+12 pts), Angel of the Ruins (+19 pts)
 - Worst cards (fast model): The Weatherseed Treaty (-6 pts), The Binding of the Titans (-6 pts), Tangled Florahedron (-5 pts), Summon: Fenrir (-6 pts), What Must Be Done (-6 pts)
 
-_Updated 2026-11-30 04:21._
+_Updated 2026-11-30 06:09._
