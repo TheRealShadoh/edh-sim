@@ -118,7 +118,7 @@ def save(deck_id: str, name: str, auto: str | None = None, **fields) -> dict:
         sec = load(deck_id)
         if auto:
             sec["auto"] = auto
-        elif any(fields.get(k) is not None and str(fields[k]).strip() != sec[key[k]] for k in ("strategy", "theme")):
+        elif fields.get("strategy") is not None and str(fields["strategy"]).strip() != sec[key["strategy"]]:     # the mark is about the strategy only
             sec["auto"] = ""
         for k, v in fields.items():
             if v is not None and k in key:

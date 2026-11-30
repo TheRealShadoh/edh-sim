@@ -23,6 +23,10 @@ SYSTEM = (
     "Work only from the data given: the full list with each card's mana value, type and rules text, the deck's statistics, and, when present, "
     "its record from simulated games. Rules: name only cards that are in the list, spelled exactly as given; take every mana value and count from the data, "
     "never from memory; describe what a card does only from its rules text; if the owner gave a strategy, the scan must serve it, not replace it. "
+    "detected_packages lists cards found by matching rules text, so trust it over your own impression of the list. When its lock_pieces has five or more "
+    "cards this is a stax (prison) deck, whatever else it also does: say so in the archetype, and build core_strategy, key_tips, mulligan and "
+    "pilot_strategy around landing lock pieces early, staying ahead under them with the parity_breakers (say which breaker works with which lock, "
+    "from their rules text), and protecting the lock; ramp is only the means to get there. Also say which of the deck's own cards its locks shut off. "
     "Be concrete and specific to this list. Reply with JSON only, in this shape:\n"
     '{"archetype": "<3-6 words>", "overview": "<one paragraph: what the deck does, how it wins, typical turns>", '
     '"core_strategy": ["<4-6 ordered steps of the game plan>"], '
@@ -65,6 +69,40 @@ def card_facts(res: dict, text_len: int = 150) -> list[dict]:
                     "commander": bool(e.get("commander")) or None,
                     "text": re.sub(r"\s+", " ", (c.get("oracle") or ""))[:text_len]})
     return out
+
+
+RE_LOCK = [re.compile(p, re.I) for p in (
+    r"skip their untap step",
+    r"can't untap more than",
+    r"(?:^|\n|\. )(?:nonbasic lands|lands|creatures|artifacts|permanents)[^.\n]*(?:don't|doesn't|can't) untap",
+    r"can't cast more than one",
+    r"can't cast (?:noncreature |creature |more |spells)",
+    r"can cast spells only",
+    r"spells?[^.\n]* costs? (?:\{\d+\}|three mana|\d+) (?:more )?to cast",
+    r"(?:^|\n|\. )(?:artifacts|creatures|nonbasic lands|lands|permanents)[^.\n]*enter(?: the battlefield)? tapped",
+    r"activated abilities of[^.\n]*can't be activated",
+    r"can't cast spells or activate",
+    r"would search a library[^.\n]*instead",
+    r"can't search",
+    r"can't draw more than",
+    r"tap an untapped creature you control: tap target",
+)]
+RE_BREAK = re.compile(r"untap all (?:permanents|lands|nonland permanents|creatures)[^.\n]* you control|tap or untap target|untap target (?:legendary )?(?:permanent|land|artifact)", re.I)
+
+
+def packages(res: dict) -> dict:
+    """Card groups found by rules text rather than by the model's impression: lock (stax) pieces, and the
+    cards that let this deck keep operating under its own locks."""
+    locks, breakers = [], []
+    for e in res["entries"]:
+        c = e["card"]
+        name, text = c.get("front") or c["name"], (c.get("oracle") or "")
+        is_land = "Land" in (c.get("type_line") or "").split(" — ")[0]
+        if not is_land and any(rx.search(text) for rx in RE_LOCK):
+            locks.append(name)
+        elif RE_BREAK.search(text):
+            breakers.append(name)
+    return {"lock_pieces": locks, "parity_breakers": breakers, "is_stax": len(locks) >= 5}
 
 
 def commander_dependence(sim: dict | None, commanders: list[str]) -> dict | None:
@@ -111,6 +149,7 @@ def run(deck_id: str) -> dict:
                "counts": {"cards": st["total"], "lands": st["lands"], "spell_land_cards": st.get("flex_lands", 0), "avg_mana_value": st["avg_cmc"],
                           "creatures": sum(1 for e in res["entries"] if "Creature" in (e["card"].get("type_line") or "")), **{k: v for k, v in st["role_counts"].items()}},
                "bracket_estimate": br and {"bracket": br["bracket"], "reasons": br["reasons"]},
+               "detected_packages": packages(res),
                "simulation_record": record, "list": card_facts(res)}
     raw = llm.chat([{"role": "system", "content": SYSTEM}, {"role": "user", "content": json.dumps(payload, default=str)}],
                    max_tokens=2600, timeout=600, temperature=0.2)
@@ -138,7 +177,7 @@ def run(deck_id: str) -> dict:
             "key_tips": strs(out.get("key_tips"), 7),
             "weaknesses": {"critical": strs(w.get("critical"), 4), "moderate": strs(w.get("moderate"), 4), "minor": strs(w.get("minor"), 4)},
             "key_cards": keys[:14], "speed": {k: num(sp.get(k)) for k in ("engine_turn", "threat_turn", "win_turn")},
-            "pilot_strategy": str(out.get("pilot_strategy", ""))[:700], "bracket": br, "record": record}
+            "pilot_strategy": str(out.get("pilot_strategy", ""))[:700], "bracket": br, "record": record, "packages": payload["detected_packages"]}
     try:
         scan["checked"] = _verify(scan, res)
     except Exception:

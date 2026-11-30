@@ -126,7 +126,8 @@ function scanBlock(sc, opts = {}) {
         <h3>Mulligans</h3><p class="small"><b>Keep:</b> ${esc((sc.mulligan || {}).keep || "")}</p><p class="small"><b>Send back:</b> ${esc((sc.mulligan || {}).avoid || "")}</p>
         <h3>Tips</h3><ul class="small">${li(sc.key_tips)}</ul></div>
       <div><h3>Weaknesses</h3>${sev("Critical", w.critical, "w")}${sev("Moderate", w.moderate, "w")}${sev("Minor", w.minor, "")}
-        <h3>Key cards</h3>${(sc.key_cards || []).map(k => `<div class="sw s">${thumb(k.card)}<div><b>${cardLink(k.card)}</b><span class="mute small">${esc(k.why)}</span></div></div>`).join("")}</div></div>
+        <h3>Key cards</h3>${(sc.key_cards || []).map(k => `<div class="sw s">${thumb(k.card)}<div><b>${cardLink(k.card)}</b><span class="mute small">${esc(k.why)}</span></div></div>`).join("")}
+        ${sc.packages && sc.packages.lock_pieces.length ? `<h3>Lock pieces found (${sc.packages.lock_pieces.length})</h3><p class="small">${sc.packages.lock_pieces.map(cardLink).join(", ")}</p>${sc.packages.parity_breakers.length ? `<p class="small mute">Ways to stay ahead under them: ${sc.packages.parity_breakers.map(cardLink).join(", ")}</p>` : ""}` : ""}</div></div>
     <div id="scanMsg" class="mute small"></div></div>`;
 }
 async function runScan(id, after) {
