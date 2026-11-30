@@ -149,10 +149,31 @@ def _primer(deck_id: str) -> str:
         return ""
 
 
-def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False) -> dict:
+def brief(deck: dict, strategy: str | None = None) -> str:
+    """A few lines on what a deck is trying to do, for the pilots facing it: its saved strategy (or its
+    scan's, if it has none) and the cards its plan leans on."""
+    arche, keys, strat = "", [], (strategy if strategy is not None else deck.get("strategy") or "").strip()
+    try:
+        from . import scan
+        sc = scan.load(deck["id"]) or {}
+        arche = (sc.get("archetype") or "").strip()
+        keys = [k["card"] for k in (sc.get("key_cards") or [])[:6]]
+        strat = strat or (sc.get("pilot_strategy") or "").strip()
+    except Exception:
+        pass
+    strat = re.sub(r"\s+", " ", strat)
+    strat = strat if len(strat) <= 460 else strat[:460].rsplit(" ", 1)[0] + "…"
+    cmd = " + ".join(deck.get("commanders") or [])
+    head = deck["name"] + (f" (commander {cmd}{'; ' + arche if arche else ''})" if cmd or arche else "")
+    return f"{head}: {strat or 'plan not known'}" + (f" Leans on: {', '.join(keys)}." if keys else "")
+
+
+def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, rules_only: bool = False,
+                 table: dict[int, str] | None = None) -> dict:
+    """`table`: seat number -> what the deck in that seat is trying to do, for the other seats at this table."""
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
-         "face": face_rule(deck), "rules_only": rules_only, "primer": _primer(deck["id"]),
+         "face": face_rule(deck), "rules_only": rules_only, "primer": _primer(deck["id"]), "table": table or {},
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
     with _lock:
@@ -184,6 +205,10 @@ def _system(s: dict) -> str:
     return ("You are piloting a Commander (EDH) deck in a real four-player game. A rules engine enforces the rules and only "
             "offers you legal plays; it also handles land drops, targets, payments, combat and responses. Your job is to pick "
             "the play that best follows the deck owner's strategy.\n"
+            "You are also told what each opponent's deck is trying to do. Use it: when one of your legal plays would stop or slow "
+            "the plan of the opponent closest to winning (answering or countering a card their plan leans on, holding interaction "
+            "for it, or a lock that hits their engine), prefer it to a play that only adds a little to your own board. Aim interaction "
+            "at the cards their plan needs rather than at whatever is biggest, and don't stall your own plan over an opponent who is far behind.\n"
             f"Deck: {s['deck_name']}.\nOwner's strategy: {s['strategy'] or 'none given: play to win sensibly.'}{plan_txt}\n"
             + (f"\nPrimer from a scan of this list (follow it where it doesn't conflict with the owner's strategy):\n{s['primer']}\n" if s.get("primer") else "") +
             "\nIf a lesson below contradicts the owner's strategy, the primer or a card's rules text, ignore that lesson.\n"
@@ -194,7 +219,19 @@ def _system(s: dict) -> str:
             "so choose the single best next play.")
 
 
-def _state_text(d: dict) -> str:
+def _plans_text(d: dict, s: dict | None) -> str:
+    table = (s or {}).get("table") or {}
+    if not table:
+        return ""
+    lines = []
+    for o in d["opponents"]:
+        m = re.match(r"Ai.([0-9]+).-", o["name"])
+        if m and int(m.group(1)) in table:
+            lines.append("  - " + table[int(m.group(1))])
+    return ("\nWhat each opponent is trying to do:\n" + "\n".join(lines)) if lines else ""
+
+
+def _state_text(d: dict, s: dict | None = None) -> str:
     me = d["me"]
     hand = "\n".join("  - " + _card_text(n) for n in me["hand"]) or "  (empty)"
     opp = "\n".join(f"  - {re.sub(r'^Ai.[0-9]+.-', '', o['name'])}: life {o['life']}, {o['hand']} cards in hand, {o['lands']} lands, board: "
@@ -202,7 +239,7 @@ def _state_text(d: dict) -> str:
     return (f"Round {d.get('round') or d['turn']}, {d['phase']}. Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
             f"Cards in library: {me['library']}, graveyard: {me['graveyard']}.\n"
             f"Commander still in the command zone: {', '.join(me['command']) or 'none (already out or unavailable)'}.\n"
-            f"Your board (non-land): {', '.join(me['board'][:24]) or 'empty'}.\nYour hand:\n{hand}\nOpponents:\n{opp}")
+            f"Your board (non-land): {', '.join(me['board'][:24]) or 'empty'}.\nYour hand:\n{hand}\nOpponents:\n{opp}" + _plans_text(d, s))
 
 
 def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
@@ -246,7 +283,7 @@ def decide(d: dict) -> str:
     if kind == "land":
         # The engine wants to spend a spell/land card as its land drop: the pilot decides whether the spell is worth more.
         me = d["me"]
-        user = (_state_text(d) + f"\n\nThe engine wants to play {d['card']} as your land for this turn. Its other side is the spell "
+        user = (_state_text(d, s) + f"\n\nThe engine wants to play {d['card']} as your land for this turn. Its other side is the spell "
                 f"{d.get('spell_side')} {d.get('spell_cost') or ''}: {str(d.get('spell_text') or '').replace(chr(10), ' ')[:260]}\n"
                 f"Other land cards in your hand: {d.get('other_lands_in_hand', 0)}. If you hold it, "
                 + ("another land from your hand is played instead." if d.get("other_lands_in_hand") else "you make no land drop from this card this turn.")
@@ -303,7 +340,7 @@ def decide(d: dict) -> str:
                 body = f"{side} (the other side of {o['card']}; cost {o.get('cost') or 'as printed'}) " + (back[1].replace("\n", " ")[:230] if len(back) > 1 else "")
             lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]"))
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
-        user = _state_text(d) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
+        user = _state_text(d, s) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
         ans = _ask(s, user)
         out, why = "ai", ""
         if ans is not None:

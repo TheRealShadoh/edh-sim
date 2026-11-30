@@ -238,7 +238,18 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
             with lock:
                 counter["n"] += 1
                 session = f"{run['id']}:{counter['n']}"
-            sess = pilot.open_session(session, hero_res["deck"], pilot_ctx["strategy"], pilot_ctx["plan"])
+            # every pilot is told what the other decks at the table are trying to do
+            table = {}
+            for i, st_ in enumerate(seats):
+                try:
+                    if i + 1 == hero_seat:
+                        table[i + 1] = pilot.brief(hero_res["deck"], pilot_ctx["strategy"])
+                    elif st_[1] in res_by_id:
+                        table[i + 1] = pilot.brief(res_by_id[st_[1]]["deck"])
+                except Exception:
+                    pass
+            facing = lambda seat: {k: v for k, v in table.items() if k != seat}
+            sess = pilot.open_session(session, hero_res["deck"], pilot_ctx["strategy"], pilot_ctx["plan"], table=facing(hero_seat))
             run["_pilot_sessions"].append(sess)
             # Your own decks are AI-piloted in every seat, each with its own strategy, plan and lessons.
             for i, st_ in enumerate(seats):
@@ -247,7 +258,7 @@ def _run_forge(run: dict, hero_res: dict, opp_res: list[dict], games: int, pod: 
                     continue
                 dk = res_by_id[did]["deck"]
                 others[i + 1] = pilot.open_session(f"{session}/s{i + 1}", dk, (dk.get("strategy") or "").strip(),
-                                                   (pilot_ctx.get("plans") or {}).get(did))
+                                                   (pilot_ctx.get("plans") or {}).get(did), table=facing(i + 1))
                 run["_opp_sessions"].append(others[i + 1])
         ruled: list[int] = []
         if not pilot_ctx and pilot.jar_path():
