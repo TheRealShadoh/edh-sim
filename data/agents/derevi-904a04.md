@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-Derevi‑led asymmetric prison that locks opponents with Stasis or Orbs while building mana engines and winning via Walking Ballista or Finale of Devastation.
-- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Stasis, Winter Orb, Static Orb, Seedborn Muse, Sol Ring, Arcane Signet, Utopia Sprawl, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: The Queen of Dale, Archon of Emeria, Ranger-Captain of Eos
+Derevi‑led asymmetric prison using mana engines and locks to set up a quick Walking Ballista or Finale of Devastation finish.
+- Win cards: Walking Ballista, Finale of Devastation, Grand Abolisher, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Derevi, Empyrial Tactician, Sol Ring, Arcane Signet, Mox Amber, Utopia Sprawl, Wild Growth, Seedborn Muse, Nature's Will, Winter Orb, Static Orb, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: The Queen of Dale, Archon of Emeria
 
 _Read from the strategy by the linked AI on 2026-11-30._
 
@@ -127,16 +127,45 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Back to Basics early to lock opponents before they can untap nonbasic lands.
 - Never cast Utopia Sprawl after Stasis; it wastes the mana‑boosting effect.
 - Use Green Sun's Zenith to fetch combo pieces, not low‑value creatures.
+- use Root Maze early to start the lock
+- activate Derevi triggers before casting spells
+- target cheap creatures with Wargate to build the combo
+- Never cast Finale of Devastation until you can afford a high X value for lethal.
+- Play Utopia Sprawl before any combat‑related spells to avoid wasting mana.
+- Use Derevi triggers to untap your own mana sources, not opponents.
+- Never equip Wizard's Staff to Derevi before Collector Ouphe is removed; Ouphe disables artifact equips
+- Use Derevi triggers to untap lands before they become locked by Winter Orb or Static Orb
+- Prioritize playing Bloom Tender and Freed from the Real early for infinite mana loops
+- Tap opponent lands with Derevi triggers to keep them untapped
+- Equip Wizard's Staff before Collector Ouphe appears to double Derevi triggers
+- Use Lavinia early to lock opponents before adding combo pieces
+- Never equip Wizard's Staff to Derevi after Collector Ouphe is on the battlefield; Ouphe disables artifact abilities.
+- Use Derevi triggers to untap lands right before the end step to keep resources flowing.
+- Play Birds of Paradise early to accelerate mana and enable Derevi triggers.
+- Use Wild Growth on a land you will tap for mana to double your green production.
+- Equip Wizard's Staff to Derevi before any artifact lock appears to double triggers.
+- play Birds of Paradise early to secure green mana for Derevi and other spells
+- use Derevi triggers on high-output mana sources, not low-value lands
+- tap your own mana creatures before using Derevi triggers to avoid self‑lock
+- Wizard's Staff must be equipped before Collector Ouphe, otherwise you lose equip ability
+- Seedborn Muse is useless under Stasis; plan Stasis after Muse is gone
+- Use Derevi triggers to untap opponents' lands, not just your own resources
+- Never delay attacking with Derevi; early triggers are vital for untap engines.
+- Never ignore Derevi's command‑zone ability; it saves mana and provides a free entry.
+- Use Spellseeker to fetch useful low‑cost spells before spending other resources.
+- Equip Wizard's Staff before playing Thalia to double Derevi triggers.
+- Play Back to Basics early to lock nonbasic lands before opponents can develop.
+- Use Derevi entry only after having at least one mana creature or ramp enchantment.
 
 ## Track record
 
-- Runs: 6 as the tested deck, 13 as an opponent
+- Runs: 7 as the tested deck, 13 as an opponent
 - Fast model: 9695 wins in 80000 games (12%)
 - Forge engine: 5 wins in 280 games (2%)
-- AI pilot: 1 wins in 45 games (2%)
-- Most impactful cards (real games): Stasis (+6 pts), Carpet of Flowers (+8 pts), Deafening Silence (+4 pts), Aven Mindcensor (+3 pts), Silence (+2 pts)
-- Worst cards (real games): Sanctum Weaver (-5 pts), Fierce Guardianship (-4 pts), Wargate (-4 pts), Arcane Signet (-4 pts), Swan Song (-4 pts)
+- AI pilot: 3 wins in 55 games (5%)
+- Most impactful cards (real games): Stasis (+6 pts), Freed from the Real (+6 pts), Wizard's Staff (+4 pts), Green Sun's Zenith (+4 pts), Force of Vigor (+4 pts)
+- Worst cards (real games): Sanctum Weaver (-5 pts), Fierce Guardianship (-4 pts), Wargate (-4 pts), Swan Song (-4 pts), Muddle the Mixture (-4 pts)
 - Most impactful cards (fast model): Birds of Paradise (+20 pts), Seedborn Muse (+10 pts), Faerie Mastermind (+9 pts), Ranger-Captain of Eos (+8 pts), Derevi, Empyrial Tactician (+9 pts)
 - Worst cards (fast model): Muddle the Mixture (-3 pts), Flare of Denial (-3 pts), Force of Will (-3 pts), Mana Drain (-3 pts), Flusterstorm (-2 pts)
 
-_Updated 2026-11-30 18:12._
+_Updated 2026-11-30 19:44._

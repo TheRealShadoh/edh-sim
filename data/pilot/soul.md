@@ -6,15 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Early ramp and card draw (Sol Ring, signets, fast lands, Farseig, Cultivate, Ponder, Preordain, Chromatic Lantern).
-- Deploy cheap untap engines (Derevi, etc.) early; use to untap lands and resources each turn.
-- Generate tokens early; sacrifice expendable tokens for value, equip with lifelink or trample gear.
-- Use cheap removal early, especially against token or aggressive decks.
-- Play a land each turn; verify sufficient mana before casting spells.
-- Draw cards before attacking or committing to big spells; keep options open when board is safe.
-- Use combat triggers for resources, not just damage; untap lands before opponents can lock them.
-- Use life‑gain triggers to fuel counters and untap resources, not to deal damage.
-- Activate abilities after generating resources; tap creatures for charge counters before landfall.
-- Attack with tokens unless a direct threat requires a different play; keep them alive when possible.
-- Tutor only after a clear win path exists; don’t extend a lock.
-- Verify you have sufficient mana for each spell; activate counter‑adding abilities before casting similar spells.
+- Early ramp and card draw (Sol Ring, signets, fast lands, Cultivate) builds mana quickly—do it before anything else.
+- Follow the deck owner's stated strategy first; only apply generic good‑stuff after it aligns.
+- Deploy cheap untap engines (Derevi, Talisman) early and use them before removal or attacks.
+- Use cheap removal early, especially against aggressive or token decks.
+- Generate and protect tokens; cast token generators before big spells, then apply anthem after solid token base.
+- Activate token‑doubling effects early; keep a mana rock until a token source is ready.
+- Use pre‑combat triggers to gain extra mana; take extra turns only when safe.
+- Equip equipment after non‑creature spells and before combat, when safe.
+- Track opponent life totals, turn order, and swing opportunities; avoid wasted activations.
+- Attack only when you can safely trade; maintain board presence, applying maximum pressure.
+- Count legendary creatures for Kolvori’s bonus; tap high‑output sources before locks activate.
+- Use sacrifice outlets promptly to trigger +1/+1 counter engines; untap Sol Ring with Derevi only when needed.
