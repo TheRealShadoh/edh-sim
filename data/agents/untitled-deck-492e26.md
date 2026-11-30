@@ -3,15 +3,13 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
-
 ## Strategy
 
 Prioritize safe ramp to get Lathiel on the battlefield by turn three, then flood the board with life‑gain spells and token generators to feed her engine. Use counter‑doubling and equipment to turn the growing army into a lethal force, and finish with trample‑enabled creatures. Keep an eye on your mana pool and avoid over‑committing to high‑cost spells before Lathiel is secured.
 
 ## Theme
 
-life gain tribal
+_None set._
 
 ## Plan
 

@@ -3,8 +3,6 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
-
 ## Strategy
 
 Prioritize getting two mana rocks online on turn 1 and a cheap vampire or token generator on turn 2. Build the swarm quickly with self‑buffs, equipment, and token generators, then attack aggressively while maintaining board presence. Use your counters and life‑gain effects to stay ahead, and finish the game once you have a swarm of boosted vampires by turn 5‑6.

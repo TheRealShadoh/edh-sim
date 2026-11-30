@@ -3,15 +3,13 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the deck scan on 2026-11-29. Edit them freely._
-
 ## Strategy
 
 Prioritize ramp and get a Saga on the battlefield by turn 2. Keep adding lore counters with Satsuki and early Sagas, then drop Tom Bombadil as soon as you have four counters. Build a token army while maintaining anthem effects, and finish with Clash of the Eikons or Rise of the Witch‑king before the opponent can mount a serious threat.
 
 ## Theme
 
-Saga tribal
+_None set._
 
 ## Plan
 

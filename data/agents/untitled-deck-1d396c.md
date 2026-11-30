@@ -3,15 +3,13 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-29. Edit them freely._
-
 ## Strategy
 
 Prioritize ramp and land drops above all else; get Goreclaw onto the battlefield by turn three. Follow with a 4+ power creature, buff it with Audacity or Trash the Town, and then attack. Keep the board safe with trample creatures and use draw engines to stay ahead. Endgame: drop a massive creature like Ghalta or Rampaging Brontodon and swing for lethal.
 
 ## Theme
 
-dinosaur tribal
+_None set._
 
 ## Plan
 
