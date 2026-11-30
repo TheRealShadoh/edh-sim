@@ -626,7 +626,12 @@ def _execute(run: dict):
         if lim["violations"]:
             ins["weaknesses"].insert(0, {"title": f"{len(lim['violations'])} infinite combo(s) break your {combo_max}-card rule",
                                          "detail": "; ".join(" + ".join(v["cards"]) for v in lim["violations"][:4])})
-        cuts = analysis.suggest_cuts(hero_res, stats, sim, theme, lim["cut_pieces"])
+        try:
+            from . import scan as scanmod
+            core = scanmod.core_cards(hero_res["deck"]["id"])
+        except Exception:
+            core = set()
+        cuts = analysis.suggest_cuts(hero_res, stats, sim, theme, lim["cut_pieces"], keep=core)
         if plan:
             protected = set(planmod.levels(plan))
             cuts = [c for c in cuts if c["name"] not in protected or c["name"] in lim["cut_pieces"]]

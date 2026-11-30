@@ -423,7 +423,13 @@ def precon_frequency() -> dict[str, int]:
     return _precon_freq
 
 
-def suggest_cuts(resolved: dict, stats: dict, sim: dict | None, theme: str, combo_pieces: dict[str, str]) -> list[dict]:
+def suggest_cuts(resolved: dict, stats: dict, sim: dict | None, theme: str, combo_pieces: dict[str, str],
+                 keep: set[str] | None = None) -> list[dict]:
+    """`keep`: cards the deck's scan found to be part of its real plan (lock pieces and the cards that break
+    parity under them in a stax deck, and the pieces of its confirmed win lines). They don't fit the generic
+    ramp/draw/removal roles and their win-rate numbers come from small samples, so they are never suggested
+    as cuts unless they break the owner's combo rule."""
+    keep = {k for k in (keep or set()) if k not in combo_pieces}
     rx = theme_regex(theme)
     rc = stats["role_counts"]
     surplus = {k for k in ("ramp", "draw", "removal", "wipe") if rc[k] > BENCH[k][1] + 1}
@@ -435,6 +441,8 @@ def suggest_cuts(resolved: dict, stats: dict, sim: dict | None, theme: str, comb
     useful = {"ramp", "draw", "removal", "wipe", "counter", "tutor", "protection", "recursion", "wincon", "tokens"}
     for e in resolved["entries"]:
         c = e["card"]
+        if (c.get("front") or c["name"]) in keep or c["name"] in keep:
+            continue
         f = classify(c)
         if e["commander"] or f["is_land"] or c.get("flex_land"):
             continue            # spell/land cards double as land drops, so they are not judged as spells

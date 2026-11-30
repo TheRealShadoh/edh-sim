@@ -342,6 +342,18 @@ def _verify(scan: dict, res: dict) -> dict:
     return {"removed": removed, "statements": len(items)}
 
 
+def core_cards(deck_id: str) -> set[str]:
+    """Cards the scan found the deck's plan to rest on: never offered as cuts."""
+    s = load(deck_id) or {}
+    pk = s.get("packages") or {}
+    out = set()
+    if pk.get("is_stax"):
+        out |= set(pk.get("lock_pieces") or []) | set(pk.get("parity_breakers") or [])
+    for l in (s.get("confirmed_win_lines") or []) + (s.get("win_lines") or []):
+        out |= set(l.get("cards") or [])
+    return out
+
+
 def primer_text(deck_id: str) -> str:
     """The part of a scan a pilot should read before playing."""
     s = load(deck_id)

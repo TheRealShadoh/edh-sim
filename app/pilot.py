@@ -387,7 +387,10 @@ REVIEW_SYS = (
     "cards involved; skip any lesson that is generic advice. Use empty lists when there is nothing worth saying. "
     "Lessons are read by the pilot before every future game, so a wrong one does lasting harm: describe what a card does only from "
     "the rules text given under 'Card texts'; never write a lesson that contradicts the owner's strategy or tells the pilot to delay "
-    "the deck's commander or main engine; one lost game is not proof a play was wrong. If unsure, write no lesson."
+    "the deck's commander or main engine; one lost game is not proof a play was wrong. If unsure, write no lesson. "
+    "Begin the summary by naming the main cause of the result, one of: deck construction, opening hand, sequencing, target choice, "
+    "combat, locking itself out, a combo it had but did not carry out, an engine limit, or simply being outplayed. Cards that lock "
+    "the table or break parity under a lock are doing their job even when they are not ramp, draw, removal or a finisher: do not call them useless."
 )
 
 
@@ -445,6 +448,9 @@ def review_game(replay: dict, deck: dict, strategy: str, decisions: list[dict] |
         primer = _primer(deck.get("id", ""))
         if primer:
             parts.insert(2, "Primer for this deck:\n" + primer)
+        pins = [l.strip() for l in (read_notes(deck.get("id", "")).get("deck") or "").splitlines() if "[keep]" in l]
+        if pins:
+            parts.insert(2, "Settled lessons from the deck's owner (these are true: never contradict them and don't repeat them):\n" + "\n".join(pins[:40]))
     except Exception:
         pass
     if decisions:

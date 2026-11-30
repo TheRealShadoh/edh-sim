@@ -23,6 +23,14 @@ def _run(run_id: str) -> dict | None:
         return None
 
 
+def _core(deck_id: str) -> set[str]:
+    try:
+        from . import scan
+        return scan.core_cards(deck_id)
+    except Exception:
+        return set()
+
+
 MIN_REAL = 20      # below this many games in a tier, the pooled view steps down to the next tier
 BASIS = {"pilot": "AI-piloted games", "real": "AI-piloted and Forge games", "all": "games on every engine"}
 
@@ -107,7 +115,7 @@ def pooled(deck_id: str, res: dict | None = None, st: dict | None = None, base: 
     for v in combos.get("violations") or []:
         for n in v.get("cards", []):
             pieces.setdefault(n, "part of an infinite combo that breaks your rule: " + " + ".join(v["cards"]))
-    cuts = analysis.suggest_cuts(res, st, sim, theme, pieces)
+    cuts = analysis.suggest_cuts(res, st, sim, theme, pieces, keep=_core(deck_id))
     protected = {r["name"] for r in plan.get("cards") or []}
     cuts = [c for c in cuts if c["name"] not in protected or c["name"] in pieces]
     try:
@@ -245,7 +253,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
         if not latest:      # never run as the tested deck: read the list itself
             try:
                 latest = {"run": None, "insights": analysis.insights(st, None),
-                          "cuts": analysis.suggest_cuts(res, st, None, deck.get("theme", ""), {}), "adds": [], "combos": None, "plan": None}
+                          "cuts": analysis.suggest_cuts(res, st, None, deck.get("theme", ""), {}, keep=_core(deck["id"])), "adds": [], "combos": None, "plan": None}
             except Exception:
                 latest = None
     replays.sort(key=lambda x: (-(x.get("created") or 0), x.get("n", 0)))
