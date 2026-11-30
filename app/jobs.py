@@ -586,7 +586,8 @@ def _execute(run: dict):
         if run["_pilot_sessions"]:
             ss = run["_pilot_sessions"]
             calls = sum(s["calls"] for s in ss)
-            pilot_report = {"decisions": calls, "overrides": sum(s["overrides"] for s in ss), "fallbacks": sum(s["fallbacks"] for s in ss),
+            pilot_report = {"decisions": calls, "from_table": sum(s.get("from_table", 0) for s in ss),
+                            "overrides": sum(s["overrides"] for s in ss), "fallbacks": sum(s["fallbacks"] for s in ss),
                             "avg_seconds": round(sum(s["secs"] for s in ss) / calls, 1) if calls else None,
                             "model": config.load_settings()["ai_model"], "notes": pilot.read_notes(hero_deck["id"])}
         plan_report = None

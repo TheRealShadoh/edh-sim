@@ -23,6 +23,14 @@ def _run(run_id: str) -> dict | None:
         return None
 
 
+def _learned(deck_id: str, deck: dict | None) -> dict | None:
+    try:
+        from . import policy
+        return policy.summary(deck_id, ((deck or {}).get("strategy") or "").strip())
+    except Exception:
+        return None
+
+
 def _core(deck_id: str) -> set[str]:
     try:
         from . import scan
@@ -167,7 +175,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
     hist: dict[str, int] = {}
     run_rows, mistakes = [], []
     replays, reviews, latest = [], [], None
-    pil = {"decisions": 0, "overrides": 0, "fallbacks": 0, "secs": 0.0, "model": "", "runs": 0}
+    pil = {"decisions": 0, "overrides": 0, "fallbacks": 0, "from_table": 0, "secs": 0.0, "model": "", "runs": 0}
     newest = 0
     for run_id in base["hero_run_ids"]:        # recommendations come from the newest run that tested this deck, whatever the filter
         r = _run(run_id)
@@ -219,7 +227,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
                 P = rep.get("pilot")
                 if P and "pilot" in engines:
                     pil["runs"] += 1; pil["model"] = pil["model"] or P.get("model", "")
-                    for k in ("decisions", "overrides", "fallbacks"):
+                    for k in ("decisions", "overrides", "fallbacks", "from_table"):
                         pil[k] += P.get(k) or 0
                     pil["secs"] += (P.get("avg_seconds") or 0) * (P.get("decisions") or 0)
                 for v in rep.get("reviews") or []:
@@ -299,6 +307,7 @@ def compile_deck(deck_id: str, which: str = "real", role: str = "all", _pooled: 
         "turn_hist": dict(sorted(hist.items(), key=lambda t: int(t[0]))),
         "stats": st, "latest": latest, "replays": replays[:60], "reviews": reviews[:40],
         "pilot": ({"model": pil["model"], "runs": pil["runs"], "decisions": pil["decisions"], "overrides": pil["overrides"], "fallbacks": pil["fallbacks"],
+                   "from_table": pil["from_table"], "learned": _learned(deck_id, deck),
                    "avg_seconds": round(pil["secs"] / pil["decisions"], 1) if pil["decisions"] else None} if pil["runs"] else None),
         "mistakes": sorted(mistakes, key=lambda m: -(m.get("created") or 0))[:20],
     }

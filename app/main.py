@@ -324,6 +324,23 @@ def lessons_removed(deck: str):
     return {"removed": agent.removed_lessons(deck)}
 
 
+@app.get("/api/policy")
+def policy_get(deck: str):
+    from . import policy
+    d = decks.get_deck(deck)
+    if not d:
+        raise HTTPException(404, "No such deck.")
+    return policy.summary(deck, (d.get("strategy") or "").strip())
+
+
+@app.delete("/api/policy")
+def policy_forget(deck: str):
+    """Throw away what the pilot has learned to answer without asking for this deck."""
+    from . import policy
+    policy.forget(deck)
+    return {"ok": True}
+
+
 @app.post("/api/lessons/restore")
 def lessons_restore(body: dict = Body(...)):
     d = decks.get_deck(body.get("deck") or "")

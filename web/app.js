@@ -906,7 +906,7 @@ function renderReport(r) {
     pilot: () => { const P = R.pilot; return `<div class="card"><h2>AI pilot <span class="mute small">${esc(P.model)}</span></h2>
         <div class="kpis"><div class="kpi"><b>${P.decisions}</b><span>decisions asked</span></div><div class="kpi"><b>${P.overrides}</b><span>times it chose differently from Forge's AI</span></div>
         <div class="kpi"><b>${P.fallbacks}</b><span>times the model failed and Forge's AI decided</span></div><div class="kpi"><b>${P.avg_seconds ?? "–"} s</b><span>average per decision</span></div></div>
-        <p class="mute small" style="margin-top:.7rem">The pilot chose mulligans and which spell or ability to play in its own main phases. Forge's AI handled land drops, targets, payments, combat and responses.</p>
+        <p class="mute small" style="margin-top:.7rem">The pilot decides mulligans, plays in any phase, single targets, sacrifices, attacks, blocks and loops; Forge's AI proposes first, and handles land drops and payments.</p>
         ${(R.opp_pilots || []).length ? `<p class="small">Your other decks at the table were AI-piloted too, each from its own strategy and lessons: ${R.opp_pilots.map(o => `${esc(o.deck)} (${o.decisions} decisions, ${o.overrides} against Forge's AI)`).join("; ")}.</p>` : ""}</div>
       <div class="grid g2" style="margin-top:1rem"><div class="card"><h2>This deck's lessons</h2><p class="mute small">The "Lessons learned" section of the deck's agent file. The pilot reads these before every game. Edit freely.</p><textarea id="nDeck" style="min-height:260px">${esc(P.notes.deck || "")}</textarea><div class="row" style="margin-top:.5rem"><button class="sm" id="saveNDeck">Save</button></div></div>
       <div class="card"><h2>General pilot notes (soul.md)</h2><p class="mute small">Lessons that apply to every deck.</p><textarea id="nSoul" style="min-height:260px">${esc(P.notes.soul || "")}</textarea><div class="row" style="margin-top:.5rem"><button class="sm" id="saveNSoul">Save</button></div></div></div>`; },
@@ -1020,14 +1020,25 @@ views.all = async id => {
         ${(v.lessons_deck || []).length || (v.lessons_general || []).length ? "<h3>Lessons</h3><ul class='small'>" + (v.lessons_deck || []).concat(v.lessons_general || []).map(x => `<li>${esc(x)}</li>`).join("") + "</ul>" : ""}`}</div>`).join(""),
     pilot: () => { const P = d.pilot; return `<div class="card"><h2>AI pilot <span class="mute small">${esc(P.model)}</span></h2>
         <div class="kpis"><div class="kpi"><b>${P.runs}</b><span>AI-pilot runs</span></div><div class="kpi"><b>${P.decisions}</b><span>decisions asked</span></div><div class="kpi"><b>${P.overrides}</b><span>times it chose differently from Forge's AI</span></div>
-        <div class="kpi"><b>${P.fallbacks}</b><span>times the model failed and Forge's AI decided</span></div><div class="kpi"><b>${P.avg_seconds ?? "–"} s</b><span>average per decision</span></div></div>
-        <p class="mute small" style="margin-top:.7rem">The pilot chose mulligans and which spell or ability to play in its own main phases. Forge's AI handled land drops, targets, payments, combat and responses.</p></div>
+        <div class="kpi"><b>${P.fallbacks}</b><span>times the model failed and Forge's AI decided</span></div><div class="kpi"><b>${P.avg_seconds ?? "–"} s</b><span>average per decision</span></div>
+        <div class="kpi"><b>${(P.from_table || 0).toLocaleString()}</b><span>answered from what it has learned, without asking</span></div></div>
+        <p class="mute small" style="margin-top:.7rem">The pilot decides mulligans, plays in any phase, single targets, sacrifices, attacks, blocks and loops; Forge's AI proposes first, and handles land drops and payments.</p></div>
+      ${P.learned ? `<div class="card" style="margin-top:1rem"><h2>Learned answers</h2>
+        ${P.learned.on ? `<p class="small">When the model has answered the exact same situation the same way ${P.learned.min_repeats} times, later games reuse that answer instead of asking. Anything new still goes to the model.</p>
+        <div class="kpis"><div class="kpi"><b>${P.learned.situations.toLocaleString()}</b><span>situations seen</span></div><div class="kpi"><b>${P.learned.ready.toLocaleString()}</b><span>now answered without asking</span></div>
+          <div class="kpi"><b>${P.learned.hits.toLocaleString()}</b><span>decisions answered that way</span></div><div class="kpi"><b>${P.learned.asks.toLocaleString()}</b><span>decisions put to the model</span></div>
+          <div class="kpi"><b>${P.learned.audits ? pct(P.learned.audit_agree / P.learned.audits, 0) : "–"}</b><span>spot checks where the model agreed (${P.learned.audits})</span></div></div>
+        <p class="mute small" style="margin-top:.6rem">A situation is the same only if the phase, your hand, board and mana, every opponent's board, the stack and the options all match. The table starts again whenever this deck's list or strategy changes. One answer in twenty is still put to the model as a spot check.</p>
+        <button class="sm ghost danger" id="forgetPol">Forget learned answers</button>` : `<p class="small mute">Switched off in Settings.</p>`}</div>` : ""}
       <div class="card" style="margin-top:1rem"><h2>This deck's lessons</h2><p class="mute small">The pilot reads these before every game. Edit them on the <a href="#deck=${encodeURIComponent(id)}">deck page</a>.</p><div class="md small">${md((d.agent && d.agent.lessons) || "Nothing yet.")}</div></div>`; },
     ai: () => `<div class="card"><h2>AI analysis ${L.ai_model ? `<span class="mute small">${esc(L.ai_model)}</span>` : ""}</h2>${aiNote}${L.ai ? `<div class="md">${md(L.ai)}</div>` : `<div class="note err">The AI call failed: ${esc(L.ai_error)}</div>`}</div>`,
   };
   const refreshIgn = async () => { d.ignored = (await api("/api/ignored?deck=" + encodeURIComponent(id))).ignored; show(); };
   const show = () => { $("#aBody").innerHTML = tabs[cur]() + (cur === "recs" ? ignoredBlock(d.ignored) : ""); bindOdds();
-    if (cur === "recs") { decorateRecs($("#aBody"), id, d.ignored, refreshIgn); bindIgnored($("#aBody"), id, refreshIgn); } };
+    if (cur === "recs") { decorateRecs($("#aBody"), id, d.ignored, refreshIgn); bindIgnored($("#aBody"), id, refreshIgn); }
+    if (cur === "pilot" && $("#forgetPol")) $("#forgetPol").onclick = async () => {
+      if (!confirm("Forget every learned answer for this deck? The pilot will ask the model about everything again.")) return;
+      await api("/api/policy?deck=" + encodeURIComponent(id), { method: "DELETE" }); toast("Forgotten."); route(); }; };
   $("#aTabs").onclick = e => { if (e.target.dataset.t) { stopReplay(); cur = S.cTab = e.target.dataset.t; $$("#aTabs button").forEach(x => x.classList.toggle("on", x === e.target)); show(); } };
   const markRp = (run, n) => $$("#rpList button").forEach(x => x.classList.toggle("on", x.dataset.run === run && +x.dataset.rp === n));
   $("#aBody").onclick = async e => {
@@ -1240,6 +1251,9 @@ views.settings = async () => {
     <div class="card"><h2>Deck strategies and themes</h2><div id="fillBox"><p class="mute">Checking…</p></div></div>
     <div class="card"><h2>Lessons per deck</h2><p class="small mute">How many lessons each deck keeps from its game reviews. The AI pilot reads all of them before every decision. Past about 15% over this number, the linked AI merges duplicates and trims back down to it.</p>
       <div class="row"><input id="lKeep" type="number" min="5" max="400" value="${s.lessons_keep || 100}" style="width:8rem"><button class="primary" id="saveL">Save</button></div></div>
+    <div class="card" style="margin-top:1rem"><h2>Learned answers</h2>
+      <p class="small mute">The AI pilot reuses its own answer, without asking the model again, once it has given the same answer to the exact same situation this many times. Higher is more cautious; 0 always asks.</p>
+      <div class="row"><input id="polMin" type="number" min="0" max="50" value="${s.policy_min ?? 3}" style="width:8rem"><button class="primary" id="savePol">Save</button></div></div>
     <div class="card"><h2>AI analyst</h2><p class="mute small">Any OpenAI-compatible chat endpoint works: Grok, Ollama, vLLM, LM Studio, OpenRouter. The AI reads the simulation data and writes the analysis; it doesn't play the games.</p>
       <label>Preset</label><select id="preset"><option value="">Custom</option><option value="grok">xAI Grok (cloud)</option><option value="ollama">Ollama (local)</option><option value="vllm">vLLM (local)</option><option value="lmstudio">LM Studio (local)</option><option value="openrouter">OpenRouter (cloud)</option><option value="openai">OpenAI (cloud)</option></select>
       <label>Base URL</label><input id="aiUrl" value="${esc(s.ai_base_url)}" placeholder="https://api.x.ai/v1">
@@ -1283,6 +1297,7 @@ views.settings = async () => {
   };
   $("#listModels").onclick = async () => { await save(); try { const r = await api("/api/settings/models"); $("#modelList").innerHTML = r.models.map(x => `<option value="${esc(x)}">`).join(""); $("#aiMsg").textContent = "Models: " + r.models.join(", "); } catch (e) { $("#aiMsg").textContent = "Couldn't list models: " + e.message; } };
   $("#saveF").onclick = async () => { await api("/api/settings", { method: "PUT", body: { forge_dir: $("#fDir").value.trim(), forge_heap_mb: +$("#fHeap").value, forge_game_timeout: +$("#fTime").value } }); toast("Saved."); route(); };
+  if ($("#savePol")) $("#savePol").onclick = async () => { await api("/api/settings", { method: "PUT", body: { policy_min: Math.max(0, +$("#polMin").value || 0) } }); toast("Saved."); route(); };
   if ($("#saveL")) $("#saveL").onclick = async () => { await api("/api/settings", { method: "PUT", body: { lessons_keep: +$("#lKeep").value || 100 } }); toast("Saved."); route(); };
 };
 

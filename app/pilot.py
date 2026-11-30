@@ -15,7 +15,7 @@ import threading
 import time
 from pathlib import Path
 
-from . import agent, cards, config, llm
+from . import agent, cards, config, llm, policy
 
 PILOT_DIR = config.DATA_DIR / "pilot"
 DECK_NOTES = PILOT_DIR / "decks"
@@ -178,14 +178,17 @@ def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, 
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
          "face": face_rule(deck), "rules_only": rules_only, "primer": _primer(deck["id"]), "table": table or {},
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
-         "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0}
+         "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0, "from_table": 0,
+         "pol_ver": None if rules_only else policy.version(deck["id"], strategy)}
     with _lock:
         SESSIONS[session_id] = s
     return s
 
 
 def close_session(session_id: str):
-    SESSIONS.pop(session_id, None)
+    s = SESSIONS.pop(session_id, None)
+    if s:
+        policy.flush(s["deck_id"])
 
 
 def _card_text(name: str) -> str:
@@ -272,7 +275,38 @@ def _state_text(d: dict, s: dict | None = None) -> str:
             f"Your board (non-land): {', '.join(me['board'][:24]) or 'empty'}.\nYour hand:\n{hand}\nOpponents:\n{opp}" + _plans_text(d, s))
 
 
-def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
+def _ask(s: dict, user: str, max_tokens: int = 160, learn: tuple | None = None) -> dict | None:
+    """Answer one decision. `learn` = (signature, encode, decode): with it, a situation the model has already answered the
+    same way several times is answered from the deck's learned table, and every model answer is recorded there."""
+    s["_src"] = "pilot"
+    tabled = None
+    if learn and s.get("pol_ver"):
+        sig, enc, dec = learn
+        try:
+            sem, audit = policy.lookup(s["deck_id"], s["pol_ver"], sig)
+            ans = dec(sem) if sem is not None else None
+        except Exception:
+            sem, ans, audit = None, None, False
+        if ans is not None:
+            if not audit:
+                s["from_table"] += 1
+                s["_src"] = "table"
+                return ans
+            tabled = (sem, ans)                  # an audit: ask the model too and see whether the table still agrees
+    out = _ask_model(s, user, max_tokens)
+    if learn and s.get("pol_ver") and out is not None:
+        try:
+            policy.learn(s["deck_id"], s["pol_ver"], learn[0], learn[1](out), audit_of=tabled[0] if tabled else None)
+        except Exception:
+            pass
+    if out is None and tabled:
+        s["from_table"] += 1
+        s["_src"] = "table"
+        return tabled[1]
+    return out
+
+
+def _ask_model(s: dict, user: str, max_tokens: int = 160) -> dict | None:
     t = time.time()
     try:
         raw = llm.chat([{"role": "system", "content": _system(s)}, {"role": "user", "content": user}],
@@ -298,6 +332,77 @@ def _ask(s: dict, user: str, max_tokens: int = 160) -> dict | None:
         return None
 
 
+WHY_TABLE = "(answered from what this deck has learned)"
+
+
+def _pairs_codec(left: list[str], right: list[str], field: str):
+    """Encode/decode an attack or block plan as pairs of labels, so it survives a different listing order."""
+    def enc(ans):
+        plan = ans.get(field)
+        if not isinstance(plan, dict):
+            return "ai"
+        out = []
+        for k, v in plan.items():
+            if str(k).strip().isdigit() and str(v).strip().lstrip("-").isdigit() and 0 <= int(k) < len(left) and 0 <= int(v) < len(right):
+                out.append([left[int(k)], right[int(v)]])
+        return sorted(out)
+
+    def dec(sem):
+        if sem == "ai":
+            return {field: "ai", "why": WHY_TABLE}
+        used, plan = set(), {}
+        for a, b in sem:
+            i = next((i for i, x in enumerate(left) if x == a and i not in used), None)
+            j = next((j for j, x in enumerate(right) if x == b), None)
+            if i is None or j is None:
+                return None
+            used.add(i)
+            plan[str(i)] = j
+        return {field: plan, "why": WHY_TABLE}
+    return enc, dec
+
+
+def _choice_codec(allowed: tuple[str, ...]):
+    enc = lambda ans: next((a for a in allowed if str(ans.get("choice", "")).lower().startswith(a[:4])), None)
+    dec = lambda sem: {"choice": sem, "why": WHY_TABLE} if sem in allowed else None
+    return enc, dec
+
+
+def _play_codec(opts: list[dict]):
+    key = lambda o: [o["card"], o["kind"], (o.get("text") or "")[:160]]
+
+    def enc(ans):
+        if isinstance(ans.get("loop"), list) and ans["loop"]:
+            return None                                   # loops are always put to the model
+        c = str(ans.get("choice", "")).strip().lower()
+        if c.startswith("pass"):
+            return {"pass": 1}
+        o = next((o for o in opts if c.lstrip("-").isdigit() and o["i"] == int(c)), None)
+        if o is None or o["kind"] == "loop":
+            return None
+        t, k = str(ans.get("target", "")).strip(), str(ans.get("sacrifice", "")).strip()
+        return {"o": key(o), "tg": o["targets"][int(t)] if o.get("targets") and t.isdigit() and int(t) < len(o["targets"]) else None,
+                "sc": o["sacrifice"][int(k)] if o.get("sacrifice") and k.isdigit() and int(k) < len(o["sacrifice"]) else None}
+
+    def dec(sem):
+        if sem.get("pass"):
+            return {"choice": "pass", "why": WHY_TABLE}
+        o = next((o for o in opts if key(o) == sem["o"]), None)
+        if o is None:
+            return None
+        out = {"choice": o["i"], "why": WHY_TABLE}
+        if sem.get("tg") is not None:
+            if sem["tg"] not in (o.get("targets") or []):
+                return None
+            out["target"] = o["targets"].index(sem["tg"])
+        if sem.get("sc") is not None:
+            if sem["sc"] not in (o.get("sacrifice") or []):
+                return None
+            out["sacrifice"] = o["sacrifice"].index(sem["sc"])
+        return out
+    return enc, dec
+
+
 def _side(s: dict, d: dict, kind: str, log: list) -> str:
     """Attacks, blocks and trigger targets: the engine's AI has chosen; the pilot keeps or changes it."""
     if s.get("rules_only"):
@@ -310,7 +415,9 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
         user = (_state_text(d, s) + f"\n\nA triggered ability of {_card_text(d['card'])} needs a target ({d.get('text', '')[:160]}).\nLegal targets: "
                 + "; ".join(f"[{k}] {t}" for k, t in enumerate(tg)) + (f"\nThe engine's AI would pick [{ai}]." if ai >= 0 else "")
                 + '\nReply with JSON only: {"target": <target number>, "why": "<reason in at most 8 words>"}')
-        ans = _ask(s, user)
+        enc = lambda a: tg[int(str(a.get("target", "")).strip())] if str(a.get("target", "")).strip().isdigit() and int(str(a.get("target", "")).strip()) < len(tg) else None
+        dec = lambda sem: {"target": tg.index(sem), "why": WHY_TABLE} if sem in tg else None
+        ans = _ask(s, user, learn=(policy.signature("target", d, [d["card"], d.get("text", "")[:120], sorted(tg), tg[ai] if 0 <= ai < len(tg) else None]), enc, dec))
         t = str((ans or {}).get("target", "")).strip()
         ok = t.isdigit() and int(t) < len(tg)
         engine = tg[ai] if 0 <= ai < len(tg) else "(none)"
@@ -328,7 +435,8 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
                 + "\nKeep back creatures you need for mana or blocking unless the attack is worth it. Creatures you leave out do not attack."
                 + '\nReply with JSON only: {"attacks": {"<creature number>": <number of who it attacks>}, "why": "<reason in at most 8 words>"} '
                   'or {"attacks": "ai"} to keep the engine\'s attack, or {"attacks": {}} for no attack.')
-        ans = _ask(s, user, max_tokens=260)
+        enc, dec = _pairs_codec([a["card"] for a in atk], defs, "attacks")
+        ans = _ask(s, user, max_tokens=260, learn=(policy.signature("attack", d, [sorted([a["card"], defs[a["ai"]] if 0 <= a["ai"] < len(defs) else None] for a in atk), defs]), enc, dec))
         engine = ", ".join(f"{a['card']} -> {defs[a['ai']]}" for a in atk if 0 <= a["ai"] < len(defs)) or "(no attack)"
         plan = (ans or {}).get("attacks")
         if not isinstance(plan, dict):
@@ -349,7 +457,9 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
             + "\nDo not throw away creatures your plan needs (mana creatures, combo pieces) unless the damage would kill you or lose the game."
             + '\nReply with JSON only: {"blocks": {"<your creature number>": <attacker number it blocks>}, "why": "<reason in at most 8 words>"} '
               'or {"blocks": "ai"} to keep the engine\'s blocks, or {"blocks": {}} for no blocks.')
-    ans = _ask(s, user, max_tokens=260)
+    enc, dec = _pairs_codec([b["card"] for b in bl], [a["card"] for a in atk], "blocks")
+    ans = _ask(s, user, max_tokens=260, learn=(policy.signature("block", d, [sorted(a["card"] for a in atk),
+                                               sorted([b["card"], atk[b["ai"]]["card"] if 0 <= b["ai"] < len(atk) else None] for b in bl)]), enc, dec))
     engine = ", ".join(f"{b['card']} blocks {atk[b['ai']]['card']}" for b in bl if 0 <= b["ai"] < len(atk)) or "(no blocks)"
     plan = (ans or {}).get("blocks")
     if not isinstance(plan, dict):
@@ -366,6 +476,21 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
 
 
 def decide(d: dict) -> str:
+    """Called by the Forge pilot hook; see _decide. A decision answered from the learned table is logged as such."""
+    s = SESSIONS.get(d.get("session", ""))
+    if not s:
+        return "ai"
+    s["_src"] = ""
+    log = s["games"].get(int(d.get("game", s.get("game", 0)) or 0))
+    n = len(log) if log is not None else 0
+    out = _decide(d)
+    log = s["games"].get(int(d.get("game", s.get("game", 0)) or 0))
+    if s.get("_src") == "table" and log is not None and len(log) > n:
+        log[-1]["by"] = "table"
+    return out
+
+
+def _decide(d: dict) -> str:
     """Called by the Forge pilot hook. Returns plain text: an option number, 'pass', 'keep', 'mull' or 'ai'."""
     s = SESSIONS.get(d.get("session", ""))
     if not s:
@@ -386,7 +511,7 @@ def decide(d: dict) -> str:
                 f"Other land cards in your hand: {d.get('other_lands_in_hand', 0)}. If you hold it, "
                 + ("another land from your hand is played instead." if d.get("other_lands_in_hand") else "you make no land drop from this card this turn.")
                 + '\nReply with JSON only: {"choice": "land" or "hold", "why": "<reason in at most 8 words>"}')
-        ans = _ask(s, user)
+        ans = _ask(s, user, learn=(policy.signature("land", d, [d["card"], d.get("spell_side"), d.get("other_lands_in_hand", 0)]), *_choice_codec(("land", "hold"))))
         choice = str((ans or {}).get("choice", "")).lower()
         out = "hold" if choice.startswith("hold") else "land"
         as_land, as_spell = f"{d['card']} (as a land)", f"{d.get('spell_side')} (keep for the spell)"
@@ -412,7 +537,7 @@ def decide(d: dict) -> str:
         user = (f"Opening hand decision ({size} cards; a mulligan draws a new 7 and puts {d.get('cards_to_return', 0) + 1} on the bottom).\n"
                 "Hand:\n" + "\n".join("  - " + _card_text(n) for n in me["hand"]) +
                 '\nReply with JSON only: {"choice": "keep" or "mulligan", "why": "<reason in at most 8 words>"}')
-        ans = _ask(s, user)
+        ans = _ask(s, user, learn=(policy.signature("mulligan", {"me": {"hand": me["hand"]}}, [d.get("cards_to_return", 0)]), *_choice_codec(("keep", "mulligan"))))
         ai = "keep" if d.get("ai_keep") else "mull"
         choice = str((ans or {}).get("choice", "")).lower()
         out = "keep" if choice.startswith("keep") else "mull" if choice.startswith("mull") else ai
@@ -451,7 +576,9 @@ def decide(d: dict) -> str:
         if d.get("active") and (d["active"] != "you" or not str(d.get("phase", "")).upper().startswith("MAIN")):
             hint += " This is not your main phase: pass unless acting now really matters."
         user = _state_text(d, s) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
-        ans = _ask(s, user)
+        sig = policy.signature("play", d, [sorted([o["card"], o["kind"], (o.get("text") or "")[:160], bool(o["ai_would"]), o.get("targets"), o.get("sacrifice"),
+                                                    o.get("ai_target", -1)] for o in opts), next(([o["card"], o["kind"]] for o in opts if o["i"] == ai_pick), None)])
+        ans = _ask(s, user, learn=(sig, *_play_codec(opts)))
         out, why = "ai", ""
         target_txt, reply = "", ""
         if ans is not None and isinstance(ans.get("loop"), list) and ans["loop"]:

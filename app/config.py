@@ -28,6 +28,7 @@ DEFAULT_SETTINGS = {
     "forge_game_timeout": int(os.environ.get("FORGE_GAME_TIMEOUT", "300")),
     "pilot_game_timeout": int(os.environ.get("PILOT_GAME_TIMEOUT", "5400")),
     "lessons_keep": int(os.environ.get("LESSONS_KEEP", "100")),      # lessons kept per deck
+    "policy_min": int(os.environ.get("POLICY_MIN", "3")),            # identical answers before the pilot reuses one without asking (0 = never)
 }
 
 
