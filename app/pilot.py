@@ -466,6 +466,35 @@ def _search(s: dict, d: dict, log: list) -> str:
     t = str((ans or {}).get("take", "")).strip()
     ok = t.isdigit() and int(t) < len(names)
     engine = names[ai] if 0 <= ai < len(names) else "(nothing)"
+    # the combo arithmetic is not left to the model: a search takes the one missing piece, or the finisher once a loop is on the battlefield,
+    # and a forced discard never throws a combo piece or finisher away while something else can go
+    me_ = d.get("me") or {}
+    board_ = {re.sub(r" [0-9-]+/[0-9-]+.*$| \(tapped\)$", "", x) for x in me_.get("board") or []}
+    held_ = board_ | set(me_.get("hand") or []) | set(me_.get("command") or [])
+    lines_all, sinks_ = s.get("lines") or [], s.get("sinks") or []
+    rule = None
+    if taking:
+        if any(all(c in board_ for c in l) for l in lines_all) and not any(c in held_ for c in sinks_) and "battlefield" not in dst:
+            rule = next((c for c in sinks_ if c in names), None)
+        if rule is None:
+            best = None
+            for l in lines_all:
+                miss = [c for c in l if c not in held_]
+                if len(miss) == 1 and miss[0] in names:
+                    score = sum(1 for c in l if c in board_)
+                    if best is None or score > best[0]:
+                        best = (score, miss[0])
+            rule = best[1] if best else None
+        if rule is not None and not (ok and names[int(t)] == rule):
+            t, ok = str(names.index(rule)), True
+            ans = {"why": "rule: the piece that completes or wins the combo"}
+    else:
+        prot = {c for l in lines_all for c in l} | set(sinks_)
+        if ok and names[int(t)] in prot:
+            free = [i for i, n in enumerate(names) if n not in prot]
+            if free:
+                t = str(ai if ai in free else free[0])
+                ans = {"why": "rule: never give up a combo piece"}
     if ok and int(t) != ai:
         s["overrides"] += 1
     log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
