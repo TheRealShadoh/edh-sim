@@ -88,5 +88,59 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to maximize anthem value.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana only when necessary; let them benefit from the Queen's anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 artifact tokens to draw cards efficiently.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Swiftfoot Boots on Urza, Prince of Kroog early for protection and anthem boost.",
+  "why": "failed the rules check: Boots give no anthem boost, only hexproof and haste.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators before any anthem effect to give bodies for The Borg Queen's boost",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Skullclamp only after a token exists; otherwise you lose a turn",
+  "why": "failed the rules check: card doesn't cause turn loss; equip timing not in rules",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let Auton Soldier remain un\u2011copied; always copy a strong creature to maximize its effect.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Borg Scout Sphere's draw ability before any Station activation to keep card advantage.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap artifact creatures only when necessary; keep them on board for the Queen's +2/+2 anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

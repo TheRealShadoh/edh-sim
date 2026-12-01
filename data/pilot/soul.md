@@ -6,15 +6,17 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the commander’s stated strategy before considering any generic “good stuff” plays.
-- Ramp and draw early; aim for five mana sources by turn 3 and spend mana each turn.
-- Attack each turn with untapped creatures; use vigilance, trample, or counters when safe, then plan future engine actions.
-- Use early removal (e.g., Damnation) to eliminate dangerous threats promptly.
-- Prioritize cheap lock pieces; if combo isn’t ready, focus on ramp, draw, and token creation.
-- Resolve untap triggers first, selecting the most useful source for your plan.
-- Play a land each turn; use dual lands and search to fix colors, then cast spells.
-- Create tokens and sacrifice only when needed; have a sacrifice outlet before token creation.
-- Equip Swiftfoot Boots for hexproof and haste; gear other items after casting non‑creature spells.
-- Prioritize card draw when the board is safe to avoid falling behind.
-- Tap opponent’s creatures only to prevent lethal or critical actions.
-- Distribute Lathiel’s counters immediately after gaining life to maximize token synergy.
+- Early ramp: secure five mana sources by turn 3, using fast mana (Sol Ring, signets) and card draw.
+- Follow the deck owner's strategy; ignore generic “good stuff” unless it aligns with that plan.
+- Early removal: eliminate dangerous threats while preserving ramp progress and mana.
+- Track land colors and mana rocks; ensure required colors are present to avoid early‑game crippling.
+- Use untap and pre‑combat effects before casting spells or attacking to preserve momentum.
+- Attack each turn with vigilance, trample, menace, or Bident of Thassa; prioritize token generators.
+- Buff tokens and activate sacrifice outlets in the same turn; generate extra resources before combat.
+- Use token generators before drawing cards; sacrifice non‑essential tokens, keep life‑gain tokens safe.
+- Use lands that cycle only when excess mana is available, preserving mana for other actions.
+- Generate combat triggers before attacking, then draw cards after triggers resolve.
+- Tap all mana sources before casting spells to avoid shortages.
+- Scry when possible to avoid drawing useless cards.
+- Untap engines must be established before any lock that restricts untapping.
+- Always cast your ramp spells before any lock that limits land untap.

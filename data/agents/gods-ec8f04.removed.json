@@ -106,5 +106,47 @@
   "why": "failed the rules check: Thassa lacks tap/untap ability.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy Monolith untap ability for infinite mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika as soon as you have engine mana to grant vigilance to all legendaries.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Mana Vault or Monolith by turn 2 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth only to copy untap abilities, never as a mana source.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika, God of the Tree early to grant vigilance and mana abilities to all legendary creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana accelerator (Mana Vault, Grim Monolith) on turn 1 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy a monolith's untap ability for infinite colorless mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

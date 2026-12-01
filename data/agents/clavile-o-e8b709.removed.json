@@ -16,5 +16,131 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never sacrifice your own token\u2011generating artifact; keep Glass\u2011Cast Heart on the field for Blood tokens.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1 to secure early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief as soon as you have a vampire to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Bartolom\u00e9 del Presidio or Viscera Seer early to trigger persist and generate extra counters.",
+  "why": "failed the rules check: Cards lack persist; lesson misstates abilities",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never trade away early mana rocks; they are essential for early token generation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early; it doubles counter gains on vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Path of Ancestry scry when casting a vampire to improve card quality.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief as soon as a vampire is on the battlefield to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Heirloom Blade on a vampire early to benefit from its +3/+1 boost.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1 to secure early ramp and token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Indulgent Aristocrat's sacrifice before any equipment activation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay playing a mana rock; early ramp fuels the token engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief as soon as a vampire is on the battlefield.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Welcoming Vampire before any other creature to trigger its draw on low\u2011power entries.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never sacrifice Dusk Legion Sergeant; use its persist ability to boost other vampires.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief only after a vampire is on the battlefield; otherwise you waste the equipment.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never trade early mana rocks; they are essential for ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before combat to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1 to secure early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice tokens before attacks to maximize +1/+1 counter engines.",
+  "why": "failed the rules check: Sacrifice gives indestructible, not +1/+1 counters.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early; it doubles counter gains on vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

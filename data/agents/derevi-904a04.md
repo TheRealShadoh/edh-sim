@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-A Derevi‑driven prison that builds asymmetric locks and deterministic mana engines, then wins with Walking Ballista or Finale of Devastation.
+A Derevi‑led asymmetric prison that builds massive mana, locks opponents with Stasis or Orbs, then wins via Walking Ballista or Finale of Devastation.
 - Win cards: Walking Ballista, Finale of Devastation, Grand Abolisher, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Derevi, Empyrial Tactician, Seedborn Muse, Stasis, Winter Orb, Static Orb, Nature's Will, Wilderness Reclamation, Sol Ring, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Arcane Signet, Lotus Petal, Mox Amber, The Queen of Dale, Archon of Emeria
+- Key pieces: Derevi, Empyrial Tactician, Seedborn Muse, Wilderness Reclamation, Winter Orb, Static Orb, Stasis, Wizard's Staff, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Arcane Signet, Mox Amber, Lotus Petal, The Queen of Dale, Archon of Emeria
 
 _Read from the strategy by the linked AI on 2026-12-01._
 
@@ -100,7 +100,7 @@ _Read from the strategy by the linked AI on 2026-12-01._
 
 ## Track record
 
-- Runs: 3 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 15 games (7%)
+- Runs: 4 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 19 games (5%)
 
-_Updated 2026-12-01 13:29._
+_Updated 2026-12-01 16:35._

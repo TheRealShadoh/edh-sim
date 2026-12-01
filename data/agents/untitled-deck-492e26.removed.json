@@ -100,5 +100,41 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always play a land each turn; missing a land slows ramp and endangers early Lathiel.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Sanctify early to gain life and mana before using life\u2011gain creatures.",
+  "why": "failed the rules check: Lesson claims mana gain, which Sanctify doesn't provide",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay Rampant Growth; early land acceleration is vital for Lathiel's turn\u20113 plan.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Inscription of Abundance before any opponent attack to gain life and counters safely.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast a creature that can be removed; use its utility option first.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Lathiel's end\u2011step counter distribution only after gaining life.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

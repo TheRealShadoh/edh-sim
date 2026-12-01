@@ -130,16 +130,24 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Gift of Paradise early; its land becomes a 2‑mana source and grants life.
 - Place counters before drawing; more counters mean more future draws from Armorcraft Judge and Stocking the Pantry.
 - Use early ramp spells (Rampant Growth, Arcane Signet) before casting Lathiel to secure mana.
+- Use Duskshell Crawler on a creature you will keep, not on a creature you attack immediately.
+- Remember Lathiel's end‑step distribution works best after you gain life; prioritize life‑gain sources.
+- Cast Armorcraft Judge after Lathiel's end‑step to maximize draw from counters.
+- Apply Fangs of Kalonia before combat to boost damage and counter spread.
+- Adapt Evolution Witness before combat to start the counter engine.
+- Use Scavenging Ooze’s ability on a creature card, not on lands or non‑creature cards.
+- Play token generators before re‑casting Lathiel to maximize counter distribution.
+- Play lands before casting spells that provide life or draw.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 22 as an opponent
+- Runs: 5 as the tested deck, 20 as an opponent
 - Fast model: 8019 wins in 100000 games (8%)
 - Forge engine: 13 wins in 80 games (16%)
-- AI pilot: 20 wins in 99 games (20%)
-- Most impactful cards (real games): Inscription of Abundance (+17 pts), Behemoth Sledge (+15 pts), Gwaihir, Greatest of the Eagles (+14 pts), Pledge of Unity (+14 pts), Love Song of Night and Day (+14 pts)
-- Worst cards (real games): Ruin-Lurker Bat (-22 pts), Arcane Signet (-16 pts), Fumigate (-18 pts), Griffin Aerie (-14 pts), Virulent Emissary (-13 pts)
+- AI pilot: 16 wins in 89 games (18%)
+- Most impactful cards (real games): Inscription of Abundance (+18 pts), Gwaihir, Greatest of the Eagles (+15 pts), Camaraderie (+14 pts), Behemoth Sledge (+12 pts), Sunscorch Regent (+12 pts)
+- Worst cards (real games): Ruin-Lurker Bat (-22 pts), Arcane Signet (-16 pts), Griffin Aerie (-14 pts), Virulent Emissary (-15 pts), Fumigate (-15 pts)
 - Most impactful cards (fast model): Nykthos Paragon (+13 pts), Camaraderie (+11 pts), Duskshell Crawler (+7 pts), Evolution Witness (+7 pts), Gwaihir, Greatest of the Eagles (+5 pts)
 - Worst cards (fast model): Fumigate (-3 pts), White Auracite (-2 pts), Together Forever (-2 pts), Requisition Raid (-2 pts), Inspiring Call (-3 pts)
 
-_Updated 2026-12-01 13:29._
+_Updated 2026-12-01 15:52._

@@ -24,42 +24,24 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Bard the Bowman gives +1/+1 counters only on the second draw each turn; ensure a token generator is on the battlefield.
 - Use Intangible Virtue after Bard is on the battlefield to benefit from doubled tokens.
 - Use Bard the Bowman's second‑draw trigger to place counters on a token creature, not on a human token.
-- Cast The Arkenstone only after you have a solid token base.
 - Equip Wizard's Staff to Dáin for prowess and early combat boost.
 - Cast Kinbinding only after a large number of tokens entered that turn for maximum X.
 - Equip Orcrist on a Human token for treasure and trample
-- Use Troop of Ponies for land ramp before casting spells that cost mana.
 - Use Nadir Kraken early to draw cards and generate Tentacle tokens as part of the engine.
-- Play Bard, King of Dale on turn 2 after a mana rock.
 - Use early token generators (e.g., The Mountain‑king's Return) before drawing cards.
-- Activate Kinbinding only after you have created tokens this turn.
 - Cast token generators before the commander to start the draw engine.
-- Play Bard early to double token creation and draw cards.
-- Use Horn of Gondor before equipping to generate engine tokens.
-- Cast Gleaming Splendor early to create Treasure tokens from opponent draws.
 - Cast token generators only after you have a mana rock on the table.
-- Use Thrór's Map only after you have a mana rock; it accelerates the engine safely.
 - Play Bard early to double token creation and boost draw.
-- Use Knowledge Is Power for extra draws when you have tokens.
 - Play Bard, King of Dale early to activate the double‑draw engine.
-- Use token‑creating spells, not land‑search cards, to build the token base.
 - Use Talisman of Progress only after a token source is on the battlefield.
-- Cast Smothering Tithe before any draw‑triggered creatures to maximize Treasure generation.
 - Play Rangers of Ithilien early for board control, not Patient Instructor.
-- Create tokens before Bard, King of Dale to let it double them.
 - Use an anthem before Kinbinding to maximize token power.
-- Use Smothering Tithe early to create Treasures for Bard’s mana engine.
 - Use Bard, King of Dale only after you have at least one token on the battlefield.
-- Cast Kinbinding only when you have a solid token base; otherwise it wastes a turn.
 - Play token generators by turn 2 to double Bard's draw engine.
-- Use Gleaming Splendor early; its treasure creation fuels the engine.
 - Use The Arkenstone only when you control several tokens to gain its boost.
-- Cast Smothering Tithe after you have a token engine to avoid wasted draws.
 - Play Rangers of Ithilien early to gain control and protect your tokens.
-- Cast Bard's Company before turn 6 to jump‑start the token engine.
 - Use Knowledge Is Power before drawing extra cards to maximize its X value.
 - Play Sol Ring early; it provides essential mana for token and anthem spells.
 - Cast Kinbinding only after a large token influx to maximize the +X/+X bonus.
@@ -136,16 +118,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Troop of Ponies to fetch lands, then immediately play a token generator.
 - Activate Horn of Gondor as soon as possible to seed the token engine.
 - Play Bard's Company before the commander to maximize token‑based draw and anthem effects.
+- Use Rangers of Ithilien's ETB effect for control, not as an attacker.
+- Cast Smothering Tithe early to fuel the Treasure draw engine.
+- Play Intangible Virtue as soon as you have any token source.
+- Cast Kinbinding before combat to boost token power.
+- Play Horn of Gondor early to generate Human Soldier tokens for Bard's double token creation.
+- Use Sol Ring immediately for early ramp.
+- Cast Fíli the Pathfinder before combat to maximize token creation.
+- Play Castle Ardenvale early to generate a token and enable anthem effects.
+- Use Lake-town's activation on a token generator, not on Bard, to keep mana flexible.
+- cast Battle Screech as soon as you have mana to create tokens
+- use Commander's Sphere sacrifice for draw when safe
 
 ## Track record
 
 - Runs: 4 as the tested deck, 11 as an opponent
 - Fast model: 9293 wins in 40000 games (23%)
 - Forge engine: 14 wins in 120 games (12%)
-- AI pilot: 5 wins in 49 games (10%)
-- Most impactful cards (real games): Burglar's Plot (+42 pts), Battle Screech (+21 pts), The Mountain-king's Return (+21 pts), Horn of Gondor (+15 pts), War of the Last Alliance (+13 pts)
-- Worst cards (real games): Celebrate the Mountain-king (-15 pts), Bard the Bowman (-10 pts), Knowledge Is Power (-12 pts), Welcoming Vampire (-8 pts), Enchanted River's Grasp (-7 pts)
+- AI pilot: 6 wins in 49 games (12%)
+- Most impactful cards (real games): Burglar's Plot (+42 pts), Horn of Gondor (+16 pts), The Mountain-king's Return (+20 pts), Battle Screech (+18 pts), Smothering Tithe (+13 pts)
+- Worst cards (real games): Celebrate the Mountain-king (-16 pts), Knowledge Is Power (-13 pts), Bard the Bowman (-8 pts), Welcoming Vampire (-8 pts), Enchanted River's Grasp (-8 pts)
 - Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
 - Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-12-01 02:41._
+_Updated 2026-12-01 14:26._

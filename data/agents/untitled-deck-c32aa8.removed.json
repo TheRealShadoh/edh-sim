@@ -82,5 +82,65 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Attack with Temmet every combat to use its draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet early; its attack trigger fuels both card draw and Zombie growth.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Lord of the Accursed before combat to give zombies menace.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet early; its attack trigger provides essential draw\u2011discard and zombie buffs.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Combine God\u2011Eternal Oketra with other zombie token generators to flood the board quickly.",
+  "why": "failed the rules check: Cannot verify Oketra text; unsure about engine.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet early; its attack trigger fuels the draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Temtem before any attack to enable the draw\u2011discard engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Keep at least one Zombie on the battlefield to fuel Temtem's +1/+1 trigger.",
+  "why": "failed the rules check: Temtem's trigger not in provided text",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Temmet early to enable the draw\u2011discard engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Temmet\u2019s attack trigger each combat and discard a Zombie to boost all Zombies.",
+  "why": "failed the rules check: Boost comes from draw, not discarding",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

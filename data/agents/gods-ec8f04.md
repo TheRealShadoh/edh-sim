@@ -126,16 +126,24 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Rings of Brighthearth before using the engine to protect it.
 - Cast a mana accelerator (Mana Vault, Grim Monolith, Basalt Monolith) by turn 2 to start the engine.
 - Use Gilded Lotus only when a mana engine is active; otherwise, it wastes resources.
+- Play Grim Monolith or Mana Vault early to start the engine as planned.
+- Cast Esika only after the engine is online to maximize its legendary boost.
+- Play Mana Vault or a similar accelerator on turn 1 to start the engine.
+- Cast Esika early; her vigilance lets you attack while still tapping for mana.
+- Use Rings of Brighthearth to copy a mana‑producing artifact’s untap ability.
+- Activate Basalt Monolith each turn; tap for mana then pay the untap cost.
+- Enchant a land with Glittering Frost and only tap it for mana to gain the extra mana.
+- Cast Esika as soon as you have green mana; it gives vigilance and mana ability to all legendary creatures.
 
 ## Track record
 
-- Runs: 47 as the tested deck, 101 as an opponent
+- Runs: 47 as the tested deck, 100 as an opponent
 - Fast model: 7468 wins in 60000 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 88 wins in 702 games (13%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Thraximundar (+10 pts)
-- Worst cards (real games): Mana Vault (-14 pts), Artifact Mutation (-13 pts), The Ringhart Crest (-16 pts), Glittering Frost (-12 pts), Path to the World Tree (-12 pts)
+- AI pilot: 89 wins in 697 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Thraximundar (+11 pts)
+- Worst cards (real games): Mana Vault (-14 pts), Glittering Frost (-12 pts), Path to the World Tree (-13 pts), Artifact Mutation (-13 pts), The Ringhart Crest (-16 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+21 pts), Hansk, Slayer Zealot (+11 pts), The Scarab God (+9 pts), Tymna the Weaver (+9 pts), Gregor, Shrewd Magistrate (+8 pts)
 - Worst cards (fast model): Rings of Brighthearth (-6 pts), Damnation (-9 pts), Plasm Capture (-7 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
 
-_Updated 2026-12-01 13:29._
+_Updated 2026-12-01 15:52._

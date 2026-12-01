@@ -34,5 +34,71 @@
   "why": "failed the rules check: Hanged Executioner isn't a sacrifice outlet.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Marneus Calgar by turn 3 to maximize token\u2011draw synergy.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Intangible Virtue, Kinbinding, and Knowledge Is Power before combat to boost tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Intangible Virtue gives +1/+1 to all your creatures; cast before combat.",
+  "why": "failed the rules check: Only buffs tokens, not all creatures.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Intangible Virtue before any token creation to maximize the +1/+1 buff.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Intangible Virtue before any combat to boost your attackers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token generators before using Marneus Calgar to maximize draw triggers.",
+  "why": "failed the rules check: Incorrect; tokens must enter after Marneus to trigger draws.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice tokens to Hardened Tactician for card draw when hand is low.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice tokens only when you need cards; keep enough tokens for pressure.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Buff tokens with Intangible Virtue, Kinbinding, or Knowledge Is Power before combat.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Create tokens before casting Marneus Calgar to trigger his draw ability.",
+  "why": "failed the rules check: Creates tokens before casting won\u2019t trigger Marneus\u2019s token-draw ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always cast Intangible Virtue, Kinbinding, or Knowledge Is Power before combat.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

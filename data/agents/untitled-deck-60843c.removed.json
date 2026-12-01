@@ -22,5 +22,29 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard, King of Dale by turn\u202f2 to start the draw\u2011engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast a mana rock early; without it you cannot afford token spells.",
+  "why": "failed the rules check: No specific card text provided to verify mana rock.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use your tokens to block when opponent attacks with multiple creatures.",
+  "why": "failed the rules check: Doesn't reference a specific card",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "play Bard, King of Dale early to enable token doubling",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

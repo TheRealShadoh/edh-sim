@@ -26,31 +26,15 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 - Play Champion of Dusan before Goreclaw to preserve mana for the commander.
 - Use Predatory Rampage only when a 4+ power creature is ready to attack.
-- Cast a 4+ power creature before Goreclaw to benefit from its discount.
-- Use Gift of the Viper only on creatures you will attack.
-- Play Cultivate early; it provides land and a card, essential for the discount on Goreclaw.
-- Play Goreclaw by turn three; its discount makes it cheap and essential early.
 - Cast Roiling Regrowth early to accelerate land count
-- Use Audacity or Trash the Town early to boost a 4‑power creature before attacking.
 - Cast Harvest Season before any creature spells to secure land advantage.
 - Play Goreclaw early; its discount makes it cheap and enables 4+ power creatures quickly.
-- Target Trash the Town on a creature and pay extra costs for trample or counters to maximize value.
 - Play a 4‑power creature before Goreclaw to activate its discount.
 - Play a 4‑power creature before Goreclaw to let the discount apply to the bigger threat.
-- Use Utopia Sprawl on a Forest to gain extra mana each turn.
-- Play Baxter Building early to gain extra mana each turn.
-- Use Cultivate or Search for Tomorrow before big threats to hit land count quickly.
 - Cast Predatory Rampage only when you have multiple creatures to maximize its boost.
-- Activate Baxter Building for mana before casting big spells like Quakestrider Ceratops.
 - Play Loyal Guardian early; its Lieutenant ability adds counters to all your creatures.
-- Cast Quakestrider Ceratops after securing land‑drop enablers.
 - Play Sol Ring immediately to fund early ramp.
-- Cast Gaea's Anthem before any creature to boost early threats.
-- Use Trash the Town on a creature before it attacks to add trample.
-- Play Overwhelming Instinct after you have three attacking creatures, not as a pre‑combat spell.
-- Cast Audacity on Goreclaw or Ghalta before combat to maximize damage.
 - Use Gaea's Anthem before casting high‑cost threats to boost their power.
-- Cast Gaea's Anthem early; it buffs all creatures without extra cost.
 - Use Suspicious Bookcase to make a creature unblockable before attacking.
 - Overwhelming Instinct only works when three or more creatures attack.
 - Harvest Season requires tapped creatures; cast only after you have them.
@@ -63,7 +47,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Elfsworn Giant's landfall token creation, not as a ramp substitute.
 - Equip Lavaspur Boots on a creature that will attack for extra damage.
 - Equip Lavaspur Boots before combat to maximize damage.
-- Use Savage Land Dinosaur's land‑cycling to fetch a basic land early.
 - Play Explore before any large creature to maximize land gain.
 - Cast Kodama's Reach early to hit the turn‑three land goal.
 - Cast Overwhelming Instinct after you have three attackers.
@@ -133,16 +116,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use land‑cycling on Savage Land Dinosaur; it fetches a basic land safely.
 - Cast Gaea's Anthem after a 4+ power creature is on board for maximum effect.
 - Play Bonds of Mortality only when you need a card; prioritize creature‑adding spells.
+- Use Utopia Sprawl or Baxter Building early to accelerate land drops.
+- Play Harvest Season only when you need extra lands or have tapped creatures.
+- Equip Swiftfoot Boots on a creature that will attack that turn.
+- Play Harvest Season before turn 6 to stay ahead on mana.
+- Cast Goreclaw by turn 5 to follow the deck's early aggression plan.
+- Use Harvest Season early to gain extra lands and stay ahead on mana.
+- Play Utopia Sprawl on a Forest to generate additional mana for ramp spells.
+- Activate Bonds of Mortality promptly for card draw and to keep the hand stocked.
+- Use Champion of Dusan only after you have a creature to target and enough mana for the activation cost.
+- Cast Ancient Imperiosaur before attacking to maximize damage output.
+- Use Audacity on trample creatures to add +2/+0 and trample.
 
 ## Track record
 
 - Runs: 3 as the tested deck, 14 as an opponent
 - Fast model: 8357 wins in 120000 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 8 wins in 40 games (20%)
-- Most impactful cards (real games): Bramble Wurm (+22 pts), Giant Ankheg (+12 pts), Ambush Wolf (+9 pts), Blanchwood Armor (+8 pts), Harmonize (+9 pts)
-- Worst cards (real games): Dawn's Light Archer (-18 pts), Lavaspur Boots (-13 pts), Snakeskin Veil (-13 pts), Earth's Mightiest Heroes (-13 pts), Harvest Season (-13 pts)
+- AI pilot: 10 wins in 40 games (25%)
+- Most impactful cards (real games): Bramble Wurm (+23 pts), Giant Ankheg (+11 pts), Tajuru Pathwarden (+10 pts), Harmonize (+10 pts), Ambush Wolf (+8 pts)
+- Worst cards (real games): Dawn's Light Archer (-19 pts), Lavaspur Boots (-14 pts), Elemental Bond (-14 pts), Earth's Mightiest Heroes (-15 pts), Harvest Season (-11 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-01 04:20._
+_Updated 2026-12-01 15:52._
