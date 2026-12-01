@@ -125,6 +125,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Equip early: put Behemoth Sledge on a creature before casting Lathiel.
 - Counter stacking: let Nykthos Paragon distribute counters after each life gain.
 - Cast Evolution Witness earlier to maximize its counter and draw benefits.
+- Use Thickest in the Thicket only on your own creatures that can use counters.
+- Play Nyx‑Fleece Ram aggressively; its lifelink and life gain trigger Lathiel.
+- Cast Dawn of Hope early; its token creation can provide early board presence.
+- Use Requisition Raid’s +1/+1 counter mode to boost your creatures before combat.
+- Equip Lathiel with Behemoth Sledge as soon as possible for trample and lifelink.
+- Use Gift of Paradise early on a land you will not sacrifice.
+- Target the largest possible creature with Thickest in the Thicket to maximize counters.
+- Play Dawn of Hope early to create life‑gain tokens for Lathiel's counter distribution.
+- Use Together Forever before combat; it places counters that boost your attackers.
+- Cast Fangs of Kalonia on a creature you control, then attack with a different creature to avoid over‑exposing a large target.
+- Evolution Witness's Adapt ability should be used early to seed counters for Lathiel.
+- Thickest in the Thicket only provides counters equal to the creature's power; wait for a stronger target.
+- Use Field-Tested Frying Pan on a low‑power creature to avoid wasting its food token.
 
 ## Track record
 

@@ -88,5 +88,95 @@
   "why": "failed the rules check: Smothering Tithe triggers on opponent draws, unrelated to token generators.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Intangible Virtue only after you have a solid token base.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana rock early; it fuels Bard's token engine and early draws.",
+  "why": "failed the rules check: Unnamed card; cannot verify its effect",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token generators (e.g., Battle Screech) as soon as you have a mana rock.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "use Bard early to double token creation and draw cards",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a land that produces blue before casting Thr\u00f3r's Map.",
+  "why": "failed the rules check: Map costs generic mana, no blue required.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard, King of Dale by turn\u202f2 to enable the double\u2011draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard early to enable token doubling.",
+  "why": "failed the rules check: Bard text missing",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Horn only once per turn; extra tokens waste resources.",
+  "why": "failed the rules check: Horn text missing",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token generators (e.g., Battle Screech, Bard's Company) before any combat.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana rock before any creature to secure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Kinbinding before any token creation to maximize anthem effects.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard by turn\u202f2 to activate its draw and token\u2011doubling abilities early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana rock by turn\u202f2 to jump\u2011start token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi's tap/untap ability to create mana, not just untap lands.",
+  "why": "failed the rules check: No provided rules text for Derevi; cannot verify ability",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Intangible Virtue should be played after you have a respectable token count, not early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

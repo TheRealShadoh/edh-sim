@@ -64,5 +64,65 @@
   "why": "failed the rules check: Free entry claim not in card text; unclear accuracy.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Utopia Sprawl provides extra mana; enchant a Forest and never let it leave play.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Ambush Wolf early to gain a creature and ramp without sacrificing lands.",
+  "why": "failed the rules check: Ambush Wolf exiles cards; no creature or mana gain.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Utopia Sprawl adds mana; always tap it before casting expensive spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Champion of Dusan cannot be exiled; use its ability to grant counters before combat.",
+  "why": "failed the rules check: Incorrect; card can be exiled as cost.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Overwhelming Instinct only when you can attack with three or more creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always apply Blanchwood Armor before combat to boost your creatures.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Audacity on a creature you will attack; it gives +2/+0 and trample.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Plant Beans for early ramp; it was never cast.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Enchant Forests with Utopia Sprawl before any combat.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Overwhelming Instinct only when you can attack with three or more creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

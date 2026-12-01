@@ -147,16 +147,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast The Immortal Sun early; its cost reduction and draw bonus help reach the Queen faster
 - Play Locutus of Borg early to generate lifelink tokens while waiting for the queen.
 - Use Wayfarer's Bauble to fetch basic lands and keep mana fixing.
+- Play The Borg Queen early (round 6) to give +2/+2 to all artifact creatures.
+- Use Basalt Monolith's untap ability to generate extra mana before casting the queen.
+- Play The Borg Queen early; without her the anthem and assimilation are unavailable.
+- Use Shuri's copy ability to duplicate mana artifacts for faster ramp.
+- Cast Forsaken Monument before building a sizable board to benefit from its anthem and mana boost.
+- Use Springleaf Drum with artifact creatures to generate extra mana for casting spells.
+- Tap Ambulatory Reactor for its mana before it leaves the battlefield.
+- Cast The Borg Queen early to activate anthem and assimilation.
+- Tap Basalt Monolith each turn for continuous mana acceleration.
+- Use Swiftfoot Boots on Etherium Sculptor only for protection, not to enable extra mana.
+- Keep metalcraft active; with three artifacts Dispatch can exile opponents' creatures.
 
 ## Track record
 
 - Runs: 49 as the tested deck, 91 as an opponent
 - Fast model: 1524 wins in 2000 games (76%)
 - Forge engine: 31 wins in 80 games (39%)
-- AI pilot: 252 wins in 682 games (37%)
-- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+30 pts), Cyberdrive Awakener (+29 pts), Death Is Irrelevant (+28 pts), Organic Extinction (+28 pts)
-- Worst cards (real games): Swiftfoot Boots (-13 pts), Stoic Rebuttal (-15 pts), Skullclamp (-10 pts), Toxic Deluge (-12 pts), Everflowing Chalice (-9 pts)
+- AI pilot: 254 wins in 682 games (37%)
+- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+29 pts), Cyberdrive Awakener (+29 pts), Death Is Irrelevant (+27 pts), Organic Extinction (+28 pts)
+- Worst cards (real games): Swiftfoot Boots (-13 pts), Stoic Rebuttal (-15 pts), Skullclamp (-10 pts), Toxic Deluge (-11 pts), Everflowing Chalice (-9 pts)
 - Most impactful cards (fast model): The Borg Queen (+67 pts), Type-03 Borg Vessel (+13 pts), Simulacrum Synthesizer (+12 pts), Conquest Mission (+11 pts), Jurati, Cordial Queen (+10 pts)
 - Worst cards (fast model): Toxic Deluge (-14 pts), Organic Extinction (-18 pts), Borg Scout Sphere (-6 pts), Stoic Rebuttal (-6 pts), Bitter Triumph (-5 pts)
 
-_Updated 2026-12-01 14:26._
+_Updated 2026-12-01 20:21._

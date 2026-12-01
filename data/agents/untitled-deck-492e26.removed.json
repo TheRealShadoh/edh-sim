@@ -160,5 +160,17 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let Lathiel slip past turn 3; early casting is required.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never bounce Lathiel; it is the engine for distributing counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

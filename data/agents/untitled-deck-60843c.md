@@ -26,61 +26,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 - Use Intangible Virtue after Bard is on the battlefield to benefit from doubled tokens.
 - Use Bard the Bowman's second‑draw trigger to place counters on a token creature, not on a human token.
-- Equip Wizard's Staff to Dáin for prowess and early combat boost.
 - Cast Kinbinding only after a large number of tokens entered that turn for maximum X.
-- Equip Orcrist on a Human token for treasure and trample
-- Use Nadir Kraken early to draw cards and generate Tentacle tokens as part of the engine.
-- Use early token generators (e.g., The Mountain‑king's Return) before drawing cards.
-- Cast token generators before the commander to start the draw engine.
-- Cast token generators only after you have a mana rock on the table.
 - Play Bard early to double token creation and boost draw.
 - Play Bard, King of Dale early to activate the double‑draw engine.
-- Use Talisman of Progress only after a token source is on the battlefield.
 - Play Rangers of Ithilien early for board control, not Patient Instructor.
-- Use an anthem before Kinbinding to maximize token power.
-- Use Bard, King of Dale only after you have at least one token on the battlefield.
-- Play token generators by turn 2 to double Bard's draw engine.
 - Use The Arkenstone only when you control several tokens to gain its boost.
-- Play Rangers of Ithilien early to gain control and protect your tokens.
 - Use Knowledge Is Power before drawing extra cards to maximize its X value.
 - Play Sol Ring early; it provides essential mana for token and anthem spells.
-- Cast Kinbinding only after a large token influx to maximize the +X/+X bonus.
 - Use Horn of Gondor after you have a mana rock to avoid wasting activation.
-- Play Sol Ring on turn 2 to accelerate mana for early token generators.
-- Delay Intangible Virtue until you have a respectable token count to avoid wasted buffs.
-- Use Knowledge Is Power early to boost token creation and gain extra life.
 - Cast Gleaming Splendor early to create Treasures and boost mana.
-- Use Kinbinding only after many creatures entered that turn for maximum boost.
-- Play Arcane Signet before any non‑land spells to secure early mana.
-- Cast Bard as soon as possible; its double‑draw stops early token loss.
-- Use token generators before token‑boosting cards like Rosie Cotton.
-- Cast token‑spells like Battle Screech before Bard to benefit from token doubling
-- Create Humans before using Horn of Gondor’s activated ability.
 - Cast Kinbinding only when you can create creatures that turn.
-- Cast token generators as soon as you have a mana rock.
-- Use recruit effects (Patient Instructor) early to grow the token base.
 - Play Bard, King of Dale by turn 2 to start the draw engine.
 - Cast a mana rock (Arcane Signet, Talisman) early to accelerate token spells.
-- Use Intangible Virtue only after you have at least two tokens.
-- Cast token generators before any card that benefits from tokens.
-- Use draw spells before attacking to maximize card advantage.
 - Play Bard, King of Dale by turn 2 to enable token doubling.
-- Cast Intangible Virtue before combat to give tokens vigilance and a power boost.
 - Use Horn of Gondor early to create Human Soldier tokens for anthem effects.
 - Play Bard, King of Dale by turn 2 to double all token creation
-- Cast Smothering Tithe early, before any token generators, to increase treasure generation
 - Use Patient Instructor early for a token and card draw boost
-- cast Gleaming Splendor early to boost Treasure generation
-- use Stone by Sunlight only when no cheaper removal is available
 - Bard, King of Dale doubles token creation; cast after generating tokens.
 - Horn of Gondor creates Human Soldier tokens; use before Bard to maximize doubling.
-- Intangible Virtue is not in this deck; avoid searching for it.
 - Cast Knowledge Is Power before combat to boost token damage.
-- Use Troop of Ponies to fetch lands and accelerate early mana.
 - Play Bard early to activate its double‑token and draw triggers.
-- Cast token generators before anthem effects to avoid wasting them.
 - cast token generators before any anthem‑like effects (if added) to maximize their benefit
-- use Path of Ancestry’s scry when casting the commander
 - Play token generators by turn 2 to jump‑start the draw engine.
 - Cast War of the Last Alliance before any non‑creature spells to fetch Bard early.
 - Bard, King of Dale doubles token creation; prioritize playing it early.
@@ -137,16 +103,46 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Horn of Gondor token only when Bard is present.
 - Use Kinbinding only when the token count for the turn is high.
 - Cast Bilbo, Luckwearer early to draw cards before the board is full.
+- Get Bard, King of Dale onto the battlefield before casting token buffs.
+- Play a mana rock before casting Troop of Ponies to secure early ramp.
+- Generate tokens before casting Smothering Tithe to avoid wasted treasure potential.
+- Use anthem effects immediately once you have enough tokens to protect the engine.
+- Play Intangible Virtue early; it grants vigilance and +1/+1 to tokens.
+- Use Bard, King of Dale's double‑token ability to accelerate the draw engine.
+- play a mana rock early to enable token surge
+- cast Intangible Virtue before you have many tokens
+- Play Bard, King of Dale early to double token creation and enable the draw engine.
+- Use anthem effects like Kinbinding immediately after token generation for maximum boost.
+- Equip Wizard's Staff only when you can cast a non‑creature spell to trigger its prowess.
+- Delay Emrakul's Messenger until you have a draw source.
+- Use Nadir Kraken's draw trigger before attacking.
+- Cast token generators like Defenders of Humanity as soon as you have a mana rock.
+- Use Pippin’s activation only to protect valuable tokens, not to waste actions.
+- Play Bard, King of Dale early; his draw and token‑doubling are core to the deck.
+- Use Horn of Gondor's tap ability to multiply Human tokens once you have a few.
+- Cast Knowledge Is Power before combat; it boosts all your creatures for the turn.
+- Secure a mana rock (Arcane Signet) by turn 2.
+- Play Bard, King of Dale by turn 2 to activate its draw and token‑doubling abilities.
+- Use early mana rocks (Talisman of Progress, Sol Ring) to accelerate token spells.
+- Play Path of Ancestry immediately; it provides early mana and scry protection for commander creatures.
+- Cast Kíli the Resourceful only after you have a token source to equip, not as a first play.
+- Use Gleaming Splendor only after you have token generators to avoid wasting treasure creation.
+- Use The Arkenstone early to boost tokens and enable draw engine.
+- Activate Horn of Gondor immediately after it enters to create Human Soldier tokens for the engine.
+- Cast Defenders of Humanity early to generate Astartes Warrior tokens for anthem synergy.
+- Cast Intangible Virtue early; its vigilance prevents early board wipes.
+- Bard, King of Dale doubles token creation; ensure you have a token source before casting.
+- Use mana rocks like Arcane Signet before casting token generators to avoid mana stalls.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 11 as an opponent
+- Runs: 4 as the tested deck, 12 as an opponent
 - Fast model: 9293 wins in 40000 games (23%)
 - Forge engine: 14 wins in 120 games (12%)
-- AI pilot: 6 wins in 49 games (12%)
-- Most impactful cards (real games): Burglar's Plot (+42 pts), Battle Screech (+23 pts), The Mountain-king's Return (+18 pts), Eagle of the Great Shelf (+13 pts), Knowledge Pool (+18 pts)
-- Worst cards (real games): Celebrate the Mountain-king (-17 pts), Bard the Bowman (-8 pts), Enchanted River's Grasp (-8 pts), Welcoming Vampire (-8 pts), Saving Grasp (-8 pts)
+- AI pilot: 4 wins in 54 games (7%)
+- Most impactful cards (real games): Burglar's Plot (+43 pts), Battle Screech (+19 pts), Horn of Gondor (+13 pts), War of the Last Alliance (+13 pts), Knowledge Pool (+16 pts)
+- Worst cards (real games): Celebrate the Mountain-king (-15 pts), Knowledge Is Power (-12 pts), Bard the Bowman (-9 pts), Talisman of Progress (-8 pts), Saving Grasp (-9 pts)
 - Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
 - Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-12-01 19:07._
+_Updated 2026-12-01 21:52._

@@ -178,5 +178,59 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla Palani's {2},{T} each turn to create Eggs.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice Eggs to Ashnod's Altar for mana before they die.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Maskwood Nexus early so all Eggs become all creature types for easier sacrifice.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla's egg\u2011creation ability each turn it is untapped.",
+  "why": "failed the rules check: Redundant; already covered in settled lessons",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Create an Egg with Atla each turn it is untapped.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Urabrask the Hidden before sacrificing Eggs to give them haste.",
+  "why": "failed the rules check: Urabrask has no activatable ability",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never wait for an Egg before casting Atla; activate her early.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Ashnod's Altar as the primary sacrifice outlet for Eggs.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Maskwood Nexus early to make all Eggs useful creature types.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

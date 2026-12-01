@@ -1318,5 +1318,161 @@
   "why": "failed the rules check: already covered by settled lessons",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never untap a creature or land that hasn't been tapped; use Derevi triggers only after you tap something.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi's entry trigger to untap Sol Ring before any other spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never equip Wizard's Staff after Collector Ouphe is on the battlefield; equip before Ouphe.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Untap all possible permanents (lands, creatures, artifacts) before each attack to maximize Derevi triggers.",
+  "why": "failed the rules check: Derevi triggers after damage; untapping before attack not required.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Swift Reconfiguration only on non\u2011mana creatures; it removes their mana abilities.",
+  "why": "failed the rules check: Swift Reconfiguration doesn't remove mana abilities, only changes card types.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff on Derevi before any Collector Ouphe appears; the staff doubles all triggers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never waste Derevi triggers by untapping the same resource twice in one turn.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Untap mana creatures with Derevi triggers, never waste triggers on opponent's permanents unless needed.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never use Derevi's command\u2011zone ability; it saves mana and avoids unnecessary costs.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Grand Abolisher before any lock pieces to block opponent reactions.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Delay Winter Orb until you have enough mana engines; otherwise you fall behind.",
+  "why": "failed the rules check: Redundant with settled lesson about using Winter Orb only when ahead",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never waste Derevi triggers on opponent creatures when you can untap your own mana sources.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never untap your own land with Derevi; always tap opponent's resources.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap your own mana sources, not opponents'.",
+  "why": "failed the rules check: Redundant with settled lessons",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Wargate should target immediate mana creatures, not Birds of Paradise.",
+  "why": "failed the rules check: Wargate does not target, lesson misstates ability",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Static Orb only after you have secured enough mana to stay ahead.",
+  "why": "failed the rules check: Redundant with settled lessons",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff before playing Collector Ouphe; Ouphe disables staff activation.",
+  "why": "failed the rules check: Already covered by settled lesson; redundant.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Winter Orb only after you have sufficient untap engines like Seedborn Muse or Derevi.",
+  "why": "failed the rules check: Already covered by settled lesson; redundant.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never waste Derevi triggers on opponent resources; always untap your own mana sources.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff to Derevi before any opponent can lock artifacts.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Aven Mindcensor without preserving a mana creature for later use.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff before any situation that could remove Derevi.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi triggers on opponents' permanents to gain mana advantage.",
+  "why": "failed the rules check: Already covered by settled lesson on Derevi triggers.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Static Orb only after securing multiple untap engines.",
+  "why": "failed the rules check: Duplicate of settled lesson about Static Orb timing.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap your own mana sources before casting spells.",
+  "why": "failed the rules check: Redundant with settled lesson about untapping own mana sources.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Walking Ballista without a plan to use its mana for a finisher.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

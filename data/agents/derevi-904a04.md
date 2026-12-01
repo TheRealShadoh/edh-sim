@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-Derevi‑led asymmetric prison that builds unstoppable mana with green ramp and triggers, then wins quickly with Walking Ballista or Finale of Devastation.
-- Win cards: Walking Ballista, Finale of Devastation, Grand Abolisher, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Derevi, Empyrial Tactician, Birds of Paradise, Noble Hierarch, Wild Growth, Utopia Sprawl, Seedborn Muse, Winter Orb, Static Orb, Aven Mindcensor, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Archon of Emeria, Nature's Claim
+Derevi‑led asymmetric prison using mana‑creature engines and locks, then finish with Walking Ballista or Finale of Devastation.
+- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Winter Orb, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Seedborn Muse, Sol Ring, Utopia Sprawl, Wild Growth, Birds of Paradise, Sylvan Library, Rhystic Study, Aven Mindcensor, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Static Orb, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Root Maze, Sterling Grove, Swift Reconfiguration, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Archon of Emeria, Arcane Signet, Lotus Petal, Mox Amber
 
 _Read from the strategy by the linked AI on 2026-12-01._
 
@@ -101,6 +101,6 @@ _Read from the strategy by the linked AI on 2026-12-01._
 ## Track record
 
 - Runs: 3 as the tested deck, 0 as an opponent
-- AI pilot: 0 wins in 14 games (0%)
+- AI pilot: 0 wins in 15 games (0%)
 
-_Updated 2026-12-01 19:40._
+_Updated 2026-12-01 21:52._

@@ -142,5 +142,83 @@
   "why": "failed the rules check: Boost comes from draw, not discarding",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet early to enable the draw\u2011discard loop from the start.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use the draw\u2011discard loop each combat to boost all Zombies for the turn.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice Burnished Hart after fetching lands to gain extra mana for fast plays.",
+  "why": "failed the rules check: Sacrifice occurs before fetching lands; order is incorrect.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temtem early; its draw\u2011discard loop fuels the zombie swarm.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Amass from Gleaming Overseer only works when you already control Zombies.",
+  "why": "failed the rules check: Amass works without existing Zombies",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never forget to activate Lord of the Accursed's menace ability each turn.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet's attack every combat to trigger the draw\u2011discard loop and +1/+1 boost.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Amass with Gleaming Overseer only after you have a solid zombie base.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Cryptbreaker activation only after the draw\u2011discard loop, not to sacrifice tokens needed for boosts.",
+  "why": "failed the rules check: Cryptbreaker doesn't involve sacrificing tokens.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Temmet's attack trigger each combat; it fuels the draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet early; its attack trigger provides draws and boosts zombies.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Shire Terrace only for land search, never for mana generation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always discard a Zombie with Cryptbreaker to draw a card and fuel the loop",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

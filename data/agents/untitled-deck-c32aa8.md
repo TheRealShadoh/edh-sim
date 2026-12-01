@@ -25,25 +25,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Use discard outlets (Cryptbreaker, Undead Augur) to generate zombies each combat.
-- Pay Lazotep Chancellor's amass cost; it builds a powerful Zombie Army.
 - Use Cryptbreaker early for token generation and card draw.
-- Play signets and Sol Ring early to accelerate casting of Temmet and token generators.
 - Use Binding Mummy to tap opponent's big artifacts or creatures.
 - Sacrifice Shire Terrace only for mana fixing, not for token generation.
-- Accelerate mana early (Sol Ring, signets, Path of Ancestry) to cast Temmet by turn 2.
 - Play Undead Augur early; it adds a Zombie and gives life.
 - Attack with God‑Eternal Oketra before opponents can clear the board.
 - Cast Dreadhorde Invasion as soon as possible to start amassing zombies.
 - Never let Temmet stay in hand; cast it early to enable the draw‑discard loop.
-- Activate Dreadhorde Invasion each upkeep; it amasses Zombies regardless of board state.
 - Play Temmet early and attack with it to double draw triggers.
 - Use Cryptbreaker’s draw ability before casting big spells to keep the zombie engine alive.
-- Cast Binding Mummy early; its trigger adds extra artifacts to tap.
 - Play Dreadhorde Invasion before turn 5 to start amassing zombies early.
 - Play Temmet early; its attack trigger fuels the draw‑discard loop.
 - When Lazotep Chancellor triggers, always pay the cost to amass.
 - Delay Bontu's Monument until after casting a Zombie creature.
-- Use token makers before activating Temtem's attack to maximize Zombie count.
 - Cast amass cards (e.g., Gleaming Overseer) only after you have a few Zombies.
 - Attack with Temmet as soon as it enters to use its draw‑discard trigger.
 - Use Wayward Servant with Gravecrawler to set up the infinite Treasure loop.
@@ -54,21 +48,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Temmet's draw‑discard ability before combat to keep the loop active.
 - Temtem, Naktamun's Will must attack each combat to activate its draw‑discard engine.
 - Play Gravecrawler as soon as you control any Zombie to start the engine early.
-- Cast Orzhov Signet immediately; it provides essential mana for early Temtem and Zombie spells.
 - Play a signet or Sol Ring before any non‑mana spells to secure early acceleration.
 - When you have both Warren Soultrader and Gravecrawler, run the infinite Treasure loop immediately.
-- Cast Temmet early; its attack trigger fuels the zombie engine.
 - Use Temmet's attack each combat; draw‑discard gives +1/+1 to all zombies.
 - When you have Warren Soultrader and Gravecrawler, run the infinite Treasure loop before finishing.
 - Play Dimir Signet immediately; its mana accelerates Temmet and early token generators.
-- Cast God‑Eternal Oketra before turn 4 to create 4/4 Zombie tokens each time a creature is cast.
 - Play signets or other mana rocks before casting Temmet to ensure early acceleration.
 - Attack each combat with Temmet to trigger the draw‑discard loop and boost zombies.
 - Use Path of Ancestry's scry when casting Temmet to improve draws.
 - Play Zombie token generators early to build the army before Temmet arrives.
 - Attack with Temmet as soon as it hits the battlefield to trigger its boost.
 - Play Binding Mummy only to tap opponent artifacts, not to create advantage.
-- Use Temmet's attack trigger every combat to keep the engine active.
 - Attack with Temtem every combat to activate its draw‑discard engine.
 - Use Cryptbreaker early to generate zombie tokens and fuel the loop.
 - Amass with Gleaming Overseer only after establishing a zombie base.
@@ -76,7 +66,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Lazotep Chancellor's discard‑for‑payment option requires discarding a card before casting.
 - Always attack with Temtem; its draw‑discard loop fuels the zombie army.
 - Cast signets early; they enable Temtem and other spells on turn 1‑2.
-- Keep Dreadhorde Invasion active each turn for continual amass.
 - Temmet's attack must be used each combat to trigger the draw‑discard boost.
 - Lord of the Accursed's menace ability should be activated before any attack.
 - Cryptbreaker requires discarding a card; never activate it without a discard.
@@ -84,7 +73,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Temmet's attack every combat to trigger the draw‑discard loop.
 - Cast Temmet early to unlock the draw‑discard loop.
 - Use Temmet's attack trigger each combat for +1/+1 zombie buffs.
-- Amass with Lazotep Chancellor early to grow a Zombie Army.
 - Activate Cryptbreaker before combat to keep the draw‑discard loop alive.
 - Use Lazotep Chancellor’s discard ability to amass zombies whenever possible.
 - Prioritize early mana accelerators like Sol Ring and signets to cast Temtem by turn 2.
@@ -93,7 +81,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast a token‑making Zombie early to start the swarm.
 - Play signets or Sol Ring early to accelerate Temmet's arrival.
 - Cast amass effects (Dreadhorde Invasion) before combat to maximize early board growth.
-- Burnished Hart must fetch two lands; otherwise you waste a valuable ramp.
 - Cast Temmet early; its attack trigger provides draw‑discard and +1/+1 for all zombies.
 - Tap three zombies for Cryptbreaker’s draw; otherwise you waste a turn.
 - Play Dimir Signet as early as possible to accelerate Temmet's casting.
@@ -101,7 +88,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Wayward Servant early; its trigger drains opponents and fuels life gain.
 - Activate Lord of the Accursed before combat to give all zombies menace.
 - Use Temmet's draw‑discard loop each combat; discard a low‑cost Zombie like Cryptbreaker.
-- Cast amass effects (e.g., Eternal Skylord) early to grow a Zombie army.
 - Use Lazotep Chancellor's amass ability early; it adds counters to your Zombie Army.
 - When Warren Soultrader and Gravecrawler are both on board, run the infinite Treasure loop for unlimited mana.
 - Play Temmet before turn 3; early mana accelerators (Orzhov Signet, Sol Ring) are essential.
@@ -109,7 +95,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Death Baron only after you have a decent zombie army to benefit from its +1/+1 and deathtouch.
 - Target creatures with Damn, not tokens.
 - Play Temmet early to enable the draw‑discard loop from the start.
-- Prioritize amass effects like Gleaming Overseer to grow a Zombie Army early.
 - Play On Wings of Gold as soon as you have a zombie to benefit from its +1/+1 and flying.
 - Cast Temmet early; its attack trigger provides card draw and boosts all zombies each turn.
 - Discard after each attack to trigger Lazotep Chancellor's amass ability.
@@ -122,20 +107,36 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Corpse Knight's trigger causes opponent life loss when any other creature enters; cast it early each turn.
 - Path of Ancestry scry rule applies when mana is spent on a creature sharing a type with your commander.
 - Use Temtem's draw‑discard loop every combat to give all Zombies a temporary +1/+1 boost.
-- Use each combat to trigger Temmet's draw‑discard ability for +1/+1 boosts.
 - Amass effects (e.g., Dreadhorde Invasion) should be cast as soon as possible to grow the Zombie army.
 - Play Warren Soultrader early; combine with Gravecrawler for infinite Treasure loops.
 - Sacrifice Crowded Crypt to generate Zombie tokens after corpse counters accumulate.
+- Cast On Wings of Gold early to buff Zombies before combat.
+- Use Lazotep Chancellor’s amass before attacking to grow the army.
+- Activate Warren Soultrader only after a Treasure token exists.
+- Amass with Gleaming Overseer (and Eternal Skylord) early to grow the Zombie Army quickly.
+- Cast Temmet early to activate the draw‑discard engine as soon as possible.
+- Use Archfiend of Ifnir's discard trigger to weaken opponents and protect your Zombies.
+- Use Binding Mummy’s trigger to tap threats, not to attack.
+- Use Cryptbreaker’s three‑Zombie tap for draws as soon as you have enough Zombies.
+- Tap Crowded Crypt only after it has corpse counters; the token is safe and legal.
+- Cast signets and other mana accelerators before Temmet to ensure early casting.
+- When you draw a card, discard a low‑cost Zombie or token‑maker to keep the loop alive.
+- Play Sol Ring first; it lets you cast Temmet early.
+- Play Dimir Signet immediately; it provides the mana needed for Temmet.
+- Sacrifice tokens to Plague Belcher for extra damage before combat.
+- Cast Rot Hulk only after you have enough zombies to benefit from its mass resurrection.
+- Sacrifice Crowded Crypt for tokens when corpse counters are present
+- Attack with Temmet as soon as it enters the battlefield
 
 ## Track record
 
 - Runs: 4 as the tested deck, 10 as an opponent
 - Fast model: 32734 wins in 100000 games (33%)
 - Forge engine: 36 wins in 120 games (30%)
-- AI pilot: 8 wins in 29 games (28%)
-- Most impactful cards (real games): On Wings of Gold (+28 pts), Return (+31 pts), Grave Titan (+21 pts), Sen Triplets (+25 pts), Death Baron (+17 pts)
-- Worst cards (real games): Swift End (-19 pts), Commander's Sphere (-19 pts), Talisman of Hierarchy (-17 pts), Cryptbreaker (-13 pts), Undead Augur (-14 pts)
+- AI pilot: 10 wins in 30 games (33%)
+- Most impactful cards (real games): On Wings of Gold (+33 pts), Return (+33 pts), Grave Titan (+19 pts), Dark Ritual (+17 pts), Never (+24 pts)
+- Worst cards (real games): My Precious (-16 pts), Cryptbreaker (-14 pts), Swift End (-14 pts), Undead Augur (-14 pts), Burnished Hart (-14 pts)
 - Most impactful cards (fast model): The Scarab God (+20 pts), Grave Titan (+16 pts), Temmet, Naktamun's Will (+16 pts), Sen Triplets (+19 pts), Lord of the Void (+20 pts)
 - Worst cards (fast model): Liliana, Death's Majesty (-19 pts), Dusk // Dawn (-18 pts), Burnished Hart (-10 pts), Commander's Sphere (-7 pts), Gravecrawler (-6 pts)
 
-_Updated 2026-12-01 16:35._
+_Updated 2026-12-01 21:52._

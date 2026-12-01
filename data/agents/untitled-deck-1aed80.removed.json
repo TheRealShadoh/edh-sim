@@ -94,5 +94,47 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a vampire token generator by turn 2 to enable Edgar's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens from later vampire spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Legion Lieutenant to give +1/+1 to all vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Path of Ancestry scry prevents mana waste; always spend its mana on a vampire spell.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov from hand to trigger eminence.",
+  "why": "could not be checked: Expecting property name enclosed in double quotes: line 1 column 116 (char 115)",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token generator by turn 2 to start the swarm.",
+  "why": "could not be checked: Expecting property name enclosed in double quotes: line 1 column 116 (char 115)",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Captivating Vampire\u2019s tap ability only when control is needed.",
+  "why": "could not be checked: Expecting property name enclosed in double quotes: line 1 column 116 (char 115)",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]
