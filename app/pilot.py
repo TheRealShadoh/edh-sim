@@ -159,6 +159,34 @@ def _lines(deck_id: str) -> list[list[str]]:
         return []
 
 
+def _packs(deck_id: str) -> dict:
+    try:
+        from . import scan
+        pk = (scan.load(deck_id) or {}).get("packages") or {}
+        return {"locks": pk.get("lock_pieces") or [], "breakers": pk.get("parity_breakers") or []} if pk.get("is_stax") else {}
+    except Exception:
+        return {}
+
+
+def _lock_check(s: dict, d: dict, opts: list[dict]) -> str:
+    """For a stax deck: when a lock that stops permanents untapping is on offer, say which of its own breakers are out."""
+    pk = s.get("pk") or {}
+    if not pk:
+        return ""
+    hard = []
+    for o in opts:
+        if o["kind"] == "cast" and o["card"] in pk["locks"]:
+            found, _ = cards.lookup([o["card"]], allow_network=False)
+            if re.search(r"untap", (found.get(o["card"]) or {}).get("oracle") or "", re.I):
+                hard.append(o["card"])
+    if not hard:
+        return ""
+    board = [re.sub(r" [0-9-]+/[0-9-]+.*$| \(tapped\)$", "", b) for b in (d.get("me") or {}).get("board") or []]
+    out_ = [b for b in pk["breakers"] if b in board or b in ((d.get("me") or {}).get("command") or [])]
+    return ("\nLock check: " + ", ".join(sorted(set(hard))) + " would stop your own permanents untapping too. Your cards that keep you running under it, on the battlefield now: "
+            + (", ".join(out_) if out_ else "NONE, so casting it now locks you out as well; wait unless it stops an opponent winning") + ".")
+
+
 def _sinks(deck: dict) -> list[str]:
     """Cards in the list with X in their mana cost: where a mana loop's output can go."""
     try:
@@ -198,7 +226,7 @@ def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, 
     situation is known, and left to the engine's AI when it is not."""
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
-         "lines": _lines(deck["id"]), "sinks": _sinks(deck),
+         "lines": _lines(deck["id"]), "sinks": _sinks(deck), "pk": _packs(deck["id"]),
          "face": face_rule(deck), "rules_only": rules_only, "table_only": table_only, "primer": "" if table_only else _primer(deck["id"]), "table": table or {},
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0, "from_table": 0,
@@ -407,15 +435,32 @@ def _search(s: dict, d: dict, log: list) -> str:
     names = [c["name"] for c in ch]
     ai = d.get("ai", -1)
     show = "\n".join(f"  [{i}] {c['name']} {c.get('cost') or ''} ({c.get('type') or ''})" for i, c in enumerate(ch))
-    user = (_state_text(d, s) + _combo_status(s, d, names) + f"\n\n{_card_text(d['card'])} lets you take one card (it goes to: {str(d.get('to', '')).lower()}). Choices:\n{show}"
-            + (f"\nThe engine's AI would take [{ai}] {names[ai]}." if 0 <= ai < len(names) else "")
-            + "\nTake the card your plan needs most right now. If you have a mana loop available or a lot of mana floating, take the card that wins with it. "
-              "A card with X in its cost put straight onto the battlefield has X = 0."
-            + '\nReply with JSON only: {"take": <choice number>, "why": "<reason in at most 8 words>"}')
+    src, dst = str(d.get("from", "")).lower(), str(d.get("to", "")).lower()
+    taking = "library" in src or "graveyard" in src or not src          # a tutor or a recursion effect: you gain the card
+    if taking:
+        lines_ = s.get("lines") or []
+        pieces = [n for n in names if any(n in l for l in lines_)]
+        user = (_state_text(d, s) + _combo_status(s, d, names) + f"\n\n{_card_text(d['card'])} lets you take one card (it goes to: {dst or 'your hand'}). Choices:\n{show}"
+                + (f"\nThe engine's AI would take [{ai}] {names[ai]}." if 0 <= ai < len(names) else "")
+                + (f"\nCombo pieces this search can take: {', '.join(pieces)}." if pieces else "")
+                + "\nA search is scarce. Take a missing combo piece or a finisher when one is on offer; take plain mana (a mana rock, a land Aura, a mana creature) "
+                  "only if you have fewer than three mana sources. If you have a mana loop available or a lot of mana floating, take the card that wins with it. "
+                  "A card with X in its cost put straight onto the battlefield has X = 0."
+                + '\nReply with JSON only: {"take": <choice number>, "why": "<reason in at most 8 words>"}')
+        verb = "finds"
+    else:
+        what = ("put back on top of your library: you will NOT have it in hand" if "library" in dst else
+                "exile from your hand: you lose it" if "exile" in dst else
+                "put into your graveyard: you lose it" if "graveyard" in dst else f"move from {src} to {dst}")
+        user = (_state_text(d, s) + f"\n\n{_card_text(d['card'])} makes you choose one card to {what}. Choices:\n{show}"
+                + (f"\nThe engine's AI would choose [{ai}] {names[ai]}." if 0 <= ai < len(names) else "")
+                + "\nChoose the card you need LEAST: never a combo piece, a finisher or your only mana source."
+                + '\nReply with JSON only: {"take": <number of the card to give up>, "why": "<reason in at most 8 words>"}')
+        verb = "gives up"
     enc = lambda a: names[int(str(a.get("take", "")).strip())] if str(a.get("take", "")).strip().isdigit() and int(str(a.get("take", "")).strip()) < len(names) else None
     dec = lambda sem: {"take": names.index(sem), "why": WHY_TABLE} if sem in names else None
     pool = (d.get("me") or {}).get("pool") or 0
-    ans = _ask(s, user, learn=(policy.signature("search", d, [d["card"], d.get("to"), sorted(names), names[ai] if 0 <= ai < len(names) else None, "big" if pool >= 20 else "small"]), enc, dec))
+    ans = _ask(s, user, learn=(policy.signature("search", d, [d["card"], d.get("from"), d.get("to"), sorted(names), names[ai] if 0 <= ai < len(names) else None, "big" if pool >= 20 else "small"]), enc, dec))
     t = str((ans or {}).get("take", "")).strip()
     ok = t.isdigit() and int(t) < len(names)
     engine = names[ai] if 0 <= ai < len(names) else "(nothing)"
@@ -423,7 +468,7 @@ def _search(s: dict, d: dict, log: list) -> str:
         s["overrides"] += 1
     log.append({"type": "play", "turn": d.get("round") or d["turn"], "phase": d["phase"], "life": d["me"]["life"], "hand": d["me"]["hand"],
                 "board": d["me"]["board"][:20], "lands": d["me"]["lands"], "options": names[:14],
-                "pick": f"{d['card']} finds {names[int(t)] if ok else engine}", "engine": f"{d['card']} finds {engine}",
+                "pick": f"{d['card']} {verb} {names[int(t)] if ok else engine}", "engine": f"{d['card']} {verb} {engine}",
                 "why": str((ans or {}).get("why", ""))[:240], "by": "pilot" if ok else "engine"})
     return t if ok else "ai"
 
@@ -568,6 +613,12 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
         return "ai"
     pairs = [(int(k), int(v)) for k, v in plan.items() if str(k).strip().isdigit() and str(v).strip().lstrip("-").isdigit()
              and 0 <= int(k) < len(bl) and 0 <= int(v) < len(atk)]
+    if inc < life:                       # not lethal: a blocker that dies without killing what it blocks is thrown away
+        pt = lambda t: tuple(int(x) for x in (re.search(r" (-?\d+)/(-?\d+)", t).groups() if re.search(r" (-?\d+)/(-?\d+)", t) else (0, 99)))
+        kept = [(j, a) for j, a in pairs if not (pt(atk[a]["card"])[0] >= pt(bl[j]["card"])[1] and pt(bl[j]["card"])[0] < pt(atk[a]["card"])[1])]
+        if len(kept) != len(pairs):
+            s["chumps_refused"] = s.get("chumps_refused", 0) + len(pairs) - len(kept)
+            pairs = kept
     mine = ", ".join(f"{bl[j]['card']} blocks {atk[a]['card']}" for j, a in pairs) or "(no blocks)"
     if mine != engine:
         s["overrides"] += 1
@@ -680,7 +731,7 @@ def _decide(d: dict) -> str:
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
         if d.get("active") and (d["active"] != "you" or not str(d.get("phase", "")).upper().startswith("MAIN")):
             hint += " This is not your main phase: pass unless acting now really matters."
-        user = _state_text(d, s) + _combo_status(s, d) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
+        user = _state_text(d, s) + _combo_status(s, d) + _lock_check(s, d, opts) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
         sig = policy.signature("play", d, [_srt([o["card"], o["kind"], (o.get("text") or "")[:160], bool(o["ai_would"]), o.get("targets"), o.get("sacrifice"),
                                                     o.get("ai_target", -1)] for o in opts), next(([o["card"], o["kind"]] for o in opts if o["i"] == ai_pick), None)])
         ans = _ask(s, user, learn=(sig, *_play_codec(opts)))

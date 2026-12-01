@@ -216,6 +216,22 @@ public class ForgePilot {
                         SpellAbility mana = manaOf(src);
                         if (mana == null && !src.isTapped()) continue;       // can't tap for mana now (summoning sick or switched off)
                         if (src.getManaAbilities().isEmpty()) continue;
+                        if (src.isCreature() && src.isSick()) continue;      // came in this turn: it cannot tap for mana yet
+                        int makes = 0;
+                        for (SpellAbility m : src.getManaAbilities()) {
+                            try {
+                                m.setActivatingPlayer(me);
+                                String prod = m.hasParam("Produced") ? m.getParam("Produced") : "";
+                                String amt = m.hasParam("Amount") ? m.getParam("Amount") : "1";
+                                // an amount that depends on the board (Bloom Tender, Sanctum Weaver) cannot be read off the card: let the loop itself find out
+                                boolean varies = prod.startsWith("Special") || !amt.matches("\\d+");
+                                makes = Math.max(makes, varies ? 99 : m.amountOfManaGenerated(true));
+                            } catch (RuntimeException e) { /* next */ }
+                        }
+                        int costs = 0;
+                        try { if (sa.getPayCosts() != null && sa.getPayCosts().getTotalMana() != null) costs = sa.getPayCosts().getTotalMana().getCMC(); } catch (RuntimeException e) { /* free */ }
+                        if (DEBUG) System.out.println("DBG loopcheck " + src + " makes=" + makes + " costs=" + costs + " sick=" + src.isSick());
+                        if (makes <= costs) continue;                        // each round would not gain mana: not a loop
                         boolean safe = true;
                         if (sa.getPayCosts() != null) {
                             for (forge.game.cost.CostPart part : sa.getPayCosts().getCostParts()) {
@@ -301,9 +317,37 @@ public class ForgePilot {
             sacMarked.clear();
         }
 
+        /** For a play with X in its cost: fix X at the largest value that can really be paid, so the payment cannot fail. */
+        private void settleX(SpellAbility sa) {
+            try {
+                if (!sa.costHasManaX() || sa.getPayCosts() == null || sa.getPayCosts().getCostMana() == null) return;
+                int per = sa.getPayCosts().getCostMana().getAmountOfX();
+                if (per <= 0) return;
+                sa.setXManaCostPaid(0);
+                int x = Math.max(0, forge.ai.ComputerUtilMana.determineLeftoverMana(sa, me, false) / per);
+                for (; x > 0; x--) {
+                    sa.setXManaCostPaid(x);
+                    if (ComputerUtilCost.canPayCost(sa, me, false)) break;
+                }
+                // the engine's estimate stops at 99 mana; with a mana loop's output in the pool, look higher
+                int fixed = sa.getPayCosts().getTotalMana() == null ? 0 : sa.getPayCosts().getTotalMana().getCMC();
+                int hi = Math.min(400, (forge.ai.ComputerUtilMana.getAvailableManaEstimate(me) + me.getManaPool().totalMana() - fixed) / per);
+                int lo = x;
+                while (hi > lo) {
+                    int mid = (lo + hi + 1) / 2;
+                    sa.setXManaCostPaid(mid);
+                    if (ComputerUtilCost.canPayCost(sa, me, false)) lo = mid; else hi = mid - 1;
+                }
+                x = lo;
+                sa.setXManaCostPaid(Math.max(0, x));
+                if (DEBUG) System.out.println("DBG settleX " + sa.getHostCard() + " X=" + x);
+            } catch (RuntimeException e) { /* leave X to the engine */ }
+        }
+
         /** Plays a chosen ability. A mana ability (a sacrifice outlet that makes mana) resolves at once, off the stack. */
         private List<SpellAbility> play(SpellAbility sa) {
             List<SpellAbility> out = new ArrayList<>();
+            settleX(sa);
             if (sa.isManaAbility()) {
                 ComputerUtil.playNoStack(me, sa, game, false);
                 clearSacMarks();
@@ -703,6 +747,7 @@ public class ForgePilot {
                 List<String> names = new ArrayList<>(byName.keySet());
                 StringBuilder b = new StringBuilder("{\"type\":\"search\",").append(state()).append(",\"card\":").append(q(sa.getHostCard().getName()))
                         .append(",\"text\":").append(q(String.valueOf(sa))).append(",\"to\":").append(q(String.valueOf(destination)))
+                        .append(",\"from\":").append(q(origin == null ? "" : String.valueOf(origin)))
                         .append(",\"optional\":").append(isOptional).append(",\"ai\":").append(ai == null ? -1 : names.indexOf(ai.getName())).append(",\"choices\":[");
                 for (int i = 0; i < names.size(); i++) {
                     Card c = byName.get(names.get(i));
@@ -1061,7 +1106,7 @@ public class ForgePilot {
                 }
                 triedThisTurn.add(chosen.getHostCard().getName() + "|" + chosen);
                 if (loopedThisTurn && chosen.isActivatedAbility()) { repeating = chosen; repeats = 0; }
-                if (chosen == aiSa && !retargeted) return aiChoice;
+                if (chosen == aiSa && !retargeted && !chosen.costHasManaX()) return aiChoice;
                 return play(chosen);
             } catch (RuntimeException e) {
                 if (DEBUG) { System.out.println("DBG choose ex " + e); e.printStackTrace(System.out); }
