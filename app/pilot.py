@@ -711,6 +711,26 @@ def _decide(d: dict) -> str:
         all_opts = d["options"]
         raw_pick = d.get("ai_pick", -1)
         opts, ai_pick, wanted = apply_face(s.get("face"), all_opts, raw_pick)
+        # a combo piece that attaches to a card (Freed from the Real, Swift Reconfiguration) only goes on its partner; its bare tap/untap
+        # abilities are only worth anything inside the mana loop, which has its own line
+        my_board = {re.sub(r" [0-9-]+/[0-9-]+.*$| \(tapped\)$", "", b_) for b_ in (d.get("me") or {}).get("board") or []}
+        tname = lambda t: re.sub(r" [0-9-]+/[0-9-]+.*$| \(.*$|, tapped.*$", "", str(t))
+        partners_of = lambda c: {x for l in (s.get("lines") or []) if c in l for x in l if x != c}
+        keep = []
+        for o in opts:
+            if o["kind"] not in ("cast", "loop") and re.search(r": (Untap|Tap) (enchanted creature|this creature|" + re.escape(o["card"]) + r")\.?\s*$", (o.get("text") or "").strip()):
+                continue
+            if o["kind"] == "cast" and o.get("targets") and partners_of(o["card"]):
+                idx = [k for k, t in enumerate(o["targets"]) if "(yours)" in str(t) and tname(t) in partners_of(o["card"])]
+                if not idx:
+                    continue                      # no partner on the battlefield yet: hold it
+                o = {**o, "partner_idx": idx}
+            keep.append(o)
+        if len(keep) != len(opts):
+            opts = keep
+            if ai_pick >= 0 and not any(o["i"] == ai_pick for o in opts):
+                ai_pick = -1
+                wanted = -1
         if not opts:
             return "pass"
         lines = []
@@ -772,6 +792,8 @@ def _decide(d: dict) -> str:
                 out = str(int(choice))
                 o = next(o for o in opts if o["i"] == int(choice))
                 tgt = str(ans.get("target", "")).strip()
+                if o.get("partner_idx") and not (tgt.isdigit() and int(tgt) in o["partner_idx"]) and not (tgt.isdigit() and int(tgt) < len(o["targets"]) and "(yours)" not in str(o["targets"][int(tgt)])):
+                    tgt = str(o["partner_idx"][0])        # on one of your own cards it only works on its combo partner
                 if o.get("targets") and tgt.isdigit() and int(tgt) < len(o["targets"]):
                     target_txt = o["targets"][int(tgt)]
                     reply = f"{out} {int(tgt)}"
