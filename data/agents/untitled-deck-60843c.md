@@ -129,6 +129,13 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Arcane Signet immediately; it provides the needed mana rock by turn 2.
 - Cast Intangible Virtue after you have a few tokens, not before a solid token base.
 - Use Horn of Gondor only when you already control tokens to avoid wasting mana.
+- Play token generators by turn 2 to activate Bard's doubling ability.
+- Cast Bard early to start the draw engine before opponents build threats.
+- Use Knowledge Is Power before creating more tokens to maximize the anthem boost.
+- Cast Bard, King of Dale as early as possible to start the token draw engine.
+- Use Troop of Ponies to fetch lands, then immediately play a token generator.
+- Activate Horn of Gondor as soon as possible to seed the token engine.
+- Play Bard's Company before the commander to maximize token‑based draw and anthem effects.
 
 ## Track record
 

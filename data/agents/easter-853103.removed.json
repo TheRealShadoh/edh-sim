@@ -28,5 +28,107 @@
   "why": "failed the rules check: Maskwood Nexus makes all types, not specifically Egg.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never wait for an Egg before casting Atla Palani; she creates Eggs herself.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Skullclamp on Eggs to draw cards and trigger Atla's flip.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Keep a sacrifice outlet on the battlefield for Egg deaths.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla Palani each turn it is untapped.",
+  "why": "failed the rules check: Repeats settled lesson about making eggs each turn.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla's {2}, {T} each turn she is untapped to keep the Egg engine alive.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Maskwood Nexus before any sacrifice to make Eggs legal sacrifice targets.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla's {2},{T} each turn to keep the egg engine running.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Skullclamp on Eggs immediately for card draw and flip.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Atla as early as possible; delaying it wastes many turns.",
+  "why": "failed the rules check: Duplicate of settled lesson; not new.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never wait to cast Atla; she should be on the battlefield as soon as possible.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always sacrifice an Egg token with Goblin Bombardment or Ashnod's Altar immediately after creation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Skullclamp to an Egg token right after creation to draw cards and trigger flips.",
+  "why": "failed the rules check: duplicate of settled lesson",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla Palani each turn to create Eggs; never let a turn pass without using her ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Atla's Egg creation each turn; never let an untapped Atla sit idle.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice Eggs immediately after creation to gain mana or trigger Atla's flip.",
+  "why": "failed the rules check: Insufficient card text to verify claim",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Create an Egg with Atla every turn she is untapped.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Sacrifice Eggs with Ashnod's Altar for colorless mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

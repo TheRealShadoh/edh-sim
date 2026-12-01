@@ -124,6 +124,15 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Harvest Season earlier to keep land count high and enable later big spells.
 - Cast Blanchwood Armor only when you can maintain its boost; it left the battlefield soon after.
 - Use Overwhelming Instinct only when you can attack with three creatures; otherwise it wastes a turn.
+- Play a land before casting a creature to preserve ramp momentum.
+- Use Bonds of Mortality for card draw before large attacks.
+- Utopia Sprawl grants extra mana each time the enchanted Forest is tapped; use it on every land tap.
+- Goreclaw's discount applies to any creature spell with power 4+, so cast it early with a 4‑power creature.
+- Elfsworn Giant's landfall creates a 1/1 token; play lands when you can safely generate tokens.
+- Use Predatory Rampage only when you can attack with multiple creatures for maximum damage.
+- Use land‑cycling on Savage Land Dinosaur; it fetches a basic land safely.
+- Cast Gaea's Anthem after a 4+ power creature is on board for maximum effect.
+- Play Bonds of Mortality only when you need a card; prioritize creature‑adding spells.
 
 ## Track record
 

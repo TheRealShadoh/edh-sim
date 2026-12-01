@@ -1,0 +1,86 @@
+[
+ {
+  "lesson": "Play Sol Ring before any commander to maximize early mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let Temtem leave the battlefield before you finish your draw\u2011discard loop.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use amass effects (e.g., Dread Summons, Grave Titan) to grow zombie tokens before attacking.",
+  "why": "failed the rules check: Dread Summons and Grave Titan aren't amass effects.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Temmet's draw\u2011discard loop each combat to fuel token makers like Corpse Knight.",
+  "why": "failed the rules check: Corpse Knight is not a token maker; lesson mischaracterizes.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay Temmet\u2019s attack; its draw\u2011discard boost fuels zombie growth.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Cryptbreaker\u2019s discard ability to create zombie tokens, never just draw.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Bontu's Monument before any creature spells to maximize cost reduction.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Attack with Temmet as soon as it enters to start the draw\u2011discard engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Temmet, Naktamun's Will by turn 2 to start the draw\u2011discard engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Temmet by turn 2 to start the draw\u2011discard loop early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Plague Belcher only after the loop is active to boost zombies.",
+  "why": "failed the rules check: Plague Belcher doesn't boost zombies; it adds -1/-1 counters.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Binding Mummy's tap ability to control opponent's artifacts or creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Attack each combat with Temmet to generate card draw and boost Zombies.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Combine Warren Soultrader with Gravecrawler for the infinite Treasure combo.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

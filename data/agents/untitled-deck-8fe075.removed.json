@@ -1,0 +1,98 @@
+[
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all Sagas you control.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token\u2011making Sagas early to build both board presence and lore counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play anthem effects (Strength of the Harvest) after you have a sizable token army.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki each turn to add lore counters to all your sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki every turn to speed up lore counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast early token\u2011making Sagas (e.g., Battle for Bretagard) before any other spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always activate Satsuki's ability each turn before any other action.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize early Sagas that generate tokens and lore counters.",
+  "why": "failed the rules check: Insufficient card information to verify token\u2011generating Sagas.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki, the Living Lore each turn to add lore counters to all your sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast early sagas (Binding of the Titans, Elder Dragon War) only after securing enough mana.",
+  "why": "failed the rules check: Card texts not provided for Binding of the Titans and Elder Dragon War.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Chromatic Lantern early to smooth five\u2011color mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki each turn to add lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Summon: Fenrir before combat to gain a lore counter and a token.",
+  "why": "failed the rules check: Token claim unsupported by card text",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki, the Living Lore each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always activate Satsuki\u2019s ability each turn to add lore counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "When using Inventive Iteration, target your own Saga to gain lore counters.",
+  "why": "failed the rules check: Targets wrong type; does not add lore counters.",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

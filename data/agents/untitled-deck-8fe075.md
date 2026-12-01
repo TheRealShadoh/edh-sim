@@ -39,18 +39,14 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use The Huntsman's Redemption early for token ramp and land search.
 - Activate Scholar of New Horizons only when a land search is needed.
 - Use Nessian Wanderer's draw ability before any enchantment spells.
-- Activate Satsuki's ability each turn to add lore counters.
 - Use Jukai Naturalist to lower enchantment costs.
 - Play Satsuki every turn to add lore counters quickly.
 - Cast a token‑generating Saga early to build board before Bombadil.
 - Use Chromatic Lantern before any other mana source to fix colors.
 - Play lands before signets or auras to maximize early mana.
-- Activate Satsuki every turn; it is the only way to reach four lore counters quickly.
 - Use early sagas only after securing enough ramp; otherwise you fall behind.
 - Play Sol Ring before any other artifact to secure early mana.
 - Cast token‑generating sagas early; they create the board the strategy needs.
-- Use Satsuki’s ability every turn to add lore counters quickly.
-- Always activate Satsuki's ability each turn to add lore counters to all your Sagas.
 - Cast Battle for Bretagard early to create tokens and add lore counters.
 - Use Inventive Iteration to return threats and gain card advantage when you have excess mana.
 - Play Inventive Iteration before any other saga to gain early lore counters.
@@ -78,21 +74,7 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast a Saga before any token‑generating Saga to preserve lore counters.
 - Use Wild Growth only after you have enough mana to cast your key spells.
 - Cast Tom Bombadil as soon as four lore counters exist to protect your board.
-- Activate Satsuki each turn; it adds lore counters to all your Sagas.
 - Cast token‑generating sagas before high‑cost threats.
-- Use Satsuki's ability each turn to add lore counters.
-- Use Satsuki, the Living Lore each turn to add lore counters to all your sagas.
-- Activate Satsuki every turn to add lore counters.
-- Play a Saga early (e.g., Battle for Bretagard) for faster counter accumulation.
-- Cast Satsuki before any non‑essential Saga to start adding lore counters early.
-- Play token‑generating Sagas first to build board presence while ramping.
-- Use land‑search creatures like Scholar of New Horizons to fix mana quickly.
-- Cast token‑making sagas before using mana on non‑essential artifacts.
-- Play Satsuki early; its ability is central to the lore‑counter strategy.
-- Activate Satsuki every turn; each activation adds crucial counters.
-- Use early sagas like Restoration and Vault 75 to build counters quickly.
-- Cast a saga as soon as possible; early sagas fuel the Bombadil plan.
-- Always activate Satsuki’s ability each turn to add lore counters.
 - Play Chromatic Lantern as early as possible to ensure five‑color mana.
 - Cast early Sagas like Battle for Bretagard to generate tokens and counters quickly.
 - Activate Satsuki every turn to accelerate lore counters.
@@ -135,16 +117,26 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Chromatic Lantern early to avoid color restrictions.
 - Cast early sagas (e.g., Battle for Bretagard) by turn 2 to build token army.
 - Play Chromatic Lantern immediately to ensure five‑color mana fixing.
+- Cast early token‑generating sagas (Battle for Bretagard, Historian's Boon) by turn 2.
+- Use Tangled Florahedron for green mana to hit five‑mana sources quickly.
+- Use Satsuki's ability immediately after a Saga enters the battlefield.
+- Play Faeburrow Elder early and tap its ability for mana before casting spells.
+- Activate Satsuki only after a Saga is present to avoid wasted lore counters.
+- Prioritize early Saga drops (e.g., Battle for Bretagard) to enable Satsuki's use.
+- Play Chromatic Lantern early; it secures five‑color mana for all later spells.
+- Activate Scholar of New Horizons' land‑search ability as soon as it enters the battlefield.
+- Cast early Sagas (e.g., The Birth of Meletis) before using any ramp spells.
+- Cast Sagas early and follow with Satsuki activations to accelerate Bombadil timing.
 
 ## Track record
 
 - Runs: 2 as the tested deck, 12 as an opponent
 - Fast model: 990 wins in 20000 games (5%)
 - Forge engine: 9 wins in 80 games (11%)
-- AI pilot: 14 wins in 54 games (26%)
-- Most impactful cards (real games): Ghostly Dancers (+28 pts), Summon: Shiva (+14 pts), The Weatherseed Treaty (+11 pts), Michiko's Reign of Truth (+15 pts), Summon: Anima (+12 pts)
-- Worst cards (real games): Jukai Naturalist (-28 pts), Rise of the Witch-king (-21 pts), Restricted Office // Lecture Hall (-24 pts), The Eldest Reborn (-13 pts), Historian's Boon (-11 pts)
+- AI pilot: 13 wins in 54 games (24%)
+- Most impactful cards (real games): Ghostly Dancers (+29 pts), Summon: Anima (+15 pts), Summon: Shiva (+15 pts), The Weatherseed Treaty (+14 pts), O'aka, Traveling Merchant (+11 pts)
+- Worst cards (real games): Jukai Naturalist (-27 pts), Rise of the Witch-king (-19 pts), Restricted Office // Lecture Hall (-23 pts), The Eldest Reborn (-12 pts), Clash of the Eikons (-10 pts)
 - Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+7 pts), Angel of the Ruins (+11 pts), Summon: Good King Mog XII (+5 pts)
 - Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), The Binding of the Titans (-2 pts), Arcane Signet (-2 pts), Vault 75: Middle School (-3 pts)
 
-_Updated 2026-12-01 06:07._
+_Updated 2026-12-01 07:36._

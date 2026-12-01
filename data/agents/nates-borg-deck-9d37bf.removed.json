@@ -16,5 +16,77 @@
   "why": "failed the rules check: No referenced card; not verified by given text",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 Borg tokens for free card draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play The Borg Queen early; her anthem and assimilation are core to the deck.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize token generation and protect them before attacking.",
+  "why": "failed the rules check: Mentions no card; cannot verify ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to give her anthem something to boost.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Thoughtcast before any ramp spells to maximize draw.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Swiftfoot Boots on non-scaling creatures to keep artifact count high.",
+  "why": "failed the rules check: Swiftfoot Boots does not affect artifact count as claimed.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Unwinding Clock before any turn to keep all artifacts untapped for actions.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token generators before the Borg Queen to give her anthem bodies to boost.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators before the Queen to give her anthem value.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana when using Basalt Monolith to avoid wasted loops.",
+  "why": "failed the rules check: Monolith doesn't tap creatures; advice not in card text.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Borg Incursion after The Borg Queen is on the field; the queen\u2019s anthem should never boost tokens created later.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Swiftfoot Boots on The Borg Queen before any combat to protect her from removal.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

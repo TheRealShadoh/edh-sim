@@ -4,5 +4,23 @@
   "why": "failed the rules check: Cards can't guarantee five lands by turn three.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Earth's Mightiest Heroes before any creature to maximize discount.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Baxter Building before any removal or non\u2011ramp spells to keep land count high.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Beast Within on opponent's permanents, never on your own lands.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

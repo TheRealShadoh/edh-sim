@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-Derevi‑led asymmetric prison that uses mana engines, locks, and tutors to build a protected lethal line with Walking Ballista or Finale of Devastation.
-- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Seedborn Muse, Nature's Will, Opposition, Wizard's Staff, Winter Orb, Static Orb, Utopia Sprawl, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Arcane Signet, Lotus Petal, Mox Amber, Archon of Emeria
+Derevi leads a prison‑combo deck that builds overwhelming resources, locks opponents with asymmetric denial, and finishes with Walking Ballista or Finale of Devastation.
+- Win cards: Walking Ballista, Finale of Devastation, Devoted Druid, Swift Reconfiguration, Grand Abolisher, Winter Orb, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Derevi, Empyrial Tactician, Seedborn Muse, Wilderness Reclamation, Nature's Will, Collector Ouphe, Back to Basics, Archon of Emeria, Stasis, Aven Mindcensor, Birds of Paradise, Bloom Tender, Delighted Halfling, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Static Orb, Trinisphere, Wizard's Staff, Deafening Silence, Freed from the Real, Mystic Remora, Opposition, Rhystic Study, Root Maze, Sterling Grove, Sylvan Library, Utopia Sprawl, Wild Growth, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Arcane Signet, Lotus Petal, Mox Amber, The Queen of Dale, Ranger-Captain of Eos
 
 _Read from the strategy by the linked AI on 2026-12-01._
 
@@ -100,9 +100,7 @@ _Read from the strategy by the linked AI on 2026-12-01._
 
 ## Track record
 
-- Runs: 5 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 25 games (4%)
-- Most impactful cards (real games): Sanctum Weaver (+0 pts)
-- Worst cards (real games): Bloom Tender (-2 pts)
+- Runs: 3 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 15 games (7%)
 
-_Updated 2026-12-01 06:07._
+_Updated 2026-12-01 09:26._

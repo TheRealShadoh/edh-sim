@@ -4,5 +4,23 @@
   "why": "failed the rules check: No specific card named, violates rule 1",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Idol of Oblivion as a mana source; it is a card\u2011draw artifact, not a rock.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard, King of Dale after you have at least one token generator on the field.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana rock before any creature to secure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

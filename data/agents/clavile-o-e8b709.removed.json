@@ -4,5 +4,17 @@
   "why": "failed the rules check: No rule text provided for Glass\u2011Cast Heart.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1; never delay Arcane Signet or Orzhov Signet.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token\u2011generator vampire on turn\u202f2 to secure the aristocrat engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

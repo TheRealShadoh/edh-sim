@@ -1,166 +1,170 @@
 [
  {
-  "lesson": "Play Derevi early to use its tap/untap triggers for board control.",
-  "when": "2026-12-01 03:59"
+  "lesson": "Derevi's untap triggers should target opponent permanents for maximum advantage.",
+  "when": "2026-12-01 07:20"
  },
  {
-  "lesson": "Use Bloom Tender with Freed from the Real only after you have enough mana to loop safely.",
-  "when": "2026-12-01 03:59"
+  "lesson": "Carpet of Flowers works best when targeting the opponent with the most Islands.",
+  "when": "2026-12-01 07:20"
  },
  {
-  "lesson": "Use Derevi triggers each turn to untap Bloom Tender before spending mana.",
-  "when": "2026-12-01 04:04"
+  "lesson": "Wild Growth should be cast on a land you will definitely use for mana.",
+  "when": "2026-12-01 07:20"
  },
  {
-  "lesson": "Equip Wizard's Staff on Derevi before casting Collector Ouphe to keep equipment active.",
-  "when": "2026-12-01 04:04"
+  "lesson": "Play Utopia Sprawl on a land as soon as possible to boost early mana.",
+  "when": "2026-12-01 07:22"
  },
  {
-  "lesson": "Play Root Maze only after you have secured a mana engine; otherwise it wastes a turn.",
-  "when": "2026-12-01 04:08"
+  "lesson": "Equip Wizard's Staff before Collector Ouphe; Ouphe disables artifact abilities.",
+  "when": "2026-12-01 07:23"
  },
  {
-  "lesson": "Use Freed from the Real on a mana creature to create an infinite\u2011mana loop before searching for other tutors.",
-  "when": "2026-12-01 04:08"
+  "lesson": "Use Derevi triggers to untap lands or creatures, not just to attack.",
+  "when": "2026-12-01 07:23"
  },
  {
-  "lesson": "\u5728\u88c5\u5907 Wizard's Staff \u524d\u5fc5\u987b\u786e\u4fdd\u5bf9\u624b\u7684 Ouphe \u5df2\u88ab\u79fb\u9664\u6216\u5931\u6548\u3002",
-  "when": "2026-12-01 04:10"
+  "lesson": "Prioritize early mana rocks (Sol Ring, Arcane Signet) before lock pieces.",
+  "when": "2026-12-01 07:23"
  },
  {
-  "lesson": "Never let Bloom Tender leave the battlefield without first using its mana generation.",
-  "when": "2026-12-01 04:18"
+  "lesson": "Untap opponent permanents with Derevi triggers, not your own lands.",
+  "when": "2026-12-01 07:27"
  },
  {
-  "lesson": "Cast Utopia Sprawl before any combat to maximize its extra mana benefit.",
-  "when": "2026-12-01 04:18"
+  "lesson": "Cast Stasis only after securing a blue mana engine and enough untap sources.",
+  "when": "2026-12-01 07:27"
  },
  {
-  "lesson": "Use Derevi's trigger to untap a mana source before attacking to preserve resources.",
-  "when": "2026-12-01 04:18"
+  "lesson": "Cast Derevi from the command zone early; it bypasses commander tax and cannot be countered.",
+  "when": "2026-12-01 07:34"
  },
  {
-  "lesson": "Never delay casting Bloom Tender; it fuels all colored mana needs.",
-  "when": "2026-12-01 04:28"
+  "lesson": "Untap Bloom Tender with Freed from the Real immediately; otherwise the loop fails.",
+  "when": "2026-12-01 07:49"
  },
  {
-  "lesson": "Equip Wizard's Staff only after Derevi is on the battlefield and before Collector Ouphe appears.",
-  "when": "2026-12-01 04:28"
+  "lesson": "Cast Seedborn Muse only after you have a stable mana base; otherwise it\u2019s wasted.",
+  "when": "2026-12-01 07:49"
  },
  {
-  "lesson": "Use Wild Growth early to add a free mana source without spending mana.",
-  "when": "2026-12-01 04:28"
+  "lesson": "Use Derevi's command\u2011zone ability as soon as possible to generate extra untap triggers.",
+  "when": "2026-12-01 07:56"
  },
  {
-  "lesson": "Use Silence only when an opponent is about to cast a game\u2011changing spell.",
-  "when": "2026-12-01 04:41"
+  "lesson": "Play Utopia Sprawl on a Forest early; it adds a chosen color each time the land is tapped for mana.",
+  "when": "2026-12-01 08:01"
  },
  {
-  "lesson": "Tap lands with Derevi only when you have excess mana to spare.",
-  "when": "2026-12-01 04:41"
+  "lesson": "Cast Static Orb only after a reliable untap engine is established, otherwise it hampers your own resources.",
+  "when": "2026-12-01 08:01"
  },
  {
-  "lesson": "Never equip Wizard's Staff to Derevi after any Derevi trigger; do it before any trigger.",
-  "when": "2026-12-01 04:50"
+  "lesson": "Use Wargate to fetch a mana creature early for the Bloom Tender loop.",
+  "when": "2026-12-01 08:14"
  },
  {
-  "lesson": "Use early mana creatures (Faeburrow Elder, Bloom Tender) to build a solid engine before playing Derevi.",
-  "when": "2026-12-01 04:50"
+  "lesson": "Cast Winter Orb only after you have a reliable mana engine.",
+  "when": "2026-12-01 08:14"
  },
  {
-  "lesson": "Tap opponents with Derevi only after you have a reliable mana base to avoid self\u2011lock.",
-  "when": "2026-12-01 04:50"
+  "lesson": "Equip Wizard's Staff on Derevi before Collector Ouphe appears.",
+  "when": "2026-12-01 08:14"
  },
  {
-  "lesson": "Never cast Stasis after enabling opponents; use it early to lock their untap steps.",
-  "when": "2026-12-01 04:57"
+  "lesson": "Cast Static Orb before combat to lock opponents early.",
+  "when": "2026-12-01 08:19"
  },
  {
-  "lesson": "Derevi's triggers must untap your own mana sources, not opponents, to maximize advantage.",
-  "when": "2026-12-01 04:57"
+  "lesson": "Use Derevi's trigger to untap your own mana sources before end step for continuous acceleration.",
+  "when": "2026-12-01 08:48"
  },
  {
-  "lesson": "Equip Wizard's Staff before using Derevi triggers to double their effect.",
-  "when": "2026-12-01 05:02"
+  "lesson": "Target Carpet of Flowers at the opponent with the most islands to gain maximum mana.",
+  "when": "2026-12-01 08:48"
  },
  {
-  "lesson": "Use Derevi triggers on opponent's lands, not your own, to preserve your resources.",
-  "when": "2026-12-01 05:02"
+  "lesson": "Cast Static Orb early when you can maintain mana advantage to lock opponents.",
+  "when": "2026-12-01 08:48"
  },
  {
-  "lesson": "Cast Back to Basics only after a reliable untap engine is in place.",
-  "when": "2026-12-01 05:02"
+  "lesson": "Use Opposition before combat to deny opponents spell casting, not after dealing damage.",
+  "when": "2026-12-01 09:04"
  },
  {
-  "lesson": "Never cast Devoted Druid when a Bloom Tender can be untapped for more mana.",
-  "when": "2026-12-01 05:35"
+  "lesson": "When tutoring a mana creature, immediately use its ability to keep your engine active.",
+  "when": "2026-12-01 09:04"
  },
  {
-  "lesson": "Use Derevi's trigger to untap Bloom Tender before any attack.",
-  "when": "2026-12-01 05:35"
+  "lesson": "Equip Wizard's Staff to Derevi before combat to double triggers.",
+  "when": "2026-12-01 09:11"
  },
  {
-  "lesson": "Tutor win\u2011conditions before adding additional locks.",
-  "when": "2026-12-01 05:35"
+  "lesson": "Use Derevi's tap/untap triggers on opponents, not on yourself.",
+  "when": "2026-12-01 09:11"
  },
  {
-  "lesson": "Never cast Stasis when the only available mana engine is a Bloom Tender loop; you need multiple untap sources first.",
-  "when": "2026-12-01 05:45"
+  "lesson": "Cast Back to Basics as soon as you have safe mana to lock opponents early.",
+  "when": "2026-12-01 09:11"
  },
  {
-  "lesson": "Use Opposition only when you can tap a creature you control without losing a valuable engine.",
-  "when": "2026-12-01 05:45"
+  "lesson": "Equip Wizard's Staff before Derevi triggers to double all untap/tap actions.",
+  "when": "2026-12-01 09:15"
  },
  {
-  "lesson": "Equip Wizard's Staff before any lock that disables artifact abilities, such as Collector Ouphe.",
-  "when": "2026-12-01 05:45"
+  "lesson": "Use Derevi's trigger to untap the Sol Ring immediately; it speeds tutoring and Ballista casts.",
+  "when": "2026-12-01 09:15"
  },
  {
-  "lesson": "Never let Derevi attack without first untapping a mana source via its trigger.",
-  "when": "2026-12-01 05:53"
+  "lesson": "Cast Green Sun's Zenith before fetching Seedborn Muse to avoid redundant mana expenditure.",
+  "when": "2026-12-01 09:15"
  },
  {
-  "lesson": "Equip Wizard's Staff before any Ouphe to keep the double\u2011trigger bonus.",
-  "when": "2026-12-01 05:53"
+  "lesson": "Equip Wizard's Staff before Derevi enters to double its triggers.",
+  "when": "2026-12-01 09:22"
  },
  {
-  "lesson": "Use a Derevi trigger to untap a land before casting Bloom Tender.",
-  "when": "2026-12-01 05:53"
+  "lesson": "Untap Bloom Tender with Derevi triggers to enable Nature's Will.",
+  "when": "2026-12-01 09:22"
  },
  {
-  "lesson": "Use Derevi's entry trigger to untap a mana source before casting a green ramp creature.",
-  "when": "2026-12-01 05:56"
+  "lesson": "Cast Sol Ring early; it fuels later combo steps.",
+  "when": "2026-12-01 09:22"
  },
  {
-  "lesson": "After fetching Bloom Tender with Green Sun's Zenith, tap it for mana and untap it with Derevi before attacking.",
-  "when": "2026-12-01 05:56"
+  "lesson": "Use Enlightened Tutor to fetch lock pieces, not combo enablers.",
+  "when": "2026-12-01 10:00"
  },
  {
-  "lesson": "Attack with a small creature to generate a Derevi trigger for untapping resources.",
-  "when": "2026-12-01 05:56"
+  "lesson": "Tap your own lands for mana before casting spells like Chain of Vapor.",
+  "when": "2026-12-01 10:00"
  },
  {
-  "lesson": "Use Derevi's trigger to untap Bloom Tender or Utopia Sprawl before combat to boost mana.",
-  "when": "2026-12-01 06:04"
+  "lesson": "Sanctum Weaver provides scalable mana; tap it early to build resources.",
+  "when": "2026-12-01 10:04"
  },
  {
-  "lesson": "Cast Sanctum Weaver only when you lack other mana generators; otherwise it\u2019s redundant.",
-  "when": "2026-12-01 06:04"
+  "lesson": "Swift Reconfiguration turns a creature into a vehicle; crew it before equipping any gear.",
+  "when": "2026-12-01 10:04"
  },
  {
-  "lesson": "Tap your own artifact with Opposition, not an opponent\u2019s land, to maximize your mana.",
-  "when": "2026-12-01 06:04"
+  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; it doubles Derevi triggers.",
+  "when": "2026-12-01 10:04"
  },
  {
-  "lesson": "Play a mana creature before using Preordain to accelerate early development.",
-  "when": "2026-12-01 06:34"
+  "lesson": "Use Nature's Will only when you can follow up with a combat attack to gain untap advantage.",
+  "when": "2026-12-01 10:04"
  },
  {
-  "lesson": "Never fetch a one\u2011turn untap creature with Wargate; prioritize lock pieces.",
-  "when": "2026-12-01 06:34"
+  "lesson": "Play Wild Growth early only after you have a mana creature to benefit from the extra green.",
+  "when": "2026-12-01 10:04"
  },
  {
-  "lesson": "Tap Sanctum Weaver for mana before any combat to maximize Derevi triggers.",
-  "when": "2026-12-01 06:34"
+  "lesson": "Delay Winter Orb until you have sufficient mana sources to avoid self\u2011lock.",
+  "when": "2026-12-01 10:15"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap Bloom Tender or Noble Hierarch, not opponent lands.",
+  "when": "2026-12-01 10:15"
  }
 ]
