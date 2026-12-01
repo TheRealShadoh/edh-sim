@@ -476,7 +476,7 @@ def _search(s: dict, d: dict, log: list) -> str:
     if taking:
         if any(all(c in board_ for c in l) for l in lines_all) and not any(c in held_ for c in sinks_) and "battlefield" not in dst:
             rule = next((c for c in sinks_ if c in names), None)
-        if rule is None:
+        if rule is None and not any(all(c in board_ for c in l) for l in lines_all):
             best = None
             for l in lines_all:
                 miss = [c for c in l if c not in held_]
@@ -749,6 +749,11 @@ def _decide(d: dict) -> str:
         for o in opts:
             if o["kind"] not in ("cast", "loop") and re.search(r": (Untap|Tap) (enchanted creature|this creature|" + re.escape(o["card"]) + r")\.?\s*$", (o.get("text") or "").strip()):
                 continue
+            if o["kind"] == "cast" and o["card"] in (s.get("sinks") or []) and "x" in o and int((d.get("me") or {}).get("pool") or 0) < 20 \
+                    and any(c in my_board or c in ((d.get("me") or {}).get("hand") or []) for l in (s.get("lines") or []) for c in l):
+                tl = (cards.lookup([o["card"]], allow_network=False)[0].get(o["card"]) or {}).get("type_line", "")
+                if "Creature" in tl:
+                    continue                      # the finisher for a mana loop is not spent as a small creature while the combo is in reach
             if o["kind"] == "cast" and o.get("targets") and partners_of(o["card"]):
                 idx = [k for k, t in enumerate(o["targets"]) if "(yours)" in str(t) and tname(t) in partners_of(o["card"])]
                 if not idx:
