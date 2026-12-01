@@ -25,36 +25,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Play Champion of Dusan before Goreclaw to preserve mana for the commander.
-- Cast a 4+ power creature before using Audacity or Trash the Town.
 - Use Predatory Rampage only when a 4+ power creature is ready to attack.
 - Cast a 4+ power creature before Goreclaw to benefit from its discount.
 - Use Gift of the Viper only on creatures you will attack.
 - Play Cultivate early; it provides land and a card, essential for the discount on Goreclaw.
 - Play Goreclaw by turn three; its discount makes it cheap and essential early.
-- Equip only one piece of equipment on Goreclaw; extra gear wastes actions.
 - Cast Roiling Regrowth early to accelerate land count
-- Goreclaw’s discount applies to any creature with power 4+, not to the commander itself.
 - Use Audacity or Trash the Town early to boost a 4‑power creature before attacking.
-- Use Snakeskin Veil on your attacking creature to gain +1/+1 and hexproof.
 - Cast Harvest Season before any creature spells to secure land advantage.
-- Use Rogue's Passage only when you have a creature that can safely attack.
-- Attack with every available trample creature each turn.
 - Play Goreclaw early; its discount makes it cheap and enables 4+ power creatures quickly.
 - Target Trash the Town on a creature and pay extra costs for trample or counters to maximize value.
-- Use Explore only after you have a creature to benefit from the extra land, not to waste early mana.
 - Play a 4‑power creature before Goreclaw to activate its discount.
-- Cast damage‑boost spells (e.g., Fanatical Strength) before combat to apply their effects
-- Play Kodama's Reach early to accelerate land count and keep ramp on schedule
 - Play a 4‑power creature before Goreclaw to let the discount apply to the bigger threat.
-- Cast Mossbeard Ancient early for its life‑gain and trample to set up later buffs.
-- Use Beast Within on opponent's permanents, not on your tokens.
-- Cast Audacity then sacrifice it for the draw trigger.
-- Garruk's Uprising grants trample to all creatures; keep it on the battlefield for extra damage.
-- Target Trash the Town on a creature you control to get its buffs.
-- Use convoke on Ancient Imperiosaur; it reduces the cost dramatically.
 - Use Utopia Sprawl on a Forest to gain extra mana each turn.
-- Cast Trash the Town on your own creature and add trample to boost damage.
-- Cast Steel Hellkite before any anthem or buff spells for maximum damage.
 - Play Baxter Building early to gain extra mana each turn.
 - Use Cultivate or Search for Tomorrow before big threats to hit land count quickly.
 - Cast Predatory Rampage only when you have multiple creatures to maximize its boost.
@@ -127,16 +110,30 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play a land each turn; missing turn 7 broke the ramp plan.
 - Only cast Trash the Town when a valid creature target is available.
 - Use Rogue's Passage early to generate extra mana for attacks.
+- Ramp early: prioritize Utopia Sprawl and land‑fetch spells before casting creatures.
+- Use Savage Land Dinosaur's land‑cycling to gain mana, not to drop the creature.
+- Cast Mossbeard Ancient before Goreclaw to gain life and protect your early board.
+- Use Utopia Sprawl on early forests to gain extra mana each turn.
+- Play Audacity only after you have secured enough ramp to hit turn‑three Goreclaw.
+- Equip Lavaspur Boots as soon as a large creature like Brontodon enters the battlefield.
+- Cast Sol Ring only after you have used all free ramp spells.
+- Use Utopia Sprawl on Forests to generate extra mana.
+- Use Harmonize early to avoid running out of cards.
+- Play a land before casting a creature to keep mana available.
+- Equip Lavaspur Boots before activating other effects.
+- Play Harvest Season earlier to keep land count high and enable later big spells.
+- Cast Blanchwood Armor only when you can maintain its boost; it left the battlefield soon after.
+- Use Overwhelming Instinct only when you can attack with three creatures; otherwise it wastes a turn.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 19 as an opponent
-- Fast model: 18614 wins in 160000 games (12%)
-- Forge engine: 46 wins in 240 games (19%)
-- AI pilot: 14 wins in 50 games (28%)
-- Most impactful cards (real games): Giant Ankheg (+20 pts), Loyal Guardian (+10 pts), Freelance Muscle (+9 pts), Mossbeard Ancient (+7 pts), Tajuru Pathwarden (+7 pts)
-- Worst cards (real games): Bear Down (-15 pts), Elemental Bond (-14 pts), Stormkeld Vanguard (-13 pts), Lavaspur Boots (-13 pts), Ground Seal (-13 pts)
-- Most impactful cards (fast model): Ghalta, Primal Hunger (+29 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+9 pts), Bramble Wurm (+8 pts), Ancient Imperiosaur (+8 pts)
-- Worst cards (fast model): Steel Hellkite (-9 pts), Migration Path (-7 pts), Explosive Vegetation (-7 pts), Search for Tomorrow (-6 pts), Get a Leg Up (-5 pts)
+- Runs: 3 as the tested deck, 14 as an opponent
+- Fast model: 8357 wins in 120000 games (7%)
+- Forge engine: 20 wins in 120 games (17%)
+- AI pilot: 8 wins in 40 games (20%)
+- Most impactful cards (real games): Bramble Wurm (+22 pts), Giant Ankheg (+12 pts), Ambush Wolf (+9 pts), Blanchwood Armor (+8 pts), Harmonize (+9 pts)
+- Worst cards (real games): Dawn's Light Archer (-18 pts), Lavaspur Boots (-13 pts), Snakeskin Veil (-13 pts), Earth's Mightiest Heroes (-13 pts), Harvest Season (-13 pts)
+- Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
+- Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-11-30 17:02._
+_Updated 2026-12-01 04:20._

@@ -127,6 +127,8 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Never cast a token spell without a mana rock; early token engine is required.
 - Play Intangible Virtue only after you have a respectable token count.
 - Use Arcane Signet immediately; it provides the needed mana rock by turn 2.
+- Cast Intangible Virtue after you have a few tokens, not before a solid token base.
+- Use Horn of Gondor only when you already control tokens to avoid wasting mana.
 
 ## Track record
 

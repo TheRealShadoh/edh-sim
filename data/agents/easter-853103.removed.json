@@ -1,0 +1,32 @@
+[
+ {
+  "lesson": "Cast Atla Palani as early as possible; her ability creates Eggs each turn.",
+  "why": "failed the rules check: Redundant with existing settled lesson.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Always tap Atla Palani each turn to create an Egg token.",
+  "why": "failed the rules check: Duplicate of settled lesson; not new.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use a sacrifice outlet like Ashnod's Altar to turn Eggs into mana.",
+  "why": "failed the rules check: Already covered in settled lessons.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Maskwood Nexus early to make all Eggs sacrificeable.",
+  "why": "failed the rules check: Maskwood Nexus doesn't affect sacrificeability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Maskwood Nexus early to make all creatures Egg types.",
+  "why": "failed the rules check: Maskwood Nexus makes all types, not specifically Egg.",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

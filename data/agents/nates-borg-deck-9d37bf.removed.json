@@ -1,0 +1,20 @@
+[
+ {
+  "lesson": "Cast Forsaken Monument only after you have artifact creatures to buff.",
+  "why": "failed the rules check: Monument buffs colorless, not artifact",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Station the Type\u201103 Borg Vessel before any activation.",
+  "why": "failed the rules check: No card text provided for Borg Vessel",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Keep artifact count high to benefit from Metalcraft triggers.",
+  "why": "failed the rules check: No referenced card; not verified by given text",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

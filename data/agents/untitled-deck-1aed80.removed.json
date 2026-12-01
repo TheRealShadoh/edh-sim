@@ -1,0 +1,26 @@
+[
+ {
+  "lesson": "Play a token generator (Baron Bertram Graywater or Gluttonous Guest) by turn\u202f2 to enable Edgar\u2019s eminence.",
+  "why": "failed the rules check: Baron doesn't generate tokens; statement inaccurate.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token generator early to trigger Edgar Markov's eminence.",
+  "why": "failed the rules check: Token generator doesn't trigger eminence",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a low\u2011cost Vampire token generator early to trigger Edgar Markov's eminence.",
+  "why": "failed the rules check: No specific card named; cannot verify token generator.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov before turn 5 to maximize token generation from other Vampires.",
+  "why": "failed the rules check: No card named; timing advice unverified.",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

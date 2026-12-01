@@ -124,16 +124,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Activate Satsuki immediately each turn to add lore counters to all your sagas.
 - Play token‑creating sagas early; they also add lore counters.
 - Use Clash of the Eikons to remove a lore counter if you need to reach four counters for Bombadil.
+- Cast early Sagas before token generators to accelerate Bombadil drop.
+- Play a land each turn before casting spells to maintain mana base.
+- Cast early token‑sagas (e.g., Battle for Bretagard) to build a token army before drawing cards.
+- Ramp with Chromatic Lantern only after you have at least three mana sources.
+- Prioritize early Saga casting (e.g., Battle for Bretagard) to build lore counters quickly.
+- Use Chromatic Lantern to ensure any color can be produced for your Sagas.
+- Play a land each turn; never skip a land drop.
+- Use Satsuki's ability every turn to add lore counters.
+- Cast Chromatic Lantern early to avoid color restrictions.
+- Cast early sagas (e.g., Battle for Bretagard) by turn 2 to build token army.
+- Play Chromatic Lantern immediately to ensure five‑color mana fixing.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 15 as an opponent
-- Fast model: 7550 wins in 40000 games (19%)
-- Forge engine: 22 wins in 120 games (18%)
-- AI pilot: 19 wins in 74 games (26%)
-- Most impactful cards (real games): Summon: Shiva (+17 pts), The Weatherseed Treaty (+15 pts), Ghostly Dancers (+19 pts), Showdown of the Skalds (+12 pts), The Elder Dragon War (+14 pts)
-- Worst cards (real games): Rise of the Witch-king (-22 pts), Jukai Naturalist (-21 pts), Restricted Office (-24 pts), Arcane Signet (-14 pts), Lecture Hall (-23 pts)
-- Most impactful cards (fast model): Satsuki, the Living Lore (+12 pts), Tom Bombadil (+12 pts), Clash of the Eikons (+10 pts), Revival of the Ancestors (+12 pts), Angel of the Ruins (+19 pts)
-- Worst cards (fast model): The Weatherseed Treaty (-6 pts), The Binding of the Titans (-6 pts), Tangled Florahedron (-5 pts), Summon: Fenrir (-6 pts), What Must Be Done (-6 pts)
+- Runs: 2 as the tested deck, 12 as an opponent
+- Fast model: 990 wins in 20000 games (5%)
+- Forge engine: 9 wins in 80 games (11%)
+- AI pilot: 14 wins in 54 games (26%)
+- Most impactful cards (real games): Ghostly Dancers (+28 pts), Summon: Shiva (+14 pts), The Weatherseed Treaty (+11 pts), Michiko's Reign of Truth (+15 pts), Summon: Anima (+12 pts)
+- Worst cards (real games): Jukai Naturalist (-28 pts), Rise of the Witch-king (-21 pts), Restricted Office // Lecture Hall (-24 pts), The Eldest Reborn (-13 pts), Historian's Boon (-11 pts)
+- Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+7 pts), Angel of the Ruins (+11 pts), Summon: Good King Mog XII (+5 pts)
+- Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), The Binding of the Titans (-2 pts), Arcane Signet (-2 pts), Vault 75: Middle School (-3 pts)
 
-_Updated 2026-11-30 18:12._
+_Updated 2026-12-01 06:07._

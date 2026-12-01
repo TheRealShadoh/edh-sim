@@ -68,10 +68,10 @@ _None set._
 
 ## Plan
 
-Derevi‑centered asymmetric prison combo that builds untap/resource locks and wins with Walking Ballista or Finale of Devastation before opening a combat finish.
-- Win cards: Walking Ballista, Finale of Devastation, Grand Abolisher, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Derevi, Empyrial Tactician, Seedborn Muse, Winter Orb, Static Orb, Utopia Sprawl, Wild Growth, Bloom Tender, Mystic Remora, Aven Mindcensor, Birds of Paradise, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Arcane Signet, Lotus Petal, Mox Amber, The Queen of Dale, Archon of Emeria, Ranger-Captain of Eos
+Derevi‑led asymmetric prison that uses mana engines, locks, and tutors to build a protected lethal line with Walking Ballista or Finale of Devastation.
+- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Seedborn Muse, Nature's Will, Opposition, Wizard's Staff, Winter Orb, Static Orb, Utopia Sprawl, Aven Mindcensor, Birds of Paradise, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Arcane Signet, Lotus Petal, Mox Amber, Archon of Emeria
 
 _Read from the strategy by the linked AI on 2026-12-01._
 
@@ -97,110 +97,12 @@ _Read from the strategy by the linked AI on 2026-12-01._
 - [keep] Cast Walking Ballista only with real mana behind it (X of zero dies) and search it into hand, never straight onto the battlefield. Finale of Devastation needs X of ten or more for the pump and haste, and gives no trample.
 - [keep] Tutor targets: Enlightened Tutor and Idyllic Tutor find Freed from the Real, Swift Reconfiguration and lock enchantments; Green Sun's Zenith finds only green creatures (Devoted Druid, Bloom Tender, Faeburrow Elder, Sanctum Weaver, Seedborn Muse, Collector Ouphe); Recruiter of the Guard and Ranger-Captain of Eos find Walking Ballista; Muddle the Mixture finds mana value two (Stasis, Devoted Druid, Bloom Tender, Winter Orb, Sanctum Weaver, Finale).
 - [keep] Counter only what would win the game for an opponent, destroy a critical engine or break the lock. Use Grand Abolisher, Silence, Ranger-Captain of Eos or Teferi to protect the winning turn.
-- Use Derevi's entry triggers on your own lands, not opponents', to keep mana flowing.
-- Cast Winter Orb only after you have multiple untap engines to avoid self‑locking.
-- Play Faeburrow Elder early to generate mana for later triggers
-- Use Derevi triggers to untap lands before casting spells, not after.
-- Run Stasis only after securing a reliable blue mana source for the upkeep.
-- Use Wilderness Reclamation to untap lands before playing spells each turn.
-- Never cast Lavinia before a reliable mana source; protect your early lock.
-- Use Opposition as soon as you have it to tap opponent artifacts.
-- Tap your own lands with Derevi triggers before combat to keep mana flowing.
-- Activate Devoted Druid only when you can keep it alive for the loop.
-- Cast Seedborn Muse after establishing a reliable mana engine.
-- Never waste Derevi triggers; always untap your own mana source or tap an opponent's before combat.
-- Play Archon of Emeria before any mana loops to maximize its lock effect.
-- Use Wild Growth on opponent‑controlled lands, not on your own.
-- Derevi triggers can untap lands; prioritize untap targets over tokens
-- Never cast Utopia Sprawl after Stasis; it wastes the mana‑boosting effect.
-- Use Green Sun's Zenith to fetch combo pieces, not low‑value creatures.
-- Never cast Finale of Devastation until you can afford a high X value for lethal.
-- Play Utopia Sprawl before any combat‑related spells to avoid wasting mana.
-- Never equip Wizard's Staff to Derevi before Collector Ouphe is removed; Ouphe disables artifact equips
-- Use Derevi triggers to untap lands before they become locked by Winter Orb or Static Orb
-- Prioritize playing Bloom Tender and Freed from the Real early for infinite mana loops
-- Tap opponent lands with Derevi triggers to keep them untapped
-- Use Lavinia early to lock opponents before adding combo pieces
-- Never equip Wizard's Staff to Derevi after Collector Ouphe is on the battlefield; Ouphe disables artifact abilities.
-- Use Derevi triggers to untap lands right before the end step to keep resources flowing.
-- Play Birds of Paradise early to accelerate mana and enable Derevi triggers.
-- Use Wild Growth on a land you will tap for mana to double your green production.
-- Equip Wizard's Staff to Derevi before any artifact lock appears to double triggers.
-- play Birds of Paradise early to secure green mana for Derevi and other spells
-- Use Derevi triggers to untap opponents' lands, not just your own resources
-- Use Spellseeker to fetch useful low‑cost spells before spending other resources.
-- Equip Wizard's Staff before playing Thalia to double Derevi triggers.
-- Play Root Maze only after you have enough mana engines to avoid self‑lock
-- play Back to Basics only after securing a mana engine and before opponents can develop nonbasic lands
-- Prioritize ramp cards (Noble Hierarch, Bloom Tender) before playing The Queen of Dale.
-- Use Derevi's entry trigger to untap a mana creature before attacking.
-- Use Derevi's triggers to untap your own lands, never to untap opponents.
-- Cast Utopia Sprawl before any large spell to preserve ramp.
-- Never cast Stasis when you lack sufficient blue mana or protective triggers; wait for Derevi or a mana engine.
-- Use Derevi triggers on opponent's lands first; only tap your own sources if no opponent target exists.
-- Use Derevi's command‑zone ability when the cost {G}{W}{U} is cheaper than casting normally.
-- Use Derevi triggers to untap lands before combat, not after.
-- Prioritize tutoring engines (e.g., Freed from the Real) before adding new lock pieces.
-- cast Finale of Devastation only after you have a creature like Birds of Paradise to sustain mana
-- play Birds of Paradise or Noble Hierarch early to secure green mana for your combo
-- tutor Freed from the Real before using Bloom Tender to create the infinite‑mana loop
-- use Nature's Will only when you have a creature that can safely connect for combat
-- cast Wild Growth on a permanent you keep; otherwise you lose the mana boost
-- use Spellseeker for instant/sorcery cards with low mana value, not to fetch ramp
-- attack with Derevi only when you can safely untap resources via its trigger
-- cast Derevi early to create untap/tap triggers
-- use Scryb Ranger on lands, not creatures, to preserve mana
-- play Seedborn Muse before any Stasis‑type lock
-- Never let Bloom Tender stay tapped after a Derevi trigger; always untap it.
-- Use Wild Growth early to boost mana generation before casting spells.
-- play Collector Ouphe only after all artifact mana sources are secured
-- use Derevi triggers to tap opponents, not to untap your own resources
-- attach Freed from the Real to a high‑value mana creature, not to a 0/1
-- play Utopia Sprawl early to boost mana
-- equip Wizard's Staff only after Ouphe is gone
-- use Bloom Tender + Freed from the Real to create a mana loop before casting Archon of Emeria
-- use Derevi triggers to untap lands rather than creatures for maximum mana efficiency
-- Equip Wizard's Staff before Collector Ouphe appears to retain equipment benefits
-- Cast Seedborn Muse early to untap during opponents' turns and support Stasis or Orb locks
-- Use Derevi triggers to untap opponent's lands rather than your own for better lock pressure
-- Equip Wizard's Staff before attacking to double Derevi triggers
-- Untap Bloom Tender with Freed from the Real before combat for extra mana
-- Never cast Winter Orb before Nature's Will; Nature's Will can untap lands for the turn
-- Use Derevi triggers on Bloom Tender, not on basic lands, to maximize mana generation
-- cast Derevi early to create untap triggers and protect your mana engine
-- only cast Walking Ballista when you have enough mana to give it lethal counters
-- use Wilderness Reclamation every turn to keep lands untapped for Derevi triggers
-- Never crew a vehicle unless you can pay the crew cost; otherwise Swift Reconfiguration wastes mana.
-- Fetch Bloom Tender before any lock that restricts land untaps, like Back to Basics.
-- Cast Winter Orb only after Seedborn Muse is active to avoid self‑lock.
-- Never let Bloom Tender stay untapped; always target it with Derevi triggers for mana
-- Equip Wizard's Staff before Collector Ouphe appears; otherwise you lose the double‑trigger benefit
-- Use Stasis only when you have a permanent blue mana source and a turn‑by‑turn untap engine
-- use Nature's Claim early to eliminate Collector Ouphe and keep artifact engines functional
-- only equip Wizard's Staff after Ouphe is gone; otherwise you cannot equip it
-- tap opponent lands with Derevi triggers before combat to increase lock effectiveness
-- use Derevi's trigger to untap Mox Amber before combat for extra mana
-- cast Wild Growth as soon as possible to increase land output
-- delay Winter Orb until you have sufficient untap engines
-- play Swift Reconfiguration early to start the druid loop; otherwise you waste the combo.
-- cast Trinisphere only after you have a solid mana engine; early lock harms your own ramp.
-- use Derevi's entry trigger to untap a resource, then attack to create additional triggers.
-- use Derevi triggers to untap before casting spells like Finale of Devastation
-- delay Wargate until you have a mana source to benefit from the fetched land
-- tap creatures with Opposition only when it creates mana or untap advantage
-- use Derevi triggers early to untap mana sources before casting spells
-- equip Wizard's Staff only after you have a lock piece active
-- fetch Bloom Tender with Wargate, then use Freed from the Real for infinite mana
-- Derevi triggers should untap opponent lands, not your own, to preserve resources.
-- When using Green Sun's Zenith, fetch untap engines (e.g., Seedborn Muse) before combo pieces like Bloom Tender.
-- Never cast Derevi after playing Utopia Sprawl; ensure the aura is on the battlefield before the trigger.
-- use Noble Hierarch for early green mana via Derevi triggers
-- equip Wizard's Staff before Collector Ouphe appears to double triggers
-- cast Stasis only when you have reliable blue mana each turn
 
 ## Track record
 
-- Runs: 2 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 10 games (10%)
+- Runs: 5 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 25 games (4%)
+- Most impactful cards (real games): Sanctum Weaver (+0 pts)
+- Worst cards (real games): Bloom Tender (-2 pts)
 
-_Updated 2026-12-01 03:41._
+_Updated 2026-12-01 06:07._

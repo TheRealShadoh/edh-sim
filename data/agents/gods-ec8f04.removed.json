@@ -1,0 +1,20 @@
+[
+ {
+  "lesson": "Play a mana accelerator on turn 1 to start the engine.",
+  "why": "failed the rules check: No specific card named; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast a second accelerator on turn 2 to lock the engine.",
+  "why": "failed the rules check: No card named; unclear verification.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy Basalt Monolith's untap ability for infinite mana.",
+  "why": "failed the rules check: Lesson overstates infinite mana; not directly stated",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

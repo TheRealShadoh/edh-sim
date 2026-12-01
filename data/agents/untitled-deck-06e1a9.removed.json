@@ -1,0 +1,14 @@
+[
+ {
+  "lesson": "Play token generators like Within Range before Marneus Calgar to fuel his draw trigger.",
+  "why": "failed the rules check: Tokens before Marneus don't trigger his draw.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Create tokens before casting Marneus each time to keep the engine active.",
+  "why": "failed the rules check: Engine needs tokens after Marneus, not before.",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

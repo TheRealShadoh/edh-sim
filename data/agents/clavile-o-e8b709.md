@@ -124,16 +124,28 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Bartolomé del Presidio to sacrifice artifacts (e.g., Sol Ring) for +1/+1 counters early.
 - Activate Kindred Boon on key vampires (Clavileño, Sanctum Seeker) to grant indestructible.
 - Play Wayfarer's Bauble before any other turn‑1 actions to fetch a land for mana rocks.
+- Cast Legion Lieutenant early to grant +1/+1 to all vampires.
+- Attack with all vampires to trigger Mavren Fein and Drana counters.
+- Use Path of Ancestry's scry when casting a vampire creature to improve draws.
+- Equip Blade of the Bloodchief before the first attack to double counter gains.
+- Sacrifice Commander's Sphere only when you need the card draw, not for mana.
+- Play two mana rocks on turn 1; they fund all later spells.
+- Sacrifice tokens to Cordial Vampire to grow counters early.
+- Equip Blade of the Bloodchief on a vampire before combat.
+- Equip Blade of the Bloodchief early to double counter gains on vampires.
+- Use Viscera Seer or Bartolomé del Presidio as sacrifice outlets for +1/+1 counters.
+- Play two mana rocks (Sol Ring, Talisman) on turn 1 to secure early ramp.
+- Cast a token generator (Elenda, the Dusk Rose) on turn 2 to start the counter engine.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 9 as an opponent
+- Runs: 2 as the tested deck, 10 as an opponent
 - Fast model: 26347 wins in 40000 games (66%)
 - Forge engine: 11 wins in 40 games (28%)
-- AI pilot: 16 wins in 40 games (40%)
-- Most impactful cards (real games): Nighthawk Scavenger (+30 pts), Crossway Troublemakers (+31 pts), Cordial Vampire (+28 pts), Yahenni, Undying Partisan (+19 pts), Butcher of Malakir (+25 pts)
-- Worst cards (real games): Viscera Seer (-41 pts), Drana, Liberator of Malakir (-27 pts), Wayfarer's Bauble (-27 pts), Promise of Aclazotz (-22 pts), Bartolomé del Presidio (-20 pts)
+- AI pilot: 19 wins in 45 games (42%)
+- Most impactful cards (real games): Nighthawk Scavenger (+33 pts), Cordial Vampire (+23 pts), Crossway Troublemakers (+20 pts), Butcher of Malakir (+22 pts), Cruel Celebrant (+18 pts)
+- Worst cards (real games): Viscera Seer (-36 pts), Wayfarer's Bauble (-29 pts), Drana, Liberator of Malakir (-24 pts), Bartolomé del Presidio (-22 pts), Promise of Aclazotz (-20 pts)
 - Most impactful cards (fast model): Sorin, Lord of Innistrad (+12 pts), Clavileño, First of the Blessed (+51 pts), Bartolomé del Presidio (+9 pts), Cordial Vampire (+8 pts), Bloodghast (+8 pts)
 - Worst cards (fast model): Austere Command (-29 pts), Heirloom Blade (-6 pts), Viscera Seer (-6 pts), Promise of Aclazotz (-5 pts), Talisman of Hierarchy (-5 pts)
 
-_Updated 2026-12-01 03:41._
+_Updated 2026-12-01 05:04._
