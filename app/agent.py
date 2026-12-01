@@ -145,7 +145,141 @@ def _bullets(text: str) -> list[str]:
 _condensing: set[str] = set()
 
 
-def add_lessons(deck_id: str, name: str, lessons: list[str]) -> None:
+MODES = ("auto", "approve", "off")
+
+
+def lesson_mode(deck_id: str) -> str:
+    """What happens to lessons written by game reviews: "auto" adds them (after the rules check), "approve" holds them
+    for the owner to accept or reject, "off" discards them. A deck's own choice wins over the default in Settings."""
+    try:
+        m = json.loads(path(deck_id).with_suffix(".mode.json").read_text("utf-8")).get("lessons")
+        if m in MODES:
+            return m
+    except Exception:
+        pass
+    m = str(config.load_settings().get("lessons_mode") or "auto")
+    return m if m in MODES else "auto"
+
+
+def set_lesson_mode(deck_id: str, mode: str) -> str:
+    p = path(deck_id).with_suffix(".mode.json")
+    if mode not in MODES:                    # anything else: back to the default from Settings
+        p.unlink(missing_ok=True)
+        return lesson_mode(deck_id)
+    DIR.mkdir(parents=True, exist_ok=True)
+    p.write_text(json.dumps({"lessons": mode}), "utf-8")
+    return mode
+
+
+def _pending_path(deck_id: str):
+    return path(deck_id).with_suffix(".pending.json")
+
+
+def pending_lessons(deck_id: str) -> list[dict]:
+    try:
+        return json.loads(_pending_path(deck_id).read_text("utf-8"))
+    except Exception:
+        return []
+
+
+def resolve_pending(deck_id: str, name: str, lessons: list[str] | None, approve: bool) -> list[dict]:
+    """Accept (add to the deck's lessons) or reject proposed lessons; None means all of them."""
+    with _lock:
+        rows = pending_lessons(deck_id)
+        pick = [r for r in rows if lessons is None or r["lesson"] in lessons]
+        rest = [r for r in rows if r not in pick]
+        DIR.mkdir(parents=True, exist_ok=True)
+        _pending_path(deck_id).write_text(json.dumps(rest, indent=1), "utf-8")
+    if approve and pick:
+        add_lessons(deck_id, name, [r["lesson"] for r in pick], approved=True)
+    return rest
+
+
+VET_SYS = (
+    "You check lessons that a post-game review wants to add to the notes an AI pilot reads before playing one Magic: The Gathering Commander deck. "
+    "A wrong lesson does lasting harm, so only pass a lesson when all of these hold:\n"
+    "1. Every card it names does what the lesson says, according to that card's rules text below. Check the kind of ability: one that starts "
+    "\"When\", \"Whenever\" or \"At the beginning\" is triggered and cannot be activated or timed by the player; text with no cost and no trigger "
+    "is static and cannot be activated at all; a cost before a colon is paid, it is not the target (returning a Forest is a cost, the target is what "
+    "the ability names). Check what a card can target or enchant and whose permanents it is meant for.\n"
+    "2. It does not go against the owner's strategy or the owner's settled lessons, which are true.\n"
+    "3. It is not an unconditional rule (always, never, only, before any) drawn from single games where the right play depends on the board.\n"
+    "4. It says something the settled lessons do not already say.\n"
+    "When in doubt, fail it. "
+    'Reply with JSON only: {"verdicts": [{"n": <number>, "ok": true|false, "why": "<at most 14 words>"}]}'
+)
+
+
+def vet_lessons(deck_id: str, lessons: list[str]) -> tuple[list[str], list[dict]]:
+    """Rules-and-strategy check on lessons a review proposes. Returns (passed, failed with reasons). If the model
+    cannot be asked, nothing passes."""
+    from . import cards as _cards, decks as _decks, llm
+    lessons = [l.strip().lstrip("-• ").strip() for l in lessons if l and l.strip()]
+    if not lessons:
+        return [], []
+    failed = lambda why: ([], [{"lesson": l, "why": why, "kind": "check"} for l in lessons])
+    if not llm.configured():
+        return failed("could not be checked: no AI model linked")
+    deck = _decks.get_deck(deck_id) or {}
+    names_ = [c["name"].split(" // ")[0] for c in deck.get("cards", [])]
+    found, _ = _cards.lookup(names_, allow_network=False)
+    short = {n: n.split(",")[0].strip() for n in names_}
+    text_of = {n: re.sub(r"\s+", " ", (found[n].get("oracle") or "")) for n in names_ if n in found}
+    named = sorted({n for l in lessons for n in names_ if n in text_of and (n.lower() in l.lower() or (len(short[n]) >= 5 and short[n].lower() in l.lower()))})
+    pins = [l[2:] for l in _bullets(load(deck_id).get("Lessons learned", "")) if l[2:].lstrip().lower().startswith("[keep]")]
+    user = ("Owner's strategy:\n" + ((deck.get("strategy") or "").strip()[:6000] or "(none written)")
+            + "\n\nOwner's settled lessons:\n" + ("\n".join("- " + p for p in pins[:40]) or "(none)")
+            + "\n\nRules text of the cards named:\n" + ("\n".join(f"{n} [{found[n].get('type_line', '')}]: {text_of[n][:420]}" for n in named) or "(no card of this deck is named)")
+            + "\n\nLessons to check:\n" + "\n".join(f"{i + 1}. {l}" for i, l in enumerate(lessons)))
+    try:
+        raw_ = llm.chat([{"role": "system", "content": VET_SYS}, {"role": "user", "content": user}], max_tokens=500, think=False)
+        m = re.search(r"\{.*\}", raw_, re.S)
+        verdicts = {int(v["n"]): v for v in (json.loads(m.group(0)) if m else {}).get("verdicts", []) if str(v.get("n", "")).isdigit()}
+    except Exception as ex:
+        return failed("could not be checked: " + str(ex)[:80])
+    ok, bad = [], []
+    for i, l in enumerate(lessons):
+        v = verdicts.get(i + 1)
+        if v and v.get("ok") is True:
+            ok.append(l)
+        else:
+            bad.append({"lesson": l, "why": "failed the rules check: " + str((v or {}).get("why") or "no verdict")[:120], "kind": "check"})
+    return ok, bad
+
+
+def _log_removed(deck_id: str, rows: list[dict]):
+    if not rows:
+        return
+    with _lock:
+        old = removed_lessons(deck_id)
+        now = time.strftime("%Y-%m-%d")
+        DIR.mkdir(parents=True, exist_ok=True)
+        _removed_path(deck_id).write_text(json.dumps((old + [{**r, "when": now} for r in rows])[-300:], indent=1), "utf-8")
+
+
+def propose_lessons(deck_id: str, name: str, lessons: list[str]) -> dict:
+    """What a game review calls. Lessons are checked against the cards' rules text and the owner's strategy; what passes
+    is added, held for approval, or discarded, according to the deck's lesson mode."""
+    mode = lesson_mode(deck_id)
+    lessons = [l for l in lessons if l and l.strip()]
+    if mode == "off" or not lessons:
+        return {"mode": mode, "added": 0, "held": 0, "failed": 0}
+    ok, bad = vet_lessons(deck_id, lessons)
+    _log_removed(deck_id, bad)
+    if mode == "approve":
+        with _lock:
+            rows = pending_lessons(deck_id)
+            seen = {_norm(r["lesson"])[:60] for r in rows} | {_norm(h[2:])[:60] for h in _bullets(load(deck_id).get("Lessons learned", ""))}
+            new = [l for l in ok if _norm(l)[:60] not in seen]
+            if new:
+                DIR.mkdir(parents=True, exist_ok=True)
+                _pending_path(deck_id).write_text(json.dumps((rows + [{"lesson": l, "when": time.strftime("%Y-%m-%d %H:%M")} for l in new])[-200:], indent=1), "utf-8")
+        return {"mode": mode, "added": 0, "held": len(new), "failed": len(bad)}
+    add_lessons(deck_id, name, ok, approved=True)
+    return {"mode": mode, "added": len(ok), "held": 0, "failed": len(bad)}
+
+
+def add_lessons(deck_id: str, name: str, lessons: list[str], approved: bool = False) -> None:
     """Append lessons. When the list has grown past the kept number, the AI trims it, but never while the
     file lock is held: a slow model call must not freeze every page that reads this deck."""
     lessons = [l.strip().lstrip("-• ").strip() for l in lessons if l and l.strip()]

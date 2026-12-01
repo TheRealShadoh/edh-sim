@@ -748,6 +748,9 @@ async function openReplay(runId, n) {
 }
 
 const STRAT_PH = "How the deck wants to play, in your own words. e.g. Make eggs and changelings, get them sacrificed or killed so Atla Palani flips them into big creatures. If it finds Primal Surge, cast it and win that way.";
+const pendingBlock = p => !(p && p.length) ? "" : `<div class="note" style="margin-top:.6rem"><b>${p.length} proposed lesson${p.length === 1 ? "" : "s"} waiting for you.</b> They passed the rules check; nothing is used by the pilot until you accept it.
+  <div class="row" style="margin:.4rem 0;gap:.4rem"><button class="sm" data-pend-all="1">Accept all</button><button class="sm ghost danger" data-pend-all="0">Reject all</button></div>
+  <table><tbody>${p.map((x, i) => `<tr><td class="small">${esc(x.lesson)}<div class="mute">${esc(x.when || "")}</div></td><td class="right" style="white-space:nowrap"><button class="sm" data-pend="${i}" data-ok="1">Accept</button> <button class="sm ghost danger" data-pend="${i}" data-ok="0">Reject</button></td></tr>`).join("")}</tbody></table></div>`;
 function agentCard(a, id, readOnly) {
   if (!a) return "";
   const mdBlock = t => t ? `<div class="md small">${md(t)}</div>` : '<p class="mute small">Nothing yet.</p>';
@@ -758,6 +761,9 @@ function agentCard(a, id, readOnly) {
         <label>Theme</label><input id="aTheme" value="${esc(a.theme)}" placeholder="e.g. dragons, tokens, lifegain" ${readOnly ? "readonly" : ""}>
         <label>Lessons learned from playing <span class="mute">(added by post-game reviews; edit freely)</span></label><textarea id="aLessons" class="prose" style="min-height:150px" placeholder="Reviews of AI-pilot games add lessons here." ${readOnly ? "readonly" : ""}>${esc(a.lessons)}</textarea>
         ${readOnly ? `<p class="small"><a href="#deck=${encodeURIComponent(id)}">Edit on the deck page</a></p>` : `<div class="row" style="margin-top:.6rem"><button class="primary sm" id="aSave">Save strategy, theme and lessons</button><button class="sm" id="aAudit" title="Have the linked AI delete lessons that are wrong about a card, contradict your strategy or contradict each other">Audit lessons</button><button class="sm" id="aTidy" title="Have the linked AI merge and shorten the lessons">Tidy lessons</button><span class="mute small" id="aMsg"></span></div>
+          <div class="row" style="margin-top:.6rem;align-items:center;gap:.5rem;flex-wrap:wrap"><label style="margin:0">New lessons from game reviews</label>
+            <select id="aMode" style="width:auto">${[["auto", "Add after a rules check"], ["approve", "Hold for my approval"], ["off", "Don't add any"]].map(([k, n]) => `<option value="${k}" ${a.lesson_mode === k ? "selected" : ""}>${n}</option>`).join("")}</select></div>
+          <div id="aPending">${pendingBlock(a.pending)}</div>
           <p class="mute small">Each deck keeps up to the number of lessons set under Settings (100 by default); past that, the AI merges duplicates and trims back down. Start a lesson with <code>[keep]</code> to mark it as yours: it is never removed and audits treat it as true.</p><div id="aRemoved"></div>`}</div>
       <div><h3 style="margin-top:.6rem">Plan</h3>${mdBlock(a.plan)}<h3>Track record</h3>${mdBlock(a.record)}</div>
     </div></div>`;
@@ -768,6 +774,21 @@ function bindAgent(id) {
     try { await api("/api/agent?deck=" + encodeURIComponent(id), { method: "PUT", body: { strategy: $("#aStrat").value, theme: $("#aTheme").value, lessons: $("#aLessons").value } }); $("#aMsg").textContent = "Saved."; await loadBase(); }
     catch (e) { toast(e.message, 6000); }
   };
+  const bindPending = list => {
+    const box = $("#aPending"); if (!box) return;
+    box.innerHTML = pendingBlock(list);
+    const send = async (lessons, approve) => {
+      const r = await api("/api/lessons/pending", { method: "POST", body: { deck: id, approve, ...(lessons ? { lessons } : {}) } });
+      if (approve) { toast("Added to this deck's lessons."); await loadBase(); return route(); }
+      bindPending(r.pending);
+    };
+    $$("[data-pend]", box).forEach(b => b.onclick = () => send([list[+b.dataset.pend].lesson], b.dataset.ok === "1"));
+    $$("[data-pend-all]", box).forEach(b => b.onclick = () => { if (b.dataset.pendAll === "1" || confirm("Reject all proposed lessons?")) send(null, b.dataset.pendAll === "1"); });
+  };
+  if ($("#aMode")) {
+    $("#aMode").onchange = async e => { const r = await api("/api/lessons/mode", { method: "POST", body: { deck: id, mode: e.target.value } }); toast("Saved."); bindPending(r.pending); };
+    api("/api/agent?deck=" + encodeURIComponent(id)).then(r => bindPending(r.pending)).catch(() => {});
+  }
   const removedBox = async () => {
     const box = $("#aRemoved"); if (!box) return;
     const r = (await api("/api/lessons/removed?deck=" + encodeURIComponent(id))).removed;
@@ -1282,6 +1303,9 @@ views.settings = async () => {
     <div class="card" style="margin-top:1rem"><h2>Delete data for all decks</h2>
       <p class="small mute">Removes results for every deck, yours and the precons: runs, win rates, card stats, replays and game reviews. Pick one kind of run or all of them. Decklists, strategies, lessons, scans and learned answers are kept. You will be shown what goes and asked to type "delete".</p>
       <div class="row" id="clearAll" style="flex-wrap:wrap;gap:.4rem">${clearButtons(null)}</div></div>
+    <div class="card" style="margin-top:1rem"><h2>Lessons from game reviews</h2>
+      <p class="small mute">After each AI-piloted game a review proposes lessons for the deck. Every proposal is first checked against the cards' rules text and the deck's strategy; what fails is dropped (and listed under the deck's removed lessons). This sets what happens to the rest, for decks that have not chosen for themselves.</p>
+      <div class="row"><select id="lMode" style="width:auto">${[["auto", "Add them to the deck"], ["approve", "Hold them for my approval"], ["off", "Don't add any"]].map(([k, n]) => `<option value="${k}" ${(s.lessons_mode || "auto") === k ? "selected" : ""}>${n}</option>`).join("")}</select><button class="primary" id="saveLM">Save</button></div></div>
     <div class="card" style="margin-top:1rem"><h2>Learned answers</h2>
       <p class="small mute">The AI pilot reuses its own answer, without asking the model again, once it has given the same answer to the exact same situation this many times. Higher is more cautious; 0 always asks.</p>
       <div class="row"><input id="polMin" type="number" min="0" max="50" value="${s.policy_min ?? 3}" style="width:8rem"><button class="primary" id="savePol">Save</button></div></div>
@@ -1329,6 +1353,7 @@ views.settings = async () => {
   $("#listModels").onclick = async () => { await save(); try { const r = await api("/api/settings/models"); $("#modelList").innerHTML = r.models.map(x => `<option value="${esc(x)}">`).join(""); $("#aiMsg").textContent = "Models: " + r.models.join(", "); } catch (e) { $("#aiMsg").textContent = "Couldn't list models: " + e.message; } };
   $("#saveF").onclick = async () => { await api("/api/settings", { method: "PUT", body: { forge_dir: $("#fDir").value.trim(), forge_heap_mb: +$("#fHeap").value, forge_game_timeout: +$("#fTime").value } }); toast("Saved."); route(); };
   $$("#clearAll [data-clear]").forEach(b => b.onclick = async () => { if (await clearData(null, null, b.dataset.clear)) route(); });
+  if ($("#saveLM")) $("#saveLM").onclick = async () => { await api("/api/settings", { method: "PUT", body: { lessons_mode: $("#lMode").value } }); toast("Saved."); };
   if ($("#savePol")) $("#savePol").onclick = async () => { await api("/api/settings", { method: "PUT", body: { policy_min: Math.max(0, +$("#polMin").value || 0) } }); toast("Saved."); route(); };
   if ($("#saveL")) $("#saveL").onclick = async () => { await api("/api/settings", { method: "PUT", body: { lessons_keep: +$("#lKeep").value || 100 } }); toast("Saved."); route(); };
 };

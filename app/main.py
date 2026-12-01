@@ -108,7 +108,7 @@ def _agent_view(deck_id: str, d: dict) -> dict:
     sec = agent.load(deck_id, d)
     return {"strategy": sec["Strategy"], "theme": sec["Theme"], "plan": sec["Plan"], "lessons": sec["Lessons learned"],
             "record": sec["Track record"], "file": str(agent.path(deck_id)), "exists": bool(sec.get("exists")),
-            "auto": sec.get("auto", "")}
+            "auto": sec.get("auto", ""), "lesson_mode": agent.lesson_mode(deck_id), "pending": agent.pending_lessons(deck_id)}
 
 
 @app.get("/api/agent")
@@ -317,6 +317,25 @@ def lessons_audit(deck: str):
     if not llm.configured():
         raise HTTPException(400, "Link an AI model in Settings first.")
     return agent.audit_lessons(deck, d["name"])
+
+
+@app.post("/api/lessons/mode")
+def lessons_mode(body: dict = Body(...)):
+    """How a deck treats lessons from game reviews: auto, approve or off ("default" follows Settings)."""
+    d = decks.get_deck(body.get("deck") or "")
+    if not d:
+        raise HTTPException(404, "No such deck.")
+    return {"mode": agent.set_lesson_mode(d["id"], str(body.get("mode") or "default")), "pending": agent.pending_lessons(d["id"])}
+
+
+@app.post("/api/lessons/pending")
+def lessons_pending(body: dict = Body(...)):
+    """Accept or reject lessons held for approval. {"deck", "approve": bool, "lessons": [...] or omitted for all}."""
+    d = decks.get_deck(body.get("deck") or "")
+    if not d:
+        raise HTTPException(404, "No such deck.")
+    ls = body.get("lessons")
+    return {"pending": agent.resolve_pending(d["id"], d["name"], ls if isinstance(ls, list) else None, bool(body.get("approve")))}
 
 
 @app.get("/api/lessons/removed")

@@ -690,6 +690,10 @@ REVIEW_SYS = (
     "Lessons are read by the pilot before every future game, so a wrong one does lasting harm: describe what a card does only from "
     "the rules text given under 'Card texts'; never write a lesson that contradicts the owner's strategy or tells the pilot to delay "
     "the deck's commander or main engine; one lost game is not proof a play was wrong. If unsure, write no lesson. "
+    "Before you write about a card, read its rules text and get the kind of ability right: an ability that begins When, Whenever or At the beginning "
+    "is triggered and happens by itself, so nobody 'activates' it or forgets to; text with no cost is static and cannot be activated; in 'cost: effect' "
+    "the cost is not the target. Check what a card can target, and mana a land or creature can really produce, before calling a play possible. "
+    "A lesson is advice that depends on the board: do not write always/never rules. "
     "Begin the summary by naming the main cause of the result, one of: deck construction, opening hand, sequencing, target choice, "
     "combat, locking itself out, a combo it had but did not carry out, an engine limit, or simply being outplayed. Cards that lock "
     "the table or break parity under a lock are doing their job even when they are not ramp, draw, removal or a finisher: do not call them useless."
@@ -779,6 +783,11 @@ def review_game(replay: dict, deck: dict, strategy: str, decisions: list[dict] |
            "lessons_general": [str(x)[:240] for x in (data.get("lessons_general") or [])[:2] if x]}
     if learn:
         with _lock:
-            agent.add_lessons(deck["id"], deck["name"], out["lessons_deck"])
+            pass
+        try:
+            out["lessons_result"] = agent.propose_lessons(deck["id"], deck["name"], out["lessons_deck"])    # checked, then added / held / dropped
+        except Exception:
+            pass
+        with _lock:
             _append_lessons(soul_path(), SOUL_SEED, out["lessons_general"])
     return out
