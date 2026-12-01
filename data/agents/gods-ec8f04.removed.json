@@ -16,5 +16,95 @@
   "why": "failed the rules check: Lesson overstates infinite mana; not directly stated",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never skip the first artifact; the engine is the deck's core.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika as soon as the engine is online; she provides vigilance and mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy Monolith untap before any opponent can disrupt.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let Basalt Monolith untap without using Rings of Brighthearth to copy its untap ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy artifact untap abilities for a perpetual mana engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika early to give all legendary creatures vigilance and a mana tap ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Tezzeret, Master of Metal to fetch key artifacts like Rings or Monoliths.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy Basalt Monolith\u2019s untap ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika early to grant vigilance and mana ability to all legendary creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Esika early to enable engine and vigilance on all legendary creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy untap abilities of mana artifacts for infinite mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators like Maja after the engine is online, not before.",
+  "why": "failed the rules check: no rules text for Maja, cannot verify token generator claim",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap Mana Vault as soon as it enters to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Chromatic Lantern to fix colors before casting spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap Thassa, God of the Sea to untap mana sources, not to target creatures.",
+  "why": "failed the rules check: Thassa lacks tap/untap ability.",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

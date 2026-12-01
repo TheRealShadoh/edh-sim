@@ -10,5 +10,29 @@
   "why": "failed the rules check: Engine needs tokens after Marneus, not before.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Marneus Calgar before any token sacrifice to trigger his draw ability on token entry.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize Intangible Virtue, Kinbinding, and Knowledge Is Power before combat to maximize token buffs.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators before Marneus Calgar to activate his draw trigger.",
+  "why": "failed the rules check: Token generators before Calgar won't trigger his draw ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use sacrifice outlets (Hanged Executioner, Hardened Tactician) early each turn for card draw.",
+  "why": "failed the rules check: Hanged Executioner isn't a sacrifice outlet.",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

@@ -25,31 +25,14 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Cast Tergrid early for menace and board control.
-- Play The World Tree early to unlock its god‑ramping ability.
 - Cast removal (Assassin's Trophy) when a dangerous creature is on the battlefield.
-- Use Valki, God of Lies' exile ability on a powerful opponent creature.
 - Play Kolvori early to secure mana for The Prismatic Bridge.
 - Cast Xenagos only when a valid target exists.
-- Activate Grim Monolith before casting Bridge for extra mana.
-- Activate Svella's Icy Manalith token immediately for mana.
 - Use Esika, God of the Tree early to give all legendary creatures mana abilities.
-- Use Darksteel Ingot only after you have a clear need for extra mana.
-- Use Glittering Frost exclusively on snow lands to gain extra mana.
-- Use Gilded Lotus only to generate mana, never let it leave the battlefield unused.
 - Tap Rings of Brighthearth to copy a Monolith’s untap ability for infinite mana.
-- Deploy Kolvori, God of Kinship only after you have three legendary creatures.
-- Use Tezzeret, Master of Metal to fetch key artifacts like Basalt Monolith for infinite mana.
 - Cast The Prismatic Bridge as soon as you have mana to lock in the engine.
 - Use Basalt Monolith's untap ability or copy it with Rings of Brighthearth to keep mana flowing.
-- The Prismatic Bridge creates free legendary creature drops when you have mana.
 - Use Domri Rade's +1 ability for card draw before casting high‑cost spells.
-- Cast Gilded Lotus only when you already have a stable mana engine.
-- Use Birgi, God of Storytelling early to generate mana for the engine.
-- Use Chromatic Lantern to fix colors and keep the engine safe.
-- Play Basalt Monolith or Grim Monolith by turn 2 to establish the engine early.
-- Use Esika's vigilance grant to attack while still tapping legendary creatures for mana.
-- Cast a second artifact accelerator by turn 2 to lock in the mana engine.
-- Play Commander's Sphere and later sacrifice it for a card draw instead of just using it for mana.
 - Tap Mana Vault for mana before deciding to pay 4 to untap it.
 - Cast Esika as soon as you have safe mana to grant vigilance to all legendaries.
 - Use Birgi, God of Storytelling's red mana to fund early artifact plays.
@@ -129,16 +112,30 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Mana Vault or Monolith by turn 2 to start the engine.
 - Use Rings of Brighthearth only after having an untap ability to copy.
 - Cast Esika after the engine is online to give legendary creatures mana abilities.
+- Use Glittering Frost only on lands that contribute to your mana engine.
+- Play Mana Vault or similar engine early; without it you lack the mana to cast Esika.
+- Tap Svella's ability as soon as possible to get the Icy Manalith for engine.
+- Play two artifact mana engines (e.g., Grim Monolith + Basalt Monolith) by turn 2 to enable the engine plan
+- Cast Esika only after the engine is online; otherwise you lose the engine’s benefit
+- Use Valki's exile ability only when you have a solid mana base to avoid wasting a turn
+- Keep Chromatic Lantern on the battlefield; its mana‑adding ability is essential for the engine.
+- Use Mana Vault only after you have untapped it; otherwise you waste a turn.
+- Tap Mana Vault each turn for engine mana.
+- Tap Mana Vault after Birgi triggers to gain extra mana.
+- Play Mana Vault or a similar artifact engine by turn 2 to secure early mana.
+- Cast Rings of Brighthearth before using the engine to protect it.
+- Cast a mana accelerator (Mana Vault, Grim Monolith, Basalt Monolith) by turn 2 to start the engine.
+- Use Gilded Lotus only when a mana engine is active; otherwise, it wastes resources.
 
 ## Track record
 
-- Runs: 47 as the tested deck, 102 as an opponent
+- Runs: 47 as the tested deck, 101 as an opponent
 - Fast model: 7468 wins in 60000 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 89 wins in 707 games (13%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+11 pts), Kaya the Inexorable (+10 pts)
-- Worst cards (real games): Mana Vault (-13 pts), Glittering Frost (-12 pts), Path to the World Tree (-13 pts), Artifact Mutation (-13 pts), The Ringhart Crest (-15 pts)
+- AI pilot: 88 wins in 702 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+26 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Thraximundar (+10 pts)
+- Worst cards (real games): Mana Vault (-14 pts), Artifact Mutation (-13 pts), The Ringhart Crest (-16 pts), Glittering Frost (-12 pts), Path to the World Tree (-12 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+21 pts), Hansk, Slayer Zealot (+11 pts), The Scarab God (+9 pts), Tymna the Weaver (+9 pts), Gregor, Shrewd Magistrate (+8 pts)
 - Worst cards (fast model): Rings of Brighthearth (-6 pts), Damnation (-9 pts), Plasm Capture (-7 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
 
-_Updated 2026-12-01 06:07._
+_Updated 2026-12-01 13:29._

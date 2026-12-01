@@ -22,5 +22,41 @@
   "why": "failed the rules check: No card named; timing advice unverified.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never forget to scry when Path of Ancestry mana is spent on a vampire spell.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token generator by turn\u202f2 to start the vampire swarm.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast anthem effects before combat to increase damage output.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token generator by turn 2 to enable Edgar's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Anje early to generate tokens and trigger Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov early to get eminence token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

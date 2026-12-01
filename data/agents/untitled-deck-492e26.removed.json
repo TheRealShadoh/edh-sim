@@ -1,0 +1,104 @@
+[
+ {
+  "lesson": "Cast Lathiel by turn\u202f3 to enable early counter distribution.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Duskshell Crawler's ETB counter to give Lathiel trample and extra life\u2011gain.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Lathiel before any attack to use its end\u2011step counter distribution.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay playing Inspiring Call; it provides card draw and indestructibility.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Evolution Witness before any combat to adapt and spread counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Pledge of Unity before combat to gain life and counters safely.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Thickest in the Thicket's end\u2011step trigger to boost Lathiel before attacks.",
+  "why": "failed the rules check: Describes non\u2011existent end\u2011step boost ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Lathiel by turn three to start the counter engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Place counters on creatures you will equip with Behemoth Sledge for trample.",
+  "why": "failed the rules check: Behemoth Sledge grants trample without needing counters.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Field\u2011Tested Frying Pan only on tokens, not on Lathiel.",
+  "why": "failed the rules check: No text provided for Field\u2011Tested Frying Pan.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Dawn of Hope early; its life\u2011gain triggers Lathiel's counter distribution.",
+  "why": "failed the rules check: Dawn of Hope doesn't grant life, only triggers on life gain",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let Lathiel sit idle; attack immediately to trigger lifelink and pressure opponents.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Rampant Growth after a land; always prioritize early ramp for Lathiel.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Target Lathiel with Thickest in the Thicket to amplify the commander\u2019s counter distribution.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Pledge of Unity before any attack to maximize counters and life gain.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Food tokens before casting spells that create creatures to trigger Lathiel.",
+  "why": "failed the rules check: Food token rules not provided",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never equip Behemoth Sledge to a 1/1; use it on larger creatures for trample and lifelink.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ }
+]

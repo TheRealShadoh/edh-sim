@@ -976,5 +976,125 @@
   "why": "failed the rules check: Settled lessons already forbid casting Stasis without guaranteed blue upkeep.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay Wilderness Reclamation; it untaps all lands each turn and is vital for mana loops.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Swift Reconfiguration before Ouphe to keep artifact abilities active.",
+  "why": "failed the rules check: Swift Reconfiguration is an Aura, not equipment; Ouphe disables artifact abilities.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never attack with a creature if it will be the only source of a Derevi trigger that you need for mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; the staff doubles each Derevi trigger.",
+  "why": "failed the rules check: already covered by settled lessons",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never delay playing Back to Basics; it should be on the table before opponents can develop nonbasic lands.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never equip Wizard's Staff after Collector Ouphe is on the table; Ouphe disables the equip ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never attack with valuable creatures; use Derevi triggers to untap mana instead.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Seedborn Muse only when a lock like Stasis or Orb is active.",
+  "why": "failed the rules check: doesn't describe Seedborn Muse's effect; timing suggestion not card ability",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff to Derevi before any other equipment to double all Derevi triggers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Derevi's trigger to untap your own mana sources before combat, not just to tap opponents.",
+  "why": "failed the rules check: timing unclear, settled lessons already cover untap usage",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Swift Reconfiguration on Derevi without first using its trigger to generate mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never waste Derevi attacks when no beneficial trigger can be generated.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never target a creature with Derevi's trigger when you can target the opponent; it wastes the untap benefit.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Grand Abolisher before a spell that uses floating mana; prioritize the spell.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never attack with Spellseeker; use creatures that can connect to trigger Derevi.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; the staff doubles Derevi triggers.",
+  "why": "failed the rules check: Already covered in settled lessons",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Wizard's Staff to Derevi before any trigger to double all Derevi triggers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never target your own lands with Derevi triggers; always aim to untap opponents.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Walking Ballista without adding counters first; use its activation to build lethal.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never activate Stasis unless you have a guaranteed blue mana source each turn.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

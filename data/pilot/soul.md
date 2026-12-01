@@ -6,17 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Follow the deck owner's strategy before using generic “good‑stuff” plays.
-- Early ramp and draw: play Sol Ring, signets, Mox Amber, Burnished Hart; reach five lands by turn 3.
-- Track land count, play a land each turn, use land‑search and Ascend for extra mana.
-- Use mana loops early; cast spells before activating locks like Basalt Monolith.
-- Attack each turn when board is solid; buff creatures before combat to trigger abilities.
-- Use untap triggers (e.g., Derevi) to align combat timing, not opponents’.
-- Prioritize draw‑trigger cards before combat; add lore counters to Tom Bombadil, safe at four.
-- Secure sacrifice outlet (Atta’s Egg) and token generators; play token‑generating sagas early.
-- Equip Swiftfoot Boots for hexproof and haste; equip counter‑granting gear after non‑creature spells.
-- Use lands that produce any color (Chromatic Lantern, Wild Growth) to avoid color lock.
-- Tap Utopia Sprawl on every land tap to maximize mana generation.
-- Attack with all trample creatures to force opponents to lose life quickly.
-- Untap sources after each Derevi trigger; they reset for the next trigger.
-- Always prioritize casting a mana creature before using a tutor or spell that costs mana.
+- Follow the commander’s stated strategy before considering any generic “good stuff” plays.
+- Ramp and draw early; aim for five mana sources by turn 3 and spend mana each turn.
+- Attack each turn with untapped creatures; use vigilance, trample, or counters when safe, then plan future engine actions.
+- Use early removal (e.g., Damnation) to eliminate dangerous threats promptly.
+- Prioritize cheap lock pieces; if combo isn’t ready, focus on ramp, draw, and token creation.
+- Resolve untap triggers first, selecting the most useful source for your plan.
+- Play a land each turn; use dual lands and search to fix colors, then cast spells.
+- Create tokens and sacrifice only when needed; have a sacrifice outlet before token creation.
+- Equip Swiftfoot Boots for hexproof and haste; gear other items after casting non‑creature spells.
+- Prioritize card draw when the board is safe to avoid falling behind.
+- Tap opponent’s creatures only to prevent lethal or critical actions.
+- Distribute Lathiel’s counters immediately after gaining life to maximize token synergy.

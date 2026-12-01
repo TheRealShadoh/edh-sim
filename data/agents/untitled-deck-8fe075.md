@@ -127,16 +127,21 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Activate Scholar of New Horizons' land‑search ability as soon as it enters the battlefield.
 - Cast early Sagas (e.g., The Birth of Meletis) before using any ramp spells.
 - Cast Sagas early and follow with Satsuki activations to accelerate Bombadil timing.
+- Play Faeburrow Elder only after you have at least three colors to avoid wasted mana.
+- Play Chromatic Lantern early to ensure all lands can produce any color.
+- Cast early Sagas (e.g., Historian's Boon, Revival of the Ancestors) before ramping to build board presence.
+- Use token‑generating Sagas before attacking to maximize token army size.
+- Use Satsuki's ability each turn to add lore counters and speed up Bombadil deployment.
 
 ## Track record
 
 - Runs: 2 as the tested deck, 12 as an opponent
 - Fast model: 990 wins in 20000 games (5%)
 - Forge engine: 9 wins in 80 games (11%)
-- AI pilot: 13 wins in 54 games (24%)
-- Most impactful cards (real games): Ghostly Dancers (+29 pts), Summon: Anima (+15 pts), Summon: Shiva (+15 pts), The Weatherseed Treaty (+14 pts), O'aka, Traveling Merchant (+11 pts)
-- Worst cards (real games): Jukai Naturalist (-27 pts), Rise of the Witch-king (-19 pts), Restricted Office // Lecture Hall (-23 pts), The Eldest Reborn (-12 pts), Clash of the Eikons (-10 pts)
+- AI pilot: 14 wins in 54 games (26%)
+- Most impactful cards (real games): Ghostly Dancers (+24 pts), The Weatherseed Treaty (+14 pts), Summon: Anima (+14 pts), Summon: Good King Mog XII (+13 pts), Summon: Shiva (+13 pts)
+- Worst cards (real games): Jukai Naturalist (-28 pts), Rise of the Witch-king (-20 pts), Restricted Office // Lecture Hall (-24 pts), The Eldest Reborn (-13 pts), Restricted Office (-15 pts)
 - Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+7 pts), Angel of the Ruins (+11 pts), Summon: Good King Mog XII (+5 pts)
 - Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), The Binding of the Titans (-2 pts), Arcane Signet (-2 pts), Vault 75: Middle School (-3 pts)
 
-_Updated 2026-12-01 07:36._
+_Updated 2026-12-01 11:26._

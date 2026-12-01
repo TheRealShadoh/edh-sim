@@ -94,5 +94,65 @@
   "why": "failed the rules check: Targets wrong type; does not add lore counters.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "activate Satsuki's ability each turn to add lore counters to all sagas",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "play Chromatic Lantern before any other spells to lock in color fixing",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "cast early sagas (Vault 75, The Modern Age) to build lore counters quickly",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 95 (char 94)",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast a token\u2011creating saga (Historian's Boon) early to build a board before ramping.",
+  "why": "failed the rules check: Misidentifies Historian's Boon as a saga; token ability not its own.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token\u2011generating sagas as soon as you have mana to build board presence.",
+  "why": "failed the rules check: no specific card text provided; cannot verify token generation ability",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki's ability each turn to add lore counters to all Sagas you control.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize early Saga casts like Battle for Bretagard to generate tokens and lore counters quickly.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token\u2011making Sagas before dropping Tom Bombadil to maximize anthem effects.",
+  "why": "failed the rules check: Token\u2011making Saga texts not provided for verification.",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]
