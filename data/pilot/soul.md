@@ -6,15 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Early ramp and card draw (Sol Ring, signets, fast lands, Cultivate) builds mana quickly—do it before anything else.
-- Follow the deck owner's stated strategy first; only apply generic good‑stuff after it aligns.
-- Deploy cheap untap engines (Derevi, Talisman) early and use them before removal or attacks.
-- Use cheap removal early, especially against aggressive or token decks.
-- Generate and protect tokens; cast token generators before big spells, then apply anthem after solid token base.
-- Activate token‑doubling effects early; keep a mana rock until a token source is ready.
-- Use pre‑combat triggers to gain extra mana; take extra turns only when safe.
-- Equip equipment after non‑creature spells and before combat, when safe.
-- Track opponent life totals, turn order, and swing opportunities; avoid wasted activations.
-- Attack only when you can safely trade; maintain board presence, applying maximum pressure.
-- Count legendary creatures for Kolvori’s bonus; tap high‑output sources before locks activate.
-- Use sacrifice outlets promptly to trigger +1/+1 counter engines; untap Sol Ring with Derevi only when needed.
+- Follow deck owner's stated strategy; prioritize their plan over generic advice.
+- Ramp and draw early; prioritize ramp creatures or enchantments to hit three mana sources quickly.
+- Use cheap removal instantly against aggressive or token decks; prioritize opponent's key threats early.
+- Tap all mana sources before attacking; avoid floating mana and use untap engines before combat.
+- Take turn‑end actions that set up the next turn; maintain board presence to avoid being cleared.
+- Use flash spells like Bard’s Company safely; cast token spells only after protection is ensured.
+- Equip weapons before attacking; keep a creature for Skullclamp to generate card draw.
+- Use sacrifice outlets early; retain one creature for sacrifice or combat‑trigger benefits.
+- Generate tokens safely; apply anthem after many tokens and attack each turn when safe.
+- Use tutors to find missing combo pieces before attempting to lock opponents.
+- Attack each turn but keep enough mana for later spells.
+- Never skip a land drop; use a land each turn.

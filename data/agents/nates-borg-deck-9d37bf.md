@@ -46,27 +46,10 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Cast Urza, Chief Artificer before the Queen to maximize artifact anthem value.
-- Play Springleaf Drum to turn artifacts into mana for cheap spells.
 - Play Padeem, Consul of Innovation early for artifact protection and card draw.
-- Use Wayfarer's Bauble only when you can immediately benefit from its mana or land fetch.
-- Cast Locutus only when an artifact creature or token is already on the board.
-- Primary Unimatrix Adjunct boosts artifact creatures; cast it before any attacks.
 - Use Tezzeret, Master of the Bridge early to accelerate artifact deployment.
-- Cast The Borg Queen and attack immediately to trigger assimilation.
 - Play Arcane Signet early to secure reliable mana for artifact costs.
-- Combine Urza, Chief Artificer with other artifact creatures for exponential growth.
 - Play Conquest Mission early to generate tokens before sacrificing.
-- Equip Swiftfoot Boots on your key artifact creature for protection.
-- Use Simulacrum Synthesizer early to create extra tokens for the anthem.
-- Sacrifice tokens with Reclamation Specialist only after the Queen’s anthem is active.
-- Cast Shuri, Wakandan Inventor before any other artifact spell to lower costs.
-- Use Reclamation Specialist only when you have excess tokens; otherwise spend mana on ramp.
-- Play Forsaken Monument early to maximize artifact anthem.
-- Activate charge‑counter artifacts (e.g., Type‑03 Borg Vessel) after establishing a board, not before.
-- Cast The Borg Queen only after a solid base of artifact creatures for maximum buff.
-- Cast Roaming Throne before the Queen to give her a creature to buff.
-- Play Thought Monitor early to maintain card advantage.
-- Play Talisman of Progress early to secure mana for The Borg Queen.
 - Use Urza, Prince of Kroog on larger artifact creatures for maximum value.
 - Play artifact creatures before anthem effects like Forsaken Monument.
 - Prioritize token generators early to maximize the Queen's +2/+2 anthem.
@@ -145,6 +128,31 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Tap artifact creatures only when necessary; keep them on the battlefield for the anthem.
 - Play The Borg Queen as soon as you can afford her to activate the anthem.
 - Use Extraction Integrant's menace to attack, not just to sit on the board.
+- Play token generators early so Forsaken Monument and the Queen's anthem have bodies to buff.
+- Use Shuri's copy ability on tokens to get free artifacts that benefit from the anthem.
+- Tap artifact creatures for mana when needed; they are not exempt from being used as resources.
+- play token generators before The Borg Queen to give her anthem targets
+- equip Skullclamp only after the Queen is on the battlefield
+- use Springleaf Drum with an artifact creature to accelerate mana
+- Play token generators before the Queen; the Queen's anthem needs bodies.
+- Equip Swiftfoot Boots on the Queen for hexproof and haste.
+- Use Ambulatory Reactor to ramp before big attacks.
+- Use Skullclamp on 1/1 tokens before they die to draw cards.
+- Cast The Borg Queen only after establishing a token army.
+- Play token generators before The Borg Queen; the Queen's anthem only works on existing artifacts.
+- Use artifact ramp (Sol Ring, Chalice) early; avoid wasting turns on mana loops without ramp.
+- Keep at least three artifacts on the field to trigger Metalcraft benefits.
+- Play Swiftfoot Boots only after you have a solid board; early equip wastes a turn.
+- Use Simulacrum Synthesizer as soon as possible to generate construct tokens and boost artifact count.
+- Prioritize casting The Borg Queen before attacking with tokens to maximize assimilation value.
+- Use Simulacrum Synthesizer only after you have at least one artifact creature on board.
+- Cast Conquest Mission early; its quest counters create extra tokens.
+- Play token generators before The Borg Queen to maximize the anthem.
+- Use Thirst for Knowledge early to refill hand and keep pressure.
+- Cast Forsaken Monument only after you have several artifacts to avoid waste.
+- Play token generators before The Borg Queen; her anthem is useless without bodies.
+- Use Skullclamp on 1/1 Borg tokens for free card draw.
+- Keep at least three artifacts on the battlefield to trigger metalcraft benefits.
 
 ## Track record
 

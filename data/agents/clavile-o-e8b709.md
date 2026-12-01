@@ -24,20 +24,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Cast Radiant Destiny early to scry and boost your vampire swarm.
 - Use Village Rites on a token, not on a key vampire, to preserve swarm potential.
 - Equip Heirloom Blade on a vampire early for +3/+1 power boost.
 - Use Commander's Sphere for mana before casting spells, then sacrifice for card draw later.
 - Cast Mavren Fein before attacking to generate lifelink tokens.
 - Legion Lieutenant buffs all vampires; cast before combat.
-- Use Legion Lieutenant to buff all vampires; keep it on board as long as possible.
 - Use Bloodline Necromancer to resurrect vampires and boost the swarm.
 - Cast Sanctum Seeker early; it adds a vampire and life gain on attack.
 - Use Charismatic Conqueror only after you have ramped, as it isn’t a vampire.
 - Cast Champion of Dusk only when you have enough mana for later draws.
 - Never sacrifice Dusk Legion Sergeant; its persist ability can protect your vampires.
 - Use Bloodghast's landfall return early; land drops should trigger it whenever possible.
-- Play a land before any mana rock to guarantee two mana sources on turn 1.
 - Keep Elenda alive; its death trigger creates tokens proportional to its power.
 - Play March of the Canonized early to create vampire tokens and boost swarm.
 - Use Charismatic Conqueror's token generation to establish early board presence.
@@ -51,24 +48,16 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Swords to Plowshares only on high‑value threats, not early harmless creatures.
 - Play Path of Ancestry only for scry; use its mana for creature spells sharing the vampire type.
 - Use Bartolomé del Presidio as a sacrifice outlet, not as a combatant.
-- Equip Blade of the Bloodchief on a vampire for double counters.
 - Cast Elenda, the Dusk Rose before the opponent can remove your early threats.
 - Use Dusk Legion Sergeant’s persist ability by sacrificing a vampire each turn.
-- Cast Radiant Destiny after you have enough permanents for its bonus.
 - Use Commander's Sphere for card draw, not as a primary mana source.
 - Play two mana rocks by turn 1 to fund early token generators.
-- Activate Myriad Landscape immediately to fetch lands and keep mana flow.
-- Buff vampires early with Legion Lieutenant before token swarm expands.
-- Equip Heirloom Blade before combat to increase damage.
 - Use Indulgent Aristocrat's sacrifice ability to grow counters on all vampires.
-- Play Arcane Signet immediately; it provides free mana and is a core early rock.
 - Use Myriad Landscape's sacrifice to fetch basic lands as soon as you have extra mana.
 - Always trigger Bartolomé del Presidio's sacrifice ability before using it as a cost.
 - Play two mana rocks by turn 2 to secure early ramp.
 - Use Yahenni's sacrifice ability to protect your board.
-- Play two mana rocks early; they fund the sacrifice engine.
 - Use Swiftfoot Boots only on a creature you will attack that turn.
-- Cast token generators before sacrificing to build a larger board.
 - Play a mana rock before Bartolomé del Presidio to keep early ramp safe.
 - Attack with newly cast vampires to trigger death‑related counters.
 - Play a mana rock on turn 1; early ramp is essential for this deck.
@@ -79,23 +68,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast a token generator on turn 2 to build swarm pressure.
 - Use Bartolomé del Presidio early as a sacrifice outlet for counters.
 - Play Wayfarer's Bauble for mana before land search.
-- Buff vampires early with Legion Lieutenant.
-- Play Arcane Signet on turn 1 to secure early mana rocks.
 - Prioritize Elenda, the Dusk Rose before turn 3 for token and counter generation.
 - Use Etchings of the Chosen on a vampire to grant indestructible when needed.
 - Cast Elenda, the Dusk Rose before the commander to maximize counter generation.
 - Use March of the Canonized with a low X to avoid mana drain.
-- Use Austere Command only when the opponent has dangerous permanents.
 - Play two mana rocks on turn 1 to secure early ramp.
 - Cast a token generator (e.g., Elenda) before resurrection spells.
 - Cast a token generator on turn 2 to start the vampire swarm.
 - Use sacrifice outlets like Viscera Seer early to enable counter engines.
 - Play two mana rocks by turn 1 to secure early mana.
-- Equip Swiftfoot Boots immediately after casting to protect early threats.
 - Use Bartolomé del Presidio's sacrifice on a token, not on your own creatures.
-- Equip Blade of the Bloodchief on a vampire early to double counter gains.
 - Use Viscera Seer as a sacrifice outlet to trigger counter engines.
-- Equip Blade of the Bloodchief early; it doubles counters on vampires
 - Cast Mavren Fein early to create token vampires when you attack
 - Play two mana rocks by turn 1; they enable early token and counter engines.
 - Cast a token generator early; without it the sacrifice engine stalls.
@@ -106,7 +89,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play two mana rocks on turn 1; they fund all later spells.
 - Cast Elenda's Hierophant early; its life‑gain counters block opponents.
 - Equip Swiftfoot Boots only on a creature that will attack for value.
-- Play two mana rocks on turn 1; they provide safe early mana.
 - Cast a mana rock before non‑essential creatures to stay on ramp schedule.
 - Sacrifice a cheap artifact before equipping Heirloom Blade.
 - Use Bartolomé del Presidio's ability early to grow counters.
@@ -116,12 +98,9 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Never trade early mana rocks; keep Arcane Signet and Commander's Sphere for ramp.
 - Use Indulgent Aristocrat's sacrifice ability immediately to grow your vampire swarm.
 - Activate Myriad Landscape early to secure extra lands before combat.
-- play two mana rocks on turn 1 to follow the deck's ramp plan
 - activate Bartolomé del Presidio before attacking to add a +1/+1 counter
-- use Blade of the Bloodchief early to double counter gains on vampires
 - cast Radiant Destiny before any other spells to boost your vampires early
 - equip Heirloom Blade before attacking to increase damage output
-- play two mana rocks on turn 1 to secure early mana
 - cast Etchings of the Chosen early to grant indestructible to vampires
 - use Bartolomé del Presidio only after you have a sacrifice outlet
 - Activate Wayfarer's Bauble before turn 3 to fetch a land for mana acceleration.
@@ -130,11 +109,36 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Martyr of Dusk's token as a sacrifice outlet early to fuel counter engines.
 - Activate Voldaren Estate for mana before casting spells to keep mana flow smooth.
 - play land each turn to keep mana flow
-- cast token generators early to fuel counter engines
-- use Bartolomé del Presidio activations for +1/+1 counters
-- Play March of the Canonized early to create token swarm before combat.
 - Equip Swiftfoot Boots on a key vampire like Timothar to protect it.
 - Cast Arcane Signet before Orzhov Signet to secure flexible mana.
+- use Dusk Legion Zealot's draw ability promptly when you have mana
+- play Arcane Signet or Commander's Sphere on turn 1 for early mana
+- cast Sanctum Seeker early to boost vampire attacks
+- Use Viscera Seer only on non‑counter‑providing creatures to keep the engine alive.
+- Play Arcane Signet early; it provides two mana rocks instantly.
+- Cast Sol Ring as soon as possible; it accelerates all subsequent actions.
+- Use Elenda, the Dusk Rose early; its counters and token generation are core to the strategy.
+- play two mana rocks on turn 1; they are essential for early ramp.
+- equip Blade only after a vampire is on the field to maximize counters.
+- choose Vampire for Radiant Destiny to benefit your tribal strategy.
+- Play two mana rocks by turn 1 to ensure early ramp.
+- Sacrifice to Indulgent Aristocrat before attacking to maximize +1/+1 counters.
+- Equip Blade of the Bloodchief early; it doubles counter gains on vampires.
+- play two mana rocks by turn 1 (e.g., Arcane Signet, Commander's Sphere)
+- cast a token generator on turn 2 to build the vampire swarm
+- use Radiant Destiny only after you have token or counter engines
+- play lands each turn to avoid mana stalls
+- cast token generators early to fuel aristocrat engine
+- equip Blade of the Bloodchief on a vampire before counters accumulate
+- Sacrifice to Indulgent Aristocrat; it adds +1/+1 counters to all vampires.
+- Equip Heirloom Blade to a vampire before combat; it gives +3/+1 and a death‑trigger.
+- Choose "Vampire" for Etchings of the Chosen; then sacrifice a vampire for indestructible.
+- play Mind Stone early to secure a second mana rock
+- equip Swiftfoot Boots on a key vampire before boosting it
+- use Radiant Destiny as soon as you have two vampires to maximize its boost
+- play two mana rocks by turn 1 to secure early ramp
+- cast a token generator before sacrificing outlets to maximize counters
+- equip Blade of the Bloodchief on a vampire before it attacks
 
 ## Track record
 

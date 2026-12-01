@@ -25,29 +25,12 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Bard the Bowman gives +1/+1 counters only on the second draw each turn; ensure a token generator is on the battlefield.
-- Use Boromir's indestructible sacrifice only when you are being attacked.
 - Use Intangible Virtue after Bard is on the battlefield to benefit from doubled tokens.
-- Use Bilbo, Luckwearer early for free card draw and token pressure.
 - Use Bard the Bowman's second‑draw trigger to place counters on a token creature, not on a human token.
 - Cast The Arkenstone only after you have a solid token base.
 - Equip Wizard's Staff to Dáin for prowess and early combat boost.
-- Use Path of Ancestry only for mana, not for scrying
 - Cast Kinbinding only after a large number of tokens entered that turn for maximum X.
-- Use Battle Screech's flashback cost (tap three white creatures) to create tokens without spending mana.
 - Equip Orcrist on a Human token for treasure and trample
-- Use Patient Instructor before any anthem effects
-- Use Lake‑town Toymaker only after drawing two cards that turn.
-- Use Goldberry, River‑Daughter to transfer counters to your biggest creature.
-- Play Bard, King of Dale early to activate draw‑doubling and token‑doubling.
-- Use token generators like Bard's Company as soon as Bard is on the battlefield.
-- Accelerate with cheap artifacts (Wizard's Staff, Arcane Signet) before turn 3.
-- Play token generators like Battle Screech early to fuel the commander.
-- Cast Intangible Virtue promptly to give tokens vigilance and a +1/+1 boost.
-- Use Arcane Signet before any other spell to secure early mana.
-- Play Thrór's Map early to draw and search for lands.
-- Create tokens before using Idol of Oblivion to avoid wasted activations.
-- Create at least one token before casting anthem effects like Bard's Company.
-- Use Path of Ancestry's scry when casting Human spells to improve draws.
 - Use Troop of Ponies for land ramp before casting spells that cost mana.
 - Use Nadir Kraken early to draw cards and generate Tentacle tokens as part of the engine.
 - Play Bard, King of Dale on turn 2 after a mana rock.
@@ -130,16 +113,30 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Bard, King of Dale only after a token source or anthem is on board.
 - Cast Intangible Virtue as soon as the first token enters to boost it.
 - Use Bard's Company early; it fuels the draw engine and token production.
+- play Bard, King of Dale by turn 2 to enable draw‑twice effect
+- cast token generators before any anthem or boost effects
+- use Intangible Virtue only after you have a respectable token count
+- Cast Bard early to double token creation and draw power
+- Play Intangible Virtue only after tokens exist to avoid wasted anthem
+- Use token generators after anthem effects are active for maximum boost
+- play Patient Instructor early to create a token and draw a card
+- cast Welcoming Vampire early for its draw trigger
+- use Path of Ancestry only for mana, not for extra scry
+- play a mana rock before any other spells to secure early mana
+- use a token generator before casting Bard to maximize the double‑token effect
+- Never cast a token spell without a mana rock; early token engine is required.
+- Play Intangible Virtue only after you have a respectable token count.
+- Use Arcane Signet immediately; it provides the needed mana rock by turn 2.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 16 as an opponent
-- Fast model: 24988 wins in 100000 games (25%)
-- Forge engine: 28 wins in 160 games (18%)
-- AI pilot: 10 wins in 64 games (16%)
-- Most impactful cards (real games): Burglar's Plot (+31 pts), Battle Screech (+17 pts), Smothering Tithe (+11 pts), Eagle of the Great Shelf (+10 pts), Sting, Bilbo's Sword (+10 pts)
-- Worst cards (real games): Wizard's Staff (-12 pts), Celebrate the Mountain-king (-11 pts), Enchanted River's Grasp (-11 pts), Bard the Bowman (-9 pts), Welcoming Vampire (-10 pts)
-- Most impactful cards (fast model): Kinbinding (+13 pts), Knowledge Is Power (+13 pts), Fíli the Pathfinder (+12 pts), The Arkenstone (+14 pts), Retreat to Emeria (+9 pts)
-- Worst cards (fast model): Farewell (-22 pts), Austere Command (-22 pts), Troop of Ponies (-9 pts), Arcane Signet (-8 pts), Confusticate and Bebother (-9 pts)
+- Runs: 4 as the tested deck, 11 as an opponent
+- Fast model: 9293 wins in 40000 games (23%)
+- Forge engine: 14 wins in 120 games (12%)
+- AI pilot: 5 wins in 49 games (10%)
+- Most impactful cards (real games): Burglar's Plot (+42 pts), Battle Screech (+21 pts), The Mountain-king's Return (+21 pts), Horn of Gondor (+15 pts), War of the Last Alliance (+13 pts)
+- Worst cards (real games): Celebrate the Mountain-king (-15 pts), Bard the Bowman (-10 pts), Knowledge Is Power (-12 pts), Welcoming Vampire (-8 pts), Enchanted River's Grasp (-7 pts)
+- Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
+- Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-11-30 19:44._
+_Updated 2026-12-01 02:41._
