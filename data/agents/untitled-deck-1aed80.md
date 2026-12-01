@@ -136,16 +136,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - play a token‑generating Vampire by turn 2 to trigger Edgar Markov’s eminence
 - equip Blade of the Bloodchief on a Vampire before combat for extra counters
 - use Indulgent Aristocrat early as a sacrifice outlet
+- cast token generators (Welcoming Vampire, March of the Canonized) by turn 3 to enable Edgar's eminence
+- play ramp artifacts (Commander's Sphere, Replicating Ring) early to afford your spells
+- use Legion Lieutenant to give +1/+1 to all Vampires before attacking
 
 ## Track record
 
-- Runs: 4 as the tested deck, 12 as an opponent
+- Runs: 4 as the tested deck, 13 as an opponent
 - Fast model: 14803 wins in 40000 games (37%)
 - Forge engine: 47 wins in 120 games (39%)
-- AI pilot: 22 wins in 55 games (40%)
-- Most impactful cards (real games): Champion of Dusk (+22 pts), Stromkirk Captain (+15 pts), Malakir Bloodwitch (+11 pts), Morlun, Devourer of Spiders (+10 pts), Olivia's Wrath (+9 pts)
-- Worst cards (real games): Glass-Cast Heart (-31 pts), Feed the Swarm (-24 pts), Commander's Sphere (-23 pts), Voldaren Ambusher (-20 pts), Gatekeeper of Malakir (-20 pts)
+- AI pilot: 24 wins in 60 games (40%)
+- Most impactful cards (real games): Champion of Dusk (+19 pts), Stromkirk Captain (+14 pts), Morlun, Devourer of Spiders (+16 pts), Olivia's Wrath (+13 pts), Malakir Bloodwitch (+13 pts)
+- Worst cards (real games): Glass-Cast Heart (-30 pts), Commander's Sphere (-22 pts), Feed the Swarm (-21 pts), Crib Swap (-16 pts), Voldaren Ambusher (-14 pts)
 - Most impactful cards (fast model): Edgar Markov (+29 pts), Captivating Vampire (+28 pts), Bloodline Keeper (+27 pts), Anje, Maid of Dishonor (+12 pts), New Blood (+15 pts)
 - Worst cards (fast model): Replicating Ring (-11 pts), Deadly Tempest (-15 pts), Final Act (-14 pts), Blade of the Bloodchief (-6 pts), Talisman of Conviction (-7 pts)
 
-_Updated 2026-12-01 02:41._
+_Updated 2026-12-01 03:41._

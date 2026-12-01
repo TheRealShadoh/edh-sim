@@ -127,7 +127,6 @@ _Read from the strategy by the linked AI on 2026-12-01._
 - Use Wild Growth on a land you will tap for mana to double your green production.
 - Equip Wizard's Staff to Derevi before any artifact lock appears to double triggers.
 - play Birds of Paradise early to secure green mana for Derevi and other spells
-- use Derevi triggers on high-output mana sources, not low-value lands
 - Use Derevi triggers to untap opponents' lands, not just your own resources
 - Use Spellseeker to fetch useful low‑cost spells before spending other resources.
 - Equip Wizard's Staff before playing Thalia to double Derevi triggers.
@@ -142,7 +141,6 @@ _Read from the strategy by the linked AI on 2026-12-01._
 - Use Derevi's command‑zone ability when the cost {G}{W}{U} is cheaper than casting normally.
 - Use Derevi triggers to untap lands before combat, not after.
 - Prioritize tutoring engines (e.g., Freed from the Real) before adding new lock pieces.
-- use Derevi's trigger on a tapped artifact (Mox Amber) to regain mana before casting spells
 - cast Finale of Devastation only after you have a creature like Birds of Paradise to sustain mana
 - play Birds of Paradise or Noble Hierarch early to secure green mana for your combo
 - tutor Freed from the Real before using Bloom Tender to create the infinite‑mana loop
@@ -167,7 +165,6 @@ _Read from the strategy by the linked AI on 2026-12-01._
 - Use Derevi triggers to untap opponent's lands rather than your own for better lock pressure
 - Equip Wizard's Staff before attacking to double Derevi triggers
 - Untap Bloom Tender with Freed from the Real before combat for extra mana
-- Use Nature's Will early to lock opponents before dealing combat damage
 - Never cast Winter Orb before Nature's Will; Nature's Will can untap lands for the turn
 - Use Derevi triggers on Bloom Tender, not on basic lands, to maximize mana generation
 - cast Derevi early to create untap triggers and protect your mana engine
@@ -197,10 +194,13 @@ _Read from the strategy by the linked AI on 2026-12-01._
 - Derevi triggers should untap opponent lands, not your own, to preserve resources.
 - When using Green Sun's Zenith, fetch untap engines (e.g., Seedborn Muse) before combo pieces like Bloom Tender.
 - Never cast Derevi after playing Utopia Sprawl; ensure the aura is on the battlefield before the trigger.
+- use Noble Hierarch for early green mana via Derevi triggers
+- equip Wizard's Staff before Collector Ouphe appears to double triggers
+- cast Stasis only when you have reliable blue mana each turn
 
 ## Track record
 
-- Runs: 1 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 5 games (20%)
+- Runs: 2 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 10 games (10%)
 
-_Updated 2026-12-01 02:41._
+_Updated 2026-12-01 03:41._
