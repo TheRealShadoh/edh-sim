@@ -953,6 +953,8 @@ public class ForgePilot {
                         continue;
                     }
                     if (key.equals(loopKey) || !seen.add(key)) continue;
+                    // a bare "untap this" ability is only worth anything inside a mana loop, which is offered on its own line
+                    if (sa.isActivatedAbility() && sa.getApi() == ApiType.Untap && !sa.usesTargeting()) continue;
                     boolean again = triedThisTurn.contains(key);          // tried already this turn: offered again only after a loop, and only if the AI still wants it
                     if (again && !(loopedThisTurn && sa.isActivatedAbility())) continue;
                     sa.setActivatingPlayer(me);

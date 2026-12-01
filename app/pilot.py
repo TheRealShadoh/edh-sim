@@ -417,6 +417,8 @@ def _combo_status(s: dict, d: dict, fetchable: list[str] | None = None) -> str:
     txt = ""
     if out:
         txt += "\nYour combos right now:\n  " + "\n  ".join(out)
+        txt += ("\n  A combo piece that attaches to or targets another card (an Aura, an untap effect) only works on its listed partner: "
+                "put it on that card and no other, and hold it in hand until the partner is on the battlefield unless you need it for something else.")
     if sinks and (out or me.get("pool")):
         have = [c for c in sinks if c in hand or c in board]
         txt += "\nCards that turn unlimited mana into a win (X in their cost): " + ", ".join(sinks) + (f". You have: {', '.join(have)}." if have else ". You have none of them yet: a tutor should find one before you loop.")
@@ -689,8 +691,17 @@ def _decide(d: dict) -> str:
         user = (f"Opening hand decision ({size} cards; a mulligan draws a new 7 and puts {d.get('cards_to_return', 0) + 1} on the bottom).\n"
                 "Hand:\n" + "\n".join("  - " + _card_text(n) for n in me["hand"]) +
                 '\nReply with JSON only: {"choice": "keep" or "mulligan", "why": "<reason in at most 8 words>"}')
-        ans = _ask(s, user, learn=(policy.signature("mulligan", {"me": {"hand": me["hand"]}}, [d.get("cards_to_return", 0)]), *_choice_codec(("keep", "mulligan"))))
         ai = "keep" if d.get("ai_keep") else "mull"
+        found, _ = cards.lookup(list(me["hand"]), allow_network=False)
+        known = [found[n] for n in me["hand"] if found.get(n)]
+        nl = sum(1 for c in known if "Land" in c["type_line"].split("//")[0])
+        if len(known) == size and size >= 6 and (nl < 2 or nl >= size - 1):
+            # a hand that cannot function is not a judgement call: one land (or none), or nothing but lands
+            log.append({"type": "mulligan", "turn": 0, "hand": me["hand"], "pick": "mull", "why": f"{nl} land{'s' if nl != 1 else ''} in {size} cards: unkeepable",
+                        "engine": ai, "by": "rule"})
+            return "mull"
+        user += f"\nThis hand has {nl} land{'s' if nl != 1 else ''}. Keep only with at least 2 lands and something to do with them."
+        ans = _ask(s, user, learn=(policy.signature("mulligan", {"me": {"hand": me["hand"]}}, [d.get("cards_to_return", 0)]), *_choice_codec(("keep", "mulligan"))))
         choice = str((ans or {}).get("choice", "")).lower()
         out = "keep" if choice.startswith("keep") else "mull" if choice.startswith("mull") else ai
         log.append({"type": "mulligan", "turn": 0, "hand": me["hand"], "pick": out, "why": (ans or {}).get("why", ""),
