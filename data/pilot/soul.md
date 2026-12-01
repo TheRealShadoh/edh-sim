@@ -6,17 +6,16 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Early ramp: secure five mana sources by turn 3, using fast mana (Sol Ring, signets) and card draw.
-- Follow the deck owner's strategy; ignore generic “good stuff” unless it aligns with that plan.
-- Early removal: eliminate dangerous threats while preserving ramp progress and mana.
-- Track land colors and mana rocks; ensure required colors are present to avoid early‑game crippling.
-- Use untap and pre‑combat effects before casting spells or attacking to preserve momentum.
-- Attack each turn with vigilance, trample, menace, or Bident of Thassa; prioritize token generators.
-- Buff tokens and activate sacrifice outlets in the same turn; generate extra resources before combat.
-- Use token generators before drawing cards; sacrifice non‑essential tokens, keep life‑gain tokens safe.
-- Use lands that cycle only when excess mana is available, preserving mana for other actions.
-- Generate combat triggers before attacking, then draw cards after triggers resolve.
-- Tap all mana sources before casting spells to avoid shortages.
-- Scry when possible to avoid drawing useless cards.
-- Untap engines must be established before any lock that restricts untapping.
-- Always cast your ramp spells before any lock that limits land untap.
+- Early ramp: aim five mana sources by turn 3; prioritize artifacts, lands, color fixing; mana generation > extra lock pieces.
+- Early card draw: cast draw spells before sacrificing tokens; maintain hand advantage, support ramp.
+- Generate cheap tokens immediately; use for buffs, sacrifices, or same‑turn attacks; build army pressure.
+- Attack each turn with vigilance, trample, menace, or multiple attackers; maintain pressure, then draw if possible.
+- Apply early removal and counters on threats; protect ramp and token engine.
+- Use untap, flash, and pre‑combat effects to preserve mana; always untap high‑output sources before activation.
+- Follow deck owner's strategy; ignore generic “good stuff” unless it aligns.
+- Buff creatures before combat when global +X/+X effect available.
+- Secure all colors early; then ramp before token creatures, avoiding delay of infinite combos.
+- Play life‑gain cards before combat to boost Lathiel’s end‑step counters.
+- Equip weapons before damage to gain lifelink benefits.
+- Use land‑drop enablers like Utopia Sprawl to accelerate early mana.
+- Keep track of your mana curve; avoid casting big creatures before you have enough ramp.

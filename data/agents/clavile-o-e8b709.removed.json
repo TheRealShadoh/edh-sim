@@ -142,5 +142,47 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire before attacking to maximize counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Path of Ancestry to scry when a mana rock is spent on a vampire spell.",
+  "why": "failed the rules check: Path triggers on its own mana, not on rock spend.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Glass\u2011Cast Heart early to generate Blood tokens for sacrifice.",
+  "why": "failed the rules check: Card text not provided; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never sacrifice a creature to Indulgent Aristocrat; always use its sacrifice ability for counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never attack without using all available token creatures; March of the Canonized creates immediate attackers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never trade away mana rocks; protect Arcane Signet and Commander's Sphere.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire before sacrificing for counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

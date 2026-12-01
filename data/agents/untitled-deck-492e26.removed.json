@@ -136,5 +136,29 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Target Lathiel with Thickest in the Thicket to maximize counters and power.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let a turn end without using Lathiel's counter distribution when you have life gain.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never attack with Lathiel before any life\u2011gain; wait for a life\u2011gain trigger to enable counter distribution.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never cast Together Forever after attacking; use it pre\u2011combat.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

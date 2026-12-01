@@ -46,5 +46,23 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Utopia Sprawl on a Forest to accelerate land drops.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Harvest Season before any landfall creature to fuel token creation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Savage Land Dinosaur only after paying its mana cost; the free entry bypasses ramp.",
+  "why": "failed the rules check: Free entry claim not in card text; unclear accuracy.",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

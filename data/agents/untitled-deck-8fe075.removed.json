@@ -154,5 +154,107 @@
   "why": "failed the rules check: Token\u2011making Saga texts not provided for verification.",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all Sagas",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki every turn to add lore counters to all Sagas you control.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast early token\u2011creating Sagas (e.g., Historian's Boon) to build a board presence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to ensure five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to ensure five\u2011color mana for all spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize early token\u2011generating sagas to build a board before attacking.",
+  "why": "failed the rules check: No card names to verify against text",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Add lore counters each turn with saga abilities; never let a saga sit idle.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play early sagas (Good King Mog XII, Weatherseed Treaty) to generate lore counters quickly.",
+  "why": "failed the rules check: Card text missing; cannot confirm ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters and accelerate the Bombadil drop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Satsuki on every turn to accelerate lore counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize early token\u2011creating sagas (e.g., Historian's Boon, Battle for Bretagard).",
+  "why": "failed the rules check: Historian's Boon is not a saga; example mislabels card type.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki early to add lore counters to all sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Satsuki early; its ability adds lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Chromatic Lantern immediately to ensure five\u2011color mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

@@ -125,16 +125,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Activate Etchings of the Chosen before combat to protect key vampires.
 - Use Replicating Ring for extra mana early; its night counters are harmless.
 - Equip Blade of the Bloodchief before attacking to boost counters.
+- Use Indulgent Aristocrat before combat to maximize counter placement.
+- Tap a Vampire when casting New Blood; the cost is mandatory.
+- Equip Blade of the Bloodchief early to turn every vampire death into counters.
+- Use sacrifice outlets like Ruthless Lawbringer before playing static buffs.
+- Cast Edgar Markov early; his eminence creates tokens from every Vampire you cast.
+- Use Path of Ancestry early for scry and mana when casting vampires.
+- Tap Voldaren Estate for mana, not for Blood tokens, until later in the game.
+- Use Etchings of the Chosen to sacrifice tokens, not your primary attackers.
+- Attack each turn with all Vampires to generate Blood tokens for draw.
 
 ## Track record
 
 - Runs: 4 as the tested deck, 12 as an opponent
 - Fast model: 14803 wins in 40000 games (37%)
 - Forge engine: 47 wins in 120 games (39%)
-- AI pilot: 22 wins in 55 games (40%)
-- Most impactful cards (real games): Champion of Dusk (+21 pts), Stromkirk Captain (+15 pts), Morlun, Devourer of Spiders (+12 pts), Malakir Bloodwitch (+11 pts), Captivating Vampire (+10 pts)
-- Worst cards (real games): Glass-Cast Heart (-35 pts), Commander's Sphere (-24 pts), Feed the Swarm (-24 pts), Voldaren Ambusher (-21 pts), Gatekeeper of Malakir (-23 pts)
+- AI pilot: 21 wins in 55 games (38%)
+- Most impactful cards (real games): Champion of Dusk (+19 pts), Stromkirk Captain (+17 pts), Olivia's Wrath (+12 pts), Final Act (+10 pts), Morlun, Devourer of Spiders (+10 pts)
+- Worst cards (real games): Glass-Cast Heart (-36 pts), Feed the Swarm (-26 pts), Voldaren Ambusher (-20 pts), Gatekeeper of Malakir (-24 pts), Commander's Sphere (-20 pts)
 - Most impactful cards (fast model): Edgar Markov (+29 pts), Captivating Vampire (+28 pts), Bloodline Keeper (+27 pts), Anje, Maid of Dishonor (+12 pts), New Blood (+15 pts)
 - Worst cards (fast model): Replicating Ring (-11 pts), Deadly Tempest (-15 pts), Final Act (-14 pts), Blade of the Bloodchief (-6 pts), Talisman of Conviction (-7 pts)
 
-_Updated 2026-12-01 12:23._
+_Updated 2026-12-01 19:07._

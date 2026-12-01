@@ -127,16 +127,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Champion of Dusan only after you have a creature to target and enough mana for the activation cost.
 - Cast Ancient Imperiosaur before attacking to maximize damage output.
 - Use Audacity on trample creatures to add +2/+0 and trample.
+- Aim to have ten lands by turn ten to enable Crash of Rhino Beetles +10/+10.
+- Cast Gaea's Courser early; its draw trigger protects against card loss.
+- Play Elemental Bond early to generate card draw and sustain ramp.
+- Use Roiling Regrowth only when you can replace the sacrificed land with basic lands.
+- Cast Get a Leg Up on a creature that truly needs reach, not on Goreclaw.
+- Play Swiftfoot Boots early to give your first creature hexproof.
+- Equip Lavaspur Boots on the biggest creature you control for maximum damage.
+- Equip Swiftfoot Boots only after the creature you intend to protect is on the battlefield.
+- Cast Fanatical Strength on a creature that will survive the turn.
 
 ## Track record
 
 - Runs: 3 as the tested deck, 14 as an opponent
 - Fast model: 8357 wins in 120000 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 10 wins in 40 games (25%)
-- Most impactful cards (real games): Bramble Wurm (+23 pts), Giant Ankheg (+11 pts), Tajuru Pathwarden (+10 pts), Harmonize (+10 pts), Ambush Wolf (+8 pts)
-- Worst cards (real games): Dawn's Light Archer (-19 pts), Lavaspur Boots (-14 pts), Elemental Bond (-14 pts), Earth's Mightiest Heroes (-15 pts), Harvest Season (-11 pts)
+- AI pilot: 8 wins in 39 games (21%)
+- Most impactful cards (real games): Bramble Wurm (+20 pts), Giant Ankheg (+12 pts), Harmonize (+9 pts), Ambush Wolf (+8 pts), Blanchwood Armor (+7 pts)
+- Worst cards (real games): Dawn's Light Archer (-18 pts), Lavaspur Boots (-13 pts), Elemental Bond (-13 pts), Earth's Mightiest Heroes (-14 pts), Snakeskin Veil (-13 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-01 15:52._
+_Updated 2026-12-01 19:40._

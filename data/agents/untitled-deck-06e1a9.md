@@ -129,16 +129,23 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Hardened Tactician only after you have a token you intend to sacrifice.
 - Cast Marneus Calgar before turn 4 to start the token‑draw engine early.
 - Create tokens first, then sacrifice them for Hardened Tactician to draw cards.
+- Sacrifice tokens only when you have a safe draw or life gain option.
+- Play Kinbinding each turn before attacking to maximize its +X/+X effect.
+- Use Valor in Akros early to trigger its +1/+1 buff on token entries.
+- Sacrifice Commander's Sphere for draw when you have excess mana.
+- Cast Valor in Akros before combat to buff your army.
+- Cast Goldnight Commander before token creation to give +1/+1 buffs
+- Sacrifice tokens with Hardened Tactician to turn them into card draw
 
 ## Track record
 
-- Runs: 4 as the tested deck, 11 as an opponent
+- Runs: 4 as the tested deck, 10 as an opponent
 - Fast model: 35053 wins in 80000 games (44%)
 - Forge engine: 21 wins in 80 games (26%)
-- AI pilot: 13 wins in 44 games (30%)
-- Most impactful cards (real games): For the Emperor! (+22 pts), Detective of the Month (+15 pts), Hardened Tactician (+15 pts), Perplexing Test (+14 pts), Pointed Discussion (+12 pts)
-- Worst cards (real games): Valor in Akros (-20 pts), Citizen's Crowbar (-18 pts), Infernal Grasp (-17 pts), Mischievous Mystic (-18 pts), Arcane Signet (-17 pts)
+- AI pilot: 9 wins in 39 games (23%)
+- Most impactful cards (real games): For the Emperor! (+21 pts), Perplexing Test (+16 pts), Pointed Discussion (+16 pts), Hardened Tactician (+14 pts), Detective of the Month (+13 pts)
+- Worst cards (real games): Valor in Akros (-24 pts), Pull from Tomorrow (-22 pts), Infernal Grasp (-16 pts), Citizen's Crowbar (-15 pts), Mischievous Mystic (-17 pts)
 - Most impactful cards (fast model): Marneus Calgar (+26 pts), For the Emperor! (+24 pts), Goldnight Commander (+20 pts), Commander's Insignia (+20 pts), Valor in Akros (+20 pts)
 - Worst cards (fast model): Martial Coup (-23 pts), Burnished Hart (-11 pts), Negate (-9 pts), Hot Dog Cart (-8 pts), Worn Powerstone (-9 pts)
 
-_Updated 2026-12-01 16:35._
+_Updated 2026-12-01 19:40._

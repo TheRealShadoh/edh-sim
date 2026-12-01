@@ -58,5 +58,41 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov early to benefit from eminence token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast a low\u2011cost vampire token generator early to trigger Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a low\u2011cost Vampire token generator by turn 2 to start the swarm.",
+  "why": "failed the rules check: Unclear which card; cannot verify specifics",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use sacrifice outlets before equipping Blade of the Bloodchief to generate counters safely.",
+  "why": "failed the rules check: Suggests sacrificing before equting, which prevents Blade's counters",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play token generators (Bloodline Keeper, Anje) by turn 2 to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Edgar Markov early; his eminence creates tokens from every Vampire spell.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

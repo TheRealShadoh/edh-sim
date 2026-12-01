@@ -129,6 +129,14 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Lake-town's activation on a token generator, not on Bard, to keep mana flexible.
 - cast Battle Screech as soon as you have mana to create tokens
 - use Commander's Sphere sacrifice for draw when safe
+- Play a mana rock on turn 2 to enable early token generation.
+- Bard, King of Dale doubles token creation; use it as early as possible.
+- Thrór's Map provides a free land and a card; cast it early to secure mana.
+- Nadir Kraken adds a +1/+1 counter and a Tentacle token when you draw.
+- Play Bard, King of Dale early; it doubles tokens and draws.
+- Use Horn of Gondor token only when Bard is present.
+- Use Kinbinding only when the token count for the turn is high.
+- Cast Bilbo, Luckwearer early to draw cards before the board is full.
 
 ## Track record
 
@@ -136,9 +144,9 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Fast model: 9293 wins in 40000 games (23%)
 - Forge engine: 14 wins in 120 games (12%)
 - AI pilot: 6 wins in 49 games (12%)
-- Most impactful cards (real games): Burglar's Plot (+42 pts), Horn of Gondor (+16 pts), The Mountain-king's Return (+20 pts), Battle Screech (+18 pts), Smothering Tithe (+13 pts)
-- Worst cards (real games): Celebrate the Mountain-king (-16 pts), Knowledge Is Power (-13 pts), Bard the Bowman (-8 pts), Welcoming Vampire (-8 pts), Enchanted River's Grasp (-8 pts)
+- Most impactful cards (real games): Burglar's Plot (+42 pts), Battle Screech (+23 pts), The Mountain-king's Return (+18 pts), Eagle of the Great Shelf (+13 pts), Knowledge Pool (+18 pts)
+- Worst cards (real games): Celebrate the Mountain-king (-17 pts), Bard the Bowman (-8 pts), Enchanted River's Grasp (-8 pts), Welcoming Vampire (-8 pts), Saving Grasp (-8 pts)
 - Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
 - Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-12-01 14:26._
+_Updated 2026-12-01 19:07._

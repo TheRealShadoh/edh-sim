@@ -46,5 +46,47 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Troop of Ponies to fetch lands and then immediately cast a token spell.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Sting only after you have a token on the board to maximize hone counters.",
+  "why": "failed the rules check: Sting's counters depend on opponent, not your tokens.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Intangible Virtue early to give tokens vigilance and +1/+1.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast token generators before Bard to maximize the draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Sol Ring immediately for early mana ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Intangible Virtue only after you have a solid token base.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Smothering Tithe after a token generator to create Treasures.",
+  "why": "failed the rules check: Smothering Tithe triggers on opponent draws, unrelated to token generators.",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

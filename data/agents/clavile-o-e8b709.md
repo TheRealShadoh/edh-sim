@@ -59,7 +59,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Wayfarer's Bauble for mana before land search.
 - Use Etchings of the Chosen on a vampire to grant indestructible when needed.
 - Use Viscera Seer as a sacrifice outlet to trigger counter engines.
-- Delay sacrificing tokens until after any draw triggers resolve.
 - Cast Elenda's Hierophant early; its life‑gain counters block opponents.
 - Sacrifice a cheap artifact before equipping Heirloom Blade.
 - play Wayfarer's Bauble early to secure the first mana rock
@@ -68,11 +67,9 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast March of the Canonized early to generate token army and boost counters.
 - Equip Blade of the Bloodchief before any creature dies to maximize counter gains.
 - Equip Swiftfoot Boots on a key vampire like Timothar to protect it.
-- use Dusk Legion Zealot's draw ability promptly when you have mana
 - play Arcane Signet or Commander's Sphere on turn 1 for early mana
 - cast Sanctum Seeker early to boost vampire attacks
 - Use Viscera Seer only on non‑counter‑providing creatures to keep the engine alive.
-- Play Arcane Signet early; it provides two mana rocks instantly.
 - Cast Sol Ring as soon as possible; it accelerates all subsequent actions.
 - Use Elenda, the Dusk Rose early; its counters and token generation are core to the strategy.
 - equip Blade only after a vampire is on the field to maximize counters.
@@ -80,40 +77,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Sacrifice to Indulgent Aristocrat before attacking to maximize +1/+1 counters.
 - cast a token generator on turn 2 to build the vampire swarm
 - use Radiant Destiny only after you have token or counter engines
-- play lands each turn to avoid mana stalls
-- equip Blade of the Bloodchief on a vampire before counters accumulate
 - Sacrifice to Indulgent Aristocrat; it adds +1/+1 counters to all vampires.
-- Equip Heirloom Blade to a vampire before combat; it gives +3/+1 and a death‑trigger.
 - Choose "Vampire" for Etchings of the Chosen; then sacrifice a vampire for indestructible.
-- play Mind Stone early to secure a second mana rock
-- equip Swiftfoot Boots on a key vampire before boosting it
 - use Radiant Destiny as soon as you have two vampires to maximize its boost
 - equip Blade of the Bloodchief on a vampire before it attacks
 - Use Bartolomé del Presidio to sacrifice artifacts (e.g., Sol Ring) for +1/+1 counters early.
-- Activate Kindred Boon on key vampires (Clavileño, Sanctum Seeker) to grant indestructible.
-- Play Wayfarer's Bauble before any other turn‑1 actions to fetch a land for mana rocks.
 - Attack with all vampires to trigger Mavren Fein and Drana counters.
 - Use Path of Ancestry's scry when casting a vampire creature to improve draws.
-- Equip Blade of the Bloodchief before the first attack to double counter gains.
 - Sacrifice Commander's Sphere only when you need the card draw, not for mana.
-- Play two mana rocks on turn 1; they fund all later spells.
 - Sacrifice tokens to Cordial Vampire to grow counters early.
 - Equip Blade of the Bloodchief on a vampire before combat.
 - Equip Blade of the Bloodchief early to double counter gains on vampires.
 - Use Viscera Seer or Bartolomé del Presidio as sacrifice outlets for +1/+1 counters.
-- Play two mana rocks (Sol Ring, Talisman) on turn 1 to secure early ramp.
 - Cast a token generator (Elenda, the Dusk Rose) on turn 2 to start the counter engine.
 - Play a token generator on turn 2 to start the aristocrat engine.
 - Equip Heirloom Blade only after you have at least two vampires for its death trigger.
 - Use Viscera Seer as a sacrifice outlet to scry and draw early.
 - Prioritize getting a vampire token or counter source on turn 2; avoid spending mana on opponent's creatures.
-- Equip Blade of the Bloodchief as soon as you have a vampire, it doubles counter gains.
-- Play two mana rocks on turn 1 to avoid early resource starvation.
 - Use Etchings of the Chosen only when you have a creature to sacrifice for the indestructible boost.
 - Cast Charismatic Conqueror early; its ability creates a token if the opponent cannot tap a permanent.
 - Equip Blade of the Bloodchief only after a sizable vampire is on board to gain two counters.
 - Use Mind Stone's sacrifice for card draw, not just mana, to stay ahead of removal.
-- Equip Blade of the Bloodchief early to grow vampire counters.
 - Target vampires with Etchings of the Chosen for +1/+1 and indestructible.
 - Activate Swiftfoot Boots only on creatures you will keep.
 - Play a token generator before casting Radiant Destiny to benefit from its buff immediately.
@@ -122,7 +106,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Convoke cards like Order of Sacred Dusk only when you have enough creatures to offset the cost.
 - Preserve Demon tokens; they provide valuable counters and later sacrifice value.
 - Use Arcane Signet or Sol Ring early to secure two mana rocks on turn 1.
-- Play Swiftfoot Boots on a key vampire before combat to protect it from removal.
 - Use Viscera Seer only for scry; it does not replace a sacrifice outlet.
 - Use Etchings of the Chosen on expendable tokens, not on your main vampire sacrifice engine.
 - Sacrifice the smallest possible creature to keep deathtouch/lifelink vampires alive for combat.
@@ -136,16 +119,24 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Activate Etchings of the Chosen before combat to protect key vampires.
 - Use Wayfarer's Bauble only for land ramp, not as a free mana source.
 - Sacrifice token generators only when a counter engine or draw is needed.
+- Play two mana rocks early; they fuel the vampire engine.
+- Cast a token generator on turn 2 to enable counter gains.
+- Sacrifice tokens, not valuable vampires, to Bartolomé del Presidio.
+- Equip Blade of the Bloodchief only on a vampire you will not sacrifice or lose.
+- Tap Myriad Landscape for mana before sacrificing it to avoid wasted land.
+- Equip Heirloom Blade to the highest‑power vampire you control for maximum damage.
+- Use Path of Ancestry early for mana and scry protection.
+- Use Bartolomé del Presidio or Viscera Seer as primary sacrifice outlets.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 11 as an opponent
+- Runs: 2 as the tested deck, 9 as an opponent
 - Fast model: 26347 wins in 40000 games (66%)
 - Forge engine: 11 wins in 40 games (28%)
-- AI pilot: 18 wins in 49 games (37%)
-- Most impactful cards (real games): Crossway Troublemakers (+30 pts), Butcher of Malakir (+30 pts), Blade of the Bloodchief (+20 pts), Nighthawk Scavenger (+20 pts), Olivia's Wrath (+16 pts)
-- Worst cards (real games): Wayfarer's Bauble (-31 pts), Promise of Aclazotz (-31 pts), Viscera Seer (-33 pts), Drana, Liberator of Malakir (-25 pts), Martyr of Dusk (-24 pts)
+- AI pilot: 14 wins in 40 games (35%)
+- Most impactful cards (real games): Nighthawk Scavenger (+33 pts), Crossway Troublemakers (+35 pts), Butcher of Malakir (+32 pts), Yahenni, Undying Partisan (+19 pts), Blade of the Bloodchief (+17 pts)
+- Worst cards (real games): Promise of Aclazotz (-30 pts), Viscera Seer (-31 pts), Drana, Liberator of Malakir (-24 pts), Bartolomé del Presidio (-24 pts), Wayfarer's Bauble (-24 pts)
 - Most impactful cards (fast model): Sorin, Lord of Innistrad (+12 pts), Clavileño, First of the Blessed (+51 pts), Bartolomé del Presidio (+9 pts), Cordial Vampire (+8 pts), Bloodghast (+8 pts)
 - Worst cards (fast model): Austere Command (-29 pts), Heirloom Blade (-6 pts), Viscera Seer (-6 pts), Promise of Aclazotz (-5 pts), Talisman of Hierarchy (-5 pts)
 
-_Updated 2026-12-01 16:35._
+_Updated 2026-12-01 17:57._
