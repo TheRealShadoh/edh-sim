@@ -217,7 +217,23 @@ def vet_lessons(deck_id: str, lessons: list[str]) -> tuple[list[str], list[dict]
     lessons = [l.strip().lstrip("-• ").strip() for l in lessons if l and l.strip()]
     if not lessons:
         return [], []
-    failed = lambda why: ([], [{"lesson": l, "why": why, "kind": "check"} for l in lessons])
+    # plain checks first, no model needed: not English, an absolute rule, or a repeat of what is already there
+    from difflib import SequenceMatcher
+    have = [_norm(h[2:].replace("[keep]", "")) for h in _bullets(load(deck_id).get("Lessons learned", ""))]
+    pre_bad, rest = [], []
+    for l in lessons:
+        if sum(ord(ch) > 0x2FF for ch in l) > max(2, len(l) // 10):
+            pre_bad.append({"lesson": l, "why": "failed the check: not written in English", "kind": "check"})
+        elif re.search(r"\b(never|always|only ever|before any|at all times|every turn)\b", l, re.I):
+            pre_bad.append({"lesson": l, "why": "failed the check: an always/never rule; the right play depends on the board", "kind": "check"})
+        elif any(SequenceMatcher(None, _norm(l), h).ratio() >= 0.8 for h in have) or any(SequenceMatcher(None, _norm(l), _norm(o)).ratio() >= 0.8 for o in rest):
+            pre_bad.append({"lesson": l, "why": "failed the check: says what an existing lesson already says", "kind": "check"})
+        else:
+            rest.append(l)
+    lessons = rest
+    if not lessons:
+        return [], pre_bad
+    failed = lambda why: ([], pre_bad + [{"lesson": l, "why": why, "kind": "check"} for l in lessons])
     if not llm.configured():
         return failed("could not be checked: no AI model linked")
     deck = _decks.get_deck(deck_id) or {}
@@ -232,7 +248,7 @@ def vet_lessons(deck_id: str, lessons: list[str]) -> tuple[list[str], list[dict]
             + "\n\nRules text of the cards named:\n" + ("\n".join(f"{n} [{found[n].get('type_line', '')}]: {text_of[n][:420]}" for n in named) or "(no card of this deck is named)")
             + "\n\nLessons to check:\n" + "\n".join(f"{i + 1}. {l}" for i, l in enumerate(lessons)))
     try:
-        raw_ = llm.chat([{"role": "system", "content": VET_SYS}, {"role": "user", "content": user}], max_tokens=500, think=False)
+        raw_ = llm.chat([{"role": "system", "content": VET_SYS}, {"role": "user", "content": user}], max_tokens=1500, think=True)    # worth thinking about: a bad lesson misleads every later game
         m = re.search(r"\{.*\}", raw_, re.S)
         verdicts = {int(v["n"]): v for v in (json.loads(m.group(0)) if m else {}).get("verdicts", []) if str(v.get("n", "")).isdigit()}
     except Exception as ex:
@@ -244,7 +260,7 @@ def vet_lessons(deck_id: str, lessons: list[str]) -> tuple[list[str], list[dict]
             ok.append(l)
         else:
             bad.append({"lesson": l, "why": "failed the rules check: " + str((v or {}).get("why") or "no verdict")[:120], "kind": "check"})
-    return ok, bad
+    return ok, pre_bad + bad
 
 
 def _log_removed(deck_id: str, rows: list[dict]):

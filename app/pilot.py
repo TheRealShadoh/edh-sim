@@ -149,6 +149,26 @@ def _primer(deck_id: str) -> str:
         return ""
 
 
+def _lines(deck_id: str) -> list[list[str]]:
+    """The deck's confirmed combos (from its scan), as lists of card names."""
+    try:
+        from . import scan
+        sc = scan.load(deck_id) or {}
+        return [l["cards"] for l in (sc.get("confirmed_win_lines") or []) if l.get("source") == "Commander Spellbook" and 2 <= len(l["cards"]) <= 3][:6]
+    except Exception:
+        return []
+
+
+def _sinks(deck: dict) -> list[str]:
+    """Cards in the list with X in their mana cost: where a mana loop's output can go."""
+    try:
+        names = [c["name"].split(" // ")[0] for c in deck.get("cards") or []]
+        found, _ = cards.lookup(names, allow_network=False)
+        return [n for n in names if n in found and "X" in (found[n].get("cost") or [])][:8]
+    except Exception:
+        return []
+
+
 def brief(deck: dict, strategy: str | None = None) -> str:
     """A few lines on what a deck is trying to do, for the pilots facing it: its saved strategy (or its
     scan's, if it has none) and the cards its plan leans on."""
@@ -178,6 +198,7 @@ def open_session(session_id: str, deck: dict, strategy: str, plan: dict | None, 
     situation is known, and left to the engine's AI when it is not."""
     notes = read_notes(deck["id"])
     s = {"id": session_id, "deck_id": deck["id"], "deck_name": deck["name"], "strategy": strategy, "plan": plan,
+         "lines": _lines(deck["id"]), "sinks": _sinks(deck),
          "face": face_rule(deck), "rules_only": rules_only, "table_only": table_only, "primer": "" if table_only else _primer(deck["id"]), "table": table or {},
          "soul": notes["soul"][-2500:], "deck_notes": notes.get("deck", "")[-(agent.lessons_keep() * 320):], "games": {}, "game": 0,
          "calls": 0, "fallbacks": 0, "overrides": 0, "secs": 0.0, "from_table": 0,
@@ -340,6 +361,42 @@ def _ask_model(s: dict, user: str, max_tokens: int = 160) -> dict | None:
 
 
 WHY_TABLE = "(answered from what this deck has learned)"
+_srt = lambda xs: sorted(xs, key=lambda x: json.dumps(x, sort_keys=True, default=str))      # sorts lists that mix text and None
+
+
+def _combo_status(s: dict, d: dict, fetchable: list[str] | None = None) -> str:
+    """Where this deck's confirmed combos stand right now, worked out from the board and hand, not left to the model."""
+    lines = s.get("lines") or []
+    if not lines:
+        return ""
+    me = d.get("me") or {}
+    board = [re.sub(r" [0-9-]+/[0-9-]+.*$| \(tapped\)$", "", b) for b in me.get("board") or []]
+    hand = list(me.get("hand") or []) + list(me.get("command") or [])
+    out = []
+    for cards_ in lines[:5]:
+        on = [c for c in cards_ if c in board]
+        inh = [c for c in cards_ if c in hand and c not in on]
+        miss = [c for c in cards_ if c not in on and c not in inh]
+        if not on and not inh:
+            continue
+        t = " + ".join(cards_) + ": " + ("ALL PIECES ON THE BATTLEFIELD" if not miss and not inh else
+                                         ", ".join(([f"on the battlefield: {', '.join(on)}"] if on else []) + ([f"in hand: {', '.join(inh)}"] if inh else [])
+                                                   + ([f"missing: {', '.join(miss)}"] if miss else [])))
+        if fetchable and miss and all(m in fetchable for m in miss) and len(miss) == 1:
+            t += f"  -> taking {miss[0]} here completes it"
+        out.append(t)
+    sinks = s.get("sinks") or []
+    txt = ""
+    if out:
+        txt += "\nYour combos right now:\n  " + "\n  ".join(out)
+    if sinks and (out or me.get("pool")):
+        have = [c for c in sinks if c in hand or c in board]
+        txt += "\nCards that turn unlimited mana into a win (X in their cost): " + ", ".join(sinks) + (f". You have: {', '.join(have)}." if have else ". You have none of them yet: a tutor should find one before you loop.")
+        if fetchable:
+            can = [c for c in sinks if c in fetchable]
+            if can:
+                txt += f" This search can take: {', '.join(can)}."
+    return txt
 
 
 def _search(s: dict, d: dict, log: list) -> str:
@@ -350,7 +407,7 @@ def _search(s: dict, d: dict, log: list) -> str:
     names = [c["name"] for c in ch]
     ai = d.get("ai", -1)
     show = "\n".join(f"  [{i}] {c['name']} {c.get('cost') or ''} ({c.get('type') or ''})" for i, c in enumerate(ch))
-    user = (_state_text(d, s) + f"\n\n{_card_text(d['card'])} lets you take one card (it goes to: {str(d.get('to', '')).lower()}). Choices:\n{show}"
+    user = (_state_text(d, s) + _combo_status(s, d, names) + f"\n\n{_card_text(d['card'])} lets you take one card (it goes to: {str(d.get('to', '')).lower()}). Choices:\n{show}"
             + (f"\nThe engine's AI would take [{ai}] {names[ai]}." if 0 <= ai < len(names) else "")
             + "\nTake the card your plan needs most right now. If you have a mana loop available or a lot of mana floating, take the card that wins with it. "
               "A card with X in its cost put straight onto the battlefield has X = 0."
@@ -450,6 +507,10 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
         ai = d.get("ai_target", -1)
         user = (_state_text(d, s) + f"\n\nA triggered ability of {_card_text(d['card'])} needs a target ({d.get('text', '')[:160]}).\nLegal targets: "
                 + "; ".join(f"[{k}] {t}" for k, t in enumerate(tg)) + (f"\nThe engine's AI would pick [{ai}]." if ai >= 0 else "")
+                + ("\nEach choice says what will happen: UNTAP one of your tapped permanents (best: a mana source you can use again right now, in this phase), "
+                   "or TAP an opponent's permanent (a blocker before your other attackers connect, or a land or mana rock they need on their turn). "
+                   "Mana made in combat is lost when combat ends unless you can spend it at once, so if you have nothing to cast right now, tap an opponent's permanent instead."
+                   if d.get("tap_untap") else "")
                 + '\nReply with JSON only: {"target": <target number>, "why": "<reason in at most 8 words>"}')
         enc = lambda a: tg[int(str(a.get("target", "")).strip())] if str(a.get("target", "")).strip().isdigit() and int(str(a.get("target", "")).strip()) < len(tg) else None
         dec = lambda sem: {"target": tg.index(sem), "why": WHY_TABLE} if sem in tg else None
@@ -472,7 +533,7 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
                 + '\nReply with JSON only: {"attacks": {"<creature number>": <number of who it attacks>}, "why": "<reason in at most 8 words>"} '
                   'or {"attacks": "ai"} to keep the engine\'s attack, or {"attacks": {}} for no attack.')
         enc, dec = _pairs_codec([a["card"] for a in atk], defs, "attacks")
-        ans = _ask(s, user, max_tokens=260, learn=(policy.signature("attack", d, [sorted([a["card"], defs[a["ai"]] if 0 <= a["ai"] < len(defs) else None] for a in atk), defs]), enc, dec))
+        ans = _ask(s, user, max_tokens=260, learn=(policy.signature("attack", d, [_srt([a["card"], defs[a["ai"]] if 0 <= a["ai"] < len(defs) else None] for a in atk), defs]), enc, dec))
         engine = ", ".join(f"{a['card']} -> {defs[a['ai']]}" for a in atk if 0 <= a["ai"] < len(defs)) or "(no attack)"
         plan = (ans or {}).get("attacks")
         if not isinstance(plan, dict):
@@ -488,14 +549,18 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
         return " ".join(f"{a}:{dd}" for a, dd in pairs) or "none"
     atk, bl = d["attackers"], d["blockers"]
     show = lambda b: f"  [{b['j']}] {b['card']}: " + (f"the engine's AI blocks [{b['ai']}] with it" if 0 <= b["ai"] < len(atk) else "the engine's AI does not block with it")
+    inc = sum(int(m.group(1)) for a in atk for m in [re.search(r" (-?\d+)/-?\d+", a["card"])] if m)
+    life = (d.get("me") or {}).get("life") or 0
+    lethal = (f"\nUnblocked, this attack deals about {inc} damage and you are at {life} life: " +
+              ("it is NOT lethal, so do not block with a creature that would die unless it is worth nothing to your plan." if inc < life else "it IS lethal unless you block enough of it."))
     user = (_state_text(d, s) + "\n\nDeclare blockers. Attacking you:\n" + "\n".join(f"  [{a['i']}] {a['card']}" for a in atk)
             + "\nYour creatures that can block:\n" + "\n".join(show(b) for b in bl)
-            + "\nDo not throw away creatures your plan needs (mana creatures, combo pieces) unless the damage would kill you or lose the game."
+            + lethal + "\nDo not throw away creatures your plan needs (mana creatures, combo pieces) unless the damage would kill you or lose the game."
             + '\nReply with JSON only: {"blocks": {"<your creature number>": <attacker number it blocks>}, "why": "<reason in at most 8 words>"} '
               'or {"blocks": "ai"} to keep the engine\'s blocks, or {"blocks": {}} for no blocks.')
     enc, dec = _pairs_codec([b["card"] for b in bl], [a["card"] for a in atk], "blocks")
     ans = _ask(s, user, max_tokens=260, learn=(policy.signature("block", d, [sorted(a["card"] for a in atk),
-                                               sorted([b["card"], atk[b["ai"]]["card"] if 0 <= b["ai"] < len(atk) else None] for b in bl)]), enc, dec))
+                                               _srt([b["card"], atk[b["ai"]]["card"] if 0 <= b["ai"] < len(atk) else None] for b in bl)]), enc, dec))
     engine = ", ".join(f"{b['card']} blocks {atk[b['ai']]['card']}" for b in bl if 0 <= b["ai"] < len(atk)) or "(no blocks)"
     plan = (ans or {}).get("blocks")
     if not isinstance(plan, dict):
@@ -609,12 +674,14 @@ def _decide(d: dict) -> str:
                     tg += f"  (the engine's AI would pick [{o['ai_target']}])"
             if o.get("sacrifice"):
                 tg += "\n       what to sacrifice: " + "; ".join(f"[{k}] {t}" for k, t in enumerate(o["sacrifice"])) + "  (left out, the engine sacrifices its weakest)"
+            if "x" in o:
+                extra += f"  [cast now, X would be {o['x']}" + (": too small to do anything useful" if o["x"] == 0 else "") + "]"
             lines.append(f"  {o['i']}: {label} {body}{extra}" + ("" if o["ai_would"] else "  [the engine's own AI would hold this]") + tg)
         hint = f"The engine's own AI would choose option {ai_pick}." if ai_pick >= 0 else "The engine's own AI would pass."
         if d.get("active") and (d["active"] != "you" or not str(d.get("phase", "")).upper().startswith("MAIN")):
             hint += " This is not your main phase: pass unless acting now really matters."
-        user = _state_text(d, s) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
-        sig = policy.signature("play", d, [sorted([o["card"], o["kind"], (o.get("text") or "")[:160], bool(o["ai_would"]), o.get("targets"), o.get("sacrifice"),
+        user = _state_text(d, s) + _combo_status(s, d) + "\n\nLegal plays right now:\n" + "\n".join(lines) + f"\n  pass: play nothing more for now\n{hint}"
+        sig = policy.signature("play", d, [_srt([o["card"], o["kind"], (o.get("text") or "")[:160], bool(o["ai_would"]), o.get("targets"), o.get("sacrifice"),
                                                     o.get("ai_target", -1)] for o in opts), next(([o["card"], o["kind"]] for o in opts if o["i"] == ai_pick), None)])
         ans = _ask(s, user, learn=(sig, *_play_codec(opts)))
         out, why = "ai", ""
@@ -693,6 +760,7 @@ REVIEW_SYS = (
     "Before you write about a card, read its rules text and get the kind of ability right: an ability that begins When, Whenever or At the beginning "
     "is triggered and happens by itself, so nobody 'activates' it or forgets to; text with no cost is static and cannot be activated; in 'cost: effect' "
     "the cost is not the target. Check what a card can target, and mana a land or creature can really produce, before calling a play possible. "
+    "A 'whenever ... deals combat damage' trigger happens after damage is dealt: it cannot be used before attacking or before combat. "
     "A lesson is advice that depends on the board: do not write always/never rules. "
     "Begin the summary by naming the main cause of the result, one of: deck construction, opening hand, sequencing, target choice, "
     "combat, locking itself out, a combo it had but did not carry out, an engine limit, or simply being outplayed. Cards that lock "

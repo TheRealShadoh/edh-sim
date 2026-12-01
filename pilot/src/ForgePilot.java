@@ -197,6 +197,8 @@ public class ForgePilot {
         private List<String> seqTargets = null, seqSacs = null;
         private final List<Card> sacMarked = new ArrayList<>();
         private final Map<String, String> trigChoice = new java.util.HashMap<>();
+        private final Map<Integer, GameObject> trigAnswered = new java.util.HashMap<>();
+        private final Map<String, GameObject> trigEcho = new java.util.HashMap<>();
         private int seqIdx = 0, seqCycles = 0;
         private long seqMetric = 0;
         private SpellAbility repeating = null;      // after a loop: an ability being repeated without asking again
@@ -464,6 +466,8 @@ public class ForgePilot {
                 passedAt = "";
                 vetoed.clear();
                 trigChoice.clear();
+                trigAnswered.clear();
+                trigEcho.clear();
                 triedThisTurn.clear();
                 heldLands.clear();
                 loopedThisTurn = false;
@@ -615,10 +619,36 @@ public class ForgePilot {
             try {
                 tick();
                 if (sa == null || sa.getHostCard() == null || sa.getActivatingPlayer() != me) return ok;
+                GameObject again = trigAnswered.get(sa.getId());                 // the engine asks about the same trigger more than once
+                if (again != null) {
+                    try { if (sa.canTarget(again)) { sa.resetTargets(); sa.getTargets().add(again); return true; } } catch (RuntimeException e) { /* ask the AI's */ }
+                    return ok;
+                }
                 List<GameObject> tc = candidates(sa);
+                if (tc != null && sa.getApi() == ApiType.TapOrUntap) {
+                    List<GameObject> mineMana = new ArrayList<>(), mineOther = new ArrayList<>(), theirs = new ArrayList<>(), locks = new ArrayList<>();
+                    for (Card c : game.getCardsIn(ZoneType.Battlefield)) {
+                        try {
+                            if (!sa.canTarget(c)) continue;
+                            if (c.getController() == me) {
+                                if (c.isTapped()) (c.getManaAbilities().isEmpty() ? mineOther : mineMana).add(c);
+                                else if (String.valueOf(c.getOracleText()).contains("is untapped")) locks.add(c);
+                            } else if (!c.isTapped() && (c.isLand() || c.isCreature() || c.isArtifact())) theirs.add(c);
+                        } catch (RuntimeException e) { /* skip */ }
+                    }
+                    tc = new ArrayList<>();
+                    for (GameObject o : mineMana) { if (tc.size() < 8) tc.add(o); }
+                    for (GameObject o : mineOther) { if (tc.size() < 10) tc.add(o); }
+                    for (GameObject o : locks) { if (tc.size() < 12) tc.add(o); }
+                    for (GameObject o : theirs) { if (tc.size() < 22) tc.add(o); }
+                    if (tc.isEmpty()) return ok;
+                    if (tc.size() == 1) { sa.resetTargets(); sa.getTargets().add(tc.get(0)); trigAnswered.put(sa.getId(), tc.get(0)); return true; }
+                }
                 if (tc == null || tc.size() < 2) return ok;
                 int aiT = ok ? aiTargetIndex(sa, tc) : -1;
-                String src = sa.getHostCard().getName() + "|" + sa;
+                String src = sa.getHostCard().getName() + "|" + sa.getApi();      // not the ability's text: that changes once a target is set
+                GameObject echo = trigEcho.remove(src);               // the engine comes back once with the target just chosen: not a new question
+                if (echo != null && aiT >= 0 && tc.get(aiT).equals(echo)) return ok;
                 if (seq != null || repeating != null || sideAsks >= 10) {
                     String want = trigChoice.get(src);           // same trigger again in a loop: same answer, no new question
                     if (want != null) {
@@ -628,15 +658,26 @@ public class ForgePilot {
                     }
                     return ok;
                 }
+                boolean tapUntap = sa.getApi() == ApiType.TapOrUntap;
                 StringBuilder b = new StringBuilder("{\"type\":\"target\",").append(state()).append(",\"card\":").append(q(sa.getHostCard().getName()))
-                        .append(",\"text\":").append(q(String.valueOf(sa))).append(",\"ai_target\":").append(aiT).append(",\"targets\":[");
-                for (int t = 0; t < tc.size(); t++) { if (t > 0) b.append(','); b.append(q(label(tc.get(t)))); }
+                        .append(",\"text\":").append(q(String.valueOf(sa))).append(",\"tap_untap\":").append(tapUntap).append(",\"ai_target\":").append(aiT).append(",\"targets\":[");
+                for (int t = 0; t < tc.size(); t++) {
+                    if (t > 0) b.append(',');
+                    String lab = label(tc.get(t));
+                    if (tapUntap && tc.get(t) instanceof Card) {
+                        Card c = (Card) tc.get(t);
+                        lab = (c.getController() != me ? "TAP " : c.isTapped() ? "UNTAP " : "TAP (switch off) ") + lab;
+                    }
+                    b.append(q(lab));
+                }
                 b.append("]}");
                 sideAsks++;
                 String r = post(b.toString(), 240);
                 if (r == null || !r.trim().matches("\\d+")) return ok;
                 int t = Integer.parseInt(r.trim());
                 if (t < 0 || t >= tc.size()) return ok;
+                trigAnswered.put(sa.getId(), tc.get(t));
+                trigEcho.put(src, tc.get(t));
                 String lab = label(tc.get(t));
                 trigChoice.put(src, lab.matches("^.* [0-9-]+/[0-9-]+.*$") ? lab.replaceFirst(" [0-9-]+/[0-9-]+.*$", "") : lab);
                 if (t == aiT) return ok;
@@ -686,7 +727,11 @@ public class ForgePilot {
             try {
                 if (kindOfChoice == PlayerController.BinaryChoiceType.TapOrUntap && sa != null && sa.getTargets() != null) {
                     Card t = sa.getTargets().getFirstTargetedCard();
-                    if (t != null) return !(t.getController() == me && t.isTapped());       // true = tap
+                    if (t != null) {                                                       // true = tap
+                        if (t.getController() != me) return true;
+                        if (t.isTapped()) return false;
+                        return String.valueOf(t.getOracleText()).contains("is untapped");   // our own Orb or Trinisphere: tapping it switches it off
+                    }
                 }
             } catch (RuntimeException e) { /* fall through */ }
             return super.chooseBinary(sa, question, kindOfChoice, defaultVal);
@@ -905,6 +950,12 @@ public class ForgePilot {
                      .append(",\"kind\":").append(q(sa.isSpell() ? "cast" : "activate"))
                      .append(",\"cost\":").append(q(cost)).append(",\"text\":").append(q(String.valueOf(sa)))
                      .append(",\"ai_would\":").append(aiWould.get(i));
+                    try {
+                        if (sa.costHasManaX() && sa.getPayCosts() != null && sa.getPayCosts().getCostMana() != null && sa.getPayCosts().getCostMana().getAmountOfX() > 0) {
+                            int left = forge.ai.ComputerUtilMana.determineLeftoverMana(sa, me, false);
+                            b.append(",\"x\":").append(Math.max(0, left / sa.getPayCosts().getCostMana().getAmountOfX()));
+                        }
+                    } catch (RuntimeException e) { /* no X shown */ }
                     List<GameObject> tc = targetsOf.get(i);
                     if (tc != null) {
                         b.append(",\"ai_target\":").append(aiTarget.get(i)).append(",\"targets\":[");
