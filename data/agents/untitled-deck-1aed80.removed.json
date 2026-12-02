@@ -136,5 +136,47 @@
   "why": "could not be checked: Expecting property name enclosed in double quotes: line 1 column 116 (char 115)",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens whenever you cast other Vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a token generator (e.g., Anje) by turn 2 to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Stormkirk Captain gives all Vampires first strike; keep it on the battlefield early.",
+  "why": "failed the rules check: Missing card text; cannot verify Stormkirk Captain's ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Lord of Lineage once you control five Vampires to create extra tokens.",
+  "why": "failed the rules check: Missing card text; cannot verify Lord of Lineage's ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a vampire token generator by turn\u202f2 to trigger Edgar's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov before any other vampire spells for maximum token generation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire early for double counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
  }
 ]

@@ -124,6 +124,14 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Indulgent Aristocrat’s sacrifice ability early to add counters to your Vampire swarm.
 - Set March of the Canonized’s X high to flood the board with token Vampires.
 - Cast Edgar Markov early and let his eminence generate tokens before you attack.
+- Play Anje, Maid of Dishonor early to trigger Edgar Markov's eminence.
+- Use Replicating Ring for early mana acceleration before casting spells.
+- Play sacrifice outlets like Indulgent Aristocrat before attacking to fuel counters.
+- Play a token generator by turn 2 to seed the swarm and provide sacrifice outlets.
+- Use Commander's Sphere for mana acceleration, not for early card draw.
+- Play lands before casting spells to avoid mana shortages.
+- Activate token draw engines (Idol of Oblivion) as soon as legal.
+- Use your anthem (Captivating Vampire) early to boost Vampire attacks.
 
 ## Track record
 
@@ -131,9 +139,9 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Fast model: 14803 wins in 40000 games (37%)
 - Forge engine: 47 wins in 120 games (39%)
 - AI pilot: 21 wins in 55 games (38%)
-- Most impactful cards (real games): Champion of Dusk (+19 pts), Stromkirk Captain (+17 pts), Olivia's Wrath (+12 pts), Final Act (+10 pts), Morlun, Devourer of Spiders (+10 pts)
-- Worst cards (real games): Glass-Cast Heart (-36 pts), Feed the Swarm (-26 pts), Voldaren Ambusher (-20 pts), Gatekeeper of Malakir (-24 pts), Commander's Sphere (-20 pts)
+- Most impactful cards (real games): Champion of Dusk (+20 pts), Stromkirk Captain (+17 pts), Bloodline Keeper (+8 pts), Olivia's Wrath (+10 pts), Orzhov Signet (+8 pts)
+- Worst cards (real games): Glass-Cast Heart (-34 pts), Commander's Sphere (-24 pts), Feed the Swarm (-23 pts), Gatekeeper of Malakir (-23 pts), Voldaren Ambusher (-19 pts)
 - Most impactful cards (fast model): Edgar Markov (+29 pts), Captivating Vampire (+28 pts), Bloodline Keeper (+27 pts), Anje, Maid of Dishonor (+12 pts), New Blood (+15 pts)
 - Worst cards (fast model): Replicating Ring (-11 pts), Deadly Tempest (-15 pts), Final Act (-14 pts), Blade of the Bloodchief (-6 pts), Talisman of Conviction (-7 pts)
 
-_Updated 2026-12-01 19:07._
+_Updated 2026-12-01 23:54._

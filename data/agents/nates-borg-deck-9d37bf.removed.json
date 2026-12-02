@@ -166,5 +166,89 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Tap Shuri for mana to accelerate artifact ramp.",
+  "why": "failed the rules check: Shuri's tap does not generate mana.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast The Borg Queen until you have multiple artifact creatures to benefit from her anthem.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators like Borg Incursion before the Queen to fill the board.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let the Borg Queen enter without multiple artifact creatures to benefit from her +2/+2 anthem.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to maximize her +2/+2 anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Keep at least three artifacts on the battlefield to enable metalcraft benefits.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast The Borg Queen early to enable her +2/+2 anthem and assimilation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before the Queen to maximize the anthem effect.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Swiftfoot Boots on the Queen before any attack to protect her.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to ensure the anthem has bodies to boost.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Dispatch on opponent creatures when metalcraft is satisfied; never sacrifice your own artifact creatures.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap artifact creatures only when necessary; keep them on the battlefield to benefit from the Queen\u2019s +2/+2 anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Springleaf Drum sit idle; always tap it for mana when possible.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Wayfarer's Bauble before any mana\u2011generating artifact to improve land base.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

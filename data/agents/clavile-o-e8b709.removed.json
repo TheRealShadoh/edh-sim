@@ -184,5 +184,119 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never trade away your early mana rocks; they are essential for the vampire engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Glass\u2011Cast Heart only to create tokens when a sacrifice will increase your counters or damage.",
+  "why": "failed the rules check: no text for Glass\u2011Cast Heart provided",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Clavile\u00f1o after you have at least two vampires, not before.",
+  "why": "failed the rules check: card has no casting condition in text",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use a token generator early to create counters for your vampires.",
+  "why": "failed the rules check: No card text; cannot confirm token generator creates counters",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Bartolom\u00e9 del Presidio's sacrifice ability every turn to grow counters quickly.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to avoid early mana starvation.",
+  "why": "failed the rules check: No specific cards named; cannot verify ability.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early to maximize counter gains on your vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to ensure early ramp and token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Order of Sacred Dusk before any attacks to maximize vampire buffs.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Choose \"Vampire\" for Radiant Destiny to benefit your tribal strategy.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early; it doubles counter gains on vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1; they enable early token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Glass\u2011Cast Heart before combat to fuel the counter engine.",
+  "why": "failed the rules check: Card text for Glass\u2011Cast Heart not provided.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Create a vampire token before using Glass\u2011Cast Heart\u2019s sacrifice ability.",
+  "why": "failed the rules check: No rule text provided for Glass\u2011Cast Heart; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief as soon as you have a vampire to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1; they enable early token generators and counters.",
+  "why": "failed the rules check: No specific card named; cannot verify against text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to follow the deck's ramp plan.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Glass\u2011Cast Heart only after a vampire token exists to generate counters.",
+  "why": "failed the rules check: Card text not provided; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never sacrifice Myriad Landscape; use its land\u2011search ability to stay ahead on mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

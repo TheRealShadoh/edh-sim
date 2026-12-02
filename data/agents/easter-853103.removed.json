@@ -232,5 +232,35 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Activate Atla each turn to keep the egg engine running.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Mirror Entity without setting X > 0.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Atla Palani each turn to create Egg tokens for sacrifice engines.",
+  "why": "failed the rules check: Repeats settled lesson about making eggs each turn",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Ashnod's Altar early to turn Eggs into mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Atla's Egg\u2011creation ability each turn she is untapped.",
+  "why": "failed the rules check: Duplicate of settled lesson",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

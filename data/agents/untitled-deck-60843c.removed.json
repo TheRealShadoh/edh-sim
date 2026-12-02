@@ -178,5 +178,95 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Bard, King of Dale early to double token creation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Kinbinding before combat to get its token.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock before any token generator to secure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate token doublers only after tokens exist; otherwise they waste potential.",
+  "why": "failed the rules check: No specific card named; cannot verify token doublers' effect.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Bard, King of Dale by turn\u202f2 to unlock the double\u2011draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Secure a mana rock before any token generator to ensure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue only after you have a respectable token count.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators before any anthem or draw effects.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock by turn\u202f2 to secure early ramp.",
+  "why": "failed the rules check: No card text provided for mana rock",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Bard early to trigger its double\u2011draw and token\u2011doubling",
+  "why": "failed the rules check: Bard not in provided text; cannot verify",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock before any token generator to secure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock by turn\u202f2 to secure early token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bard, King of Dale's token\u2011doubling early to accelerate the draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock before turn 2 to enable early commander casting.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators as soon as you have a land, not after turn 3.",
+  "why": "failed the rules check: no specific card named; cannot verify",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

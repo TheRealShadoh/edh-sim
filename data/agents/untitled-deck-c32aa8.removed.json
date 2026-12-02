@@ -220,5 +220,41 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Prioritize Angel of Sanctions before any other buffs to maximize combat damage.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always discard a Zombie when Temmet's draw\u2011discard trigger activates to keep the loop alive.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Temmet's attack trigger provides a draw\u2011discard loop; always attack with Temtem first.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play God\u2011Eternal Oketra early to maximize token generation before The Scarab God.",
+  "why": "failed the rules check: Card text not provided for verification.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Temmet early to enable the draw\u2011discard engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play lands before casting creatures to avoid mana stalls.",
+  "why": "failed the rules check: Lesson 1 mentions no card; cannot verify ability.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

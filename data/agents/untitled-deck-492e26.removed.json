@@ -172,5 +172,101 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play Lathiel by turn three to start the counter engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Adapt Evolution Witness immediately to add counters and retrieve key cards.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Target your own creatures with White Auracite for optimal counter placement.",
+  "why": "failed the rules check: Card targets opponent, not own creatures; no counters placed.",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never let a Bird token receive Lathiel's counters; target your own creatures for trample.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Field\u2011Tested Frying Pan on high\u2011power creatures, not on Lathiel.",
+  "why": "failed the rules check: Card text for Field\u2011Tested Frying Pan not provided",
+  "kind": "check",
+  "when": "2026-12-01"
+ },
+ {
+  "lesson": "Never skip Evolution Witness's Adapt ability; it provides essential counters for Lathiel.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Griffin Aerie early to generate token life\u2011gain triggers.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Nyx\u2011Fleece Ram early; its life gain fuels Lathiel's counter distribution.",
+  "why": "failed the rules check: Missing card text for Nyx\u2011Fleece Ram",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Field\u2011Tested Frying Pan on a token you plan to sacrifice for food or use its token for attack.",
+  "why": "failed the rules check: Card text not provided",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Dawn of Hope early; its life\u2011gain fuels Lathiel\u2019s counter distribution.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Duskshell Crawler\u2019s trample ability to gain life before attacking with Lathiel.",
+  "why": "failed the rules check: Duskshell Crawler gives trample, not life; lesson misstates effect",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Reserve Inspiring Call for moments when you have just gained life.",
+  "why": "failed the rules check: Inspiring Call draws cards, no life condition; lesson inaccurate",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Lathiel leave the battlefield; keep her alive to use her end\u2011step counter distribution.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Gift of Paradise before casting Lathiel to secure extra mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Evolution Witness's adapt ability early to seed counters for Lathiel.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip creatures with Behemoth Sledge only after they have counters.",
+  "why": "failed the rules check: Card doesn't mention counters; lesson about timing not in text.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

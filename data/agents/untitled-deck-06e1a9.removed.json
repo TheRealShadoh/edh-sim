@@ -130,5 +130,71 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Marneus Calgar by turn 4 to start the token\u2011draw engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use buff spells (Intangible Virtue, Kinbinding, Knowledge Is Power) before each attack.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice tokens with Hardened Tactician only when you need cards, not to chase draws.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Hot Dog Cart\u2019s sacrifice ability for mana, not just token creation.",
+  "why": "failed the rules check: Sacrifice yields life, not mana",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Clue tokens for draws; they are a primary card\u2011draw source.",
+  "why": "failed the rules check: Clue token mechanics not provided",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue early; it gives vigilance and +1/+1 to all tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Commander's Insignia before any creature spells to maximize the +1/+1 buff.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice tokens only when you need cards; keep enough tokens on board for pressure.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Intangible Virtue, Kinbinding, Knowledge Is Power must be cast before combat to be effective.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Marneus' draw triggers only when tokens enter, so generate creature tokens before casting it.",
+  "why": "failed the rules check: cannot verify Marneus' ability from given text",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast SOLDIER Military Program before you have a token generator; it only creates a single token.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

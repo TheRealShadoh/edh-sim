@@ -148,5 +148,113 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Play a mana accelerator (Mana Vault, Grim Monolith, Basalt Monolith) by turn 1.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy a mana\u2011producing artifact's untap ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika early to give all legendary creatures vigilance and mana tap ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika as soon as you have safe mana; it gives vigilance and mana to all legendary creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy a mana artifact's untap ability before the engine is online.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika early to give vigilance and mana abilities to legendary creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap monoliths each turn to generate colorless mana for engine activation.",
+  "why": "failed the rules check: Cannot verify card text; missing rules for monolith.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Alrund after the engine is online to benefit from its tap ability.",
+  "why": "failed the rules check: Alrund lacks any tap ability; lesson misstates card.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Mana Vault or a Monolith on turn 1 to start the engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth to copy a Monolith's untap ability for free mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika early to give all legendary creatures vigilance and mana taps.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana accelerator on turn\u202f1 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play The Prismatic Bridge early; it unlocks Esika's mana ability.",
+  "why": "failed the rules check: Card text for The Prismatic Bridge not provided.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Grim Monolith or Basalt Monolith sit untapped; tap them each turn for colorless mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika promptly to grant vigilance and mana to legendaries",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Mana Vault sit idle; tap it for mana as soon as it is untapped.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi's untap ability only when you can immediately spend the mana.",
+  "why": "failed the rules check: No card text provided for Derevi; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana\u2011accelerating artifact (Mana Vault, Basalt Monolith) by turn\u202f1 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

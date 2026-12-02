@@ -68,12 +68,12 @@ _None set._
 
 ## Plan
 
-Derevi‑led asymmetric prison using mana‑creature engines and locks, then finish with Walking Ballista or Finale of Devastation.
-- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Winter Orb, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Seedborn Muse, Sol Ring, Utopia Sprawl, Wild Growth, Birds of Paradise, Sylvan Library, Rhystic Study, Aven Mindcensor, Bloom Tender, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Static Orb, Trinisphere, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Root Maze, Sterling Grove, Swift Reconfiguration, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Archon of Emeria, Arcane Signet, Lotus Petal, Mox Amber
+Derevi‑led asymmetric prison that builds mana, locks opponents with orbs or stasis, and wins via Walking Ballista or Finale of Devastation.
+- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Bloom Tender, Faeburrow Elder, Seedborn Muse, Winter Orb, Static Orb, Stasis, Wizard's Staff, Aven Mindcensor, Birds of Paradise, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Arcane Signet, The Queen of Dale, Archon of Emeria
 
-_Read from the strategy by the linked AI on 2026-12-01._
+_Read from the strategy by the linked AI on 2026-12-02._
 
 ## Lessons learned
 
@@ -100,7 +100,9 @@ _Read from the strategy by the linked AI on 2026-12-01._
 
 ## Track record
 
-- Runs: 3 as the tested deck, 0 as an opponent
-- AI pilot: 0 wins in 15 games (0%)
+- Runs: 5 as the tested deck, 0 as an opponent
+- AI pilot: 2 wins in 25 games (8%)
+- Most impactful cards (real games): Bloom Tender (+18 pts)
+- Worst cards (real games): Fierce Guardianship (-2 pts)
 
-_Updated 2026-12-01 21:52._
+_Updated 2026-12-02 02:54._

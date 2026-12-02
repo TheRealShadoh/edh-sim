@@ -127,16 +127,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Rot Hulk only after you have enough zombies to benefit from its mass resurrection.
 - Sacrifice Crowded Crypt for tokens when corpse counters are present
 - Attack with Temmet as soon as it enters the battlefield
+- Cast Temmet only once; re‑casting it wastes mana and card slots.
+- Use Death Baron early to give all zombies +1/+1 and deathtouch before big token generators.
+- Play Orzhov Signet or any mana accelerator on turn 2 to enable early Temmet casting.
+- Use token generators before applying Death Baron or other buffs to maximize their effect.
+- Play Temmet by turn 2 to start the draw‑discard loop early.
+- Use Lazotep Chancellor's amass ability before combat to boost the Zombie Army.
+- Activate Warren Soultrader early to generate Treasure for the infinite loop.
+- Use Cryptbreaker only when you can discard a card to create a Zombie token.
+- Use Arcane Signet or other signets before token generators for safe ramp.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 10 as an opponent
+- Runs: 4 as the tested deck, 9 as an opponent
 - Fast model: 32734 wins in 100000 games (33%)
 - Forge engine: 36 wins in 120 games (30%)
-- AI pilot: 10 wins in 30 games (33%)
-- Most impactful cards (real games): On Wings of Gold (+33 pts), Return (+33 pts), Grave Titan (+19 pts), Dark Ritual (+17 pts), Never (+24 pts)
-- Worst cards (real games): My Precious (-16 pts), Cryptbreaker (-14 pts), Swift End (-14 pts), Undead Augur (-14 pts), Burnished Hart (-14 pts)
+- AI pilot: 10 wins in 25 games (40%)
+- Most impactful cards (real games): On Wings of Gold (+29 pts), Return (+28 pts), Grave Titan (+23 pts), Death Baron (+23 pts), The Scarab God (+21 pts)
+- Worst cards (real games): Undead Augur (-21 pts), Swift End (-19 pts), My Precious (-15 pts), Rot Hulk (-21 pts), Burnished Hart (-16 pts)
 - Most impactful cards (fast model): The Scarab God (+20 pts), Grave Titan (+16 pts), Temmet, Naktamun's Will (+16 pts), Sen Triplets (+19 pts), Lord of the Void (+20 pts)
 - Worst cards (fast model): Liliana, Death's Majesty (-19 pts), Dusk // Dawn (-18 pts), Burnished Hart (-10 pts), Commander's Sphere (-7 pts), Gravecrawler (-6 pts)
 
-_Updated 2026-12-01 21:52._
+_Updated 2026-12-02 01:16._

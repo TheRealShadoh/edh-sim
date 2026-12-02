@@ -24,24 +24,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Play Champion of Dusan before Goreclaw to preserve mana for the commander.
-- Play Goreclaw early; its discount makes it cheap and enables 4+ power creatures quickly.
-- Play a 4‑power creature before Goreclaw to activate its discount.
-- Cast Predatory Rampage only when you have multiple creatures to maximize its boost.
-- Play Loyal Guardian early; its Lieutenant ability adds counters to all your creatures.
-- Play Sol Ring immediately to fund early ramp.
-- Use Suspicious Bookcase to make a creature unblockable before attacking.
-- Harvest Season requires tapped creatures; cast only after you have them.
-- Cast Elfsworn Giant only after you have a land drop, to generate tokens safely.
-- Equip Lavaspur Boots on a creature that will attack for extra damage.
-- Cast Kodama's Reach early to hit the turn‑three land goal.
-- Cast Savage Land Dinosaur and discard it to fetch a land, not let it enter for free.
-- Use Migration Path early to accelerate land count and meet the turn‑three Goreclaw plan.
-- Cast Kodama's Reach instead of generic ramp to ensure both lands enter play.
-- Prioritize casting Utopia Sprawl on a Forest to accelerate land drops.
-- Cast Kodama's Reach early; it provides a land and a card, essential for turn‑three Goreclaw.
-- Cast Overwhelming Instinct only after you have multiple creatures to attack.
-- Use Crash of Rhino Beetles only when you control ten or more lands.
 - Play Utopia Sprawl early to gain extra mana each turn.
 - Use Cultivate when you need additional lands before big spells.
 - Ramp early with Cultivate or Kodama's Reach instead of casting big creatures too soon.
@@ -136,16 +118,27 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Snakeskin Veil on high‑power creatures to get the most benefit.
 - Delay Crash of Rhino Beetles until ten lands are controlled for its full boost.
 - Cast Migration Path before combat to ensure added lands are available for attacks.
+- Play Utopia Sprawl early; its extra mana fuels cheap Goreclaw casts.
+- Use Champion of Dusan on a creature you will attack to gain trample and a +1/+1 counter.
+- Cast Ghalta only after you have enough power on board to reduce its cost dramatically.
+- Play Kodama's Reach early; it safely accelerates mana without needing extra lands.
+- Use Hunter's Insight on Goreclaw; the draw trigger activates after combat damage.
+- Overwhelming Instinct only triggers when attacking with three or more creatures; ensure you have enough attackers.
+- Cast Kodama's Reach early; it’s a cheap ramp spell that helps reach turn‑3 land goals.
+- Cast Crash of Rhino Beetles immediately once you control ten lands.
+- Utopia Sprawl adds extra mana; tap it before casting big spells like Ghalta.
+- Play Migration Path as early as possible to hit five lands by turn three.
+- Cast Gaea's Anthem early to buff all your creatures, including Goreclaw.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 16 as an opponent
+- Runs: 3 as the tested deck, 14 as an opponent
 - Fast model: 8357 wins in 120000 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 16 wins in 50 games (32%)
-- Most impactful cards (real games): Bramble Wurm (+20 pts), Giant Ankheg (+19 pts), Flourishing Hunter (+15 pts), Ambush Wolf (+12 pts), Rampaging Brontodon (+13 pts)
-- Worst cards (real games): Elemental Bond (-14 pts), Dawn's Light Archer (-13 pts), Stormkeld Vanguard (-9 pts), Snakeskin Veil (-8 pts), Earth's Mightiest Heroes (-8 pts)
+- AI pilot: 9 wins in 40 games (22%)
+- Most impactful cards (real games): Bramble Wurm (+21 pts), Ambush Wolf (+10 pts), Giant Ankheg (+10 pts), Ghalta, Primal Hunger (+8 pts), Tajuru Pathwarden (+8 pts)
+- Worst cards (real games): Dawn's Light Archer (-18 pts), Earth's Mightiest Heroes (-14 pts), Snakeskin Veil (-13 pts), Harvest Season (-13 pts), Bear Down (-11 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-01 21:52._
+_Updated 2026-12-02 00:26._
