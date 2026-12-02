@@ -256,5 +256,173 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana accelerator by turn 2 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika as soon as the engine is online to enable legendary creature abilities.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana accelerator (Mana Vault, Grim Monolith, Basalt Monolith) by turn\u202f2 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Esika early only after the engine is online; otherwise you lose the engine\u2019s protection.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rings of Brighthearth must copy a mana\u2011producing artifact ability; without a Monolith it is useless.",
+  "why": "failed the rules check: Rings copies non\u2011mana abilities, not mana\u2011producing artifact abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rings of Brighthearth can copy any mana\u2011producing ability; use it to keep your engine untapped.",
+  "why": "failed the rules check: Misstates Rings can copy mana abilities; actually copies non\u2011mana abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Rings of Brighthearth early to copy Basalt Monolith's untap ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap Basalt Monolith for infinite colorless mana before casting big spells.",
+  "why": "failed the rules check: Tap yields 3 mana, not infinite.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Mana Vault or Monolith by turn 1 to start the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika as soon as the engine is online to grant vigilance and mana abilities.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a second artifact accelerator on turn 2 to lock the engine.",
+  "why": "failed the rules check: Insufficient card text to verify; cannot confirm lesson's specifics",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Mana Vault or a Monolith by turn 2 to begin the engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Basalt Monolith sit idle; tap it each turn for three colorless.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always use Darksteel Ingot to pay costs, especially the Monolith untap fee.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap Commander's Sphere each turn for colorless mana to accelerate your engine.",
+  "why": "failed the rules check: Sphere adds any color, not colorless mana.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika grants mana abilities to other legendaries, allowing you to tap them for mana.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika before other Gods to maximize the mana engine's output and flexibility.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Basalt Monolith requires three mana to cast; do not delay it if you have the resources.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika, God of the Tree is the core engine; cast her before adding mana sources like Mana Vault.",
+  "why": "failed the rules check: Contradicts explicit strategy priority to establish the mana engine first.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "The World Tree + Purphoros combo is a valid win condition; prioritize finding The World Tree with Search for Glory.",
+  "why": "failed the rules check: Prioritizing World Tree delays the turn-2 mana engine setup.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Mana Vault requires an untap effect (e.g., Rings of Brighthearth) or Jorn, God of Winter to be effective in this deck.",
+  "why": "failed the rules check: Rings of Brighthearth explicitly excludes copying mana abilities like Mana Vault's tap.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika, God of the Tree must be cast early to enable the Basalt Monolith infinite mana combo.",
+  "why": "failed the rules check: Esika does not affect Monolith; loop is break-even, not infinite.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Purphoros, Bronze-Blooded's ability targets red creature cards or artifact creature cards from hand.",
+  "why": "failed the rules check: Ability moves cards from hand but does not use the word 'target'.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Purphoros's ability to generate creatures or damage before attacking to maximize value.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack all opponents with your legendary army to trigger Tymna and Birgi efficiently.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Nicol Bolas to finish the game rather than relying solely on combat.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Ringhart Crest is useless without a target artifact with an untap or mana ability.",
+  "why": "failed the rules check: Card not in rules text; misstates Rings of Brighthearth's flash ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Grim Monolith requires a land drop to be cast legally; do not ignore this cost.",
+  "why": "failed the rules check: Artifacts do not require land drops to be cast.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

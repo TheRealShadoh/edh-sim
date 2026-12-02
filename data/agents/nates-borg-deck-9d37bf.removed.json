@@ -250,5 +250,197 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 Borg tokens to turn them into free card draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Keep at least three artifact cards on the battlefield to enable metalcraft restrictions.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Basalt Monolith sit idle; always tap it for extra mana before casting spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Skullclamp on artifact tokens before they die to draw cards.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast The Borg Queen early to enable anthem and assimilation",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Keep at least three artifacts on the battlefield to trigger metalcraft benefits",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 Borg tokens before they die to draw cards.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators early; the queen\u2019s +2/+2 is useless without bodies.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never use Rogue's Passage to target a creature you intend to attack; use it for mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 tokens to turn them into free card draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before the Queen to maximize her anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana only when necessary; keep them on board for the anthem.",
+  "why": "failed the rules check: No specific card named; cannot verify against rules.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Skullclamp on 1/1 artifact tokens before they die to draw cards.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never equip Skullclamp on Master of Etherium; use it on 1/1 tokens for free draws.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before the Queen; the anthem is useless without bodies to buff.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana only when you need extra acceleration; otherwise keep them for the Queen's anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to benefit from her anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 artifact tokens for free card draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 artifact tokens to generate card draw and maintain momentum.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before The Borg Queen to benefit from her anthem.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before the Queen to let her anthem affect more creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Springleaf Drum with an artifact creature to accelerate mana for token makers.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana when the Queen is not yet on the board to avoid slowing ramp.",
+  "why": "failed the rules check: No card permits tapping creatures for mana; not card\u2011specific.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast The Borg Queen before any attacks to enable the +2/+2 anthem.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap artifact creatures for mana only when needed; keep them on the battlefield for the Queen's +2/+2.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play One, Borg Evolved early to give all artifact creatures anthem and flying.",
+  "why": "failed the rules check: Card gives abilities, not anthem; no +X/+X buff.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before the queen to let her anthem apply.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing combo threats like Bombadil over players with negative life totals.",
+  "why": "failed the rules check: Card not in provided rules; generic advice fails verification.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Walking Ballista to finish the most dangerous opponent rather than just any target.",
+  "why": "failed the rules check: Card not in provided rules; vague targeting lacks basis.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Ephemerate to bounce threats or protect the Queen rather than recycling your own attackers.",
+  "why": "failed the rules check: Ephemerate only targets creatures you control, not opponent threats.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use The Borg Queen's trigger to steal creatures that stop your combo threats, not just for card advantage.",
+  "why": "failed the rules check: Queen's trigger is random; you cannot target specific creatures to steal.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp over equipment when the board is already lethal.",
+  "why": "failed the rules check: Nonsensical priority in a winning state; irrelevant advice.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

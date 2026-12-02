@@ -142,5 +142,65 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Utopia Sprawl on a Forest to generate extra mana for faster ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play lands before casting large creatures to ensure enough mana.",
+  "why": "failed the rules check: No specific card referenced; generic advice.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast ramp creatures like Tajuru Pathwarden before turn 5.",
+  "why": "failed the rules check: Pathwarden lacks ramp ability; lesson mislabels creature.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Predatory Rampage only when you can attack with multiple creatures.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Utopia Sprawl on a Forest to generate extra mana for ramp spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Cultivate early; it adds lands and card draw, speeding Goreclaw deployment.",
+  "why": "failed the rules check: Cultivate gives no card draw, only lands.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Cultivate or similar ramp by turn 3 to reach five lands quickly.",
+  "why": "failed the rules check: Cultivate doesn't provide five lands by turn three",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Sol Ring before any other spell to maximize early mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Utopia Sprawl on a Forest to gain extra mana each turn.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Utopia Sprawl on a Forest for extra mana each turn.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

@@ -25,62 +25,31 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Play Summon: Kujata only after you have a saga to benefit from its lore counters.
-- Prioritize early low‑cost sagas to reach the counter threshold quickly.
 - Use Faeburrow Elder early to boost mana for ramp and saga casting.
-- Cast token‑generating Sagas (e.g., Vault 75) after you already control a Saga for maximum counters.
-- Cast an early saga by turn 2 to start accumulating lore counters.
 - Prioritize Historian's Boon to generate tokens before casting big sagas.
-- Cast early Sagas like Binding the Old Gods before ramping to maximize token generation.
-- Play token‑generating sagas like Historian's Boon early to build board presence.
-- Cast Strength of the Harvest as a spell to get its anthem effect.
 - Use The Huntsman's Redemption early for token ramp and land search.
-- Activate Scholar of New Horizons only when a land search is needed.
 - Play Satsuki every turn to add lore counters quickly.
-- Cast a token‑generating Saga early to build board before Bombadil.
-- Use Chromatic Lantern before any other mana source to fix colors.
-- Play lands before signets or auras to maximize early mana.
-- Play Sol Ring before any other artifact to secure early mana.
 - Cast token‑generating sagas early; they create the board the strategy needs.
-- Use Inventive Iteration to return threats and gain card advantage when you have excess mana.
 - Play Inventive Iteration before any other saga to gain early lore counters.
-- Cast The Long Reach of Night early to add lore counters and create board presence.
-- Cast The Weatherseed Treaty early to generate a token and lore counter.
 - Play Sol Ring as soon as possible to accelerate mana.
-- Play early token‑generating Sagas before ramping to secure board presence.
 - Play lands each turn; missing land drops reduces mana for saga casting.
-- Use Perilous Landscape activation early to accelerate mana and token generation.
 - Play Satsuki, the Living Lore each turn to add lore counters to all your Sagas.
-- Cast early Sagas (e.g., The Restoration of Eiganjo) before token generators to maximize lore counters.
 - Use Strength of the Harvest only after you have a sizable token army.
-- Prioritize early Sagas (e.g., Song of Eärendil) to build lore counters quickly.
 - Use Faeburrow Elder's mana ability to support five‑color casting.
-- Play Chromatic Lantern and keep it on the battlefield for color fixing
-- Use Scholar of New Horizons early to fetch basic lands
-- Cast sagas early and add lore counters before token creation
-- Cast Historian's Boon as soon as possible to create Soldier tokens.
 - Use Chromatic Lantern early to fix colors for five‑color spells.
-- Play Satsuki early; its ability adds lore counters to every Saga you control.
-- Use Wild Growth only after you have enough mana to cast your key spells.
 - Cast Tom Bombadil as soon as four lore counters exist to protect your board.
 - Cast token‑generating sagas before high‑cost threats.
-- Play Chromatic Lantern as early as possible to ensure five‑color mana.
-- Cast early Sagas like Battle for Bretagard to generate tokens and counters quickly.
 - Activate Satsuki every turn to accelerate lore counters.
-- Play Myriad Landscape before Tangled Vale for better ramp.
 - Play lands early to ensure five mana sources by turn 2.
-- Use Satsuki's ability each turn to add lore counters quickly.
 - Cast token‑making sagas early to build board presence.
 - Prioritize casting early sagas (e.g., Tom Bombadil, Battle for Bretagard) to build board quickly.
 - Play Satsuki’s ability each turn to speed lore‑counter accumulation.
 - Use early sagas like The Bath Song to build lore counters before Bombadil.
 - Play early token‑generating Sagas (e.g., Battle for Bretagard) to build board presence.
-- Play Chromatic Lantern early to enable five‑color mana.
 - Cast early token‑making Sagas before opponents can establish board control.
 - play Satsuki's ability each turn to add lore counters quickly
 - cast early Sagas (e.g., The Mending of Dominaria) before spending mana on creatures
-- use Chromatic Lantern immediately to fix colors for five‑color spells
 - activate Satsuki each turn to add lore counters to all your Sagas
-- play Chromatic Lantern as early as possible for five‑color fixing
 - track total lore counters to know when Bombadil becomes hexproof and indestructible
 - use Satsuki's ability each turn to add lore counters to all your Sagas
 - play lands on every turn to avoid mana stalls
@@ -94,10 +63,8 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast early token‑sagas (e.g., Battle for Bretagard) to build a token army before drawing cards.
 - Ramp with Chromatic Lantern only after you have at least three mana sources.
 - Prioritize early Saga casting (e.g., Battle for Bretagard) to build lore counters quickly.
-- Use Chromatic Lantern to ensure any color can be produced for your Sagas.
 - Play a land each turn; never skip a land drop.
 - Use Satsuki's ability every turn to add lore counters.
-- Cast Chromatic Lantern early to avoid color restrictions.
 - Cast early sagas (e.g., Battle for Bretagard) by turn 2 to build token army.
 - Play Chromatic Lantern immediately to ensure five‑color mana fixing.
 - Cast early token‑generating sagas (Battle for Bretagard, Historian's Boon) by turn 2.
@@ -128,16 +95,50 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play token‑generating sagas before casting Ascent of the Worthy.
 - Cast Chromatic Lantern immediately to fix mana.
 - Cast early Sagas (e.g., Battle for Bretagard) to start the lore counter race.
+- Cast early sagas (Song of Eärendil, The Bath Song) on turn 4 to start lore counters ASAP.
+- Cast Tom Bombadil immediately once four lore counters exist.
+- Play Wild Growth on lands you intend to tap for mana to boost green mana production.
+- Play a land each turn to maintain ramp momentum and hit five‑mana sources early.
+- Cast token‑generating Sagas before non‑counter Sagas to build board presence.
+- Satsuki, the Living Lore should be on the board by round 5 to add lore counters.
+- Use your token‑making Sagas early to build board before opponent can attack.
+- Ramp early with Chromatic Lantern and Arcane Signet to hit five‑color mana quickly.
+- Use Elvish Archivist for card draw when artifacts enter.
+- Use Myriad Landscape before turn 4 to secure mana fixing.
+- Cast early sagas (e.g., King Narfi's Betrayal) to build lore counters quickly.
+- Prioritize casting a saga on turn 2 to start the Bombadil engine early.
+- Use Myriad Landscape's fetch ability as soon as you can to lock in your mana base.
+- Play Satsuki early; its ability adds lore counters to all Sagas you control.
+- Use Arcane Signet to fix mana and enable five‑color casting early.
+- Play token‑making sagas before attacking.
+- Cast token‑creating sagas as early as possible to build a board.
+- Use your mana‑fixing artifacts (Chromatic Lantern, Arcane Signet) before spending on spells.
+- Prioritize early token‑creating Sagas (e.g., Battle for Bretagard, Historian's Boon) to build board before Bombadil.
+- Cast Tom Bombadil only after four lore counters are secured.
+- Use early Sagas to build token armies before the opponent can pressure.
+- Activate Bountiful Landscape early to secure mana for sagas.
+- Use Binding the Old Gods only on your own sagas to add lore counters.
+- Prioritize lore‑counter generation before casting high‑cost finishers.
+- Cast Tom Bombadil immediately once four lore counters exist for hexproof and indestructible.
+- Tom Bombadil requires four lore counters; do not delay casting it once the condition is met.
+- Cast Tom Bombadil as soon as four lore counters exist among your Sagas to secure hexproof and indestructible.
+- Prioritize casting Sagas and using Satsuki over attacking with weak tokens until Tom Bombadil is on the battlefield.
+- Tom Bombadil requires four lore counters on Sagas to be hexproof and indestructible.
+- Jukai Naturalist requires green mana, so keep a Forest or land that produces green in your opening hand.
+- Avoid removing lore counters from Sagas unless necessary, as Satsuki accelerates the Bombadil condition quickly.
+- Satsuki, the Living Lore adds lore counters to all Sagas, accelerating the Bombadil drop significantly.
+- Satsuki's ability adds lore counters to Sagas, enabling Tom Bombadil's hexproof and indestructible abilities.
+- Tom Bombadil is immune to removal while four or more lore counters are among your Sagas.
 
 ## Track record
 
 - Runs: 2 as the tested deck, 13 as an opponent
 - Fast model: 990 wins in 20000 games (5%)
 - Forge engine: 9 wins in 80 games (11%)
-- AI pilot: 14 wins in 59 games (24%)
-- Most impactful cards (real games): Ghostly Dancers (+26 pts), Summon: Anima (+16 pts), Summon: Shiva (+13 pts), Summon: Good King Mog XII (+12 pts), The Weatherseed Treaty (+11 pts)
-- Worst cards (real games): Jukai Naturalist (-26 pts), Rise of the Witch-king (-16 pts), Restricted Office // Lecture Hall (-23 pts), The Eldest Reborn (-13 pts), Witch-king of Angmar (-12 pts)
+- AI pilot: 15 wins in 59 games (25%)
+- Most impactful cards (real games): Ghostly Dancers (+28 pts), Summon: Anima (+17 pts), Summon: Shiva (+17 pts), Summon: Good King Mog XII (+13 pts), The Weatherseed Treaty (+12 pts)
+- Worst cards (real games): Jukai Naturalist (-24 pts), Rise of the Witch-king (-18 pts), Restricted Office // Lecture Hall (-24 pts), Restricted Office (-16 pts), The Eldest Reborn (-10 pts)
 - Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+7 pts), Angel of the Ruins (+11 pts), Summon: Good King Mog XII (+5 pts)
 - Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), The Binding of the Titans (-2 pts), Arcane Signet (-2 pts), Vault 75: Middle School (-3 pts)
 
-_Updated 2026-12-01 19:07._
+_Updated 2026-12-02 19:37._

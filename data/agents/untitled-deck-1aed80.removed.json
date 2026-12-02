@@ -178,5 +178,317 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens from all Vampire spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Voldaren Bloodcaster before any death\u2011based outlets for extra draw and counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade on Edgar Markov to trigger double counters on each death.",
+  "why": "failed the rules check: Blade text missing; cannot verify effect",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a vampire token generator by turn 2 to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens whenever you cast other vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Commander's Sphere only for mana, never as a free resource.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a Vampire token generator by turn\u202f2 to activate Edgar Markov\u2019s eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Sol Ring before any other non\u2011essential spells to secure early mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator early to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens whenever a Vampire is cast.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens whenever you cast other Vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use token sacrifice outlets like Crib Swap to generate counters without losing key threats.",
+  "why": "failed the rules check: Crib Swap creates tokens; not a sacrifice outlet nor generates counters.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator early to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play ramp artifacts before attacking to maintain mana flow.",
+  "why": "failed the rules check: Lesson mentions no specific card; cannot verify ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a land before casting any spell to keep mana available.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Morlun after using sacrifice outlets to avoid wasting its counters.",
+  "why": "failed the rules check: Morlun's counters unrelated to sacrifice outlets.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a vampire token generator by turn\u202f2 to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Path of Ancestry scry to improve draw quality when casting vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a token generator like Kalastria Highborn by turn 2 for Edgar Markov's eminence.",
+  "why": "failed the rules check: Kalastria creates life loss, not tokens; not a token generator.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator by turn 2 to enable Edgar's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov early to maximize token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a Vampire token generator (e.g., Anje) by turn 2 to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack each turn with all Vampires to generate Blood tokens for draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators early to enable Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Welcoming Vampire's draw trigger by sacrificing a token each turn.",
+  "why": "failed the rules check: Sacrificing token doesn't trigger Welcoming Vampire's draw ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before combat to gain counters from deaths.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov early; his eminence creates tokens from all vampire spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Path of Ancestry for mana before any artifact ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a vampire token generator by turn\u202f2 to activate Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before combat to gain counters from deaths.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Indulgent Aristocrat's sacrifice to add counters to your vampires early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator early to trigger Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator by turn 2 to enable Edgar's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Legion Lieutenant before any Vampire spells to maximize anthem effect.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play lands before casting spells to maintain mana stability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators early to benefit from Edgar Markov's eminence.",
+  "why": "failed the rules check: Token generators don't trigger Edgar's eminence; unrelated.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a low\u2011cost token generator by turn\u202f2 to trigger Edgar Markov\u2019s eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators (e.g., March of the Canonized) by turn 2 to trigger Edgar Markov's eminence.",
+  "why": "failed the rules check: March of Canonized not a Vampire, doesn't trigger Edgar Markov.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Indulgent Aristocrat early to turn opponent deaths into +1/+1 counters.",
+  "why": "failed the rules check: Ability requires sacrificing, not opponent deaths; claim inaccurate.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator by turn\u202f2 to fuel Edgar Markov's eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Lord of Lineage before creating tokens to maximize sacrifice value.",
+  "why": "failed the rules check: Card text not provided for verification.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov from the command zone only after a token generator is on the battlefield.",
+  "why": "failed the rules check: Lesson describes timing, not card ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a low\u2011cost Vampire token generator by turn\u202f2 to fuel Edgar Markov\u2019s eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Edgar Markov by turn 3 or 4 to trigger eminence and generate tokens early.",
+  "why": "failed the rules check: Eminence triggers when casting another Vampire, not Edgar.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Block aggressively against card advantage engines like The Borg Queen to prevent the opponent from stabilizing.",
+  "why": "failed the rules check: Contradicts aggressive attack strategy; promotes passive blocking over attacking.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking with all creatures to maximize Blood Seeker and Vindictive Vampire triggers.",
+  "why": "failed the rules check: Attacking does not trigger Blood Seeker.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Etchings of the Chosen sparingly; preserving key vampires like Captivating Vampire is often better than protecting Edgar.",
+  "why": "failed the rules check: Contradicts strategy prioritizing Edgar Markov.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Utilize Derevi's untap ability to target opponent permanents that enable their combos rather than your own mana sources.",
+  "why": "failed the rules check: Card Derevi not in provided rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing opponent's combo pieces over attacking with Edgar Markov early.",
+  "why": "failed the rules check: Contradicts strategy to attack each turn and build swarm early.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Vengeful Bloodwitch to damage opponents who are close to winning rather than just applying pressure.",
+  "why": "failed the rules check: Conflicts with constant sacrifice outlet usage for consistent value and pressure.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with all creatures when you have a chance to win, even if it risks your life total.",
+  "why": "failed the rules check: Reckless life total management contradicts prudent Commander play and rebuilding strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize keeping hands with multiple Vampire tokens or generators for early swarm pressure.",
+  "why": "failed the rules check: Tokens cannot be kept in hand; strategy prioritizes ramp and a generator.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

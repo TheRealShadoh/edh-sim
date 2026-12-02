@@ -268,5 +268,137 @@
   "why": "failed the rules check: Card doesn't mention counters; lesson about timing not in text.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Lander token sacrifice to fetch a basic land, not to activate it.",
+  "why": "failed the rules check: No card text provided; cannot verify the token.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack with a creature that provides a Treasure token; keep it alive for ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Adapt Evolution Witness early; its counters fuel Lathiel's distribution.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Adapt Evolution Witness early; its counters fuel Lathiel's distribution.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Lathiel attack without first gaining life to protect her.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack with Lathiel alone; use a token or creature to protect it.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Collective Effort on Lathiel, not on your own creatures, to boost its counter output.",
+  "why": "failed the rules check: Collective Effort cannot target Lathiel directly",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never give Lathiel counters; always keep some for yourself.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Dawn of Hope\u2019s life\u2011gain before any life\u2011gain source that can be turned into cards.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never place Thickest in the Thicket counters on opponent's tokens; target your own creatures.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Lathiel by turn three to start the counter engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Nykthos Paragon before any life\u2011gain to maximize its counter\u2011adding ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Mouth // Feed early to create Hippo token and gain life for Lathiel\u2019s counter engine.",
+  "why": "failed the rules check: Mouth doesn't grant life, only token and draws cards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always target Lathiel with Thickest in the Thicket to grow the counter engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Lathiel before any counter\u2011adding spells to maximize early counter distribution.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Lathiel by turn three to enable the counter engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Lathiel sit idle; always attack when possible.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Gift of Paradise before any life\u2011gain triggers to maximize early mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Evolution Witness\u2019s adapt ability to place counters early and feed Lathiel.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Crew Veloheart Bike into a creature with lifelink to turn attacks into life gain.",
+  "why": "failed the rules check: Lifelink doesn't transfer; crewed creature's lifelink doesn't affect vehicle damage",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Fangs of Kalonia before a support spell like Together Forever; double the counters instead.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Evolution Witness adapt ability; never let it leave without placing counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

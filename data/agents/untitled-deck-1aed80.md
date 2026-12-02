@@ -24,99 +24,39 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Play a sacrifice outlet early; without it, Blood tokens cannot be turned into draws.
-- Play Night's Whisper before any spell to maximize card draw.
-- Play a token generator by turn 2 to enable Edgar Markov’s eminence.
 - Cast ramp artifacts early; they are essential for casting Edgar Markov on turn 3.
 - Use Mavren Fein, Dusk Apostle early to create lifelink tokens and boost swarm.
-- Cast token generators early; Baron’s token ability triggers each turn, not just on entry.
-- Use Replicating Ring for flexible mana; it can accelerate early plays without sacrificing artifacts.
 - Use +1/+1 counter sources like Drana before attacking.
-- Play Shattered Landscape early for ramp and land fixing.
 - Activate Commander's Sphere as soon as possible to gain mana.
-- Use Path of Ancestry scry to improve card quality when casting vampires.
 - Nirkana Revenant adds an extra {B} when a Swamp is tapped, increasing mana for later spells.
-- Sacrifice a token with Ruthless Lawbringer to remove dangerous non‑land permanents.
-- Play a low‑cost token generator (e.g., Baron Bertram Graywater) by turn 2 to fuel counters.
-- Play a low‑cost Vampire token generator by turn 2 to enable Edgar Markov's eminence.
 - Use Vampire Tokens as sacrifice fodder for Blood tokens and draw engines.
-- Play a token‑generator vampire early to fuel Edgar Markov’s eminence.
 - Activate Yahenni only when you can sacrifice a creature.
 - Use Ruthless Lawbringer's sacrifice to remove threats.
-- Play a low‑cost Vampire token generator by turn 2 to trigger Edgar Markov's eminence.
 - Cast Glass‑Cast Heart early; its Blood tokens enable card draw and sustain the swarm.
-- Cast Edgar Markov before you have a sizable board to maximize his token creation.
-- Use Path of Ancestry to scry whenever a vampire is cast.
 - Activate Lord of Lineage before attacking to create extra vampire tokens.
-- Use Indulgent Aristocrat only after you have tokens to sacrifice.
-- play New Blood early to create tokens for Edgar Markov's eminence
-- use Yahenni only after you have a token to sacrifice, not to kill your own generators
-- play Anje, Maid of Dishonor early for Blood token draw engine
 - use Crib Swap on non‑Vampire tokens to keep sacrifice outlets
-- Play Baron Bertram Graywater early to trigger Edgar's eminence and create tokens.
 - Use Indulgent Aristocrat as a sacrifice outlet before the board is full.
-- Cast Edgar Markov early; his eminence works from the command zone.
-- play a vampire token generator by turn 2 to trigger Edgar's eminence early
-- use Commander's Sphere only after you have a token generator or other ramp
-- cast Gluttonous Guest before any death‑triggered vampires for maximum draw
-- play Arcane Signet or Sol Ring before any non‑essential spells to accelerate mana
-- use early token generators like Anje, Maid of Dishonor to create Blood tokens for draw
 - play a basic land before casting Morlun to secure colors
-- activate Blood tokens before using Etchings to keep card advantage
-- use Voldaren Estate mana on a Vampire, not on land search
-- play Arcane Signet or Orzhov Signet before casting early vampires to secure mana
-- activate Commander's Sphere for mana before casting other spells
-- play token generators early to create Blood tokens for draw engines
-- use Legion Lieutenant only for boosting, not for blocking
-- cast anthem effects before combat to maximize damage
-- play Arcane Signet early to ramp mana for Edgar Markov.
-- sacrifice with Indulgent Aristocrat before letting vampires die for +1/+1 counters.
-- play token generator by turn 2 to enable Edgar Markov's eminence
-- use Arcane Signet early; it provides needed mana for early Vampires
 - cast Vengeful Bloodwitch only after you have a sacrifice outlet
 - cast token generators by turn 2 to trigger Edgar's eminence early
-- use Etchings of the Chosen on tokens or cheap creatures, not on your key vampires
-- Play token generators early to trigger Edgar eminence.
-- Use sacrifice outlets before combat to avoid losing counters.
 - Activate Etchings of the Chosen on a Vampire to grant indestructibility.
-- play a land before any artifact to keep mana available
-- cast token generators early to trigger Edgar Markov's eminence
-- Use Blood Tokens for sacrifice, not for card draw.
 - Play Immersturm Predator early; sacrifice a token to gain indestructible and a counter.
 - Create tokens with March of the Canonized before attacking to maximize damage.
 - play a token‑generating Vampire by turn 2 to trigger Edgar Markov’s eminence
-- cast token generators (Welcoming Vampire, March of the Canonized) by turn 3 to enable Edgar's eminence
 - play ramp artifacts (Commander's Sphere, Replicating Ring) early to afford your spells
 - use Legion Lieutenant to give +1/+1 to all Vampires before attacking
-- Use Commander's Sphere early; it adds mana and can be sacrificed for a draw when needed.
-- Sacrifice outlets (e.g., Baron’s token) only when you need a card draw or counter, not for free.
 - Cast Edgar Markov early to keep eminence token generation active.
-- Equip Blade of the Bloodchief on a Vampire as soon as possible for double counters.
-- Play sacrifice outlets like Indulgent Aristocrat early to turn token deaths into counters.
-- Play a token generator by turn 2 to activate Edgar Markov's eminence early.
 - Use Indulgent Aristocrat only on sizable vampires to maximize +1/+1 counters.
 - Cast Olivia's Wrath only when a non‑Vampire creature is present to avoid wasted effect.
-- Use ramp artifacts before high‑cost spells like Dark Impostor.
-- Cast Edgar Markov early to maximize token creation.
 - Use Bontu's Monument on the early turns to cheapen your Vampire spells.
-- Avoid delaying the commander; Edgar Markov should be cast as early as possible.
-- Shared Animosity only boosts damage; use it before attacking each turn.
-- Equip Blade of the Bloodchief to a Vampire, not a token, to gain counters from deaths.
 - Cast a token generator before attacking to build a swarm quickly.
-- Use blood tokens as sacrifice outlets to trigger Blade counters.
 - Use Blood tokens as sacrifice outlets for Yahenni's indestructibility.
 - Activate Etchings of the Chosen before combat to protect key vampires.
 - Use Replicating Ring for extra mana early; its night counters are harmless.
-- Equip Blade of the Bloodchief before attacking to boost counters.
-- Use Indulgent Aristocrat before combat to maximize counter placement.
 - Tap a Vampire when casting New Blood; the cost is mandatory.
-- Equip Blade of the Bloodchief early to turn every vampire death into counters.
-- Use sacrifice outlets like Ruthless Lawbringer before playing static buffs.
 - Cast Edgar Markov early; his eminence creates tokens from every Vampire you cast.
 - Use Path of Ancestry early for scry and mana when casting vampires.
 - Tap Voldaren Estate for mana, not for Blood tokens, until later in the game.
-- Use Etchings of the Chosen to sacrifice tokens, not your primary attackers.
-- Attack each turn with all Vampires to generate Blood tokens for draw.
 - Stromkirk Captain's anthem only helps after multiple vampires are on board.
 - Cast Edgar Markov as early as possible to trigger eminence on every vampire.
 - Play anthem effects (Legion Lieutenant, Captivating Vampire) before aggressive vampires to maximize damage.
@@ -128,20 +68,80 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Replicating Ring for early mana acceleration before casting spells.
 - Play sacrifice outlets like Indulgent Aristocrat before attacking to fuel counters.
 - Play a token generator by turn 2 to seed the swarm and provide sacrifice outlets.
-- Use Commander's Sphere for mana acceleration, not for early card draw.
 - Play lands before casting spells to avoid mana shortages.
 - Activate token draw engines (Idol of Oblivion) as soon as legal.
 - Use your anthem (Captivating Vampire) early to boost Vampire attacks.
+- Use Drana’s counter‑granting ability whenever she deals combat damage.
+- Use Mavren Fein's ability by attacking with nontoken Vampires.
+- Tap five Vampires for Captivating Vampire's control ability when possible.
+- Play a mana artifact (Arcane Signet, Orzhov Signet) by turn 2 to secure ramp.
+- Equip Blade of the Bloodchief to a creature that will die soon to gain counters efficiently.
+- Use Crib Swap only when you have excess tokens; otherwise keep them for sacrifice.
+- Activate Bloodline Keeper before combat to create tokens.
+- Use Etchings of the Chosen early to boost vampire tokens.
+- Cast Arcane Signet early for mana acceleration.
+- Use Blade of the Bloodchief on a Vampire to gain counters from deaths.
+- Cast Edgar Markov as soon as you have enough mana to maximize token generation.
+- Prioritize anthem effects like Shared Animosity before playing ramp artifacts.
+- Use early token generators (e.g., Anje, Maid of Dishonor) to build swarm quickly.
+- Equip Blade of the Bloodchief before the first combat to maximize counter gains.
+- Sacrifice Indulgent Aristocrat whenever you have Vampire tokens to boost counters.
+- Use Indulgent Aristocrat only after you have a token to sacrifice; otherwise you lose valuable swarm members.
+- Cast Legion Lieutenant before sacrificing any Vampires to maximize +1/+1 counter distribution.
+- Prioritize early Vampire token generators to enable Edgar Markov's eminence.
+- Use ramp artifacts before casting creatures to accelerate your game plan.
+- Play all available vampires each turn to keep pressure and generate blood tokens.
+- Use land drops before casting spells or attacking to avoid wasting mana.
+- Cast March of the Canonized with the highest affordable X to maximize token creation.
+- Ramp artifacts must be tapped for mana before casting spells.
+- Equip Blade only after a token survives a turn to avoid waste.
+- Play a land each turn; early ramp is essential for token generators.
+- Cast Edgar Markov before turn 6 to benefit from eminence.
+- Use Markov Baron's lifelink and convoke early; it strengthens the swarm.
+- Play Sol Ring as soon as possible to accelerate your engine.
+- Play Arcane Signet or Orzhov Signet on turn 1 to secure early mana for token generators.
+- Cast Edgar Markov as soon as possible to maximize his eminence token creation.
+- Use Rakish Heir's combat‑damage trigger to grow it quickly; attack each turn.
+- Edgar Markov's eminence creates tokens whenever any vampire is cast; prioritize early vampire spells.
+- Blade of the Bloodchief works best on a vampire that deals combat damage; equip after you have a solid attacker.
+- Use Indestructible grants (e.g., Etchings of the Chosen) only when a genuine threat to the creature exists.
+- Activate Bloodline Keeper's token ability once you have five vampires.
+- Use untap triggers (e.g., Derevi, Empyrial Tactician) to generate immediate mana for key plays.
+- Cast a cheap Vampire spell each turn to trigger Edgar Markov's token creation.
+- Play Shared Animosity before the first multi‑vampire attack to boost damage.
+- Use Crib Swap only when you need a changeling, not as a sacrifice outlet.
+- Attack each turn, but prioritize casting ramp before aggressive actions.
+- Use sacrifice outlets like Ruthless Lawbringer for value, not to kill small threats.
+- Use Vindictive Vampire only when a sacrificial outlet is present.
+- Use Baron Bertram Graywater’s draw ability before committing to attacks.
+- Reserve Kalastria Highborn for sacrifice outlets, not as a primary attacker.
+- Use Dark Impostor's exile ability on opponent's threats, not on your own tokens.
+- Cast Arcane Signet early; it provides safe mana for later spells.
+- Play Bontu's Monument early to reduce creature costs and gain life.
+- Use Rakish Heir's combat-triggered counters to grow your swarm.
+- Use Edgar Markov’s eminence early; every Vampire spell should be cast as soon as possible.
+- Place sacrifice outlets (e.g., Immersturm Predator) before using Blade of the Bloodchief.
+- Cast Edgar Markov by turn 5 to keep his eminence active.
+- Target larger vampires with Etchings of the Chosen for stronger protection.
+- Use blood tokens promptly for draw rather than hoarding.
+- Play March of the Canonized with X>0 to create early Vampire tokens.
+- Activate Indulgent Aristocrat only when a creature can be sacrificed safely.
+- Cast Shared Animosity early to boost attack damage before opponents can stabilize.
+- Use Ruthless Lawbringer to remove key artifacts like Type-03 Borg Vessel before attacking with weak tokens.
+- Cast Edgar Markov as soon as possible to trigger eminence and build a swarm.
+- Use Glass-Cast Heart early to create Blood tokens for card advantage.
+- Prioritize attacking with all Vampires to pressure opponents and generate tokens.
+- Keep hands with ramp artifacts like Sol Ring to accelerate Edgar Markov's cast.
 
 ## Track record
 
 - Runs: 4 as the tested deck, 12 as an opponent
 - Fast model: 14803 wins in 40000 games (37%)
 - Forge engine: 47 wins in 120 games (39%)
-- AI pilot: 21 wins in 55 games (38%)
-- Most impactful cards (real games): Champion of Dusk (+20 pts), Stromkirk Captain (+17 pts), Bloodline Keeper (+8 pts), Olivia's Wrath (+10 pts), Orzhov Signet (+8 pts)
-- Worst cards (real games): Glass-Cast Heart (-34 pts), Commander's Sphere (-24 pts), Feed the Swarm (-23 pts), Gatekeeper of Malakir (-23 pts), Voldaren Ambusher (-19 pts)
+- AI pilot: 20 wins in 55 games (36%)
+- Most impactful cards (real games): Champion of Dusk (+22 pts), Stromkirk Captain (+15 pts), Captivating Vampire (+10 pts), Olivia's Wrath (+9 pts), Orzhov Signet (+8 pts)
+- Worst cards (real games): Glass-Cast Heart (-37 pts), Feed the Swarm (-24 pts), Voldaren Ambusher (-20 pts), Commander's Sphere (-23 pts), Gatekeeper of Malakir (-21 pts)
 - Most impactful cards (fast model): Edgar Markov (+29 pts), Captivating Vampire (+28 pts), Bloodline Keeper (+27 pts), Anje, Maid of Dishonor (+12 pts), New Blood (+15 pts)
 - Worst cards (fast model): Replicating Ring (-11 pts), Deadly Tempest (-15 pts), Final Act (-14 pts), Blade of the Bloodchief (-6 pts), Talisman of Conviction (-7 pts)
 
-_Updated 2026-12-01 23:54._
+_Updated 2026-12-02 18:37._

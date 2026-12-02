@@ -24,11 +24,7 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Play Utopia Sprawl early to gain extra mana each turn.
 - Use Cultivate when you need additional lands before big spells.
-- Ramp early with Cultivate or Kodama's Reach instead of casting big creatures too soon.
-- Use Audacity only on a creature you will definitely attack with that day.
-- Use Elemental Bond only after you have sufficient mana sources.
 - Use land-drop enablers before attacking to keep mana growth on track.
 - Cast Explore early to add an extra land and draw a card.
 - Use Bear Down only if you need a temporary power boost; otherwise focus on ramp.
@@ -37,66 +33,48 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Search for Tomorrow before any draw engine to maximize early land acceleration.
 - Use Ground Seal only after securing a land drop to avoid wasting early mana.
 - Cast Predatory Rampage when you have multiple creatures to benefit from the boost.
-- Cast Cultivate or Kodama's Reach before Goreclaw to hit five lands by turn three.
 - Cast Kodama's Reach early to reach five lands by turn three.
 - Equip Swiftfoot Boots only after you have a creature ready to attack safely.
 - Play Migration Path early to boost land count quickly.
-- Use Explore before equipping artifacts to keep mana open.
-- Play a land each turn; missing turn 7 broke the ramp plan.
 - Only cast Trash the Town when a valid creature target is available.
 - Use Rogue's Passage early to generate extra mana for attacks.
-- Ramp early: prioritize Utopia Sprawl and land‑fetch spells before casting creatures.
 - Cast Mossbeard Ancient before Goreclaw to gain life and protect your early board.
-- Use Utopia Sprawl on early forests to gain extra mana each turn.
 - Play Audacity only after you have secured enough ramp to hit turn‑three Goreclaw.
 - Equip Lavaspur Boots as soon as a large creature like Brontodon enters the battlefield.
 - Cast Sol Ring only after you have used all free ramp spells.
-- Use Utopia Sprawl on Forests to generate extra mana.
 - Use Harmonize early to avoid running out of cards.
-- Play a land before casting a creature to keep mana available.
 - Equip Lavaspur Boots before activating other effects.
 - Play Harvest Season earlier to keep land count high and enable later big spells.
 - Cast Blanchwood Armor only when you can maintain its boost; it left the battlefield soon after.
 - Use Overwhelming Instinct only when you can attack with three creatures; otherwise it wastes a turn.
 - Use Bonds of Mortality for card draw before large attacks.
-- Utopia Sprawl grants extra mana each time the enchanted Forest is tapped; use it on every land tap.
 - Goreclaw's discount applies to any creature spell with power 4+, so cast it early with a 4‑power creature.
 - Elfsworn Giant's landfall creates a 1/1 token; play lands when you can safely generate tokens.
 - Use Predatory Rampage only when you can attack with multiple creatures for maximum damage.
 - Use land‑cycling on Savage Land Dinosaur; it fetches a basic land safely.
 - Cast Gaea's Anthem after a 4+ power creature is on board for maximum effect.
 - Play Bonds of Mortality only when you need a card; prioritize creature‑adding spells.
-- Use Utopia Sprawl or Baxter Building early to accelerate land drops.
 - Play Harvest Season only when you need extra lands or have tapped creatures.
 - Equip Swiftfoot Boots on a creature that will attack that turn.
 - Play Harvest Season before turn 6 to stay ahead on mana.
-- Cast Goreclaw by turn 5 to follow the deck's early aggression plan.
-- Use Harvest Season early to gain extra lands and stay ahead on mana.
-- Play Utopia Sprawl on a Forest to generate additional mana for ramp spells.
 - Activate Bonds of Mortality promptly for card draw and to keep the hand stocked.
 - Use Champion of Dusan only after you have a creature to target and enough mana for the activation cost.
 - Cast Ancient Imperiosaur before attacking to maximize damage output.
 - Use Audacity on trample creatures to add +2/+0 and trample.
-- Aim to have ten lands by turn ten to enable Crash of Rhino Beetles +10/+10.
 - Cast Gaea's Courser early; its draw trigger protects against card loss.
 - Play Elemental Bond early to generate card draw and sustain ramp.
 - Use Roiling Regrowth only when you can replace the sacrificed land with basic lands.
 - Cast Get a Leg Up on a creature that truly needs reach, not on Goreclaw.
 - Play Swiftfoot Boots early to give your first creature hexproof.
 - Equip Lavaspur Boots on the biggest creature you control for maximum damage.
-- Equip Swiftfoot Boots only after the creature you intend to protect is on the battlefield.
 - Cast Fanatical Strength on a creature that will survive the turn.
 - Cast Goreclaw by turn 3; use early ramp spells to reach the required mana.
 - Cast Gaea's Anthem before turn 4 to boost early creatures.
-- Enchant a Forest with Utopia Sprawl and tap it each turn for extra mana.
-- Play Audacity on a creature you intend to attack to gain +2/+0 and trample.
 - Play Roiling Regrowth early to replace sacrificed land with two lands and keep mana growth.
 - Cast Goreclaw as soon as you can afford it; its attack trigger buffs all 4+ power creatures.
 - Use Champion of Dusan only after you have a creature to buff; it costs a mana and a graveyard exile.
 - Freelance Muscle's boost scales with other creatures; cast it after building board.
 - Use Rogue's Passage for mana, not to target opponent's creatures.
-- Equip Swiftfoot Boots before combat to give hexproof; Lavaspur Boots adds +1/+0 and haste.
-- Play land each turn to hit five lands by turn three for early Goreclaw.
 - Cast Get a Leg Up before attacking; it cannot be used after combat.
 - Equip Lavaspur Boots early to maximize damage before big threats appear
 - Play Explosive Vegetation before turn 8 to hit the land threshold for Crash of Rhino Beetles
@@ -109,7 +87,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Audacity on Rampaging Brontodon to maximize trample damage.
 - Utopia Sprawl should be attached to a Forest to generate extra mana for ramp spells.
 - Use Fanatical Strength on Ambush Wolf only when you need immediate damage, not as a default.
-- Use Utopia Sprawl on a Forest to gain extra mana for early Goreclaw drops.
 - Cast Harvest Season as soon as you have two tapped creatures to accelerate land count.
 - Play Garruk's Uprising early to give all your creatures trample and enable extra damage.
 - Play Migration Path early to hit turn‑three Goreclaw.
@@ -118,27 +95,51 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Snakeskin Veil on high‑power creatures to get the most benefit.
 - Delay Crash of Rhino Beetles until ten lands are controlled for its full boost.
 - Cast Migration Path before combat to ensure added lands are available for attacks.
-- Play Utopia Sprawl early; its extra mana fuels cheap Goreclaw casts.
 - Use Champion of Dusan on a creature you will attack to gain trample and a +1/+1 counter.
-- Cast Ghalta only after you have enough power on board to reduce its cost dramatically.
 - Play Kodama's Reach early; it safely accelerates mana without needing extra lands.
 - Use Hunter's Insight on Goreclaw; the draw trigger activates after combat damage.
 - Overwhelming Instinct only triggers when attacking with three or more creatures; ensure you have enough attackers.
-- Cast Kodama's Reach early; it’s a cheap ramp spell that helps reach turn‑3 land goals.
 - Cast Crash of Rhino Beetles immediately once you control ten lands.
-- Utopia Sprawl adds extra mana; tap it before casting big spells like Ghalta.
-- Play Migration Path as early as possible to hit five lands by turn three.
 - Cast Gaea's Anthem early to buff all your creatures, including Goreclaw.
+- Prioritize casting Kodama's Reach before turn three to secure early land count.
+- Use Get a Leg Up only on your own creatures to boost attacks.
+- Play Search for Tomorrow early to accelerate land count.
+- Cast Elfsworn Giant before Goreclaw to gain token and landfall benefits.
+- Use Roiling Regrowth only when you have excess lands to sacrifice.
+- Use Fanatical Strength on a non‑trample creature to avoid waste.
+- Tap Drumhunter for mana before casting big spells.
+- Use Roiling Regrowth only when you have extra lands; otherwise choose a non‑sacrificial ramp.
+- Play Sol Ring as early as possible to maximize mana acceleration.
+- Cast Rampaging Brontodon before using any activation that could remove it.
+- Cast Freelance Muscle only when you can safely attack, as its boost can be huge.
+- Play Loyal Guardian early; its Lieutenant ability adds +1/+1 counters to all your creatures.
+- Cast Garruk's Uprising after you have a 4+ power creature to maximize its draw trigger.
+- Cast Audacity on Goreclaw to add +2 damage and trample before attacking.
+- Use Hunter's Insight only on your own creature to safely draw cards after combat.
+- Use cheaper ramp (Cultivate, Kodama's Reach) before Explosive Vegetation for efficient land drops.
+- Play Kodama's Reach early to hit the turn‑three Goreclaw goal.
+- Equip Swiftfoot Boots on a creature you intend to attack for hexproof and haste.
+- Play Cultivate or Roiling Regrowth before turn three to hit land count fast.
+- Attack with every creature after a global boost like Predatory Rampage.
+- Goreclaw's attack trigger gives +1/+1 and trample to all 4+ power creatures.
+- Elfsworn Giant's landfall creates a 1/1 token each time a land enters.
+- Explore lets you play an additional land and draw a card.
+- Use Explore early to gain an extra land and card draw.
+- Play Goreclaw only after reaching the turn‑three land threshold.
+- Cast Crash of Rhino Beetles only when ten or more lands are under your control.
+- Cultivate should be cast by turn three to hit the Goreclaw ramp timeline.
+- Play Utopia Sprawl on a Forest for extra mana each turn.
+- Use Barroom Brawl only when you can fight a larger opponent creature.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 14 as an opponent
+- Runs: 3 as the tested deck, 17 as an opponent
 - Fast model: 8357 wins in 120000 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 9 wins in 40 games (22%)
-- Most impactful cards (real games): Bramble Wurm (+21 pts), Ambush Wolf (+10 pts), Giant Ankheg (+10 pts), Ghalta, Primal Hunger (+8 pts), Tajuru Pathwarden (+8 pts)
-- Worst cards (real games): Dawn's Light Archer (-18 pts), Earth's Mightiest Heroes (-14 pts), Snakeskin Veil (-13 pts), Harvest Season (-13 pts), Bear Down (-11 pts)
+- AI pilot: 12 wins in 55 games (22%)
+- Most impactful cards (real games): Bramble Wurm (+21 pts), Ghalta, Primal Hunger (+13 pts), Tajuru Pathwarden (+12 pts), Ambush Wolf (+11 pts), Beast Within (+19 pts)
+- Worst cards (real games): Dawn's Light Archer (-15 pts), Earth's Mightiest Heroes (-15 pts), Bear Down (-11 pts), Elemental Bond (-11 pts), Snakeskin Veil (-10 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-02 00:26._
+_Updated 2026-12-02 08:22._

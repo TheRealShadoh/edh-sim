@@ -25,46 +25,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Play Camaraderie when you control multiple creatures to maximize life gain and card draw.
-- Duskshell Crawler grants trample to any creature with a +1/+1 counter; combine with Lathiel counters.
-- Cast Lathiel by turn three to start the counter engine early.
-- Use Prosperous Innkeeper's treasure generation to accelerate casting of Lathiel and other spells.
 - Lathiel only distributes counters; you must provide creatures for her engine.
-- Play Griffin Aerie early to generate tokens from life gain.
-- Play Gift of Paradise before casting Lathiel to maximize early mana.
-- Cast Lunarch Veteran before any token spell to gain life from the token.
-- Play Inspiring Overseer early for life gain and card draw to fuel Lathiel's engine
-- Cast Nyx‑Fleece Ram early to provide life and counters for Lathiel.
 - Use Knight of Autumn’s +1/+1 counter choice; it fuels Lathiel’s end‑step distribution.
-- Adapt Evolution Witness before Lathiel arrives to boost its counter engine.
-- Use Pristine Talisman early for life‑gain and mana acceleration.
-- Cast Nykthos Paragon as soon as possible to maximize its counter‑adding ability.
-- Use Graypelt Refuge before combat to gain life for Lathiel.
-- Lathiel's end‑step counter distribution works best after any life‑gain source like Healer's Hawk.
 - Distribute Lathiel's counters after you have a solid board, not when opponents can still develop.
-- Use Fangs of Kalonia on a creature without counters to avoid wasted overload.
-- Prioritize token creation (Righteous Confluence) early to give Lathiel more creatures to boost.
-- Cast Griffin Aerie early to turn life‑gain into token creation.
-- Never recast Lathiel; the original provides the same counter engine.
-- Prioritize targeting newly created token creatures with Lathiel's counters for extra lifegain.
 - Cast Sunscorch Regent early; it gives life and a +1/+1 counter.
 - Play Dawn of Hope early; its life‑gain triggers enable token creation.
-- Play Evolution Witness only after you have counters to spread; otherwise wasteful.
 - Never skip Scavenging Ooze; it provides life and counters early.
 - Use Behemoth Sledge only after you have a creature with counters to maximize its benefit.
-- Never attack with a newly adapted Evolution Witness; wait for Lathiel's counter distribution.
-- Use Food tokens for life gain only when you are behind, not to accelerate damage.
-- Play Pridemalkin on a creature that will survive combat to make use of its trample ability.
-- Cast Love Song of Night and Day early for card draw and token creation.
 - Use Distinguished Conjurer only when you have enough mana to avoid wasting a low‑cost spell.
 - Cast Pledge of Unity before any creature spells to spread counters early.
-- Adapt Evolution Witness early to gain counters and retrieve cards
 - Use Thickest in the Thicket on the creature with greatest power for maximum draw
 - Cast Stocking the Pantry before turn 4 to start drawing cards early
 - Use Virulent Emissary's deathtouch and life gain to pressure opponents early
-- Play Gift of Paradise on turn 3 to gain life and mana ramp.
 - Use White Auracite early to exile opponent's key permanents and protect your board.
-- play Rampant Growth before any non‑ramp spell to secure early mana
-- cast Gift of Paradise only when a creature can benefit from its life gain
 - Distribute Lathiel's counters at the end step before opponents can respond.
 - Equip Behemoth Sledge on large creatures, not on Lathiel, to maximize damage.
 - Play Together Forever early to seed counters on your creatures.
@@ -72,24 +45,16 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Crew vehicles only when you need the mana or have no other actions.
 - use Dawnbringer Cleric for early life gain and board presence
 - Use Invoke the Divine when available to gain life and remove threats.
-- Target Lathiel with Thickest in the Thicket to amplify the counter engine.
-- Play Lathiel early; its lifelink and counter distribution are core to the strategy.
 - Use Jolrael, Mwonvuli Recluse’s draw‑second‑card token engine to boost board size.
 - Adapt Evolution Witness with {1}{G} to enable its card‑draw ability.
 - Play Radiant Fountain early; its life‑gain triggers Lathiel's counter engine.
-- Use Evolution Witness's Adapt ability to place counters before spreading them.
-- Use Pledge of Unity early to spread counters to all your creatures, boosting Lathiel's distribution engine.
 - Use Requisition Raid on yourself, not the opponent, to grow your counter engine.
 - Use Inscription of Abundance on Lathiel or a token to seed counters before combat.
 - Cast token generators before attacking to let Lathiel distribute more counters.
-- Cast Gift of Paradise early; its land becomes a 2‑mana source and grants life.
 - Place counters before drawing; more counters mean more future draws from Armorcraft Judge and Stocking the Pantry.
 - Cast Armorcraft Judge after Lathiel's end‑step to maximize draw from counters.
-- Adapt Evolution Witness before combat to start the counter engine.
 - Use Scavenging Ooze’s ability on a creature card, not on lands or non‑creature cards.
-- Play token generators before re‑casting Lathiel to maximize counter distribution.
 - Play lands before casting spells that provide life or draw.
-- Play Dawn of Hope early; its life‑gain trigger fuels card draw.
 - Target Nykthos Paragon with Thickest in the Thicket before combat to boost counters.
 - Cast Fangs of Kalonia on Lathiel to double its counters before the end‑step.
 - Play Pledge of Unity early to gain life and distribute counters before combat.
@@ -100,52 +65,82 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Evolution Witness early and use Adapt before opponents can target it.
 - Target Lathiel with Fangs of Kalonia to double its counters.
 - When using White Auracite, target a creature you can later crew to maximize its utility.
-- Choose Knight of Autumn's life‑gain option unless you have a solid counter engine already.
 - Crew Veloheart Bike with any two power to gain combat damage and lifelink.
-- Cast Griffin Aerie early; its token triggers on life gain each turn.
 - Use Evolution Witness's Adapt ability early; adapt it before relying on Lathiel to place counters.
 - Play Sky Crier only after a draw spell to avoid wasting its draw effect.
-- Ramp early: use Rampant Growth before turn 4 to hit Lathiel by turn 3.
-- Equip early: put Behemoth Sledge on a creature before casting Lathiel.
 - Counter stacking: let Nykthos Paragon distribute counters after each life gain.
-- Cast Evolution Witness earlier to maximize its counter and draw benefits.
-- Use Thickest in the Thicket only on your own creatures that can use counters.
 - Play Nyx‑Fleece Ram aggressively; its lifelink and life gain trigger Lathiel.
-- Cast Dawn of Hope early; its token creation can provide early board presence.
 - Use Requisition Raid’s +1/+1 counter mode to boost your creatures before combat.
-- Equip Lathiel with Behemoth Sledge as soon as possible for trample and lifelink.
-- Use Gift of Paradise early on a land you will not sacrifice.
-- Target the largest possible creature with Thickest in the Thicket to maximize counters.
-- Play Dawn of Hope early to create life‑gain tokens for Lathiel's counter distribution.
-- Use Together Forever before combat; it places counters that boost your attackers.
-- Cast Fangs of Kalonia on a creature you control, then attack with a different creature to avoid over‑exposing a large target.
-- Evolution Witness's Adapt ability should be used early to seed counters for Lathiel.
-- Thickest in the Thicket only provides counters equal to the creature's power; wait for a stronger target.
 - Use Field-Tested Frying Pan on a low‑power creature to avoid wasting its food token.
-- Adapt Evolution Witness early; its counters fuel Lathiel’s distribution.
-- Use Stocking the Pantry’s draw option, not its mana ability.
-- Play Lathiel early and use its end‑step distribution on all creatures with counters.
-- Give trample via Duskshell Crawler or Pridemalkin to increase combat damage.
-- Adapt Evolution Witness early; its Adapt ability adds counters and returns Trelasarra.
-- Use Pridemalkin's counter ability to give Lathiel +1/+1 counters for trample.
 - Attack with creatures that have lifelink to trigger Lathiel's end‑step distribution.
-- Cast Nykthos Paragon early to boost Lathiel's counter engine.
-- Use Together Forever before combat to increase creature power.
 - Play Dawn of Hope early to turn life‑gain into card draw.
 - Use Fangs of Kalonia's overload to amplify counters on all your creatures before Lathiel arrives.
-- Use Collective Effort only on Lathiel or to remove a dangerous creature; avoid wasteful extra modes.
-- Pridemalkin grants trample to any creature with a +1/+1 counter; prioritize giving it counters early.
-- Use Arcane Signet only after you have a land or other mana source to avoid wasting a turn.
+- Equip Behemoth Sledge to Lathiel early to maximize trample and lifelink.
+- Cast Together Forever at the first opportunity to seed counters.
+- Use Pledge of Unity only when you control all creatures on the battlefield.
+- Play Cabaretti Courtyard early; it provides land ramp and life gain.
+- Use Stocking the Pantry draws when supply counters are available.
+- Prioritize Lathiel's end‑step counter distribution as soon as you gain life.
+- Use Evolution Witness's Adapt ability to place counters on itself and spread them with Lathiel.
+- Equip equipment before attacking to benefit from its abilities.
+- Target Lathiel with counter spells to maximize his distribution ability.
+- Create tokens soon after gaining counters to spread them effectively.
+- Use Veloheart Bike's crew ability to turn it into a creature, not just a mana source.
+- Equip Behemoth Sledge only after you have enough counters to make attacks lethal.
+- Use Inscription of Abundance's kicker to place extra counters on your creatures.
+- Crew Veloheart Bike only for transportation; don't rely on it for early combat.
+- Use Stocking the Pantry activations early to turn counters into draws.
+- Prioritize Collective Effort to add counters to your own creatures before combat.
+- Target Lathiel with Duskshell Crawler to give it trample and a counter.
+- Use Lifecreek Duo early to trigger Lathiel's end‑step counter distribution.
+- Attach Field‑Tested Frying Pan to a creature with high power to maximize its life‑gain buff.
+- Play Pledge of Unity before opponents can cast removal to safely add counters.
+- Prioritize casting token generators before using Lathiel’s counter ability.
+- Play lands before attacks to keep mana available for later spells.
+- Target creatures without counters when using Thickest in the Thicket.
+- Use Rampant Growth early to accelerate Lathiel's casting.
+- Target Lathiel with Thickest in the Thicket, not with other creatures.
+- Use Together Forever on Lathiel early to seed counters for its distribution engine.
+- Crew Veloheart Bike before using it for mana or attacks to maximize ramp and lifegain.
+- Cast Pulse of Murasa before combat to gain life and enable Lathiel's counter distribution.
+- Use Pridemalkin only for its counter and trample ability, not as a sole source of life gain.
+- Use Knight of Autumn’s life‑gain option before casting spells that also grant life.
+- Duskshell Crawler should target your own creature to grant trample on a creature you control.
+- Cast Collective Effort before using Duskshell Crawler to maximize +1/+1 counters.
+- Play Lathiel by turn three; early ramp spells like Rampant Growth are essential.
+- Choose Knight of Autumn's life‑gain option to stay ahead on life and mana.
+- Equip Behemoth Sledge to Lathiel for lifelink and trample, not to other creatures.
+- Use Thickest in the Thicket on non‑Lathiel targets to avoid redundant counter placement.
+- Prioritize token creation over single‑creature threats like Sunscorch Regent.
+- Use low‑cost removal first; keep high‑cost spells for severe threats.
+- Play Lathiel before turn three; it enables the counter engine.
+- Use early life‑gain (Blossoming Sands, Priest of Ancient Lore) to fuel Lathiel's distribution.
+- Cast token generators (e.g., Dawn of Hope) early to provide creatures for counters.
+- Use Sky Crier's draw ability early; it gives two cards and lifeline.
+- Crew Veloheart Bike before using it to attack; otherwise you waste the vehicle.
+- Cast Shamanic Revelation only after you have enough mana to crew your vehicles.
+- Play Collective Effort with escalation to add counters to your early creatures.
+- Use Trelasarra, Moon Dancer's life‑gain trigger to place counters before Lathiel's end‑step distribution.
+- Equip Lathiel before casting any counter‑adding spells; the equipment’s lifelink protects you.
+- Use Radiant Fountain early to gain life and enable Lathiel’s counter distribution.
+- Cast Evolution Witness only after you have a stable board of tokens.
+- Griffin Aerie creates a token when life gain reaches 3, so gain life early.
+- Veloheart Bike can be crewed for a cheap creature and provides mana.
+- Behemoth Sledge gives lifelike trample, equip to Lathiel for extra damage.
+- Use Lathiel's end‑step trigger only after you have actually gained life that turn.
+- Play token generators early; they provide life‑gain triggers that fuel Lathiel.
+- Ramp early: prioritize Rampant Growth or similar to hit Lathiel by turn 3.
+- When you gain life, remember Lathiel's end‑step distribution and act before combat.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 21 as an opponent
+- Runs: 5 as the tested deck, 27 as an opponent
 - Fast model: 8019 wins in 100000 games (8%)
 - Forge engine: 13 wins in 80 games (16%)
-- AI pilot: 15 wins in 94 games (16%)
-- Most impactful cards (real games): Gwaihir, Greatest of the Eagles (+19 pts), Inscription of Abundance (+21 pts), Sunscorch Regent (+14 pts), Behemoth Sledge (+13 pts), Camaraderie (+10 pts)
-- Worst cards (real games): Ruin-Lurker Bat (-18 pts), Arcane Signet (-15 pts), Griffin Aerie (-15 pts), Virulent Emissary (-14 pts), Prize Pig (-12 pts)
+- AI pilot: 19 wins in 124 games (15%)
+- Most impactful cards (real games): Inscription of Abundance (+18 pts), Gwaihir, Greatest of the Eagles (+15 pts), Sunscorch Regent (+13 pts), Mouth (+9 pts), Cosmic Rebirth (+10 pts)
+- Worst cards (real games): Ruin-Lurker Bat (-18 pts), Arcane Signet (-14 pts), Potion of Healing (-13 pts), Griffin Aerie (-14 pts), Jolrael, Mwonvuli Recluse (-17 pts)
 - Most impactful cards (fast model): Nykthos Paragon (+13 pts), Camaraderie (+11 pts), Duskshell Crawler (+7 pts), Evolution Witness (+7 pts), Gwaihir, Greatest of the Eagles (+5 pts)
 - Worst cards (fast model): Fumigate (-3 pts), White Auracite (-2 pts), Together Forever (-2 pts), Requisition Raid (-2 pts), Inspiring Call (-3 pts)
 
-_Updated 2026-12-02 01:16._
+_Updated 2026-12-02 15:52._

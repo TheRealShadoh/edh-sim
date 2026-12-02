@@ -262,5 +262,161 @@
   "why": "failed the rules check: Duplicate of settled lesson",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never wait for an Egg before casting Atla Palani; cast her early.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Maskwood Nexus to turn all creatures, including Eggs, into every creature type for sacrifice.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always have a sacrifice outlet (Ashnod's Altar) ready before creating Eggs.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Atla's Egg creation every turn; never let a turn pass without activating her.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Atla's {2}, {T} each turn to create Eggs.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Eggs immediately; use Ashnod's Altar for mana and trigger Atla.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Atla Palani before any other spell; she is the engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Eggs with Ashnod's Altar, not Goblin Bombardment.",
+  "why": "failed the rules check: Redundant with settled lessons",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always activate Atla before casting any spell that could be sacrificed for a flip.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Keep a sacrifice outlet like Goblin Bombardment ready for each Egg you create.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Maskwood Nexus to make all Eggs every creature type for flexible sacrifice.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "activate Atla each turn to generate Egg tokens for sacrifice or flip triggers",
+  "why": "failed the rules check: duplicates settled lesson about making eggs each turn",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on Eggs to draw cards and trigger Atla's flip.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Atla Palani each turn it is untapped to create an Egg.",
+  "why": "could not be checked: Extra data: line 1 column 165 (char 164)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Maintain a sacrifice outlet (e.g., Ashnod's Altar) to turn Eggs into mana or damage.",
+  "why": "could not be checked: Extra data: line 1 column 165 (char 164)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Remove Teferi, Time Raveler immediately to protect your combo pieces and spells.",
+  "why": "failed the rules check: Teferi is irrelevant to this sacrifice-focused egg strategy, not a combo/spell deck.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize life stabilization over blocking small tokens when you are low on health.",
+  "why": "failed the rules check: Contradicts aggressive egg swarm strategy; stabilization hinders pushing damage with sacrificed eggs.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with the largest flipped creatures first to maximize damage output before opponents can react.",
+  "why": "failed the rules check: Board-dependent combat advice presented as a fixed rule; timing claim is incorrect.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Target Treasure Nabber with Chandra's Ignition for maximum damage output.",
+  "why": "failed the rules check: Deals damage equal to power, not maximum output.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Eggs via Skullclamp to trigger Atla Palani before attacking.",
+  "why": "failed the rules check: Skullclamp is an Equipment; it cannot sacrifice creatures.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Purphoros requires five red mana sources to remain a permanent creature.",
+  "why": "failed the rules check: Devotion counts mana symbols in costs, not sources.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Atla Palani without Maskwood Nexus and a sacrifice outlet ready to enable the combo.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp spells like Farseek over Treasure Nabber to accelerate the egg engine setup.",
+  "why": "failed the rules check: Farseek cannot find Forests needed for Atla Palani's mana cost.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Command Beacon only if you have the mana and permanents to recast your commander immediately.",
+  "why": "failed the rules check: Conflicts with casting Atla early; Beacon puts commander in hand, not battlefield.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack into a combo player when your life total is below 10; survival is priority.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Mosswort Bridge to find Maskwood Nexus immediately if you lack it, as it enables the Atla engine.",
+  "why": "failed the rules check: Mosswort Bridge does not search; it exiles via Hideaway and needs 10 power.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

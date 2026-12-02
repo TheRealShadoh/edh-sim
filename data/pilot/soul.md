@@ -6,15 +6,17 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Prioritize early ramp: play two mana rocks turn 1, keep three artifacts online for metalcraft, then develop board.
-- Build token engine: generate tokens, double them, use sacrifice outlets, equip Skullclamp on 1/1s, then attack.
-- Use convoke and creature tapping to lower spell costs, respecting high‑output sources.
-- Attack with all legal creatures when you have board advantage; employ vigilance, trample, menace, haste, protection.
-- Resolve token‑enter triggers before making combat decisions.
-- Use pre‑combat triggers like Derevi to untap lands before casting spells.
-- Scry with Path of Ancestry or Temple of Silence to filter draws.
-- Track +1/+1 counters on Yahenni and Knowledge Is Power cards.
-- Use each turn to develop board; avoid wasting resources on minor effects.
-- Tap Talisman of Hierarchy for mana before casting spells.
-- Derevi's trigger occurs after combat damage, not before.
-- Remember static abilities are always in effect; they cannot be activated.
+- Prioritize deck owner’s core strategy over generic good stuff plays.
+- Ramp and draw early; spend mana immediately if it advances your plan.
+- Establish primary card advantage engines before pursuing secondary threats or locks.
+- Protect your commander before committing to early aggression or board presence.
+- Always assemble a win condition before investing in interaction or control.
+- Verify lethal combos and board wipes are neutralized before attacking.
+- Evaluate if removal actually stops the opponent’s win condition first.
+- Don’t react to every threat; conserve resources for your own game plan.
+- Distribute combat damage carefully to safely trigger global effects.
+- Avoid attacking with weak tokens when significantly behind on board presence.
+- Confirm spell costs are fully paid and targets are legal before casting.
+- Prioritize winning over life total once victory is mathematically assured.
+- Always check if an opponent is on a combo before committing resources to attack.
+- Prioritize finding your key enabler (Maskwood Nexus) over casting random creatures when behind.

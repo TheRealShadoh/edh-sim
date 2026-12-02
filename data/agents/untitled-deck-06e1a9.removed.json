@@ -196,5 +196,149 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Marneus Calgar by turn\u202f4 to start the token\u2011draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice tokens with Hardened Tactician immediately for card draw.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue and Knowledge Is Power before combat to buff tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Marneus Calgar by turn 6 to activate his token draw engine early.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Kinbinding only buffs tokens after they enter; cast it early to protect your board.",
+  "why": "failed the rules check: Kinbinding buffs all creatures, not only tokens after they enter",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Amphin Mutineer provides a token and a draw trigger; use it before ramp cards.",
+  "why": "failed the rules check: Amphin Mutineer gives token, no draw trigger",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Create tokens before Marneus Calgar to maximize his draw trigger.",
+  "why": "failed the rules check: Tokens before Calgar don't trigger his draw ability",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue before combat to give tokens +1/+1 and vigilance.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Amphibian Mutineer only on non\u2011token threats; keep token generators alive.",
+  "why": "failed the rules check: Insufficient information about Amphibian Mutineer\u2019s abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Clue tokens only when you can immediately draw a card.",
+  "why": "failed the rules check: Insufficient information about Clue token mechanics.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue, Kinbinding, and Knowledge Is Power before combat to buff tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators before Marneus to trigger his draw ability.",
+  "why": "failed the rules check: Insufficient card text to verify lesson",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue, Kinbinding, and Knowledge Is Power before combat to buff tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Marneus Calgar early to trigger token draw and double strike.",
+  "why": "failed the rules check: Token draw not triggered by playing creature",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Marneus Calgar by turn 4 to maximize token\u2011draw synergy.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue, Kinbinding, or Knowledge Is Power before combat to buff tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Battle Screech\u2019s flashback by tapping three untapped white creatures before attacking.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Marneus Calgar before any token\u2011creation spells to trigger his draw ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Intangible Virtue, Kinbinding, and Knowledge Is Power before combat to buff tokens.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Idol of Oblivion early for extra mana, not after you already have tokens on the board.",
+  "why": "failed the rules check: Lesson claims extra mana, which Idol of Oblivion doesn't provide",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Marneus Calgar before creating tokens to trigger his draw ability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Knowledge Is Power early; it draws a card and buffs tokens.",
+  "why": "failed the rules check: Incorrect: Knowledge Is Power doesn't draw cards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Preserve tokens for combat; sacrifice only when absolutely necessary.",
+  "why": "failed the rules check: No card named; cannot verify token preservation claim.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never leave X undefined on Martial Coup; choose a value that creates useful tokens.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

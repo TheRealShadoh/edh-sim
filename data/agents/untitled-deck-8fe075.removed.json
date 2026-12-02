@@ -256,5 +256,383 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-01"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn; it adds lore counters to all sagas you control.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Chromatic Lantern before any colored mana is needed to fix your five\u2011color base.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki every turn to add lore counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Chromatic Lantern early to ensure five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Satsuki early; its ability adds lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize early Saga casting to reach Bombadil's hexproof/indestructible condition.",
+  "why": "failed the rules check: No card text to verify Saga/Bombadil abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bloom Tender promptly for five\u2011color mana fixing.",
+  "why": "failed the rules check: Bloom Tender text not provided for verification.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast early Sagas like Song of E\u00e4rendil to generate tokens and lore counters quickly.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki each turn to add lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to enable five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token\u2011generating Sagas early to build board presence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to ensure five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a land before any spell to avoid unnecessary mana shortage.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a land each turn; missing land drops reduces mana for early Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play an early Saga by turn 2 to start the Bombadil engine.",
+  "why": "failed the rules check: No card text provided; cannot verify lesson claim.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Satsuki's ability each turn to add lore counters quickly.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast early token Sagas to build board before dropping Tom Bombadil.",
+  "why": "failed the rules check: cannot verify token Saga effect without specific card text",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Satsuki early; its ability adds lore counters to all sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Satsuki sit idle; activate her ability each turn to add lore counters to all your sagas.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token\u2011creating Sagas (Battle for Bretagard, Historian's Boon) on turn\u202f2 for board presence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to enable five\u2011color mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki\u2019s ability each turn to add lore counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki, the Living Lore each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast early Sagas like The Bath Song and Historian's Boon before any removal spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Chromatic Lantern early to ensure five\u2011color mana availability.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki every turn; it adds lore counters to all your sagas.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always activate Satsuki's ability each turn to add lore counters to all Sagas.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to enable five\u2011color mana for all spells.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki every turn to keep lore counters flowing.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to secure five\u2011color mana for Sagas",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all Sagas you control",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token\u2011creating Sagas before deploying Angels to build board presence",
+  "why": "failed the rules check: Unclear if token\u2011creating Sagas match lesson without card texts",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Satsuki's ability each turn to add lore counters to all your Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play early token\u2011making Sagas like Battle for Bretagard to build board quickly.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Chromatic Lantern early to enable five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a land before any artifact to avoid early mana gaps.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token\u2011generating Sagas early to build board presence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Chromatic Lantern immediately to secure five\u2011color fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki's ability each turn to add lore counters to all Sagas.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Chromatic Lantern early to enable five\u2011color mana fixing.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Satsuki every turn to speed up Tom Bombadil's hexproof.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Tom Bombadil as soon as lore counters reach four to protect your board.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking with Tom Bombadil over tokens once he is on the battlefield.",
+  "why": "failed the rules check: Contradicts owner's strategy to build and attack with a token army.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Casting What Must Be Done destroys your own ramp and card draw engines, leaving you with no resources.",
+  "why": "failed the rules check: Misstates card rules; does not destroy hand/library cards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Satsuki over board wipes to enable Tom Bombadil's protective abilities.",
+  "why": "failed the rules check: Introduces external comparison not in strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not waste removal on opponent's non-threatening permanents like Carpet of Flowers when you are behind on game plan.",
+  "why": "failed the rules check: Names unlisted card; lacks mechanical basis in provided rules.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rise of the Witch-king requires sacrificing a creature to return a permanent from your graveyard.",
+  "why": "failed the rules check: Sacrifice is a resolution effect, not a cost or requirement.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Satsuki, the Living Lore adds lore counters to all Sagas you control each turn.",
+  "why": "failed the rules check: It is an activated ability, not automatic each turn.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always mulligan if you cannot play a card on turn 1, even with two lands.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Font of Fertility is a Saga that does not ramp; do not rely on it for early mana acceleration.",
+  "why": "failed the rules check: Font of Fertility is an Enchantment, not a Saga.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize targeting opponent threats with Summon: Good King Mog XII triggers over tapping your own permanents.",
+  "why": "failed the rules check: Summon Mog XII creates tokens, it does not target threats.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use King Narfi's Betrayal to find mana sources like Faeburrow Elder only when you are critically low on mana.",
+  "why": "failed the rules check: Contradicts early ramp priority and misstates Narfi's exile function.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use King Narfi's Betrayal to exile Derevi from the graveyard to stop her combo engine.",
+  "why": "failed the rules check: Specific to a single game board state; not generalizable.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Apex Altisaur over attacking with small tokens to survive Easter's turn.",
+  "why": "failed the rules check: Board-dependent play drawn from a specific match scenario.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Witch-king of Angmar earlier to utilize its discard ability for protection against combos.",
+  "why": "failed the rules check: Conflicts with prioritizing ramp and Sagas per your strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Tom Bombadil immediately when four lore counters are present to secure hexproof and indestructible.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp lands like Scholar of New Horizons over Sagas until you can cast Tom Bombadil.",
+  "why": "failed the rules check: Contradicts strategy to get a Saga by turn 2.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Binding the Old Gods to exile graveyard combo pieces, not just any permanent.",
+  "why": "failed the rules check: Destroys permanents, does not exile or target graveyards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tom Bombadil requires five colors; ensure your mana base is fully developed before casting it.",
+  "why": "failed the rules check: Card is not five-color and contradicts early drop strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

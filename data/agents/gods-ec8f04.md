@@ -25,32 +25,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Cast Tergrid early for menace and board control.
-- Play Kolvori early to secure mana for The Prismatic Bridge.
-- Use Esika, God of the Tree early to give all legendary creatures mana abilities.
 - Cast The Prismatic Bridge as soon as you have mana to lock in the engine.
 - Use Domri Rade's +1 ability for card draw before casting high‑cost spells.
-- Play token generators after the engine is stable to avoid wasting mana.
 - Play Basalt Monolith early to secure a two‑artifact engine.
-- use Xenagos' ability to grant haste to new creatures for immediate attacks
-- Use Rings of Brighthearth to copy an artifact's untap ability once the engine is online.
-- Cast Mana Vault as early as legally possible to lock in the mana engine.
 - cast your engine pieces (Vault/Monolith) before any high‑cost spells.
 - cast Maja, Bretagard Protector early; its landfall token creation fuels the engine
 - use The Prismatic Bridge only after you have a legendary creature to benefit
-- play token generators after Esika to maximize board presence
 - play Rings of Brighthearth early; it lets you copy any mana artifact ability
-- tap your own tokens for mana before attacking when the engine is active
-- use Xenagos only when you have a creature to boost and an engine in place
 - play Rings of Brighthearth early to copy Basalt Monolith's untap ability
-- cast Esika, God of the Tree as soon as possible for vigilance and mana tap on legendaries
 - activate Basalt Monolith before combat to use its mana for attacks or spells
 - Tap Basalt Monolith and pay {3} each turn to keep the engine running
-- Use the engine to drop token generators before planeswalkers.
-- Target non‑legendary creature types with Crippling Fear to keep your legends strong.
-- play Mana Vault or a monolith by turn 1 to start the engine.
-- use early mana to run two artifact accelerators before casting your commander.
 - protect the engine with Jorn, God of Winter's untap ability
-- Cast Esika early to give Svella vigilance and mana ability
 - play Birgi early to create mana and boost legendary creatures
 - use Rings of Brighthearth to copy untap abilities for infinite mana
 - cast Esika as soon as the engine is online to grant vigilance
@@ -60,11 +45,9 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - copy Basalt Monolith with Rings of Brighthearth for infinite mana
 - tap Grim Monolith each turn to keep mana flowing
 - use Heliod only after the engine is online to maximize vigilance
-- play Mana Vault/Monolith early to start the engine
 - tap the engine before attacking with legendary creatures
 - use Grim Monolith's untap cost (4) before tapping for mana to keep the engine running
 - activate Svella's token ability only after the engine is secured
-- cast Esika early; its vigilance and mana ability boost your engine and token output.
 - fetch a mana accelerator with Tezzeret; delay any other spells until the engine is online.
 - cast Tezzeret, Master of Metal before other spells to protect artifacts
 - Use Gilded Lotus only to fund engine artifacts, not for generic mana.
@@ -126,16 +109,33 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Activate Svella's token to produce additional mana
 - Cast Esika early; her vigilance and mana ability are core to the deck's strategy.
 - Use Rings of Brighthearth only after a mana‑engine is established; otherwise it’s wasted.
+- Use Commander's Sphere only for card draw after the engine is established.
+- Mana Vault must be tapped for mana; untap it only by paying the {4} cost during upkeep.
+- Cast Esika early to give all legendary creatures vigilance and a mana tap ability.
+- Tap Basalt Monolith for mana as soon as it enters play.
+- Cast Esika early to grant vigilance and mana abilities to all legendaries.
+- Copy Monolith's untap ability with Rings of Brighthearth to keep the engine running.
+- Use Domri Rade to draw creatures and keep the board growing.
+- Tap Mana Vault for mana early; it provides the core engine.
+- After casting Basalt or Grim Monolith, tap them each turn for three mana.
+- Use your engine before attacking; otherwise you lose resources.
+- Cast Esika as soon as you have safe mana to grant vigilance and mana abilities.
+- Use Chromatic Lantern early to fix mana for the engine.
+- Cast Esika only after a functional engine is online.
+- Play Esika, God of the Tree as soon as you have enough mana to gain vigilance on all legendaries.
+- Use Iroas, God of Victory early to give your attackers menace and protect them.
+- Glittering Frost does not replace lands with snow lands; it only adds mana and makes the land snow.
+- Esika must be cast as soon as possible to enable legendary creature mana abilities.
 
 ## Track record
 
-- Runs: 47 as the tested deck, 102 as an opponent
+- Runs: 47 as the tested deck, 100 as an opponent
 - Fast model: 7468 wins in 60000 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 88 wins in 707 games (12%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Kaya the Inexorable (+11 pts)
-- Worst cards (real games): Mana Vault (-14 pts), The Ringhart Crest (-16 pts), Artifact Mutation (-13 pts), Tergrid's Lantern (-19 pts), Glittering Frost (-12 pts)
+- AI pilot: 89 wins in 697 games (13%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Thraximundar (+10 pts)
+- Worst cards (real games): Mana Vault (-14 pts), The Ringhart Crest (-17 pts), Glittering Frost (-13 pts), Artifact Mutation (-13 pts), Tergrid's Lantern (-19 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+21 pts), Hansk, Slayer Zealot (+11 pts), The Scarab God (+9 pts), Tymna the Weaver (+9 pts), Gregor, Shrewd Magistrate (+8 pts)
 - Worst cards (fast model): Rings of Brighthearth (-6 pts), Damnation (-9 pts), Plasm Capture (-7 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
 
-_Updated 2026-12-02 02:54._
+_Updated 2026-12-02 19:37._

@@ -298,5 +298,209 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to follow the deck\u2019s ramp strategy.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Indulgent Aristocrat before casting Drana to maximize +1/+1 counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a token generator on turn\u202f2 to build the aristocrat engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1; they provide essential early ramp.",
+  "why": "failed the rules check: No specific card text provided for the mentioned mana rocks.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1 to avoid early ramp gaps.",
+  "why": "failed the rules check: Lesson lacks specific card reference; cannot verify.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Springleaf Drum to generate mana for early artifact ramp.",
+  "why": "failed the rules check: Cannot verify Springleaf Drum text",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator early to provide sacrifice outlets.",
+  "why": "failed the rules check: Cannot verify token generator text",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never trade away your early mana rocks; they are essential for casting vampires.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire before it attacks to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never trade away early mana rocks; keep Arcane Signet or Sol Ring for ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief to a vampire as soon as possible to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire before attacking to boost counters.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a token generator (e.g., Carmen) by turn\u202f2 to fuel the sacrifice engine.",
+  "why": "failed the rules check: Carmen doesn't generate tokens; lesson mischaracterizes its ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator by turn\u202f2 to seed the vampire swarm.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Wayfarer's Bauble before any non\u2011essential spells to fetch lands promptly.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to secure early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a token generator by turn\u202f2 to start the vampire swarm.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Glass\u2011Cast Heart early to create Blood tokens for later sacrifice.",
+  "why": "failed the rules check: No rules text provided for Glass\u2011Cast Heart.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1; they provide safe early mana.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Elenda immediately; its death triggers counter growth and token creation.",
+  "why": "failed the rules check: Incorrect: sacrifice gives tokens but not counter growth.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bartolom\u00e9 only on non\u2011vampire creatures to avoid wasting vampire counters.",
+  "why": "failed the rules check: Missing card text; cannot verify claim.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks on turn\u202f1 to secure early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early; it doubles counter gains on vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief only after a creature has attacked to maximize counter gain.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast two mana rocks before any non\u2011land spell to secure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1; they are essential for early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief on a vampire before casting Clavile\u00f1o.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast a token generator (e.g., Elenda) on turn\u202f2 to start the aristocrat engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief early; it doubles counter gains on vampires.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before combat to maximize counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play two mana rocks by turn\u202f1 to secure early ramp.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let a mana rock sit idle; always activate it as soon as possible.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Indulgent Aristocrat\u2019s sacrifice ability to grow your vampire army.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Bartolom\u00e9 del Presidio before any other creature to start the sacrifice engine early.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

@@ -268,5 +268,221 @@
   "why": "failed the rules check: no specific card named; cannot verify",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock early; it enables early Bard and token spells.",
+  "why": "failed the rules check: no specific card named; cannot verify rule 1",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue early to give tokens vigilance and +1/+1.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue before any token\u2011creating spells to give them +1/+1 and vigilance.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Sol Ring before any other spells to maximize early mana for token generators.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Bard, King of Dale by turn 2 to double token creation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators before any anthem effects.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators before anthem effects like Intangible Virtue.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Bard only after you have a token base to fuel its draw engine.",
+  "why": "failed the rules check: Bard's text not provided, cannot verify",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock before any creature to ensure early ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock by turn\u202f2 to enable early token generation.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Sol Ring before any other spells to maximize early mana for token generators.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue after you have a token, otherwise you waste the +1/+1 buff.",
+  "why": "failed the rules check: Intangible Virtue buffs future tokens; not wasted if cast early.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bard's Company only when you can also cast a token spell that turn, to keep the engine moving.",
+  "why": "failed the rules check: Bard's Company creates its own token; extra token not required.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator before any anthem effect to avoid wasted buffs.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Horn of Gondor before any spell that creates Treasure to maximize token generation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Intangible Virtue only after you have a token base, not before.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token source before Bard to enable its token\u2011doubling.",
+  "why": "failed the rules check: Unclear Bard's effect; no card text provided",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize token generators before playing mana rocks like Sol Ring.",
+  "why": "failed the rules check: Prioritizes tokens over mana rock, contrary to strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast token generators before any removal spells; tokens fuel the engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue early; it gives tokens vigilance and +1/+1.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Idol of Oblivion only after you have created a token that turn.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Bard early to double token creation and boost draw.",
+  "why": "failed the rules check: Bard not listed in provided card texts",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Gleaming Splendor only after tokens exist to create treasures.",
+  "why": "failed the rules check: Activation doesn't create treasures; trigger does",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock before any token generator to keep the engine funded.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bard's token\u2011doubling only after you have a solid token base.",
+  "why": "failed the rules check: Cannot verify Bard's token effect, so uncertain",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators early; Bard doubles tokens and draws, so you need them by turn\u202f2.",
+  "why": "failed the rules check: Uncertain card effects; cannot verify Bard or token generator abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator before Bard to trigger Bard's token\u2011doubling early.",
+  "why": "failed the rules check: Unspecified Bard text; cannot verify token generator effect.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Elrond, Moon\u2011Reader to draw after each Horn activation.",
+  "why": "failed the rules check: Elrond draws only from creature ability activation, not Horn.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Intangible Virtue before any token creation to grant vigilance and +1/+1.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use anthem effects only after you have a solid token base.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play token generators early to activate Bard's double\u2011token ability.",
+  "why": "failed the rules check: Cannot verify Bard's ability without its rules text",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast anthem effects only after a solid token base is established.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a token generator before Bard to maximize token doubling.",
+  "why": "failed the rules check: Cannot verify card text for Bard or token generator",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play a mana rock by turn\u202f2 to enable early token generators.",
+  "why": "failed the rules check: No specific card named to verify claim",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Treasure tokens for mana before they disappear.",
+  "why": "failed the rules check: No card named; cannot verify token usage",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Bard's Company as soon as you have 2\u20113 tokens to double them and draw cards.",
+  "why": "failed the rules check: Lesson misstates card effect; does not double tokens.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

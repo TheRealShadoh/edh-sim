@@ -256,5 +256,101 @@
   "why": "failed the rules check: Lesson 1 mentions no card; cannot verify ability.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Temmet early; his attack trigger provides the essential draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Eternal Taskmaster's attack payment to retrieve powerful zombie cards.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Temmet early to activate the draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Sol Ring before any other spells to accelerate your engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let Temmet sit idle; always attack with it to activate the draw\u2011discard loop.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Forgotten Creation's upkeep discard\u2011to\u2011draw ability every turn to keep the engine fed.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Lazotep Chancellor: discard to amass Zombies whenever possible.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Temmet, Naktamun's Will: attack each combat to activate the draw\u2011discard loop.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Temmet early; its attack trigger provides draw\u2011discard safety.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast zombie token generators before any global buffs like Lord of the Accursed.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Temmet's attack trigger every combat; it draws, discards, and buffs all Zombies.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Temmet's attack trigger provides a draw\u2011discard loop; attack every combat.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 315 (char 314)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Crowded Crypt creates Zombie tokens; play it early to build board presence.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 315 (char 314)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Wayward Servant gives life drain on any Zombie entry; combine with token makers.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 315 (char 314)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Play Temmet before any other spells to start the draw\u2011discard loop early.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Temmet early; its attack trigger fuels the draw\u2011discard engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

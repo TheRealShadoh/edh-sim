@@ -24,7 +24,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Use Burnished Hart early to secure mana for Marneus.
 - Create and keep tokens before Marneus; they fuel the draw engine.
 - Sacrifice Food tokens from Hot Dog Cart for life or mana, never let them sit idle.
 - Use Marneus Calgar by turn 4 with at least two tokens to maximize its draw trigger.
@@ -32,7 +31,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Knowledge Is Power early to maximize X from drawn cards each turn.
 - Create tokens before casting Elder Arthur Maxson to benefit from its training ability.
 - Sacrifice tokens before casting Lingering Souls to maximize draw potential.
-- Play token generators early to seed the board for Marneus and Hardened Tactician.
 - Use Circle of Power for card draw before token spells.
 - Cast Amphin Mutineer early; its exile effect and token creation aid the token engine.
 - Cast Lingering Souls early to fuel Marneus' draw trigger.
@@ -43,9 +41,7 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Defenders of Humanity before Citizen's Crowbar to maximize early token generation.
 - Use Kinbinding early in a turn with many token entries to boost X as high as possible.
 - Ramp with Contaminated Landscape before casting expensive spells to preserve mana.
-- Cast Kinbinding after creating tokens to maximize the combat‑time +X/+X buff.
 - Prioritize early casting of Chromatic Lantern to avoid color-fixing delays.
-- Use Lingering Souls for expendable tokens rather than Circle of Power's Wizard token.
 - Play Within Range early to create tokens before Marneus appears
 - Use Hanged Executioner token as a sacrifice source for Hardened Tactician draws
 - Play Kinbinding only on turns you can create new tokens for the +X/+X buff.
@@ -57,93 +53,89 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Intangible Virtue before any combat to maximize token power.
 - Play For the Emperor! before using Bident of Thassa to ensure buffs apply.
 - Use Pull from Tomorrow before Knowledge Is Power to avoid wasting the draw buff.
-- Cast Gothmog early to build a larger token base for Marneus.
 - Use Battle Screech flashback to turn tokens into free draws.
-- Cast Intangible Virtue before combat to protect and empower tokens.
 - Cast Intangible Virtue, Kinbinding, or Knowledge Is Power before combat to maximize token buffs.
 - When casting Martial Coup, set X ≥ 5 to maximize token creation and board control.
 - Use Soldier Military Program's token draw before casting large spells.
 - Cast Martial Coup with a high X value to maximize token creation and damage.
 - Play Valor in Akros before any attack to boost all creatures.
-- Cast Intangible Virtue before creating tokens to maximize combat buffs.
 - Use Citizen's Crowbar only when you can immediately sacrifice the token for a draw.
-- Sacrifice tokens with Hardened Tactician only when you need cards, keep enough tokens for pressure
 - Play Marneus Calgar by turn 3 to maximize token‑draw synergy.
-- Cast Intangible Virtue before combat to buff tokens.
 - Use Baron Bertram Graywater as a primary token source and sacrifice outlet.
 - Play Arcane Signet early; it provides safe mana acceleration.
 - Use Kinbinding's token creation; it fuels further draws and buffs.
-- Use Intangible Virtue, Kinbinding, and Knowledge Is Power only after you have tokens on the board.
 - Play Intangible Virtue, Kinbinding, Knowledge Is Power before combat to buff tokens.
 - Use token generators (Migratory Route, Within Range) before sacrificing to keep the draw engine active.
 - Use Burnished Hart to fetch lands and keep mana open for token spells.
 - Play token‑creating lands (Retreat to Emeria) before casting token generators.
 - Use Goldnight Commander to buff all tokens entering the battlefield.
-- Play Sol Ring or Arcane Signet before any token spells.
 - Play Detective of the Month before you need unblocked attackers.
 - Create tokens before casting Amphin Mutineer to fuel Marneus's draw ability.
 - Use token generators early to trigger Marneus Calgar's draw ability.
 - Sacrifice tokens with Hardened Tactician only after you have other tokens on board.
 - Cast Elder Arthur Maxson only when you control creature tokens to benefit from training.
 - Sacrifice tokens to Hardened Tactician immediately for card draw.
-- Cast Valor in Akros only when a creature will enter the battlefield.
 - Play Marneus Calgar before any token‑creating spell to trigger his draw ability.
 - Cast Hop to It before any token‑draw engine to maximize Marneus Calgar’s draw trigger.
 - Activate Sol Ring as soon as you have enough mana to speed up early token generation.
 - Ramp early with Path of Ancestry; it provides mana for token generators.
 - Cast Kinbinding before combat; it buffs your army and increases damage.
 - Use Circle of Power for card draw and a Wizard token before token creation.
-- Create tokens early so Marneus Calgar's draw trigger can be used.
-- Use Hardened Tactician whenever a token is on the battlefield for free draws.
 - Buff your tokens with Intangible Virtue, Kinbinding, Knowledge Is Power before combat.
 - Play Marneus Calgar as early as possible to trigger token‑draw engine.
-- Sacrifice tokens with Hardened Tactician before combat to generate card draw.
 - Buff tokens with For the Emperor! before combat, not after.
 - Cast buffing enchantments (Intangible Virtue, Kinbinding) before combat to maximize token power.
 - Marneus Calgar draws a card whenever tokens enter; prioritize token generation.
 - Use Circle of Power early in the turn, then attack with the created token before it leaves.
-- Use Talisman of Hierarchy's mana ability early to avoid ramp gaps.
 - Select token‑creation mode on Doomsday Confluence to keep the engine fed.
 - Play Sol Ring early; it provides fast mana for token engines.
 - Sacrifice Clue tokens from Tolls of War for card draw.
 - Use For the Emperor! before combat to boost damage.
-- Ramp early: prioritize Sol Ring or Arcane Signet before token generators.
-- Cast Sol Ring as early as possible to boost mana for token engines.
 - Use Hardened Tactician only after you have a token you intend to sacrifice.
 - Cast Marneus Calgar before turn 4 to start the token‑draw engine early.
 - Create tokens first, then sacrifice them for Hardened Tactician to draw cards.
 - Sacrifice tokens only when you have a safe draw or life gain option.
-- Play Kinbinding each turn before attacking to maximize its +X/+X effect.
 - Use Valor in Akros early to trigger its +1/+1 buff on token entries.
 - Sacrifice Commander's Sphere for draw when you have excess mana.
-- Cast Valor in Akros before combat to buff your army.
 - Cast Goldnight Commander before token creation to give +1/+1 buffs
-- Sacrifice tokens with Hardened Tactician to turn them into card draw
-- Play Marneus Calgar early; his double‑strike and token draw are the engine core.
-- Cast Kinbinding before combat; its +X/+X scales with tokens entering that turn.
 - Use Marneus Calgar's Chapter Master ability early; it fuels the draw engine.
 - Play Path of Ancestry early to scry when casting Marneus Calgar.
-- Sacrifice tokens before combat to trigger draw engines like Hardened Tactician.
-- cast Marneus Calgar early to unlock token draw engine
 - use Hardened Tactician to sacrifice tokens for card draw
 - cast Kinbinding after generating a sizable number of tokens
-- Play Marneus Calgar early to trigger his token‑draw ability as soon as possible.
 - Cast Knowledge Is Power before combat to maximize the +X/+X buff on your tokens.
-- Hardened Tactician only draws from sacrificed tokens; keep enough tokens on board.
 - Cast token‑creation spells before Marneus attacks to maximize draw triggers.
-- Play basic lands instead of temporary lands like Obscura Storefront.
 - Use Infernal Grasp to remove early threats and protect life.
 - Prioritize early mana acceleration (Sol Ring, Arcane Signet) to reach turn 4 for Marneus.
+- Buff tokens with Intangible Virtue only after tokens exist.
+- Cast Intangible Virtue, Kinbinding, Knowledge Is Power before combat; they protect and empower your tokens.
+- Use Hardened Tactician only when a card draw is essential; preserve tokens for Marneus.
+- Play Intangible Virtue before combat to give tokens vigilance and +1/+1.
+- Use Goldnight Commander early; his entry buff works on all your creatures.
+- Play Talisman of Progress early; it provides colorless mana for token spells.
+- Cast Marneus Calgar as soon as you have {2}{W}{U}{B} to start the draw engine.
+- Use token generators before high‑cost artifacts like Dauntless Scrapbot.
+- Use Elder Arthur Maxson's training ability pre‑combat to increase token damage.
+- Reserve Contaminated Landscape for later use; avoid early sacrifice.
+- Cast Kinbinding before combat to get the +X/+X buff and token.
+- Use token‑sacrificing outlets before killing opponent creatures.
+- Sacrifice tokens to Hardened Tactician to maintain card advantage.
+- Marneus Calgar's draw triggers on token entry; prioritize token generation before casting spells.
+- Use Hardened Tactician only when you have excess tokens; keep enough tokens for pressure.
+- Use Kinbinding before combat to give +X/+X to all your tokens.
+- Play Sol Ring early; it accelerates the token‑draw engine.
+- Cast Marneus Calgar by turn 4‑5 to unlock double‑strike draws.
+- Cast Marneus Calgar only after you can afford its token ability or have tokens to draw with.
+- Use Hardened Tactician only after you have surplus tokens to avoid emptying the board.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 10 as an opponent
+- Runs: 4 as the tested deck, 14 as an opponent
 - Fast model: 35053 wins in 80000 games (44%)
 - Forge engine: 21 wins in 80 games (26%)
-- AI pilot: 11 wins in 40 games (28%)
-- Most impactful cards (real games): For the Emperor! (+25 pts), Detective of the Month (+18 pts), Hardened Tactician (+16 pts), Kinbinding (+17 pts), Perplexing Test (+15 pts)
-- Worst cards (real games): Pull from Tomorrow (-22 pts), Infernal Grasp (-16 pts), Valor in Akros (-19 pts), Mischievous Mystic (-19 pts), Citizen's Crowbar (-16 pts)
+- AI pilot: 15 wins in 60 games (25%)
+- Most impactful cards (real games): For the Emperor! (+25 pts), Detective of the Month (+21 pts), Perplexing Test (+16 pts), Pointed Discussion (+15 pts), Knowledge Is Power (+14 pts)
+- Worst cards (real games): Mischievous Mystic (-20 pts), Welcoming Vampire (-20 pts), Pull from Tomorrow (-22 pts), Citizen's Crowbar (-14 pts), Infernal Grasp (-12 pts)
 - Most impactful cards (fast model): Marneus Calgar (+26 pts), For the Emperor! (+24 pts), Goldnight Commander (+20 pts), Commander's Insignia (+20 pts), Valor in Akros (+20 pts)
 - Worst cards (fast model): Martial Coup (-23 pts), Burnished Hart (-11 pts), Negate (-9 pts), Hot Dog Cart (-8 pts), Worn Powerstone (-9 pts)
 
-_Updated 2026-12-02 02:09._
+_Updated 2026-12-02 12:52._

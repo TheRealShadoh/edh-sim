@@ -5,17 +5,19 @@ rewrites Plan and Track record after each run.
 
 ## Strategy
 
-DEREVI, EMPYRIAL TACTICIAN: BRACKET 4 ASYMMETRIC PRISON / COMBO
+DEREVI, EMPYRIAL TACTICIAN: BRACKET 4 COMBO WITH ASYMMETRIC PRISON SUPPORT
 
 OBJECTIVE AND OPENING HANDS
 
-Play Bant asymmetric prison/combo, not passive control. Develop superior resources, restrict opponents selectively, protect the advantage, then win promptly with Walking Ballista, Finale of Devastation or combat. A protected lethal line outranks additional locks. Use multiplayer London mulligans including the first free mulligan. Prefer 2-4 lands, turn-one green, access to blue and white by turns two or three, early acceleration and a useful engine, tutor or interaction. Reject hands with poor colors, no development or symmetrical locks without parity breakers.
+Play Bant combo first, prison second. The plan every game is to assemble a mana engine (Devoted Druid + Swift Reconfiguration, or Freed from the Real on Bloom Tender, Faeburrow Elder or Sanctum Weaver) and convert it with Walking Ballista or Finale of Devastation as early as it can be done. Every tutor, draw spell and spare mana goes to the combo and its finisher before it goes to a lock. Lock pieces are support: they buy the turns the combo needs and protect it, and they never take priority over assembling or executing the win. Use multiplayer London mulligans including the first free mulligan. Prefer 2-4 lands, turn-one green, access to blue and white by turns two or three, early acceleration and a useful engine, tutor or interaction. Favor hands with a combo piece or a tutor. Reject hands with poor colors, no development or symmetrical locks without parity breakers.
 
 EARLY DEVELOPMENT AND DEREVI
 
 Prioritize Birds of Paradise, Noble Hierarch, Delighted Halfling, Wild Growth, Utopia Sprawl, Sol Ring and appropriate rocks. Fetch basics for Back to Basics, but use shocklands when needed for colors. Use Ponder and Preordain to find missing resources. Deploy Esper Sentinel, Mystic Remora, Rhystic Study, Sylvan Library, Faerie Mastermind and Queen of Dale for advantage. Cast Derevi for GWU when safe; use the command-zone ability for 1GWU at instant speed when advantageous. It is not a spell, bypasses commander tax and spell-count restrictions, and cannot be countered by ordinary spell counters. Derevi triggers on entry and whenever any creature you control deals combat damage to a player. Each connecting creature generates a separate trigger. Attack safely and distribute attackers to maximize connections. Do not throw away valuable mana creatures. Untap your own high-output sources or tap relevant opposing resources. Activate mana abilities between individual trigger resolutions when repeatedly targeting a source. Spend mana before the current step or phase ends; combat damage mana does not carry into the postcombat main phase without a specific effect. Equip Wizard's Staff to Derevi to double its triggers. Three connecting creatures produce six triggers. Equip before Ouphe if practical; its static modification continues while equipped.
 
 CHOOSE LOCKS BY MATCHUP
+
+Locks come after the combo. Cast one when it does not delay the combo by a turn: with mana left over after advancing the combo, when no combo piece or tutor can be played, or when an opponent would otherwise win before you can. Never cast a lock that shuts off your own engine or finisher (Collector Ouphe with the Druid line or Ballista; Stasis, Static Orb, Winter Orb, Trinisphere or Root Maze while you still need mana to assemble).
 
 Ouphe: artifact engines. Aven Mindcensor: tutors and fetches. Lavinia: free spells and noncreature spells exceeding land count. Deafening Silence and Archon: spell chains. Back to Basics: nonbasic-heavy decks. Root Maze and Thalia: development denial. Orbs and Stasis: deploy only when you can maintain a meaningful advantage. Do not stack redundant locks at the expense of draw or lethal.
 
@@ -33,7 +35,7 @@ Collector Ouphe disables artifact activated abilities, including mana rocks, equ
 
 TUTOR TARGETING
 
-Enlightened Tutor finds artifacts or enchantments, including locks, Staff and combo Auras. Sterling Grove protects other enchantments and can tutor one to the top; Idyllic Tutor puts one into hand. Green Sun's Zenith finds green creatures, including Druid, Tender, Elder, Weaver, Ouphe and Muse. Muddle the Mixture transmutes for mana value two: Stasis, Druid, Tender, Winter Orb, Weaver or Finale (not Freed or Swift). Recruiter of the Guard finds creatures with toughness two or less, including Ballista and the eligible mana creatures. Ranger-Captain finds Ballista or eligible one-drops. Wargate finds a permanent with mana value X or less and puts it onto the battlefield. Spellseeker finds eligible instants and sorceries, including Enlightened Tutor, Silence, Zenith and Finale. Once control is sufficient, tutor for the missing win piece rather than another lock.
+Enlightened Tutor finds artifacts or enchantments, including locks, Staff and combo Auras. Sterling Grove protects other enchantments and can tutor one to the top; Idyllic Tutor puts one into hand. Green Sun's Zenith finds green creatures, including Druid, Tender, Elder, Weaver, Ouphe and Muse. Muddle the Mixture transmutes for mana value two: Stasis, Druid, Tender, Winter Orb, Weaver or Finale (not Freed or Swift). Recruiter of the Guard finds creatures with toughness two or less, including Ballista and the eligible mana creatures. Ranger-Captain finds Ballista or eligible one-drops. Wargate finds a permanent with mana value X or less and puts it onto the battlefield. Spellseeker finds eligible instants and sorceries, including Enlightened Tutor, Silence, Zenith and Finale. Every tutor takes a missing combo piece first, then the finisher for it (Walking Ballista into hand, or Finale of Devastation). A tutor takes a lock only when both the engine and a finisher are already in hand or on the battlefield, or when nothing else stops an opponent from winning first.
 
 DETERMINISTIC MANA ENGINES
 
@@ -51,16 +53,17 @@ Against creature-heavy decks, restrict mana, tap blockers, protect mana creature
 
 DECISION PRIORITY
 
-1. Execute an available protected winning line.
+1. Execute an available winning line; protect it if protection is on hand, but do not wait a turn cycle for protection unless an opponent is clearly holding the answer.
 2. Prevent an opponent's imminent victory.
-3. Protect a critical engine or winning position.
-4. Establish reliable mana and colored resources.
-5. Establish card advantage and tutor for missing pieces.
-6. Deploy a lock that creates meaningful asymmetric advantage.
-7. Generate Derevi triggers and assemble a deterministic finish.
-8. Add further locks only when they materially improve the position.
+3. Establish reliable mana and colored resources.
+4. Assemble the combo: play combo pieces, tutor for the missing piece, then for the finisher.
+5. Protect the engine and its pieces.
+6. Establish card advantage that digs for the combo.
+7. Deploy a lock that hurts opponents and does not slow or shut off your own combo.
+8. Generate Derevi triggers with safe attacks.
+9. Add further locks only when the combo cannot be advanced this turn.
 
-Core principle: Derevi is a combo-capable prison deck that uses asymmetric resource denial to create a protected opportunity to win. Do not confuse locking the table with winning the game.
+Core principle: Derevi is a combo deck that uses asymmetric resource denial to buy time and cover for the combo. Assemble and win first; lock only with what is left over. Do not confuse locking the table with winning the game.
 
 ## Theme
 
@@ -68,18 +71,17 @@ _None set._
 
 ## Plan
 
-Derevi‑led asymmetric prison that builds mana, locks opponents with orbs or stasis, and wins via Walking Ballista or Finale of Devastation.
-- Win cards: Walking Ballista, Finale of Devastation, Derevi, Empyrial Tactician, Grand Abolisher, Muddle the Mixture, Silence, Teferi, Time Raveler
-- Key pieces: Bloom Tender, Faeburrow Elder, Seedborn Muse, Winter Orb, Static Orb, Stasis, Wizard's Staff, Aven Mindcensor, Birds of Paradise, Collector Ouphe, Delighted Halfling, Devoted Druid, Esper Sentinel, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Trinisphere, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Root Maze, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Arcane Signet, The Queen of Dale, Archon of Emeria
+- Win cards: Collector Ouphe, Grand Abolisher, Walking Ballista, Static Orb, Trinisphere, Winter Orb, Root Maze, Stasis, Muddle the Mixture, Silence, Finale of Devastation, Teferi, Time Raveler
+- Key pieces: Derevi, Empyrial Tactician, Aven Mindcensor, Birds of Paradise, Bloom Tender, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Seedborn Muse, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Archon of Emeria, Ranger-Captain of Eos, The Queen of Dale, Flare of Denial
 
-_Read from the strategy by the linked AI on 2026-12-02._
+_Read from the strategy by matching your wording against the cards on 2026-12-02._
 
 ## Lessons learned
 
-- [keep] Order of priority: carry out a protected win; stop an opponent about to win; protect your engine; build mana and colours; card advantage and tutors; then a lock that hurts opponents more than you. Locks are tools, not the win.
+- [keep] Order of priority: carry out a win; stop an opponent about to win; build mana and colours; assemble the combo (pieces, then tutors for the missing piece, then the finisher); protect the engine; card advantage; only then a lock that hurts opponents more than you and does not slow your own combo. The combo comes before the stax.
 - [keep] Turns 1-3 are for mana and colour fixing. Cast a lock piece that early only if it stops an opponent getting far ahead.
-- [keep] Do not add more lock pieces once opponents are restricted: find and assemble the win instead.
+- [keep] With a combo piece or a tutor playable, play that before any lock piece. Locks get the mana that is left over.
 - [keep] Derevi's command-zone ability ({1}{G}{W}{U}) puts it onto the battlefield without casting it: it ignores commander tax, counterspells, Trinisphere and one-spell-a-turn limits. Cast it for {G}{W}{U} when that is cheaper and safe.
 - [keep] Derevi triggers when it enters and when a creature you control deals combat damage to a player, which is after damage. Use them to untap your own best mana source or tap an opponent's land or blocker. Never untap an opponent's permanent.
 - [keep] Do not throw mana creatures into bad attacks just to try for a Derevi trigger.
@@ -100,9 +102,7 @@ _Read from the strategy by the linked AI on 2026-12-02._
 
 ## Track record
 
-- Runs: 5 as the tested deck, 0 as an opponent
-- AI pilot: 2 wins in 25 games (8%)
-- Most impactful cards (real games): Bloom Tender (+18 pts)
-- Worst cards (real games): Fierce Guardianship (-2 pts)
+- Runs: 2 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 10 games (10%)
 
-_Updated 2026-12-02 02:54._
+_Updated 2026-12-02 19:37._
