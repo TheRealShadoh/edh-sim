@@ -724,12 +724,15 @@ def _decide(d: dict) -> str:
         found, _ = cards.lookup(list(me["hand"]), allow_network=False)
         known = [found[n] for n in me["hand"] if found.get(n)]
         nl = sum(1 for c in known if "Land" in c["type_line"].split("//")[0])
-        if len(known) == size and size >= 6 and (nl < 2 or nl >= size - 1):
+        if len(known) == size and size >= 6 and int(d.get("cards_to_return", 0) or 0) < 2 and (nl < 2 or nl >= size - 1):
             # a hand that cannot function is not a judgement call: one land (or none), or nothing but lands
             log.append({"type": "mulligan", "turn": 0, "hand": me["hand"], "pick": "mull", "why": f"{nl} land{'s' if nl != 1 else ''} in {size} cards: unkeepable",
                         "engine": ai, "by": "rule"})
             return "mull"
         user += f"\nThis hand has {nl} land{'s' if nl != 1 else ''}. Keep only with at least 2 lands and something to do with them."
+        if int(d.get("cards_to_return", 0) or 0) >= 3:
+            log.append({"type": "mulligan", "turn": 0, "hand": me["hand"], "pick": "keep", "why": "no further mulligans", "engine": ai, "by": "rule"})
+            return "keep"
         ans = _ask(s, user, learn=(policy.signature("mulligan", {"me": {"hand": me["hand"]}}, [d.get("cards_to_return", 0)]), *_choice_codec(("keep", "mulligan"))))
         choice = str((ans or {}).get("choice", "")).lower()
         out = "keep" if choice.startswith("keep") else "mull" if choice.startswith("mull") else ai
