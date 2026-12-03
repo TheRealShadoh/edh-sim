@@ -490,5 +490,65 @@
   "why": "failed the rules check: Tokens cannot be kept in hand; strategy prioritizes ramp and a generator.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize getting Edgar Markov onto the battlefield as soon as possible to enable your core engine.",
+  "why": "failed the rules check: Conflicts with strategy priority of ramp first.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Susurian Voidborn triggers on death; target opponents to gain life and pressure them simultaneously.",
+  "why": "failed the rules check: Targets only one opponent, not multiple opponents simultaneously.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Edgar Markov by turn 4 to maximize token generation from the start.",
+  "why": "failed the rules check: Prescriptive timing unsupported by strategy or card mechanics.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Ruthless Lawbringer to remove key threats or draw cards, not just for board wipes.",
+  "why": "failed the rules check: Ruthless Lawbringer destroys permanents, it cannot draw cards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking with your swarm to pressure opponents and generate blood tokens for card advantage.",
+  "why": "failed the rules check: Edgar Markov creates Vampire tokens, not Blood tokens.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always attack with your swarm if you have a chance to win, even against combo decks.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing combo pieces like Zetalpa over casting new threats when under attack.",
+  "why": "failed the rules check: Names Zetalpa, which is not defined in the provided rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not block lethal damage if you cannot survive the counter-attack phase.",
+  "why": "failed the rules check: References a non-existent 'counter-attack phase' in Magic: The Gathering.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice tokens with Baron Bertram Graywater only if you can cast a Vampire spell immediately to maximize Edgar's trigger.",
+  "why": "failed the rules check: Mechanically false; sacrificing tokens does not trigger Edgar Markov.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Crib Swap on key threats like Lathiel, the Bounteous Dawn to disrupt their engine rather than just removing them.",
+  "why": "failed the rules check: Crib Swap exiles creatures; it is removal, not disruption.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

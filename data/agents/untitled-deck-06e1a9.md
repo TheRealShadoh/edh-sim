@@ -126,16 +126,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Marneus Calgar by turn 4‑5 to unlock double‑strike draws.
 - Cast Marneus Calgar only after you can afford its token ability or have tokens to draw with.
 - Use Hardened Tactician only after you have surplus tokens to avoid emptying the board.
+- Deploy Marneus Calgar by turn 4 to utilize his card draw engine effectively.
+- Do not use Doomsday Confluence's sacrifice mode if you control more nonartifact creatures than your opponents.
+- Prioritize casting Marneus Calgar by turn 4 over early attacks to enable the core draw engine.
+- Use Emrakul's Messenger early to generate colorless mana and tokens for sacrifice outlets like Hardened Tactician.
+- Cast Bident of Thassa as soon as possible to force attacks and draw cards.
+- Prioritize ramping to Marneus Calgar over casting low-impact creatures like Mischievous Mystic.
+- Use Sol Ring early to ensure you can cast your commander by turn 4.
+- Prioritize ramp and land drops over late-game threats like Doomsday Confluence early on.
+- Kinbinding creates a token at the beginning of combat, buffing it for that turn's attack.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 14 as an opponent
+- Runs: 4 as the tested deck, 11 as an opponent
 - Fast model: 35053 wins in 80000 games (44%)
 - Forge engine: 21 wins in 80 games (26%)
-- AI pilot: 15 wins in 60 games (25%)
-- Most impactful cards (real games): For the Emperor! (+25 pts), Detective of the Month (+21 pts), Perplexing Test (+16 pts), Pointed Discussion (+15 pts), Knowledge Is Power (+14 pts)
-- Worst cards (real games): Mischievous Mystic (-20 pts), Welcoming Vampire (-20 pts), Pull from Tomorrow (-22 pts), Citizen's Crowbar (-14 pts), Infernal Grasp (-12 pts)
+- AI pilot: 14 wins in 45 games (31%)
+- Most impactful cards (real games): For the Emperor! (+26 pts), Emrakul's Messenger (+15 pts), Migratory Route (+16 pts), Mortify (+14 pts), Perplexing Test (+14 pts)
+- Worst cards (real games): Valor in Akros (-19 pts), Pull from Tomorrow (-18 pts), Welcoming Vampire (-16 pts), Mischievous Mystic (-15 pts), Tolls of War (-14 pts)
 - Most impactful cards (fast model): Marneus Calgar (+26 pts), For the Emperor! (+24 pts), Goldnight Commander (+20 pts), Commander's Insignia (+20 pts), Valor in Akros (+20 pts)
 - Worst cards (fast model): Martial Coup (-23 pts), Burnished Hart (-11 pts), Negate (-9 pts), Hot Dog Cart (-8 pts), Worn Powerstone (-9 pts)
 
-_Updated 2026-12-02 12:52._
+_Updated 2026-12-03 01:03._

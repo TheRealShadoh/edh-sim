@@ -484,5 +484,215 @@
   "why": "failed the rules check: Lesson misstates card effect; does not double tokens.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always prioritize Gleaming Splendor and Smothering Tithe for infinite mana when possible.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Remove Collector Ouphe immediately to protect your token engine.",
+  "why": "failed the rules check: Collector Ouphe buffs tokens; 'immediately' is unconditional.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not attack into blockers if you can set up an infinite combo instead.",
+  "why": "failed the rules check: Attacking depends on board state, not a fixed rule.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Horn of Gondor to double token counts before casting Knowledge Is Power for larger X values.",
+  "why": "failed the rules check: Knowledge Is Power scales from cards drawn, not tokens.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Avoid targeting your own mana rocks with removal spells like Celebrate the Mountain-king.",
+  "why": "failed the rules check: Celebrate only targets opponent permanents, not your own.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking living opponents with lethal potential over already defeated ones.",
+  "why": "failed the rules check: Unconditional general advice not tied to specific mechanics or strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Orcrist to Bard, King of Dale to generate Treasures and boost power simultaneously.",
+  "why": "failed the rules check: Orcrist generates Treasures on combat damage, not equipping. Misstates card mechanics.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking with all creatures to leverage Bilbo's draw engine and maintain card advantage over opponents.",
+  "why": "failed the rules check: Contradicts strategy to keep board safe and protect engine by encouraging overextension.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize mana rocks over early token generators to ensure survival.",
+  "why": "failed the rules check: Contradicts strategy sequence and is an unconditional priority claim.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Defenders of Humanity is too slow for turn 6 in a fast meta.",
+  "why": "failed the rules check: Unverified meta judgment not supported by provided rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rosie Cotton provides little value if you cannot play lands.",
+  "why": "failed the rules check: Rules text missing; cannot verify card functionality or lesson.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast K\u00edli the Resourceful by turn 2 to enable zero-cost equips and draw immediately.",
+  "why": "failed the rules check: Fails rules; needs Storied condition and triggers only on other entries.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always attack opponents to apply pressure; never attack yourself or pass unnecessarily.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Boromir's sacrifice ability only when facing immediate lethal threats to save your board.",
+  "why": "failed the rules check: The word \"only\" creates a rigid rule that ignores valid non-lethal board-saving scenarios.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize blocking aggressive attackers early to maintain life total and engine integrity.",
+  "why": "failed the rules check: Strategy prioritizes removal and engine development, not blocking as the primary defense.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never use protection spells on your commander if it prevents you from casting your primary win condition.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tutoring for the commander is superior to tutoring for Bard the Bowman because it enables the core engine faster.",
+  "why": "failed the rules check: Contradicts strategy prioritizing Bard by turn two.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Faramir, Prince of Ithilien over attacking with weak creatures to generate card advantage.",
+  "why": "failed the rules check: Prioritization depends on board state; misaligned with fast engine.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Bard, King of Dale by turn 4 to maximize draw engine efficiency.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Idol of Oblivion's sacrifice ability to draw cards when you have tokens.",
+  "why": "failed the rules check: Idol's sacrifice creates tokens, not draws cards.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize playing lands and mana rocks over instant-speed removal like Bilbo's Gambit.",
+  "why": "failed the rules check: Contradicts strategy to use removal to keep board safe.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize playing lands and mana rocks over creatures until turn 3.",
+  "why": "failed the rules check: Contradicts strategy to play Bard by turn 2.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Boromir's sacrifice ability defensively rather than attacking with Elrond.",
+  "why": "failed the rules check: Board-dependent tactic stated as an unconditional rule.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp over early enchantments to ensure Bard arrives by turn 3-4.",
+  "why": "failed the rules check: Contradicts strategy's explicit turn 2 Bard priority.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Treasure tokens to cast spells like War of the Last Alliance rather than attacking with low-power creatures.",
+  "why": "failed the rules check: Sagas cannot be cast with mana or Treasure tokens.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip K\u00edli the Resourceful to Bard immediately upon casting it to maximize its zero-cost equip benefit.",
+  "why": "failed the rules check: K\u00edli lacks haste; cannot equip on entry turn. Timing claim invalid.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Casting Bident of Thassa before your commander is on the battlefield wastes its card draw trigger.",
+  "why": "failed the rules check: Bident draws on combat damage, not commander presence.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Derevi over protecting tapped mana sources like Esgaroth Garrison.",
+  "why": "failed the rules check: References unlisted card; situational priority not supported by text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Knowledge Is Power only when you can survive the current turn's damage.",
+  "why": "failed the rules check: Uses absolute 'only' for board-dependent play; misstates enchantment casting.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Bard, King of Dale by turn 4 to enable your core engine.",
+  "why": "failed the rules check: Contradicts strategy which specifies turn 2, not turn 4.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Stone by Sunlight to remove threats that can kill your commander or key pieces.",
+  "why": "failed the rules check: Ignores strict power 4+ restriction; cannot remove all threats.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack opponents who are close to losing, not those with massive boards.",
+  "why": "failed the rules check: Absolute combat rule ignores board state dependency.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never ignore a lethal attack opportunity against a low-life opponent just because your commander is threatened.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Bard, King of Dale is the engine; protect him with removal spells or hexproof effects before he dies.",
+  "why": "failed the rules check: Removal spells destroy creatures; they do not protect them.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Check for Bident of Thassa triggers before attacking; its damage can kill you even if you deal lethal.",
+  "why": "failed the rules check: Bident has an activated ability, not triggers to check before attacking.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

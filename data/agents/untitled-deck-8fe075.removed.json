@@ -634,5 +634,17 @@
   "why": "failed the rules check: Card is not five-color and contradicts early drop strategy.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Tom Bombadil as soon as four lore counters are present to secure hexproof and indestructible.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Satsuki's ability must be activated every turn to ensure Saga chapters trigger reliably for counters.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

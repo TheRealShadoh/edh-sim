@@ -134,16 +134,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Dread Summons only when you have enough mana; otherwise cast Inside Information.
 - Play Lazotep Chancellor early; amass gives a permanent zombie boost.
 - Use Warren Soultrader + Gravecrawler to generate infinite Treasure for mana and life.
+- Prioritize casting Gravecrawler and activating Warren Soultrader over attacking once both are on the battlefield.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 11 as an opponent
+- Runs: 4 as the tested deck, 9 as an opponent
 - Fast model: 32734 wins in 100000 games (33%)
 - Forge engine: 36 wins in 120 games (30%)
-- AI pilot: 10 wins in 35 games (29%)
-- Most impactful cards (real games): On Wings of Gold (+33 pts), Return (+32 pts), Grave Titan (+27 pts), Death Baron (+27 pts), The Scarab God (+24 pts)
-- Worst cards (real games): Undead Augur (-19 pts), Swift End (-15 pts), Burnished Hart (-14 pts), Rot Hulk (-17 pts), My Precious (-10 pts)
+- AI pilot: 9 wins in 25 games (36%)
+- Most impactful cards (real games): On Wings of Gold (+33 pts), Return (+30 pts), Grave Titan (+22 pts), Talisman of Dominance (+19 pts), Death Baron (+17 pts)
+- Worst cards (real games): Swift End (-18 pts), Undead Augur (-18 pts), My Precious (-16 pts), Talisman of Hierarchy (-15 pts), Cryptbreaker (-12 pts)
 - Most impactful cards (fast model): The Scarab God (+20 pts), Grave Titan (+16 pts), Temmet, Naktamun's Will (+16 pts), Sen Triplets (+19 pts), Lord of the Void (+20 pts)
 - Worst cards (fast model): Liliana, Death's Majesty (-19 pts), Dusk // Dawn (-18 pts), Burnished Hart (-10 pts), Commander's Sphere (-7 pts), Gravecrawler (-6 pts)
 
-_Updated 2026-12-02 13:30._
+_Updated 2026-12-03 01:50._

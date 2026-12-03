@@ -502,5 +502,311 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "The Immortal Sun prevents commander triggers, so prioritize its removal over attacking.",
+  "why": "failed the rules check: Immortal Sun doesn't prevent commander triggers; strategy prioritizes attacking.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Damn on The Immortal Sun immediately upon seeing it to save your engine.",
+  "why": "failed the rules check: Damn targets creatures, but Immortal Sun is an artifact.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never target Drana with Clavile\u00f1o if you need her counter engine active.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief to creatures that will die soon to maximize counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack into a board with more power than your creature's toughness if you are at low life.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing infinite mana sources like Basalt Monolith over growing your commander.",
+  "why": "failed the rules check: Conflicts with tempo strategy; absolute rule ignores board state.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Utter End immediately when an opponent has a lethal combo setup, not later.",
+  "why": "failed the rules check: Absolute timing rule ignores stack priority and game context.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief to your largest vampire to maximize counter gain.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Clavile\u00f1o as early as possible to enable the demon conversion engine.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize token generation over removal to maintain board presence and pressure.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize keeping Cordial Vampire alive to sustain the +1/+1 counter engine for larger threats.",
+  "why": "failed the rules check: Cordial Vampire triggers on death; sacrificing it fuels your engine.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Carmen, Cruel Skymarcher's removal ability on key blockers before attacking to ensure lethal damage.",
+  "why": "failed the rules check: Carmen's ability reanimates permanents, it does not remove blockers.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with lifelink creatures first to maximize life gain from Glass-Cast Heart and Carmen.",
+  "why": "failed the rules check: Neither card generates life based on attacking or lifelink order.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Pact of the Serpent wins the game instantly; always cast it if you have the mana and a target at 1 life.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not attack with your entire board if you can win with Pact of the Serpent on the next turn.",
+  "why": "failed the rules check: Depends on opponent board state; not a reliable win condition.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize keeping mana open for Pact of the Serpent over casting Redemption Choir or ramping unnecessarily.",
+  "why": "failed the rules check: Contradicts strategy to prioritize mana rocks and ramp over specific spells.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack the opponent who is already ahead in board state if another opponent is at lethal.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Clavile\u00f1o's trigger on creatures that will survive combat to maximize token generation and card draw.",
+  "why": "failed the rules check: Clavile\u00f1o's token/draw effect triggers on death, not survival.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice Martyr of Dusk only when you need the counter or can afford the lifelink loss.",
+  "why": "failed the rules check: Martyr creates a token, not counters as claimed.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Clavile\u00f1o as soon as you have a vampire target to maximize its card draw engine.",
+  "why": "failed the rules check: Clavile\u00f1o has a triggered ability, not an activatable one.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use New Blood to steal key threats rather than sacrificing your own creatures for temporary protection.",
+  "why": "failed the rules check: Contradicts strategy; misstates tapping as sacrificing.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always attack the player with the most immediate lethal threat, not just the one with the lowest life total.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never pass a turn with a winning board state; Clavile\u00f1o's power grows rapidly and should be used to close out games.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Austere Command must be carefully targeted to avoid removing your own aristocrats like Viscera Seer and Martyr of Dusk.",
+  "why": "failed the rules check: Austere Command does not target; it destroys based on mana value.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never attack with tapped creatures; ensure Clavile\u00f1o is untapped before declaring attackers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Urza, Chief Artificer over Cyberdrive Awakener to stop infinite mana generation.",
+  "why": "failed the rules check: Names cards without provided rules; conflicts with vampire strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Damn for key combo pieces like Urza, not just large threats, to preserve Utter End.",
+  "why": "failed the rules check: Names unverified card; generic advice not tied to strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize token generators and +1/+1 sources over ramp artifacts in the early game.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Clavile\u00f1o as soon as you have a vampire to attack with, not later.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Indulgent Aristocrat early to grow your board, not just for sacrifice outlets.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Exquisite Blood wins instantly if you deal damage to an opponent at 1 life; prioritize casting it over attacking.",
+  "why": "failed the rules check: Card text grants life, not an instant win condition.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Clavile\u00f1o's ability creates tokens upon death; targeting yourself or your own vampires accelerates the token count for Drana.",
+  "why": "failed the rules check: Clavile\u00f1o targets attacking Vampires, not yourself; Drana makes counters.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always check if an opponent is at lethal range before spending mana on ramp or draw.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize lethal damage over card draw when the board state allows an immediate win.",
+  "why": "failed the rules check: Generic principle; may conflict with draw-focused strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Glass-Cast Heart only if you cannot kill the opponent with your current attackers.",
+  "why": "failed the rules check: Contradicts proactive token generation and board-building strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Avoid sacrificing Clavile\u00f1o for mana as it halts your primary engine.",
+  "why": "failed the rules check: Clavile\u00f1o has no mana ability; sacrificing it does not produce mana.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking with Martyr of Dusk to generate tokens and counter growth early.",
+  "why": "failed the rules check: Martyr of Dusk triggers on death, not attack, and generates no counters.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not sacrifice Drana for mana when she is a key win condition component.",
+  "why": "failed the rules check: Drana lacks a mana ability; sacrificing her for mana is impossible.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always block with your largest creature when your life total is below 15 to prevent immediate loss.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Swords to Plowshares is essential removal for this deck's survival against aggressive commanders like Derevi.",
+  "why": "failed the rules check: Overgeneralized removal advice; gives life to opponents in an aggressive strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never activate Bloodtracker's life-pay ability if it leaves you below lethal damage from an opponent with a large board.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize killing Marneus's Intangible Virtue or key attackers over spreading damage to other players.",
+  "why": "failed the rules check: Card not in provided rules text; cannot verify effect.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice tapped creatures like Yahenni before they die to avoid losing their abilities.",
+  "why": "failed the rules check: Mechanically incorrect; sacrificing removes permanents and abilities permanently.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack with all available vampires to trigger death triggers and grow your swarm efficiently.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting token generators or low-cost vampires before equipping Blade of the Bloodchief to maximize counter gains.",
+  "why": "failed the rules check: Blade triggers on any death; delaying equipment delays benefits, not maximizes them.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Patron of the Vein to remove the opponent's largest threat to gain maximum counters on your board.",
+  "why": "failed the rules check: Patron gives one counter per death regardless of threat size; no scaling exists.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before attacking to ensure maximum counter gain on death triggers.",
+  "why": "failed the rules check: Blade triggers on death, not combat; timing doesn't affect counter gain.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Promise of Aclazotz early to generate tokens that fuel Cordial Vampire and Aristocrat synergies.",
+  "why": "failed the rules check: Promise populates existing tokens, not generates them; conflicts with rock strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack with all available vampires when opponents are at low life to close out the game quickly.",
+  "why": "failed the rules check: Unconditional advice risks creatures needed for aristocrat/counter engine value.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never sacrifice Mind Stone unless you have no other mana sources, adhering to the 'never trade them away' strategy.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before attacking to maximize +1/+1 counter growth via Clavile\u00f1o's demon transformation.",
+  "why": "failed the rules check: Clavile\u00f1o grants tokens on death, not counters via Blade.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

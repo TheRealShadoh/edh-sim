@@ -24,23 +24,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Play Bard, King of Dale early to activate the double‑draw engine.
-- Use The Arkenstone only when you control several tokens to gain its boost.
-- Use Knowledge Is Power before drawing extra cards to maximize its X value.
-- Play Sol Ring early; it provides essential mana for token and anthem spells.
-- Cast Gleaming Splendor early to create Treasures and boost mana.
-- Use Patient Instructor early for a token and card draw boost
-- Horn of Gondor creates Human Soldier tokens; use before Bard to maximize doubling.
-- Cast Knowledge Is Power before combat to boost token damage.
-- Cast Smothering Tithe after an anthem effect is active to maximize treasure output.
-- Use Bard's Company early; it fuels the draw engine and token production.
-- play Patient Instructor early to create a token and draw a card
-- use Path of Ancestry only for mana, not for extra scry
-- Cast Bard early to start the draw engine before opponents build threats.
-- Use Rangers of Ithilien's ETB effect for control, not as an attacker.
-- Cast Smothering Tithe early to fuel the Treasure draw engine.
-- Cast Kinbinding before combat to boost token power.
-- Play Horn of Gondor early to generate Human Soldier tokens for Bard's double token creation.
 - Use Sol Ring immediately for early ramp.
 - Play Castle Ardenvale early to generate a token and enable anthem effects.
 - Use Lake-town's activation on a token generator, not on Bard, to keep mana flexible.
@@ -135,16 +118,26 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Arcane Signet early to enable token creation and anthem activation.
 - Cast Intangible Virtue once you have a handful of tokens for vigilance and +1/+1.
 - Use Bard, King of Dale's double‑token ability to double any token‑making spell.
+- Prioritize casting Bard, King of Dale as early as possible to maximize engine duration.
+- Use Horn of Gondor early to trigger Belladonna Took for card advantage and board stabilization.
+- Equip Orcrist before declaring attackers to maximize power for both combat and Treasure generation.
+- Use Thrór's Map early to find lands, ensuring you can cast high-cost token generators like Defenders of Humanity on curve.
+- Prioritize casting Bard, King of Dale over ramp once you have two mana sources.
+- Defenders of Humanity creates tokens that double with Bard; cast it as soon as possible.
+- Cast Bard, King of Dale as early as possible to enable the draw engine.
+- Cast Belladonna Took only when you have multiple token sources ready to trigger its abilities effectively.
+- Bard the Bowman does not generate tokens; rely on Lake-town Toymaker and Mischievous Mystic for the engine.
+- Protect Bard, King of Dale with indestructible effects to ensure engine continuity.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 18 as an opponent
+- Runs: 4 as the tested deck, 13 as an opponent
 - Fast model: 9293 wins in 40000 games (23%)
 - Forge engine: 14 wins in 120 games (12%)
-- AI pilot: 14 wins in 84 games (17%)
-- Most impactful cards (real games): Burglar's Plot (+36 pts), Smothering Tithe (+15 pts), Battle Screech (+16 pts), Knowledge Pool (+17 pts), Confusticate and Bebother (+11 pts)
-- Worst cards (real games): Celebrate the Mountain-king (-11 pts), Saving Grasp (-11 pts), Pippin, Guard of the Citadel (-8 pts), Monument to Endurance (-9 pts), Knowledge Is Power (-10 pts)
+- AI pilot: 7 wins in 59 games (12%)
+- Most impactful cards (real games): Burglar's Plot (+37 pts), Horn of Gondor (+20 pts), Battle Screech (+20 pts), The Mountain-king's Return (+20 pts), Knowledge Pool (+20 pts)
+- Worst cards (real games): Bard the Bowman (-8 pts), Knowledge Is Power (-9 pts), Celebrate the Mountain-king (-7 pts), Saving Grasp (-8 pts), Enchanted River's Grasp (-7 pts)
 - Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
 - Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
 
-_Updated 2026-12-02 15:18._
+_Updated 2026-12-03 01:03._

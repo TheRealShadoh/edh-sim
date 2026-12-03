@@ -1,61 +1,5 @@
 [
  {
-  "lesson": "Use Derevi's trigger to untap opponents' lands before you need your own mana sources.",
-  "when": "2026-12-01 20:46"
- },
- {
-  "lesson": "Run the Bloom Tender + Freed from the Real loop only when you have a spell to spend the mana on.",
-  "when": "2026-12-01 20:46"
- },
- {
-  "lesson": "Tap Utopia Sprawl early; it provides extra mana without using a turn.",
-  "when": "2026-12-01 20:46"
- },
- {
-  "lesson": "Prioritize early Bloom Tender to enable mana loops and increase color options.",
-  "when": "2026-12-01 20:52"
- },
- {
-  "lesson": "Use Derevi's trigger to untap key mana sources before casting big spells.",
-  "when": "2026-12-01 20:52"
- },
- {
-  "lesson": "Cast Archon of Emeria early to lock opponents' spells and non\u2011basic lands.",
-  "when": "2026-12-01 20:52"
- },
- {
-  "lesson": "Wizard's Staff must be equipped to Derevi before combat to double its triggers.",
-  "when": "2026-12-01 21:05"
- },
- {
-  "lesson": "Use Nature's Will only after you have a reliable mana engine to avoid wasting the untap.",
-  "when": "2026-12-01 21:05"
- },
- {
-  "lesson": "Use Derevi's triggers to untap opponent's lands or creatures, not your own.",
-  "when": "2026-12-01 21:21"
- },
- {
-  "lesson": "Attack with Derevi only when you can generate opponent resource loss.",
-  "when": "2026-12-01 21:21"
- },
- {
-  "lesson": "Cast Derevi early; its triggers are the deck's core engine.",
-  "when": "2026-12-01 21:25"
- },
- {
-  "lesson": "Prioritize fetching evasion creatures (Birds of Paradise) with Green Sun's Zenith for combat triggers.",
-  "when": "2026-12-01 21:29"
- },
- {
-  "lesson": "Use Carpet of Flowers on yourself to gain mana, not on opponents.",
-  "when": "2026-12-01 21:29"
- },
- {
-  "lesson": "Use all available attackers each turn to maximize Derevi triggers.",
-  "when": "2026-12-01 21:49"
- },
- {
   "lesson": "Untap mana creatures before casting spells that require large mana amounts.",
   "when": "2026-12-01 21:49"
  },
@@ -798,5 +742,61 @@
  {
   "lesson": "Prioritize assembling the Bloom Tender/Freed from Real loop over casting locks or reactive spells.",
   "when": "2026-12-02 19:33"
+ },
+ {
+  "lesson": "Use Minamo to untap your own critical mana sources or Derevi, not to tap opponents' permanents during their turns.",
+  "when": "2026-12-02 20:07"
+ },
+ {
+  "lesson": "Use Recruiter of the Guard to find Walking Ballista, not Devoted Druid, without Swift Reconfiguration.",
+  "when": "2026-12-02 21:06"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap your own lands or tap opponents' permanents during the mana loop, not just for board control.",
+  "when": "2026-12-02 21:17"
+ },
+ {
+  "lesson": "Scryb Ranger is a key engine piece; use its ability to untap Derevi for repeated triggers rather than attacking with it.",
+  "when": "2026-12-02 21:25"
+ },
+ {
+  "lesson": "Prioritize assembling the Druid/Swift Reconfiguration loop over casting Derevi if you lack the combo pieces.",
+  "when": "2026-12-02 22:03"
+ },
+ {
+  "lesson": "Cast Walking Ballista immediately when infinite mana is available; do not delay to attack or cast locks.",
+  "when": "2026-12-02 22:08"
+ },
+ {
+  "lesson": "Prioritize finding Walking Ballista over casting Lavinia or Winter Orb while the combo engine is active.",
+  "when": "2026-12-02 22:08"
+ },
+ {
+  "lesson": "Prioritize untapping Sanctum Weaver over attacking with Derevi when mana is critical for the combo.",
+  "when": "2026-12-02 22:20"
+ },
+ {
+  "lesson": "Stop an opponent's imminent win before building your own mana engine or locks.",
+  "when": "2026-12-02 23:08"
+ },
+ {
+  "lesson": "Prioritize casting Walking Ballista with accumulated mana over playing additional lock pieces when the opponent is vulnerable.",
+  "when": "2026-12-02 23:41"
+ },
+ {
+  "lesson": "Prioritize finding Walking Ballista over Winter Orb when you are close to winning.",
+  "when": "2026-12-02 23:53"
+ },
+ {
+  "lesson": "Prioritize assembling the Druid/Swift or Tender/Freed engine before playing Wilderness Reclamation.",
+  "when": "2026-12-03 00:27"
+ },
+ {
+  "lesson": "Use Derevi's triggers to untap Sanctum Weaver during the loop activation to maximize mana output.",
+  "when": "2026-12-03 00:31"
+ },
+ {
+  "lesson": "Tutor for a finisher before generating infinite mana to ensure you can spend it.",
+  "when": "2026-12-03 01:27"
  }
 ]

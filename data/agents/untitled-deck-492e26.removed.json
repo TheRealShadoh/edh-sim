@@ -400,5 +400,71 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always block lethal attacks if you have the mana to cast removal or blockers, as life gain cannot save you from zero.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Thickest in the Thicket on creatures that will survive combat to maximize counter placement for Lathiel's end-step trigger.",
+  "why": "failed the rules check: Thickest's ETB is independent of Lathiel; survival irrelevant.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always equip Behemoth Sledge to Lathiel before attacking to maximize lifelink and trample.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Distribute counters via Lathiel's trigger immediately to build a lethal army rather than saving them.",
+  "why": "failed the rules check: Counters distribute on resolution; cannot save them, contradicting your stacking strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Anje over Ashnod's Altar to stop Edgar Markov's token engine.",
+  "why": "failed the rules check: Named cards lack provided rules text; irrelevant to your stated Lathiel strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Nykthos Paragon enables massive life gain but requires careful combat planning to avoid losing to unblocked damage.",
+  "why": "failed the rules check: Nykthos Paragon responds to life gain, it does not enable it.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Elesh Norn, Grand Cenobite immediately upon its entry to prevent mana lock.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 155 (char 154)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Together Forever on Prize Pig only if it enables a lethal attack or critical counter distribution.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 155 (char 154)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack the opponent closest to lethal rather than focusing solely on the most dangerous combo player.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 155 (char 154)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking players with lower life totals or fewer resources to close out games faster.",
+  "why": "failed the rules check: Unconditional heuristic dependent on board state.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Nykthos Paragon early to generate mana and trigger its life gain ability for card draw.",
+  "why": "failed the rules check: Card lacks mana generation or life-gain triggers per rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
  }
 ]

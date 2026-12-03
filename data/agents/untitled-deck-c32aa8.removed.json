@@ -352,5 +352,83 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let your life total drop below 10 when you have the pieces for the infinite mana loop.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Temmet's draw-discard loop to find Gravecrawler and Warren Soultrader as quickly as possible.",
+  "why": "failed the rules check: Temmet draws/discards; it cannot search library to find cards.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Gravecrawler as soon as you have Warren Soultrader and a Zombie to enable the infinite combo.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Crowded Crypt's mana ability to cast key combo pieces rather than sacrificing it for tokens if you need mana.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack with your full board if the opponent is at lethal range; do not hold back resources.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize finding Gravecrawler and Warren Soultrader over attacking when both are accessible in Lim-D\u00fbl's Vault.",
+  "why": "failed the rules check: Lim-D\u00fbl's Vault cycles the top five but cannot search for or target specific cards.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Cryptbreaker to draw into combo pieces, but ensure you have the mana to cast them immediately after.",
+  "why": "failed the rules check: Cryptbreaker draws cards or makes tokens; it does not search for combo pieces.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Temmet as early as possible to start the draw-discard loop and buffing zombies.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use amass effects like Dreadhorde Invasion and Gleaming Overseer to grow your army efficiently.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove key opponent threats like The Scarab God with Despark before they become unmanageable.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize keeping Temmet on the board over generating infinite mana loops unless you have lethal damage ready.",
+  "why": "failed the rules check: Board-dependent advice contradicts explicit loop priority strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The Scarab God's upkeep drain is a primary win condition; protect it and ensure you have enough Zombies to maximize X.",
+  "why": "failed the rules check: Contradicts stated strategy of finishing with a mass Zombie attack.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "On Wings of Gold enables flying for your entire army, making it essential for attacking through flyers like Jurati.",
+  "why": "failed the rules check: Card only grants flying to Zombies and tokens, not all creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

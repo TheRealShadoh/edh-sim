@@ -129,6 +129,7 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Satsuki, the Living Lore adds lore counters to all Sagas, accelerating the Bombadil drop significantly.
 - Satsuki's ability adds lore counters to Sagas, enabling Tom Bombadil's hexproof and indestructible abilities.
 - Tom Bombadil is immune to removal while four or more lore counters are among your Sagas.
+- Prioritize ramping with Tangled Florahedron over fetching lands if mana is tight for key spells.
 
 ## Track record
 

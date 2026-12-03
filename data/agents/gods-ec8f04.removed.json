@@ -424,5 +424,245 @@
   "why": "failed the rules check: Artifacts do not require land drops to be cast.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika requires {1}{G}{G}; ensure you have green mana sources before casting it.",
+  "why": "failed the rules check: Esika costs three green, not two green as stated.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rings of Brighthearth copies non-mana abilities; pair it with Basalt Monolith for infinite mana.",
+  "why": "failed the rules check: Rings excludes copying mana abilities, making infinite mana impossible.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Purphoros deals damage on entry; cast it when opponents have creatures to maximize value.",
+  "why": "failed the rules check: Purphoros triggers when another creature enters, not on its own entry.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always attack the opponent with the most aggressive strategy, not just the one closest to zero.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize establishing the mana engine over early removal to enable Esika and God combos.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 155 (char 154)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Damnation only when facing an immediate board wipe threat or to reset a losing position.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 155 (char 154)",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Esika, God of the Tree over additional mana rocks to enable legendary mana abilities.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Valki, God of Lies early to disrupt opponents while you are still ramping up.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Remove key combo pieces like Derevi, Empyrial Tactician with Assassin's Trophy before they can stabilize.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Rings of Brighthearth copies non-mana abilities; do not play it without a target like Basalt Monolith.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika requires legendary creatures to be effective; cast Alrund early to enable Esika's mana tap ability.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Gods over removal when you have the mana, as they provide the engine needed to win.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Basalt Monolith requires {3} to untap; always pay this cost before attacking or casting spells if you have the mana.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Search for Glory must find Rings of Brighthearth to enable the Basalt Monolith infinite mana loop.",
+  "why": "failed the rules check: Search for Glory merely tutors; the loop requires only Monolith and Rings.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika, God of the Tree is the primary win condition and must be cast as soon as mana allows.",
+  "why": "failed the rules check: Strategy defines Esika as a resource tool, not the primary win condition.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Mana Vault requires paying {4} during your upkeep; failing to do so causes damage and leaves it tapped.",
+  "why": "failed the rules check: Vault's upkeep payment is optional, not required.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Basalt Monolith is essential for the infinite mana combo with Rings of Brighthearth; prioritize finding it over Purphoros.",
+  "why": "failed the rules check: Monolith and Rings do not create an infinite mana combo.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika must be cast as soon as possible to activate the legendary mana engine.",
+  "why": "failed the rules check: Absolute timing ignores board state dependencies.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Maja requires landfall triggers to be effective; do not play her without ramping lands.",
+  "why": "failed the rules check: Card rules not provided; contradicts strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Damnation destroys your own token engine and should only be used if you have no other way to win.",
+  "why": "failed the rules check: Misstates scope and uses absolute rule ignoring board state.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize acquiring Rings of Brighthearly to enable the Basalt Monolith infinite mana combo.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Esika as soon as possible to unlock legendary creature mana abilities and vigilance.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Purphoros with The World Tree for a quick win rather than relying on token swarms.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always activate a mana source before casting Rings of Brighthearth to copy its untap effect.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika is the primary win condition; cast her as soon as you have green mana, not later.",
+  "why": "failed the rules check: Esika grants abilities, not a win condition; strategy prioritizes engine first.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Nylea's ability targets creatures you control, so using it on opponent tokens is illegal or useless.",
+  "why": "failed the rules check: Nylea targets any creature, not just yours; buffing opponents is legal.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Esika requires legendary creatures to function, so prioritize casting them before Esika itself.",
+  "why": "failed the rules check: Esika functions independently; it grants abilities to others, not requires them.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Mana Vault needs Rings of Brighthearth to be useful; do not cast it alone.",
+  "why": "failed the rules check: Mana Vault is powerful alone; claiming it needs Rings contradicts strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Birgi provides immediate mana and card advantage, making it a better early play than Gideon.",
+  "why": "failed the rules check: Compares to unlisted Gideon and makes a board-dependent comparison as unconditional.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Thraximundar cannot win alone without the infinite mana engine from Esika.",
+  "why": "failed the rules check: Absolute winning claim unsupported by rules or strategy; board-dependent.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika must be cast before turn 5 to prevent board collapse.",
+  "why": "failed the rules check: Unconditional timing rule depends on variable board states, not supported.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika must be cast as soon as possible to enable the legendary creature mana engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Rings of Brighthearth is mandatory to keep Grim Monolith or Basalt Monolith untapped for infinite mana.",
+  "why": "failed the rules check: Rings copies costs, not free untaps; not mandatory.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice Path to the World Tree only if you need the card draw; otherwise, use it for lands.",
+  "why": "failed the rules check: Card lacks a mana ability; cannot be tapped for lands.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika must be cast before other Gods to enable the legendary mana ability for your entire board.",
+  "why": "failed the rules check: Static abilities apply to permanents already on the battlefield regardless of casting order.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Svella, Ice Shaper is essential for early mana acceleration; do not skip her for The Prismatic Bridge.",
+  "why": "failed the rules check: Svella costs eight mana; claiming she is essential early acceleration is factually incorrect.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Esika, God of the Tree as soon as you have three green mana to activate its engine.",
+  "why": "failed the rules check: Misstates cost; Esika taps for one any-color mana, not three green.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Seedborn Muse for mana generation rather than attacking to maintain board presence and resource flow.",
+  "why": "failed the rules check: Card rules missing; actually untaps creatures, not mana generation.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Esika as soon as you have three mana, not after ramping further.",
+  "why": "failed the rules check: Contradicts strategy timing; rigid rule unsupported by board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth on Basalt Monolith to create infinite mana for big spells.",
+  "why": "failed the rules check: Rings copies non-mana abilities; Monolith tap is a mana ability.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

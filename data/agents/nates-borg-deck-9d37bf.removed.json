@@ -442,5 +442,251 @@
   "why": "failed the rules check: Nonsensical priority in a winning state; irrelevant advice.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "The Borg Queen's anthem applies to creatures you control, so protect her to maintain board power.",
+  "why": "failed the rules check: Rules text specifies artifact creatures, not all creatures you control.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Urza, Prince of Kroog copies artifacts; prioritize copying key engines like Forsaken Monument.",
+  "why": "failed the rules check: Card isn't in deck; copying artifacts ignores the Queen strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast The Borg Queen as soon as possible to enable the +2/+2 anthem for your token engine.",
+  "why": "failed the rules check: Contradicts explicit late-game casting plan and risks early vulnerability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Shuri to copy high-power artifacts like Construct Tokens to create immediate board dominance.",
+  "why": "failed the rules check: Introduces unvetted legendary engine not in owner's strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Locutus's ability to remove key blockers before attacking with your army.",
+  "why": "failed the rules check: Locutus deals damage, not removal, per its rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Protect The Borg Queen with Swiftfoot Boots or Disallow to avoid commander tax.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Station on Type-03 Borg Vessel before attacking to maximize its power for assimilation targets.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize assimilating combo pieces from the opponent closest to winning rather than just the lowest life total.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "The Borg Queen's trigger exiles the first creature, so target opponents with creatures for value.",
+  "why": "failed the rules check: Misstates targeting; trigger targets an opponent, not creatures.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Basalt Monolith allows infinite mana; use it to win rather than just ramping further.",
+  "why": "failed the rules check: Monolith's untap cost breaks even; cannot infinite mana alone.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "One, Borg Evolved is a powerful finisher but casting The Borg Queen earlier provides more utility.",
+  "why": "failed the rules check: Contradicts late-game plan and is board-dependent strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize copying Basalt Monolith with Urza over other artifacts to accelerate the Queen.",
+  "why": "failed the rules check: Strategy prioritizes other ramp; 'Urza' undefined; Monolith lacks synergy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with all creatures immediately after casting The Borg Queen to maximize life gain and pressure.",
+  "why": "failed the rules check: Queen has no life gain ability per provided rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Protect The Borg Queen with counterspells like Disallow to maintain the anthem and assimilation engine.",
+  "why": "failed the rules check: Disallow cannot target permanents or static abilities.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always attack the player with the lowest life total to maximize Assimilate value and pressure.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing infinite mana engines like Spellseeker over ramping when they are active.",
+  "why": "failed the rules check: Spellseeker is not an infinite mana engine; it changes targets only.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Urza, Chief Artificer provides immediate board presence and card advantage, making him a better early play than Ephemerate on tokens.",
+  "why": "failed the rules check: Urza creates tokens at end step, not immediately upon casting.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp artifacts like Sol Ring and Basalt Monolith over early threats to cast The Borg Queen by turn 4.",
+  "why": "failed the rules check: Prioritizes unlisted cards over the strategy's specific bridge and suggests an inconsistent timeline.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on 1/1 tokens for card draw rather than large creatures that risk dying to removal like Collector Ouphe.",
+  "why": "failed the rules check: Skullclamp is used on creatures expected to die; Ouphe does not kill creatures.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Equip Skullclamp before attacking with Supplementation Node to maximize card draw and power.",
+  "why": "failed the rules check: Skullclamp gives +1/-1, reducing toughness; draw only triggers on death.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Spellseeker to find protection spells like Emergency Regeneration when The Borg Queen is vulnerable.",
+  "why": "failed the rules check: Spellseeker isn't in provided rules text and doesn't bypass casting costs.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting The Borg Queen over One, Borg Evolved to enable the anthem engine sooner.",
+  "why": "failed the rules check: Queen costs seven mana, making prioritization slower, not sooner.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Supplementation Node before attacking to ensure its enters-the-battlefield trigger and anthem benefits apply immediately.",
+  "why": "failed the rules check: Supplementation Node has no ETB trigger; it grants a static ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Target non-commander permanents with Transwarp Hub's Station ability to protect The Borg Queen from accidental targeting or removal.",
+  "why": "failed the rules check: Unblockable prevents blocking, not removal; you want your commander unblocked.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast The Borg Queen before attacking to ensure her +2/+2 anthem buffs your creatures during combat.",
+  "why": "failed the rules check: Static abilities apply continuously; casting before attacking is unnecessary and misleading.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Master of Etherium early to create a large body that benefits from the Queen's anthem immediately.",
+  "why": "failed the rules check: Unconditional prescription for a specific card that conflicts with the deck's strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Derevi, Empyrial Tactician over other threats as she enables dangerous combo interactions.",
+  "why": "failed the rules check: Card rules text not provided to verify condition 1, making verification impossible.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Supplementation Node adds +1/+1 counters to your army, making tokens significantly more threatening over time.",
+  "why": "failed the rules check: Misrepresents a combat-triggered ability as a general counter adder.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Transwarp Hub's Station ability on large artifact creatures to generate massive amounts of mana.",
+  "why": "failed the rules check: Station puts charge counters on Hub, not mana.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting The Borg Queen over additional buffs like One when you have enough power to win.",
+  "why": "failed the rules check: Unverifiable card \"One\" lacks provided rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Skullclamp on your largest threats only if their death provides immediate card advantage that accelerates your win condition.",
+  "why": "failed the rules check: Contradicts strategy to use Skullclamp on tokens.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Assimilate from opponents with the most valuable permanents, not just those with the highest life totals.",
+  "why": "failed the rules check: Contradicts settled strategy targeting opponents with biggest creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting artifact creatures over ramp once you have enough mana to cast them.",
+  "why": "failed the rules check: Contradicts explicit early-game ramp strategy and prioritization rules.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Supplementation Node early to generate quest counters for Conquest Mission's token bursts.",
+  "why": "failed the rules check: Misstates mechanics; Node grants +1/+1 counters, not quest counters.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Protect your artifacts with Emergency Regeneration if a board wipe is imminent.",
+  "why": "failed the rules check: Hexproof/indestructible don't stop most board wipes; contradicts overextension warning.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Ephemerate protects The Borg Queen from removal if cast before attackers are declared.",
+  "why": "failed the rules check: Ephemerate works at instant speed; the timing condition is false.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the opponent closest to winning to trigger assimilation on their key pieces.",
+  "why": "failed the rules check: Contradicts strategy; targeting priority depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use removal like Organic Extinction early to counter mana locks such as Thalia, Heretic Cathar.",
+  "why": "failed the rules check: Early casting conflicts with ramp plan; timing is board-dependent.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Protect your life total aggressively; the Borg engine takes time to ramp and stabilize.",
+  "why": "failed the rules check: Life management depends on board state, not a fixed rule.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize ramp artifacts like Sol Ring to cast The Borg Queen by turn 4 or 5.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Dispatch to protect The Borg Queen from removal rather than wasting it on early threats.",
+  "why": "failed the rules check: Dispatch taps or exiles creatures; it cannot protect them from removal.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

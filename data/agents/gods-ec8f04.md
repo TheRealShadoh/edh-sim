@@ -126,16 +126,21 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Iroas, God of Victory early to give your attackers menace and protect them.
 - Glittering Frost does not replace lands with snow lands; it only adds mana and makes the land snow.
 - Esika must be cast as soon as possible to enable legendary creature mana abilities.
+- Esika grants vigilance and mana abilities to legendary creatures, enabling simultaneous attacking and mana generation.
+- Casting Esika is priority over other Gods for mana generation.
+- Grim Monolith requires {4} to untap; ensure you have enough mana sources to sustain its use.
+- Prioritize casting Mana Vault or Basalt Monolith by turn 2 to enable the infinite mana combo.
+- Prioritize establishing the two-artifact engine over early removal or life gain.
 
 ## Track record
 
-- Runs: 47 as the tested deck, 100 as an opponent
+- Runs: 47 as the tested deck, 103 as an opponent
 - Fast model: 7468 wins in 60000 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 89 wins in 697 games (13%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+17 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Thraximundar (+10 pts)
-- Worst cards (real games): Mana Vault (-14 pts), The Ringhart Crest (-17 pts), Glittering Frost (-13 pts), Artifact Mutation (-13 pts), Tergrid's Lantern (-19 pts)
+- AI pilot: 89 wins in 712 games (12%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+16 pts), Iroas, God of Victory (+12 pts), Keranos, God of Storms (+9 pts), Kaya the Inexorable (+10 pts)
+- Worst cards (real games): Mana Vault (-15 pts), Glittering Frost (-13 pts), The Ringhart Crest (-17 pts), Rings of Brighthearth (-13 pts), Artifact Mutation (-13 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+21 pts), Hansk, Slayer Zealot (+11 pts), The Scarab God (+9 pts), Tymna the Weaver (+9 pts), Gregor, Shrewd Magistrate (+8 pts)
 - Worst cards (fast model): Rings of Brighthearth (-6 pts), Damnation (-9 pts), Plasm Capture (-7 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
 
-_Updated 2026-12-02 19:37._
+_Updated 2026-12-03 01:50._

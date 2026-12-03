@@ -131,16 +131,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play token generators early; they provide life‑gain triggers that fuel Lathiel.
 - Ramp early: prioritize Rampant Growth or similar to hit Lathiel by turn 3.
 - When you gain life, remember Lathiel's end‑step distribution and act before combat.
+- Shamanic Revelation draws cards and gains life, fueling Nykthos Paragon's counter distribution engine effectively.
+- Lathiel's end-step trigger distributes counters, so ensure you have creatures to receive them for maximum value.
+- Protect Lathiel from removal to ensure her end-step counter distribution continues reliably.
 
 ## Track record
 
-- Runs: 5 as the tested deck, 27 as an opponent
+- Runs: 5 as the tested deck, 20 as an opponent
 - Fast model: 8019 wins in 100000 games (8%)
 - Forge engine: 13 wins in 80 games (16%)
-- AI pilot: 19 wins in 124 games (15%)
-- Most impactful cards (real games): Inscription of Abundance (+18 pts), Gwaihir, Greatest of the Eagles (+15 pts), Sunscorch Regent (+13 pts), Mouth (+9 pts), Cosmic Rebirth (+10 pts)
-- Worst cards (real games): Ruin-Lurker Bat (-18 pts), Arcane Signet (-14 pts), Potion of Healing (-13 pts), Griffin Aerie (-14 pts), Jolrael, Mwonvuli Recluse (-17 pts)
+- AI pilot: 15 wins in 89 games (17%)
+- Most impactful cards (real games): Gwaihir, Greatest of the Eagles (+19 pts), Inscription of Abundance (+21 pts), Behemoth Sledge (+13 pts), Cosmic Rebirth (+14 pts), Sunscorch Regent (+13 pts)
+- Worst cards (real games): Ruin-Lurker Bat (-21 pts), Griffin Aerie (-17 pts), Arcane Signet (-15 pts), Virulent Emissary (-14 pts), Fumigate (-14 pts)
 - Most impactful cards (fast model): Nykthos Paragon (+13 pts), Camaraderie (+11 pts), Duskshell Crawler (+7 pts), Evolution Witness (+7 pts), Gwaihir, Greatest of the Eagles (+5 pts)
 - Worst cards (fast model): Fumigate (-3 pts), White Auracite (-2 pts), Together Forever (-2 pts), Requisition Raid (-2 pts), Inspiring Call (-3 pts)
 
-_Updated 2026-12-02 15:52._
+_Updated 2026-12-02 23:12._

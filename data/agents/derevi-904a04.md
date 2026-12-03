@@ -71,11 +71,12 @@ _None set._
 
 ## Plan
 
-- Win cards: Collector Ouphe, Grand Abolisher, Walking Ballista, Static Orb, Trinisphere, Winter Orb, Root Maze, Stasis, Muddle the Mixture, Silence, Finale of Devastation, Teferi, Time Raveler
-- Key pieces: Derevi, Empyrial Tactician, Aven Mindcensor, Birds of Paradise, Bloom Tender, Delighted Halfling, Devoted Druid, Esper Sentinel, Faeburrow Elder, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Sanctum Weaver, Scryb Ranger, Seedborn Muse, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Wizard's Staff, Back to Basics, Deafening Silence, Freed from the Real, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Sterling Grove, Swift Reconfiguration, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Archon of Emeria, Ranger-Captain of Eos, The Queen of Dale, Flare of Denial
+Assemble a mana engine to generate massive amounts of mana, then convert it into lethal damage via Walking Ballista or Finale of Devastation while using asymmetric prison effects to buy time and protect the combo.
+- Win cards: Walking Ballista, Finale of Devastation, Collector Ouphe, Grand Abolisher, Static Orb, Trinisphere, Winter Orb, Root Maze, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
+- Key pieces: Derevi, Empyrial Tactician, Devoted Druid, Swift Reconfiguration, Freed from the Real, Bloom Tender, Faeburrow Elder, Sanctum Weaver, Wizard's Staff, Aven Mindcensor, Birds of Paradise, Delighted Halfling, Esper Sentinel, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Scryb Ranger, Seedborn Muse, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Back to Basics, Deafening Silence, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Sterling Grove, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
+- Enablers: Lotus Petal, Mox Amber, Arcane Signet, Carpet of Flowers, Ranger-Captain of Eos
 
-_Read from the strategy by matching your wording against the cards on 2026-12-02._
+_Read from the strategy by the linked AI on 2026-12-03._
 
 ## Lessons learned
 
@@ -102,7 +103,9 @@ _Read from the strategy by matching your wording against the cards on 2026-12-02
 
 ## Track record
 
-- Runs: 2 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 10 games (10%)
+- Runs: 9 as the tested deck, 0 as an opponent
+- AI pilot: 1 wins in 45 games (2%)
+- Most impactful cards (real games): Enlightened Tutor (+15 pts), Wild Growth (+15 pts), Swan Song (+13 pts), Walking Ballista (+13 pts), Devoted Druid (+12 pts)
+- Worst cards (real games): Birds of Paradise (0 pts), Scryb Ranger (0 pts), Bloom Tender (0 pts), Ponder (0 pts), Freed from the Real (0 pts)
 
-_Updated 2026-12-02 19:37._
+_Updated 2026-12-03 01:50._

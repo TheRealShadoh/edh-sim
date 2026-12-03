@@ -418,5 +418,161 @@
   "why": "failed the rules check: Mosswort Bridge does not search; it exiles via Hideaway and needs 10 power.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let your life total drop below 10 while the engine is not yet active.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Garruk's Uprising as soon as you have 5 mana to accelerate Atla Palani.",
+  "why": "failed the rules check: Misstates card function; provides late-game card draw, not acceleration.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize finding Maskwood Nexus or Ashnod's Altar over big creatures like Tranquil Frillback.",
+  "why": "failed the rules check: Contradicts strategy valuing big creatures; eggs cheat them out.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize ramp over artifacts like Arcane Signet to reach Maskwood Nexus faster.",
+  "why": "failed the rules check: Signet aids color fixing for Atla; prioritizing ramp is often suboptimal.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use removal or counterspells to stop Clavile\u00f1o's life gain before it becomes unmanageable.",
+  "why": "failed the rules check: Clavile\u00f1o not in rules text; counterspells don't stop life gain mechanics.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with Wayward Swordtooth when possible to pressure opponents instead of casting slow threats.",
+  "why": "failed the rules check: Swordtooth can't attack without Ascend; lesson contradicts explicit rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize life total management over slow egg engine development in aggressive matchups.",
+  "why": "failed the rules check: Conflicts with engine-first strategy and depends on unknown board state.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Skullclamp on tokens, not your commander, to avoid losing the primary win condition.",
+  "why": "failed the rules check: Incorrectly restricts Skullclamp to tokens and contradicts the settled lesson about Eggs.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always ensure Maskwood Nexus and a sacrifice outlet are on the board before casting Atla Palani.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Do not sacrifice high-value permanents like Victory's Herald for mana unless you have no other options.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Tooth and Nail to find your commander and key enablers, not just any creature.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always activate Sol Ring on your turn to maximize mana availability for the commander.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Atla Palani as soon as you have mana, even if it means sacrificing a land later.",
+  "why": "failed the rules check: Absolute land sacrifice advice is harmful and poor strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Turntimber Symbiosis is a ramp spell; cast it to find lands, not just play it.",
+  "why": "failed the rules check: Card text only allows finding creature cards, not lands.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never sacrifice your commander unless you have an immediate win condition like Primal Surge ready.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Atla Palani must survive her casting turn to create Eggs for the engine.",
+  "why": "failed the rules check: Summoning sickness prevents tapping Atla on her casting turn anyway.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always cast Atla Palani before sacrificing any Eggs to ensure her flip trigger activates.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Urabrask's static ability to hinder opponents rather than attacking with him prematurely.",
+  "why": "failed the rules check: Urabrask has a triggered ability, not a static one.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always have Maskwood Nexus or Ashnod's Altar before sacrificing Eggs for Atla triggers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Farewell if it exiles your own commander or key engine pieces like Atla Palani.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Vandalblast only when you can afford to lose your own board state.",
+  "why": "failed the rules check: Rules text specifies destroying opponent's artifacts, not yours.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize life gain with Zacama when below 5 life to survive opponent attacks before attacking.",
+  "why": "failed the rules check: Prioritizing 3 life below 5 is poor Commander advice and misaligns with strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Devouring Bearer of the Heavens reduces your board strength; only do it if it guarantees a win.",
+  "why": "failed the rules check: Names card not in rules text; 'Devouring' is invalid here.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Target the opponent with the most life or best board when using Emrakul.",
+  "why": "failed the rules check: Situational heuristic, not a reliable general rule.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Remove Prize Pig early to stop Lathiel's infinite life gain engine.",
+  "why": "failed the rules check: Missing rules text for named cards; interaction unverified.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never activate Atla Palani's ability unless you have a sacrifice outlet like Ashnod's Altar or Maskwood Nexus.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

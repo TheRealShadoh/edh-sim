@@ -1,557 +1,5 @@
 [
  {
-  "lesson": "equip Wizard's Staff only after you have a lock piece active",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "fetch Bloom Tender with Wargate, then use Freed from the Real for infinite mana",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Derevi triggers should untap opponent lands, not your own, to preserve resources.",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "When using Green Sun's Zenith, fetch untap engines (e.g., Seedborn Muse) before combo pieces like Bloom Tender.",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Derevi after playing Utopia Sprawl; ensure the aura is on the battlefield before the trigger.",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "use Noble Hierarch for early green mana via Derevi triggers",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "equip Wizard's Staff before Collector Ouphe appears to double triggers",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "cast Stasis only when you have reliable blue mana each turn",
-  "why": "set aside: written by game reviews before the rules check existed",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Reserve mana for the combo turn; avoid spending all resources in a single turn.",
-  "why": "failed the rules check: No card-specific rule, fails requirement 1",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Nature's Will before attacking to gain extra untap triggers from Derevi.",
-  "why": "failed the rules check: Nature's Will doesn't affect Derevi triggers.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never activate Derevi before you have a creature to attack; its combat triggers are the main engine.",
-  "why": "failed the rules check: Derevi's ability is a trigger, not an activation.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "\u5728\u4f7f\u7528 Freed from the Real \u65f6\u5e94\u76f4\u63a5\u9644\u7740\u5728\u5173\u952e\u751f\u7269\u4e0a\uff0c\u5982 Derevi\uff0c\u4ee5\u5229\u7528\u5176\u89e6\u53d1\u3002",
-  "why": "failed the rules check: Freed from Real does not trigger; it only taps creature.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "\u5728\u4f7f\u7528 Back to Basics \u524d\u5148\u786e\u4fdd\u81ea\u5df1\u4e0d\u53d7\u5176\u5f71\u54cd\uff0c\u4f8b\u5982\u901a\u8fc7\u79fb\u9664 Collector Ouphe\u3002",
-  "why": "failed the rules check: Collector Ouphe doesn't affect Back to Basics; removal irrelevant.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Finale of Devastation without a valid creature target or sufficient X.",
-  "why": "failed the rules check: Lesson misstates card's search, not a target requirement",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; otherwise you lose the double\u2011trigger benefit.",
-  "why": "failed the rules check: Already covered by settled lessons.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play Derevi early to use its tap/untap triggers for board control.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Bloom Tender with Freed from the Real only after you have enough mana to loop safely.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi triggers each turn to untap Bloom Tender before spending mana.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff on Derevi before casting Collector Ouphe to keep equipment active.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play Root Maze only after you have secured a mana engine; otherwise it wastes a turn.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Freed from the Real on a mana creature to create an infinite\u2011mana loop before searching for other tutors.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "\u5728\u88c5\u5907 Wizard's Staff \u524d\u5fc5\u987b\u786e\u4fdd\u5bf9\u624b\u7684 Ouphe \u5df2\u88ab\u79fb\u9664\u6216\u5931\u6548\u3002",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never let Bloom Tender leave the battlefield without first using its mana generation.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Utopia Sprawl before any combat to maximize its extra mana benefit.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's trigger to untap a mana source before attacking to preserve resources.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never delay casting Bloom Tender; it fuels all colored mana needs.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff only after Derevi is on the battlefield and before Collector Ouphe appears.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Wild Growth early to add a free mana source without spending mana.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Silence only when an opponent is about to cast a game\u2011changing spell.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Tap lands with Derevi only when you have excess mana to spare.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never equip Wizard's Staff to Derevi after any Derevi trigger; do it before any trigger.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use early mana creatures (Faeburrow Elder, Bloom Tender) to build a solid engine before playing Derevi.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Tap opponents with Derevi only after you have a reliable mana base to avoid self\u2011lock.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Stasis after enabling opponents; use it early to lock their untap steps.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Derevi's triggers must untap your own mana sources, not opponents, to maximize advantage.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before using Derevi triggers to double their effect.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi triggers on opponent's lands, not your own, to preserve your resources.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Back to Basics only after a reliable untap engine is in place.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Devoted Druid when a Bloom Tender can be untapped for more mana.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's trigger to untap Bloom Tender before any attack.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Tutor win\u2011conditions before adding additional locks.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Stasis when the only available mana engine is a Bloom Tender loop; you need multiple untap sources first.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Opposition only when you can tap a creature you control without losing a valuable engine.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before any lock that disables artifact abilities, such as Collector Ouphe.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never let Derevi attack without first untapping a mana source via its trigger.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before any Ouphe to keep the double\u2011trigger bonus.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use a Derevi trigger to untap a land before casting Bloom Tender.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's entry trigger to untap a mana source before casting a green ramp creature.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "After fetching Bloom Tender with Green Sun's Zenith, tap it for mana and untap it with Derevi before attacking.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Attack with a small creature to generate a Derevi trigger for untapping resources.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's trigger to untap Bloom Tender or Utopia Sprawl before combat to boost mana.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Sanctum Weaver only when you lack other mana generators; otherwise it\u2019s redundant.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Tap your own artifact with Opposition, not an opponent\u2019s land, to maximize your mana.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play a mana creature before using Preordain to accelerate early development.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never fetch a one\u2011turn untap creature with Wargate; prioritize lock pieces.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Tap Sanctum Weaver for mana before any combat to maximize Derevi triggers.",
-  "why": "set aside: proposed from games played with the tap/untap bug",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff to Derevi before Collector Ouphe appears; it doubles triggers.",
-  "why": "failed the rules check: Redundant; settled lessons already cover equipping and trigger doubling.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's triggers to untap mana creatures before casting spells.",
-  "why": "failed the rules check: Redundant; settled lessons already advise using Derevi to untap mana sources.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff on Derevi before Collector Ouphe to double triggers.",
-  "why": "failed the rules check: already covered by settled lessons",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff on Derevi before any Collector Ouphe appears; it doubles each trigger.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Nature's Claim to destroy opponent artifacts while gaining life, but always pay the mana cost.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play a mana creature before any enchantments to avoid early ramp stalls.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play Back to Basics only after you have secured your own mana sources.",
-  "why": "failed the rules check: Lesson gives timing, not card's effect; doesn't describe Back to Basics ability.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Delighted Halfling early to unlock legendary mana for Idyllic Tutor.",
-  "why": "failed the rules check: Mentions legendary mana for non\u2011legendary Idyllic Tutor; misrepresents Halfling's effect.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff on Derevi before Collector Ouphe appears; the staff doubles each Derevi trigger.",
-  "why": "failed the rules check: already stated in settled lessons",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Untap Bloom Tender with Derevi before any Wargate or tutor to keep mana flow.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Play Utopia Sprawl on a Forest before any lock pieces to secure extra colored mana.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never activate Derevi when you have no untapped mana source to benefit from the trigger.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Swift Reconfiguration before having a mana engine to avoid wasted mana.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Derevi's command\u2011zone ability bypasses tax and cannot be countered; use it when cheaper than casting.",
-  "why": "failed the rules check: Repeats settled lesson; not new.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Stasis only when you have a guaranteed blue mana source for upkeep.",
-  "why": "failed the rules check: Settled lessons already forbid casting Stasis without guaranteed blue upkeep.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never delay Wilderness Reclamation; it untaps all lands each turn and is vital for mana loops.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Swift Reconfiguration before Ouphe to keep artifact abilities active.",
-  "why": "failed the rules check: Swift Reconfiguration is an Aura, not equipment; Ouphe disables artifact abilities.",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never attack with a creature if it will be the only source of a Derevi trigger that you need for mana.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; the staff doubles each Derevi trigger.",
-  "why": "failed the rules check: already covered by settled lessons",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never delay playing Back to Basics; it should be on the table before opponents can develop nonbasic lands.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never equip Wizard's Staff after Collector Ouphe is on the table; Ouphe disables the equip ability.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never attack with valuable creatures; use Derevi triggers to untap mana instead.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Cast Seedborn Muse only when a lock like Stasis or Orb is active.",
-  "why": "failed the rules check: doesn't describe Seedborn Muse's effect; timing suggestion not card ability",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff to Derevi before any other equipment to double all Derevi triggers.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Use Derevi's trigger to untap your own mana sources before combat, not just to tap opponents.",
-  "why": "failed the rules check: timing unclear, settled lessons already cover untap usage",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Swift Reconfiguration on Derevi without first using its trigger to generate mana.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never waste Derevi attacks when no beneficial trigger can be generated.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never target a creature with Derevi's trigger when you can target the opponent; it wastes the untap benefit.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Grand Abolisher before a spell that uses floating mana; prioritize the spell.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never attack with Spellseeker; use creatures that can connect to trigger Derevi.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff before Collector Ouphe appears; the staff doubles Derevi triggers.",
-  "why": "failed the rules check: Already covered in settled lessons",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Equip Wizard's Staff to Derevi before any trigger to double all Derevi triggers.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never target your own lands with Derevi triggers; always aim to untap opponents.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never cast Walking Ballista without adding counters first; use its activation to build lethal.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never activate Stasis unless you have a guaranteed blue mana source each turn.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
-  "lesson": "Never attack with Archon when you lack a mana\u2011creature for Nature's Will.",
-  "why": "failed the check: an always/never rule; the right play depends on the board",
-  "kind": "check",
-  "when": "2026-12-01"
- },
- {
   "lesson": "Cast Bloom Tender before any lock that restricts mana, then keep a turn buffer.",
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
@@ -1798,5 +1246,557 @@
   "why": "failed the rules check: Unconditional land priority ignores board state and opponent taps.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Collector Ouphe if you control Devoted Druid without Swift Reconfiguration.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Collector Ouphe disables Devoted Druid's untap ability, breaking the mana engine.",
+  "why": "failed the rules check: Ouphe only stops artifact abilities; Druid is a creature.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize Freed from the Real loops over artifact locks when holding Druid.",
+  "why": "failed the rules check: Redundant with settled priority: combo before stax.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Derevi triggers must tap opponents' permanents or untap your own lands, never waste them on attacking with no win condition.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never discard Static Orb via Sylvan Library; it provides essential asymmetric pressure that aids the combo timeline.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Muddle the Mixture must search for Freed from the Real when Bloom Tender is present, not finishers.",
+  "why": "failed the rules check: Contradicts combo priority; imposes rigid tutoring rule unsupported by strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Derevi's untap trigger should prioritize untapping your own lands over tapping opponents' permanents if you need mana.",
+  "why": "failed the rules check: Redundant with settled lessons; tapping opponents remains a valid priority.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never let your turn end with infinite mana available if you can tutor for a win condition.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize assembling the combo and finding a finisher over casting locks like Winter Orb or Archon.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use the Sanctum Weaver + Freed from the Real loop to tutor for Walking Ballista whenever you have blue mana available.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always search for Freed from the Real before Sanctum Weaver to enable the Bloom Tender loop.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never generate infinite mana without a plan to cast Walking Ballista or Finale of Devastation immediately.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap lands for tutors, not just to block opponent's permanents.",
+  "why": "failed the rules check: Redundant with settled lessons; misprioritizes tutors over combo.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Collector Ouphe if you rely on artifact mana like Sol Ring or Ballista's ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi's trigger to tap opponents' permanents for disruption, not just to untap your own lands.",
+  "why": "failed the rules check: Redundant with settled lesson on Derevi trigger usage.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Ensure you have mana open to cast combo pieces before committing to Wargate or other tutors.",
+  "why": "failed the rules check: Restates priority list already in settled lessons.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize assembling the Sanctum Weaver loop over playing locks like Seedborn Muse.",
+  "why": "failed the rules check: Redundant with settled combo-before-lock priority.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with evasive creatures to trigger Derevi untaps rather than tapping opponent permanents.",
+  "why": "failed the rules check: Contradicts strategy which explicitly endorses tapping opponents.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always prioritize the infinite mana loop over locking pieces when you have Devoted Druid and Swift Reconfiguration.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Archon of Emeria if you do not have a guaranteed win in hand or on the stack.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi's triggers to untap your own mana sources or Scryb Ranger, never opponent permanents, unless it prevents an immediate loss.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Delighted Halfling over card advantage spells in the early game to secure mana and protection.",
+  "why": "failed the rules check: Delighted Halfling's rules text provides no protection ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Collector Ouphe if you rely on artifact mana or the Devoted Druid/Vehicle loop.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tutor for Freed from the Real before Bloom Tender to ensure you can activate the infinite mana combo.",
+  "why": "failed the rules check: Holding an Aura delays the combo; tutor whichever piece you lack first.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize assembling the combo over casting locks; locks are secondary resources, not primary goals.",
+  "why": "failed the rules check: Redundant with settled lessons prioritizing combo over locks.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast locks like Skullclamp when you have the pieces to win in hand.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Freed from the Real over additional Derevi copies to start the loop sooner.",
+  "why": "failed the rules check: Contradicts strategy and priority rules; prioritizing Auras over Commander is harmful.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Tap your own lands with Derevi triggers to generate mana for the combo, not opponent permanents.",
+  "why": "failed the rules check: Tapping lands does not generate mana; contradicts settled lessons and rules.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Silence to stop an attack; use protection spells like Fierce Guardianship to prevent the win condition.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Nature's Will to tap opponent lands when they are at lethal range, not just for mana denial.",
+  "why": "failed the rules check: Misrepresents Nature's Will as activatable/timed rather than triggered.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap Faeburrow Elder for the Freed loop, not to tap opponents' lands.",
+  "why": "failed the rules check: Contradicts settled lesson to tap opponents' lands.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Collector Ouphe disables artifact activated abilities, including Devoted Druid's mana generation.",
+  "why": "failed the rules check: Druid is a creature, not an artifact; Ouphe does not stop its mana.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Finale of Devastation puts creatures on the battlefield; Walking Ballista enters with zero counters and dies.",
+  "why": "failed the rules check: Redundant with settled lessons which already state X=0 dies.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never play Collector Ouphe if you rely on artifact-based mana loops like Devoted Druid.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Protect Derevi at all costs; losing him removes your primary source of card advantage and mana generation.",
+  "why": "failed the rules check: Absolute phrasing contradicts combo-first priority and practical Commander gameplay.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast mana creatures immediately upon drawing them to enable combo assembly by turn 3.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Recruiter of the Guard's trigger to find Bloom Tender before attacking with it.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Start the Freed from the Real loop as soon as you have both pieces and a blue source.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Muddle the Mixture must target Bloom Tender to enable the Freed loop, not Finale.",
+  "why": "failed the rules check: Muddle targets spells, not creatures like Bloom Tender.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Casting Winter Orb without Seedborn Muse locks your own mana engine and prevents winning.",
+  "why": "failed the rules check: Settled lessons explicitly allow Derevi triggers to bypass Winter Orb.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Finale of Devastation requires infinite mana from a loop to be cast safely and effectively.",
+  "why": "failed the rules check: Finale needs ten mana, not infinite; strategy says cast early.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Cast Walking Ballista only with real mana behind it and search it into hand, never straight onto the battlefield.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Derevi's trigger untaps your lands or taps an opponent's whenever a creature you control deals combat damage.",
+  "why": "failed the rules check: Redundant and states effect as mandatory rather than optional.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Combo pieces take priority over locks; assemble the win before deploying asymmetric prison support.",
+  "why": "failed the rules check: Already covered by settled strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Trinisphere when you have the pieces to win next turn; it delays your victory.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize finding Swift Reconfiguration over Devoted Druid if Druid is already on the battlefield or easily found.",
+  "why": "failed the rules check: Prioritizing a card you already have or can easily find is counterproductive.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi's triggers to untap mana sources, not just to tap opponents' permanents.",
+  "why": "failed the rules check: Redundant; settled lessons already cover untapping mana sources.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Swan Song to counter key combo pieces when you have no other interaction.",
+  "why": "failed the rules check: Swan Song counters spells, not permanents, and requires black mana outside your strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize protecting your life total over casting additional lock pieces like Static Orb.",
+  "why": "failed the rules check: Commander prioritizes board state over life; this contradicts your combo-first strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Derevi is fragile; do not attack into removal or death triggers like Jorn, God of Winter.",
+  "why": "failed the rules check: Board-dependent heuristic; already covered by attack safely lesson.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Assemble the Freed from the Real loop before deploying Archon of Emeria to avoid locking yourself out.",
+  "why": "failed the rules check: Archon limits spells, not activated abilities or mana loops.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Derevi's command-zone ability to re-enter safely rather than risking the battlefield version against removal.",
+  "why": "failed the rules check: Redundant with existing guidance on casting Derevi safely and cost-effectively.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Collector Ouphe if you control artifacts like Sol Ring or Swift Reconfiguration that you need to activate.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Noble Hierarch's mana to cast Swift Reconfiguration on Devoted Druid for an infinite mana loop before attempting other strategies.",
+  "why": "failed the rules check: Ignores crewing requirement for Vehicle loop per rules text.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Scryb Ranger to untap Derevi for triggers or lands, never just to tap opponents' permanents.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never cast Archon of Emeria if you lack the mana to protect it or advance your win condition.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize assembling the combo engine over casting locks; locks are secondary support.",
+  "why": "failed the rules check: Redundant with settled lessons on combo priority.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Always play lands if you have mana available to ensure color fixing for your combo.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Attack with creatures before casting Finale of Devastation to utilize Derevi triggers for untapping mana sources.",
+  "why": "failed the rules check: Unconditional advice ignoring board state and safe play principles.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Never pass a turn with lethal damage incoming if you have interaction like Fierce Guardianship.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize assembling the Bloom Tender/Freed loop over holding locks like Lavinia.",
+  "why": "failed the rules check: Redundant; strategy already mandates combo before locks.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi's trigger to untap Bloom Tender, not to tap opponents' permanents when you need mana.",
+  "why": "failed the rules check: Redundant; settled lessons already prioritize untapping own mana sources.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi triggers to tap opponent permanents, never untap your own creatures unnecessarily.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Walking Ballista for X=4+ immediately if you have the mana; do not activate it slowly.",
+  "why": "failed the rules check: Absolute rule ignores board state; sequential activation is often necessary.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always cast a finisher like Walking Ballista immediately after generating infinite mana to win.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize drawing cards or tutors over locking pieces once the combo is assembled.",
+  "why": "failed the rules check: Redundant with settled lessons prioritizing tutors and draw over locks.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize assembling the Freed from the Real loop over casting locks like Archon of Emeria.",
+  "why": "failed the rules check: Redundant with settled priority rules.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Wargate or tutors to find Bloom Tender or Walking Ballista before drawing extra cards with Sylvan Library.",
+  "why": "failed the rules check: Mechanically awkward sequencing advice; mana constraints not specified.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Do not cast Winter Orb if you lack a way to untap your lands or produce mana faster than opponents.",
+  "why": "failed the rules check: Directly restates settled lesson on deploying Orbs safely.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never spend mana on interaction if you have a guaranteed win condition available in the same turn.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Walking Ballista or Finale of Devastation immediately after generating infinite mana; do not delay the win.",
+  "why": "failed the rules check: Redundant with settled lesson 17; already covered.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Bloom Tender + Freed from the Real generates infinite non-blue mana, enabling any finisher regardless of color requirements.",
+  "why": "failed the rules check: Freed costs {U} to untap; does not generate infinite mana.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never cast Back to Basics unless you can fetch basics to untap your own lands.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always use infinite mana loops to find a finisher, not just to generate raw numbers.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize assembling the combo engine over casting locks that restrict your own resources.",
+  "why": "failed the rules check: Redundant; already covered by settled priority rules.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi triggers to tap opponents' permanents, never your own commander, to maximize utility.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize assembling the Bloom Tender/Freed from the Real loop over casting locks like Back to Basics.",
+  "why": "failed the rules check: Redundant with settled priority rules.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Grand Abolisher protects your turn but does not win the game; cast it only when you have a lethal threat to resolve.",
+  "why": "failed the rules check: Already covered by settled lessons on Grand Abolisher.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never cast Stasis if you have the mana and pieces to win in the same turn.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi's triggers to untap your mana engine, not to tap opponent permanents when winning.",
+  "why": "failed the rules check: Contradicts settled lesson to tap blockers or lands for further triggers.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never let your life total drop below 5 while assembling a mana loop against aggressive decks.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Bloom Tender and Freed from the Real over laying locks like Stasis.",
+  "why": "failed the rules check: Redundant; settled lessons already mandate combo pieces before locks.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap lands specifically to cast combo pieces, not just for advantage.",
+  "why": "failed the rules check: Redundant and narrow; triggers can untap creatures like Bloom Tender.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never play Collector Ouphe if you hold Freed from the Real and a mana creature.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize fetching Freed from the Real over casting locks when you have no combo pieces in hand.",
+  "why": "failed the rules check: Redundant with existing combo-before-lock priority rule.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Derevi's trigger to untap lands for colored mana, not just to tap opponent permanents.",
+  "why": "failed the rules check: Already covered by settled lesson on Derevi trigger usage.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never play Collector Ouphe unless you have a non-artifact win condition ready.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Assemble Freed from the Real before deploying hard locks that disable your own mana.",
+  "why": "failed the rules check: Redundant; settled lessons already mandate combo priority over locks.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use tutors to find combo pieces immediately; do not wait for 'perfect' mana.",
+  "why": "failed the rules check: Conflicts with mana fixing priority; tutors require specific colors.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always play a land before casting Green Sun's Zenith to ensure you can cast the found creature.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never cast Finale of Devastation with X=0; it searches for a 0/0 creature that dies upon entry.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Scryb Ranger to untap lands, not creatures, to maintain mana flow for the combo.",
+  "why": "failed the rules check: Card targets creatures only, not lands.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

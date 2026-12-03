@@ -46,38 +46,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 ## Lessons learned
 
 - Use Shuri's copy ability on tokens to get free artifacts that benefit from the anthem.
-- Keep at least three artifacts on the battlefield to trigger metalcraft benefits.
 - Shuri, Wakandan Inventor can copy any artifact you control; use it to duplicate powerful artifacts for extra value.
-- Never activate Springleaf Drum without a legal creature to tap; it requires a creature.
 - Play artifact ramp (Forsaken Monument, Transwarp Hub) early to reach 7 mana quickly.
 - Deploy token generators before the Borg Queen to give her anthem bodies.
 - Use Skullclamp on 1/1 artifact tokens to turn them into free card draw.
-- Play Basalt Monolith early for fast mana acceleration.
 - Cast the queen early once you have a token generator to benefit from the +2/+2 anthem.
 - Play token generators before the Queen to let the +2/+2 anthem affect them.
 - Use Kappa Cannoneer only after the Queen is on board; otherwise you waste its counters.
 - Use Ephemerate only on expendable creatures; keep artifact mana sources alive.
-- Cast Unwinding Clock early only if you need extra untaps; otherwise prioritize board development.
 - Play Borg Incursion early to build token board for the queen's anthem.
-- Play The Borg Queen before token generation; her +2/+2 anthem protects the board.
-- Use Basalt Monolith's mana loop early to reach seven mana quickly.
 - Play The Borg Queen early; her +2/+2 anthem is lethal when tokens are present.
 - Play Wayfarer's Bauble and activate it on the same turn for immediate ramp.
-- Cast Etherium Sculptor only when you can follow with a high‑cost artifact to benefit from the cost reduction.
-- Ramp with Basalt Monolith + Forsaken Monument combos to reach seven mana faster.
-- Play Locutus of Borg early to generate lifelink tokens while waiting for the queen.
-- Use Wayfarer's Bauble to fetch basic lands and keep mana fixing.
 - Play The Borg Queen early (round 6) to give +2/+2 to all artifact creatures.
 - Use Basalt Monolith's untap ability to generate extra mana before casting the queen.
 - Play The Borg Queen early; without her the anthem and assimilation are unavailable.
 - Use Shuri's copy ability to duplicate mana artifacts for faster ramp.
-- Cast Forsaken Monument before building a sizable board to benefit from its anthem and mana boost.
 - Use Springleaf Drum with artifact creatures to generate extra mana for casting spells.
 - Tap Ambulatory Reactor for its mana before it leaves the battlefield.
 - Cast The Borg Queen early to activate anthem and assimilation.
-- Use Swiftfoot Boots on Etherium Sculptor only for protection, not to enable extra mana.
 - Keep metalcraft active; with three artifacts Dispatch can exile opponents' creatures.
-- Use Contaminated Landscape for mana, not to sacrifice early.
 - Use Springleaf Drum to tap artifact creatures for mana before combat.
 - Use Reclamation Specialist's sacrifice to draw cards before the Queen enters.
 - Cast Urza, Chief Artificer before the Queen to maximize anthem synergy.
@@ -85,8 +72,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Play Borg Incursion before the Queen to flood the board with tokens that the anthem can boost.
 - Use Skullclamp on 1/1 tokens for free card draw before big spells.
 - Urza, Chief Artificer creates a 0/0 Construct each turn; cast early to flood the board.
-- Play lands before casting artifact spells to ensure you have the mana needed for the queen.
-- Use Ephemerate only on your own creatures to avoid losing board presence.
 - Play token generators before double‑strike or anthem creatures.
 - Use Springleaf Drum only on artifact creatures you control for mana.
 - Cast Command Subadjunct early to give the Queen vigilance.
@@ -102,7 +87,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Keep a low‑cost artifact creature on the field to benefit from the queen’s static boost.
 - Keep at least three artifacts to maintain metalcraft benefits.
 - Play Padeem early; its hexproof and draw ability are most useful before the board is saturated.
-- Cast Skullclamp early; equip to 1/1 tokens for card draw.
 - Maintain at least three artifacts to keep metalcraft triggers like Stoic Rebuttal cheap.
 - Play anthem creatures (e.g., One, Borg Evolved) before the Queen to maximize her +2/+2 boost.
 - Cast artifact creatures before Master of Etherium; its power scales with artifact count.
@@ -147,16 +131,33 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Skullclamp on 1/1 tokens for card advantage, not on large threats.
 - Prioritize keeping hands with Sol Ring or Everflowing Chalice to cast The Borg Queen by turn 3.
 - Assimilate triggers are random; do not rely on them for specific removal targets in early turns.
+- Use Battle of Wolf 359 to remove nonartifact threats when your board is full of artifacts.
+- Attack with every creature you control each turn to maximize assimilation triggers and pressure opponents.
+- Protect your board from mass removal before casting The Borg Queen.
+- Prioritize casting The Borg Queen over milling with Transwarp Hub when close to victory.
+- Use Organic Extinction early to clear non-artifact threats before they become unmanageable.
+- Avoid overextending into board wipes like Damnation as your entire army consists of vulnerable artifact creatures.
+- Use Disallow proactively against combo triggers rather than waiting for lethal damage.
+- Prioritize casting The Borg Queen over ramping once you have enough mana, as she is the primary engine.
+- Use Battle of Wolf 359 only when your artifact count is high enough to wipe opponents' nonartifact threats effectively.
+- Protect The Borg Queen with Disallow or similar effects, as losing her halts the anthem and assimilation engine.
+- Padeem provides hexproof and card draw, protecting your engine while accelerating toward The Borg Queen.
+- Battle of Wolf 359 clears non-artifact threats efficiently, allowing your artifact-heavy board to dominate.
+- Prioritize ramp artifacts like Sol Ring to cast The Borg Queen by turn 4 or 5.
+- Cast The Borg Queen before attacking to ensure your creatures benefit from the +2/+2 anthem.
+- Master of Etherium scales with artifact count, making it a potent finisher in this deck.
+- Battle of Wolf 359 is effective against non-artifact swarms like Temmet's zombies.
+- Attack the opponent with the most dangerous combo pieces, not just the one with the highest life total.
 
 ## Track record
 
-- Runs: 49 as the tested deck, 91 as an opponent
+- Runs: 49 as the tested deck, 95 as an opponent
 - Fast model: 1524 wins in 2000 games (76%)
 - Forge engine: 31 wins in 80 games (39%)
-- AI pilot: 255 wins in 682 games (37%)
-- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+29 pts), Cyberdrive Awakener (+29 pts), Death Is Irrelevant (+27 pts), Organic Extinction (+28 pts)
-- Worst cards (real games): Swiftfoot Boots (-12 pts), Stoic Rebuttal (-15 pts), Skullclamp (-10 pts), Toxic Deluge (-11 pts), Emergency Regeneration (-10 pts)
+- AI pilot: 267 wins in 702 games (38%)
+- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+30 pts), Cyberdrive Awakener (+30 pts), Death Is Irrelevant (+27 pts), Organic Extinction (+28 pts)
+- Worst cards (real games): Swiftfoot Boots (-11 pts), Stoic Rebuttal (-14 pts), Toxic Deluge (-11 pts), Emergency Regeneration (-10 pts), Everflowing Chalice (-8 pts)
 - Most impactful cards (fast model): The Borg Queen (+67 pts), Type-03 Borg Vessel (+13 pts), Simulacrum Synthesizer (+12 pts), Conquest Mission (+11 pts), Jurati, Cordial Queen (+10 pts)
 - Worst cards (fast model): Toxic Deluge (-14 pts), Organic Extinction (-18 pts), Borg Scout Sphere (-6 pts), Stoic Rebuttal (-6 pts), Bitter Triumph (-5 pts)
 
-_Updated 2026-12-02 18:37._
+_Updated 2026-12-03 01:50._

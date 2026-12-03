@@ -340,5 +340,125 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize casting Marneus Calgar over ramp cards once mana is sufficient to ensure engine starts early.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Ooze Spill defensively only when necessary, not to counter your own token-generating spells.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Activate Marneus Calgar's Chapter Master ability before attacking to maximize card draw triggers.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bident of Thassa to force attacks against opponents with life gain engines like Exquisite Blood to disrupt their stabilization.",
+  "why": "failed the rules check: Bident forces all attacks, not targeting engines; contradicts defensive strategy.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Drana, Liberator of Malakir over attacking when she is on the battlefield to prevent infinite life gain.",
+  "why": "failed the rules check: Drana text missing; she does not inherently cause infinite life gain.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Ensure you have enough removal in hand to answer key permanents that enable opponent combos before they become unmanageable.",
+  "why": "failed the rules check: Conflicts with aggressive ramp focus; too generic and board-dependent.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Bident of Thassa to force opponent attacks and trigger your own draw spells.",
+  "why": "failed the rules check: Bident does not trigger draw spells; misstates card function.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Sacrifice tokens with Shilgengar only when you have enough mana to cast the ultimate.",
+  "why": "failed the rules check: Imposes unnecessary mana restriction on a costless sacrifice ability.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Marneus Calgar triggers on token entry, so cast token generators before attacking to maximize card draw.",
+  "why": "failed the rules check: Triggered abilities resolve automatically; timing does not change draw count.",
+  "kind": "check",
+  "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize attacking the lowest life total opponent to end the game sooner.",
+  "why": "failed the rules check: Unconditional heuristic ignoring board state and multiplayer dynamics.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Nadir Kraken before other enter-the-battlefield effects to maximize its growth triggers.",
+  "why": "failed the rules check: Nadir Kraken triggers on draws, not enter-the-battlefield effects.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Hardened Tactician's sacrifice ability only when you need card advantage, not just for fun.",
+  "why": "failed the rules check: Contradicts strategy's repeat cycle; uses 'only' ignoring board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Marneus Calgar before attacking to maximize card draw triggers from token entry.",
+  "why": "failed the rules check: Trigger does not depend on attacking timing.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Derevi over other threats to prevent her combo win condition.",
+  "why": "failed the rules check: Derevi is not in provided text or strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Doomsday Confluence only when it guarantees a win or removes the most dangerous opponent.",
+  "why": "failed the rules check: Wipes own token army, contradicting core strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Avoid casting Martial Coup unless you can guarantee a board wipe that leads to immediate victory.",
+  "why": "failed the rules check: Contradicts strategy; Martial Coup clears board while building your army.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Marneus Calgar by turn 4 to activate the core draw engine.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack with all creatures once Marneus is on the board to maximize pressure.",
+  "why": "failed the rules check: Absolute attack advice contradicts value strategy and risks board wipes.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Marneus Calgar triggers when tokens enter, so cast token generators before attacking to maximize draws.",
+  "why": "failed the rules check: Draw count depends on token quantity, not attack timing",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Martial Coup destroys all other creatures, which removes your own board presence and engine.",
+  "why": "failed the rules check: Describes a board wipe conflicting with accumulation strategy",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]
