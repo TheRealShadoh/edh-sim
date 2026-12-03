@@ -664,5 +664,71 @@
   "why": "failed the rules check: Rings copies non-mana abilities; Monolith tap is a mana ability.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always prioritize finding mana accelerators in the opening hand over general card quality.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika must be cast as early as possible to enable legendary mana abilities.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The World Tree combo requires both The World Tree and Purphoros to function.",
+  "why": "failed the rules check: Cards function independently; lesson falsely claims mutual requirement.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The Prismatic Bridge only searches your library; it cannot put cards directly onto the battlefield, so you must have them in hand to cast.",
+  "why": "failed the rules check: Rules text missing; lands are played, not cast.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Purphoros triggers on entry, so cast it when opponents have creatures to deal damage through.",
+  "why": "failed the rules check: Purphoros deals damage to players, not through creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Svella must be cast early to search for Esika, not just for mana.",
+  "why": "failed the rules check: Svella casts from top 4, it does not search for cards.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika is the primary win condition; prioritize her over other Gods.",
+  "why": "failed the rules check: Strategy names engine/swarm as win condition, not Esika.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Xenagos provides immediate board presence and damage when Esika is unavailable.",
+  "why": "failed the rules check: Enters non-creature if devotion <7; triggers at combat start.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Play a land every turn to enable the turn-2 mana engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Esika as soon as possible to activate the legendary mana synergy.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack with Thraximundar when it can deal lethal damage to win immediately.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

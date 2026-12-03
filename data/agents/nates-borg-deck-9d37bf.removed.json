@@ -688,5 +688,107 @@
   "why": "failed the rules check: Dispatch taps or exiles creatures; it cannot protect them from removal.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Dispatch to exile high-value artifacts when Metalcraft is active, rather than targeting small creatures.",
+  "why": "failed the rules check: Dispatch targets creatures, not artifacts, contradicting its rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always prioritize protecting The Borg Queen with Disallow over attacking when she is in danger of being removed.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Champion of Dusan's Renew ability on high-value targets like The Borg Queen to maximize combat damage.",
+  "why": "failed the rules check: Renew returns permanents from graveyard; it does not boost combat damage.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack the opponent with the most immediate lethal potential, not just the one with the biggest creatures.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting The Borg Queen over attacking with it to maximize assimilation value.",
+  "why": "failed the rules check: Attacking also triggers assimilation; prioritizing casting reduces value.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Avoid Organic Extinction unless you have no other removal and must clear a board wipe threat.",
+  "why": "failed the rules check: It destroys nonartifact creatures, not artifacts or board wipes.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always remove Ghalta, Primal Hunger before attacking to prevent it from killing your Queen.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack every turn with The Borg Queen to maximize assimilation triggers and pressure.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack with The Borg Queen to trigger assimilation and steal threats.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Protect The Borg Queen with Ephemerate or Disallow as her loss ends the engine.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Shuri, Wakandan Inventor to copy The Borg Queen for extra triggers if safe.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting The Borg Queen over Shuri to activate the anthem immediately.",
+  "why": "failed the rules check: Queen's anthem is static, not activated; priority depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Shuri requires a target artifact to be useful; do not cast her into empty board states.",
+  "why": "failed the rules check: Shuri reduces costs statically; advice ignores her board-independent utility.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize playing lands over spells like Borg Incursion to ensure you can cast The Borg Queen on time.",
+  "why": "failed the rules check: Prioritizing lands over engine spells hurts board development.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack multiple opponents to trigger assimilation widely, rather than focusing all damage on one player.",
+  "why": "failed the rules check: Contradicts settled lesson to aim assimilation at opponents with big creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Urza, Prince of Kroog is a critical ramp tool; play it early to accelerate mana for The Borg Queen.",
+  "why": "failed the rules check: Urza costs six to activate and creates a token copy, not mana.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The Borg Queen must be cast as soon as possible to activate her anthem and assimilation triggers effectively.",
+  "why": "failed the rules check: \"Must\" is absolute, ignoring board state and the deck's ramp strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

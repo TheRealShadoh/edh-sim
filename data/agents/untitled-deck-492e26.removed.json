@@ -466,5 +466,47 @@
   "why": "failed the rules check: Card lacks mana generation or life-gain triggers per rules text.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize removing Belladonna Took over playing Lathiel when facing combo decks.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 102 (char 101)",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Inspiring Call to protect key creatures like Trelasarra from removal or combat damage.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 102 (char 101)",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack aggressively with lifelink creatures to gain life and pressure opponents simultaneously.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 102 (char 101)",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Answer anthem sources like Intangible Virtue before they enable lethal attacks.",
+  "why": "failed the rules check: References unverified card; board-dependent timing rule violates constraints.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Maintain life total above 10 when facing aggressive decks with Bident of Thassa.",
+  "why": "failed the rules check: Absolute life total rule depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Nyx-Fleece Ram's life gain triggers at upkeep, so it provides immediate mana and life but does not create tokens itself.",
+  "why": "failed the rules check: Incorrectly claims Nyx-Fleece Ram produces mana; it only gains life.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Lathiel distributes counters in the end step, so you must gain life during your turn to fuel this engine effectively.",
+  "why": "failed the rules check: Lathiel triggers on any life gained that turn, not just yours.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

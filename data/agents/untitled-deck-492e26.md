@@ -134,6 +134,8 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Shamanic Revelation draws cards and gains life, fueling Nykthos Paragon's counter distribution engine effectively.
 - Lathiel's end-step trigger distributes counters, so ensure you have creatures to receive them for maximum value.
 - Protect Lathiel from removal to ensure her end-step counter distribution continues reliably.
+- Use Invoke the Divine to remove key enchantments rather than waiting for Righteous Confluence.
+- Trelasarra gains counters when you gain life, making it a powerful payoff for cards like Nyx-Fleece Ram and Potion of Healing.
 
 ## Track record
 

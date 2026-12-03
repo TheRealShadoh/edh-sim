@@ -1,25 +1,5 @@
 [
  {
-  "lesson": "Untap mana creatures before casting spells that require large mana amounts.",
-  "when": "2026-12-01 21:49"
- },
- {
-  "lesson": "Cast Utopia Sprawl on a Forest as early as possible to secure extra mana.",
-  "when": "2026-12-01 21:49"
- },
- {
-  "lesson": "Tap opponent's lands with Derevi triggers to enforce resource denial.",
-  "when": "2026-12-01 22:13"
- },
- {
-  "lesson": "Cast Bloom Tender early to provide all colors for later spells.",
-  "when": "2026-12-01 22:13"
- },
- {
-  "lesson": "Tap your own lands for Derevi triggers before tapping opponent's permanents.",
-  "when": "2026-12-01 22:18"
- },
- {
   "lesson": "Apply Swift Reconfiguration to Devoted Druid before using its mana loop.",
   "when": "2026-12-01 22:22"
  },
@@ -798,5 +778,25 @@
  {
   "lesson": "Tutor for a finisher before generating infinite mana to ensure you can spend it.",
   "when": "2026-12-03 01:27"
+ },
+ {
+  "lesson": "Prioritize casting the finisher over establishing card advantage when the infinite mana loop is already active.",
+  "when": "2026-12-03 02:42"
+ },
+ {
+  "lesson": "Do not tap opponent's permanents if you need to untap your own lands or Bloom Tender.",
+  "when": "2026-12-03 02:49"
+ },
+ {
+  "lesson": "Attack with Derevi to generate triggers that help assemble the combo, not just for damage.",
+  "when": "2026-12-03 02:49"
+ },
+ {
+  "lesson": "Archon of Emeria is redundant if you have infinite mana to kill everyone in combat; prioritize the win condition over locks.",
+  "when": "2026-12-03 03:17"
+ },
+ {
+  "lesson": "Wargate puts permanents onto the battlefield; Walking Ballista enters with zero counters and dies unless X mana was paid to cast it.",
+  "when": "2026-12-03 03:22"
  }
 ]

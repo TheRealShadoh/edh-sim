@@ -148,16 +148,23 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Master of Etherium scales with artifact count, making it a potent finisher in this deck.
 - Battle of Wolf 359 is effective against non-artifact swarms like Temmet's zombies.
 - Attack the opponent with the most dangerous combo pieces, not just the one with the highest life total.
+- Casting The Borg Queen is the primary win condition; delay her only if you cannot survive until turn 7.
+- Jurati, Cordial Queen is a secondary threat that does not replace the Queen's anthem or assimilation engine.
+- Cast Death Is Irrelevant as soon as you have mana and a board of artifacts to prevent mass wipeout.
+- Use Stroke of Midnight on key threats like Ghalta rather than holding it for no reason.
+- The deck needs more ramp than Talisman of Hierarchy to reach seven mana reliably.
+- Use Basalt Monolith's {3} untap ability repeatedly for mana; do not treat it as a one-time ramp source.
+- Use Stroke of Midnight on key threats during opponents' upkeeps to disrupt their strategies before they can stabilize.
 
 ## Track record
 
-- Runs: 49 as the tested deck, 95 as an opponent
+- Runs: 49 as the tested deck, 96 as an opponent
 - Fast model: 1524 wins in 2000 games (76%)
 - Forge engine: 31 wins in 80 games (39%)
-- AI pilot: 267 wins in 702 games (38%)
-- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+30 pts), Cyberdrive Awakener (+30 pts), Death Is Irrelevant (+27 pts), Organic Extinction (+28 pts)
-- Worst cards (real games): Swiftfoot Boots (-11 pts), Stoic Rebuttal (-14 pts), Toxic Deluge (-11 pts), Emergency Regeneration (-10 pts), Everflowing Chalice (-8 pts)
+- AI pilot: 267 wins in 707 games (38%)
+- Most impactful cards (real games): One, Borg Evolved (+35 pts), The Borg Queen (+30 pts), Cyberdrive Awakener (+30 pts), Death Is Irrelevant (+27 pts), Kappa Cannoneer (+21 pts)
+- Worst cards (real games): Swiftfoot Boots (-11 pts), Stoic Rebuttal (-14 pts), Toxic Deluge (-11 pts), Emergency Regeneration (-9 pts), Ambulatory Reactor (-8 pts)
 - Most impactful cards (fast model): The Borg Queen (+67 pts), Type-03 Borg Vessel (+13 pts), Simulacrum Synthesizer (+12 pts), Conquest Mission (+11 pts), Jurati, Cordial Queen (+10 pts)
 - Worst cards (fast model): Toxic Deluge (-14 pts), Organic Extinction (-18 pts), Borg Scout Sphere (-6 pts), Stoic Rebuttal (-6 pts), Bitter Triumph (-5 pts)
 
-_Updated 2026-12-03 01:50._
+_Updated 2026-12-03 02:57._

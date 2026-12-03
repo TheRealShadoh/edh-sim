@@ -694,5 +694,29 @@
   "why": "failed the rules check: Bident has an activated ability, not triggers to check before attacking.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the most dangerous opponent first rather than spreading damage evenly across all players.",
+  "why": "failed the rules check: Unconditional combat advice that depends on board state and game phase.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Idol of Oblivion's sacrifice ability to create tokens only when you have enough mana to cast it or need the board state immediately.",
+  "why": "failed the rules check: Incorrectly calls an activated ability a spell to be cast, violating rules.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize Bard and a mana rock by turn 3 to start the engine.",
+  "why": "failed the rules check: Contradicts strategy which specifies turn 2.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Intangible Virtue early to protect your token army.",
+  "why": "failed the rules check: Vigilance does not protect per rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

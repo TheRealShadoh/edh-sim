@@ -202,5 +202,77 @@
   "why": "failed the check: says what an existing lesson already says",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Prioritize finding ramp in the opening hand over land count to hit turn-three Goreclaw.",
+  "why": "failed the rules check: Contradicts strategy prioritizing land count over ramp.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Loyal Guardian's lieutenant trigger to buff your board before attacking with Goreclaw.",
+  "why": "failed the rules check: Triggered abilities cannot be activated or timed by players.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack players with the most mana or threats first, not just those with lower life totals.",
+  "why": "failed the rules check: Combat order is highly contextual, not a fixed priority.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize keeping Goreclaw on the battlefield for its continuous attack buffs rather than recycling it.",
+  "why": "failed the rules check: Misstates ability as continuous; it triggers and lasts until end of turn.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack multiple opponents with trample creatures to distribute damage and prevent single-target removal from saving key threats.",
+  "why": "failed the rules check: Prescribes board-state dependent play as a rule; conflicts with focusing damage.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Fanatical Strength on Goreclaw to maximize his +1/+1 trigger impact.",
+  "why": "failed the rules check: Buffing Goreclaw doesn't increase trigger magnitude; strategy favors buffing big creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove board wipes like Organic Extinction before committing attackers.",
+  "why": "failed the rules check: Organic Extinction rules text not provided to verify lesson.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize blocking lethal threats over attacking when life total is low.",
+  "why": "failed the rules check: Prioritizing blocking reduces attacks needed for Goreclaw triggers and trample strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Ghalta with Goreclaw's discount over removing minor threats like Freed from the Real.",
+  "why": "failed the rules check: Conflicts with mana-first strategy and misidentifies Freed from the Real.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Rogue's Passage is critical for unblocking Ghalta; activate it before attacking to ensure lethal damage connects.",
+  "why": "failed the rules check: Misstates Rogue's Passage as unblocking; Ghalta already has trample.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack the lowest life total player first to secure wins before they can stabilize.",
+  "why": "failed the rules check: Generic combat advice not tied to the deck's ramp strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Lavaspur Boots on Goreclaw for haste and ward to ensure immediate damage output.",
+  "why": "failed the rules check: Strategy specifies buffing the follow-up creature, not Goreclaw.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

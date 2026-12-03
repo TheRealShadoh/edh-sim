@@ -128,6 +128,8 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cast Belladonna Took only when you have multiple token sources ready to trigger its abilities effectively.
 - Bard the Bowman does not generate tokens; rely on Lake-town Toymaker and Mischievous Mystic for the engine.
 - Protect Bard, King of Dale with indestructible effects to ensure engine continuity.
+- Smothering Tithe is a critical engine piece; ensure you have ways to protect it from removal to maintain your resource advantage.
+- Use Monument to Endurance only when you have cards to discard for value.
 
 ## Track record
 

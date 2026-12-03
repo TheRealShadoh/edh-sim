@@ -130,16 +130,19 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Cultivate should be cast by turn three to hit the Goreclaw ramp timeline.
 - Play Utopia Sprawl on a Forest for extra mana each turn.
 - Use Barroom Brawl only when you can fight a larger opponent creature.
+- Use Blanchwood Armor on your largest trample creature to maximize lethal damage output in combat.
+- Use Gift of the Viper on tapped creatures only if you have a way to untap them or attack again, as it does not grant haste.
+- Prioritize Garruk's Uprising early to trigger card draw if you have a 4+ power creature.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 17 as an opponent
+- Runs: 3 as the tested deck, 14 as an opponent
 - Fast model: 8357 wins in 120000 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 12 wins in 55 games (22%)
-- Most impactful cards (real games): Bramble Wurm (+21 pts), Ghalta, Primal Hunger (+13 pts), Tajuru Pathwarden (+12 pts), Ambush Wolf (+11 pts), Beast Within (+19 pts)
-- Worst cards (real games): Dawn's Light Archer (-15 pts), Earth's Mightiest Heroes (-15 pts), Bear Down (-11 pts), Elemental Bond (-11 pts), Snakeskin Veil (-10 pts)
+- AI pilot: 13 wins in 40 games (32%)
+- Most impactful cards (real games): Bramble Wurm (+19 pts), Giant Ankheg (+14 pts), Harmonize (+13 pts), Ambush Wolf (+12 pts), Loyal Guardian (+12 pts)
+- Worst cards (real games): Dawn's Light Archer (-17 pts), Snakeskin Veil (-15 pts), Elemental Bond (-11 pts), Harvest Season (-11 pts), Lavaspur Boots (-8 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-02 08:22._
+_Updated 2026-12-03 02:57._
