@@ -322,6 +322,10 @@ def _state_text(d: dict, s: dict | None = None) -> str:
     stack_txt = ("\nOn the stack, top first: " + "; ".join(d["stack"]) + ".") if d.get("stack") else ""
     if (d.get("me") or {}).get("pool"):
         stack_txt += f"\nMana floating in your pool right now: {d['me']['pool']} (it is lost when this phase ends, so spend it now)."
+        if int(d["me"]["pool"] or 0) >= 20:
+            stack_txt += (" That is effectively unlimited: cast the finisher if you hold it (X as large as possible); otherwise cast EVERY tutor, draw spell and "
+                          "card-advantage permanent you hold, and use every ability that finds or draws cards, right now, to dig for Walking Ballista or Finale of Devastation. "
+                          "Passing with this mana unspent throws the turn away. Do not cast lock pieces before the dig is done.")
     return (f"Round {d.get('round') or d['turn']}, {d['phase']}.{turn_txt}{stack_txt} Your life: {me['life']}. Lands: {me['lands']} ({me['lands_untapped']} untapped). "
             f"Cards in library: {me['library']}, graveyard: {me['graveyard']}.\n"
             f"Commander still in the command zone: {', '.join(me['command']) or 'none (already out or unavailable)'}.\n"
@@ -608,6 +612,16 @@ def _side(s: dict, d: dict, kind: str, log: list) -> str:
                 + "\nKeep back creatures you need for mana or blocking unless the attack is worth it. Creatures you leave out do not attack."
                 + '\nReply with JSON only: {"attacks": {"<creature number>": <number of who it attacks>}, "why": "<reason in at most 8 words>"} '
                   'or {"attacks": "ai"} to keep the engine\'s attack, or {"attacks": {}} for no attack.')
+        # when the attackers are big enough to kill every opponent at once (Finale of Devastation), spread them: one pile on one player wins nothing
+        life_of = {re.sub(r"^Ai.[0-9]+.-", "", o["name"]): int(o.get("life") or 0) for o in d.get("opponents") or []}
+        pl = sorted([(life_of[t[7:]], k) for k, t in enumerate(defs) if str(t).startswith("player ") and t[7:] in life_of and life_of[t[7:]] > 0], reverse=True)
+        pw = sorted([(int(m.group(1)), a["i"]) for a in atk for m in [re.search(r" (-?\d+)/-?\d+", a["card"])] if m], reverse=True)
+        if pl and len(pw) >= len(pl) and all(pw[k][0] >= pl[k][0] for k in range(len(pl))) and pw[len(pl) - 1][0] >= 20:
+            spread = [(pw[k][1], pl[k % len(pl)][1]) for k in range(len(pw))]
+            s["overrides"] += 1
+            log.append({**base, "options": [a["card"] for a in atk][:12], "pick": "Attack: lethal on every opponent, attackers spread across all of them",
+                        "engine": "", "why": "rule: kill the whole table at once", "by": "rule"})
+            return " ".join(f"{a}:{dd}" for a, dd in spread)
         enc, dec = _pairs_codec([a["card"] for a in atk], defs, "attacks")
         ans = _ask(s, user, max_tokens=260, learn=(policy.signature("attack", d, [_srt([a["card"], defs[a["ai"]] if 0 <= a["ai"] < len(defs) else None] for a in atk), defs]), enc, dec))
         engine = ", ".join(f"{a['card']} -> {defs[a['ai']]}" for a in atk if 0 <= a["ai"] < len(defs)) or "(no attack)"
