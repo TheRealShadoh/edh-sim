@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 0 wins in 43 games (0%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 12 wins in 194 games (6%)
 - Forge engine: 0 wins in 3 games (0%)
 - AI pilot: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Lord of the Forsaken (+26 pts), Necropolis Fiend (+20 pts), Avenger of Zendikar (+8 pts), Consuming Aberration (+11 pts), Junji, the Midnight Sky (+12 pts)
+- Worst cards (fast model): Stitcher's Supplier (-14 pts), Hedron Crab (-13 pts), Forbidden Alchemy (-13 pts), Sol Ring (-11 pts), Wonder (-10 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

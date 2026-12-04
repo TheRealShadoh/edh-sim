@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,12 +24,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 2 as the tested deck, 3 as an opponent
-- Fast model: 503 wins in 4028 games (12%)
-- Forge engine: 6 wins in 39 games (15%)
+- Fast model: 536 wins in 4179 games (13%)
+- Forge engine: 2 wins in 15 games (13%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (real games): Satyr Wayfinder (+16 pts), Janice Rand, Essential Aide (+13 pts), Chief Kyle, Transporter Tech (+11 pts), Fleet Captain Christopher Pike (+11 pts), Lt. Arex, Ever-Adapting (+11 pts)
-- Worst cards (real games): Tireless Tracker (-38 pts), Path to Exile (-38 pts), Ponder (-38 pts), Shuttlecraft Galileo (-36 pts), Growth Spiral (-24 pts)
-- Most impactful cards (fast model): Captain Kirk, Boldly Going (+20 pts), Echo of Eons (+13 pts), Starship Enterprise (+11 pts), Lt. Arex, Ever-Adapting (+14 pts), U.S.S. Farragut, Bold Explorer (+11 pts)
-- Worst cards (fast model): Wrath of God (-11 pts), Austere Command (-10 pts), Path to Exile (-5 pts), Ponder (-3 pts), Balance of Terror (-3 pts)
+- Most impactful cards (fast model): Captain Kirk, Boldly Going (+21 pts), Echo of Eons (+14 pts), Starship Enterprise (+11 pts), Lt. Arex, Ever-Adapting (+14 pts), U.S.S. Farragut, Bold Explorer (+11 pts)
+- Worst cards (fast model): Wrath of God (-11 pts), Austere Command (-11 pts), Path to Exile (-5 pts), Beast Within (-3 pts), Ponder (-3 pts)
 
-_Updated 2026-11-28 03:49._
+_Updated 2026-12-03 08:05._

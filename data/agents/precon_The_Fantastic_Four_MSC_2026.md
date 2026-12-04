@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 29 games (10%)
-- Most impactful cards (fast model): The Fantasticar (+16 pts), Fantastic Elasticity (+3 pts), Mirage Mirror (+3 pts)
-- Worst cards (fast model): Sol Ring (-14 pts), Path to Exile (-14 pts), Lightning Greaves (-14 pts), Cultivate (-14 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 38 wins in 175 games (22%)
+- Most impactful cards (fast model): Galactus, Devourer of Worlds (+23 pts), Namor, Atlantean King (+22 pts), Quantum Misalignment (+19 pts), Silver Surfer, Galactus's Herald (+16 pts), Clever Concealment (+17 pts)
+- Worst cards (fast model): Cut a Deal (-16 pts), Alicia Masters, Skilled Sculptor (-15 pts), Lightning Greaves (-13 pts), Taunt from the Rampart (-12 pts), Power Pack (-12 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

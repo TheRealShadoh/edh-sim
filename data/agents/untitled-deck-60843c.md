@@ -130,16 +130,20 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Protect Bard, King of Dale with indestructible effects to ensure engine continuity.
 - Smothering Tithe is a critical engine piece; ensure you have ways to protect it from removal to maintain your resource advantage.
 - Use Monument to Endurance only when you have cards to discard for value.
+- Horn of Gondor creates tokens based on Human count, so play it when you have many Humans for maximum value.
+- Smothering Tithe generates Treasure mana from opponent draws, accelerating your token engine significantly.
+- Bard's Company provides card advantage and an anthem effect, making it a key early-game engine piece.
+- Bard, King of Dale doubles token creation; cast him before token generators to maximize the engine's output.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 13 as an opponent
-- Fast model: 9293 wins in 40000 games (23%)
+- Runs: 4 as the tested deck, 15 as an opponent
+- Fast model: 9357 wins in 40163 games (23%)
 - Forge engine: 14 wins in 120 games (12%)
-- AI pilot: 7 wins in 59 games (12%)
-- Most impactful cards (real games): Burglar's Plot (+37 pts), Horn of Gondor (+20 pts), Battle Screech (+20 pts), The Mountain-king's Return (+20 pts), Knowledge Pool (+20 pts)
-- Worst cards (real games): Bard the Bowman (-8 pts), Knowledge Is Power (-9 pts), Celebrate the Mountain-king (-7 pts), Saving Grasp (-8 pts), Enchanted River's Grasp (-7 pts)
-- Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+14 pts), Eagle's Rescue (+14 pts), War of the Last Alliance (+13 pts)
-- Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-9 pts)
+- AI pilot: 10 wins in 64 games (16%)
+- Most impactful cards (real games): Burglar's Plot (+35 pts), Horn of Gondor (+19 pts), War of the Last Alliance (+18 pts), Battle Screech (+17 pts), Knowledge Pool (+18 pts)
+- Worst cards (real games): Bard the Bowman (-12 pts), Knowledge Is Power (-11 pts), Enchanted River's Grasp (-10 pts), Saving Grasp (-11 pts), Nadir Kraken (-8 pts)
+- Most impactful cards (fast model): Kinbinding (+20 pts), Knowledge Is Power (+18 pts), Battle Screech (+15 pts), War of the Last Alliance (+13 pts), Eagle's Rescue (+14 pts)
+- Worst cards (fast model): Farewell (-16 pts), Austere Command (-16 pts), Orcrist, Goblin-cleaver (-10 pts), Thranduil's Decree (-10 pts), Confusticate and Bebother (-8 pts)
 
-_Updated 2026-12-03 01:03._
+_Updated 2026-12-03 08:05._

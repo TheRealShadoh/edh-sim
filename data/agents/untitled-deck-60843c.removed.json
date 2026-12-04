@@ -718,5 +718,35 @@
   "why": "failed the rules check: Vigilance does not protect per rules text.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Bard by turn 2 to enable the draw engine immediately.",
+  "why": "failed the rules check: No rules text provided to verify named card abilities.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Target your commander with Rosie Cotton triggers for maximum value.",
+  "why": "failed the rules check: Names unverified card unsupported by owner strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Food Tokens to stabilize life totals before attacking with fragile engines.",
+  "why": "failed the rules check: Contradicts prioritizing Bard and token engine first.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Gleaming Splendor only creates Treasures when opponents draw their second card; ensure Smothering Tithe is present to loop.",
+  "why": "failed the rules check: Misleading loop claim not supported by rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Rhystic Study over Urza to prevent opponent card advantage from stalling your combo.",
+  "why": "failed the rules check: Names unlisted cards; situational advice, not a settled rule.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

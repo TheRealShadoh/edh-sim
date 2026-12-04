@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 2 wins in 38 games (5%)
-- Most impactful cards (fast model): Chaos Warp (+15 pts), Portal Mage (+15 pts), Curse of Disturbance (+2 pts), Go for the Throat (+2 pts), Into the Roil (+2 pts)
-- Worst cards (fast model): Izzet Chemister (-15 pts), Silumgar's Command (-15 pts), Nin, the Pain Artist (-15 pts), Marchesa, the Black Rose (-15 pts), Polymorphist's Jest (-14 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 32 wins in 174 games (18%)
+- Most impactful cards (fast model): Portal Mage (+17 pts), Shadowmage Infiltrator (+15 pts), Sea Gate Oracle (+13 pts), Curse of Verbosity (+15 pts), Magus of the Abyss (+13 pts)
+- Worst cards (fast model): Silumgar's Command (-25 pts), Kess, Dissident Mage (-17 pts), Worn Powerstone (-14 pts), Polymorphist's Jest (-16 pts), Sol Ring (-10 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

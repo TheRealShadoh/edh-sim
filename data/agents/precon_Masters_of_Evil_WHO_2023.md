@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 5 wins in 32 games (16%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 66 wins in 199 games (33%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Exterminate! (+39 pts), The Master, Gallifrey's End (+25 pts), Cybermat (+18 pts), Clockwork Droid (+6 pts), Cyberman Patrol (+6 pts)
-- Worst cards (fast model): Arcane Signet (-28 pts), Doomsday Confluence (-15 pts), Dalek Drone (-13 pts), Midnight Crusader Shuttle (-11 pts), Feed the Swarm (-2 pts)
+- Most impactful cards (fast model): The Cyber-Controller (+24 pts), Cult of Skaro (+20 pts), The Dalek Emperor (+18 pts), Wound Reflection (+22 pts), Vislor Turlough (+24 pts)
+- Worst cards (fast model): Mind Stone (-28 pts), Thought Vessel (-20 pts), Cyberman Patrol (-17 pts), Cybership (-16 pts), Genesis of the Daleks (-23 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

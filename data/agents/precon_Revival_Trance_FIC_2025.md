@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 42 games (7%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 31 wins in 183 games (17%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): The Falcon, Airship Restored (+23 pts), Interceptor, Shadow's Hound (+18 pts), Espers to Magicite (+7 pts), Flayer of the Hatebound (+7 pts), Meteor Golem (+7 pts)
-- Worst cards (fast model): The Warring Triad (-14 pts), Talisman of Conviction (-12 pts), Edgar, Master Machinist (-12 pts), Wayfarer's Bauble (-11 pts), Reanimate (-11 pts)
+- Most impactful cards (fast model): Interceptor, Shadow's Hound (+18 pts), Ruinous Ultimatum (+22 pts), Espers to Magicite (+13 pts), Anger (+13 pts), Archfiend of Depravity (+18 pts)
+- Worst cards (fast model): Wayfarer's Bauble (-20 pts), Arcane Signet (-18 pts), Kefka, Dancing Mad (-15 pts), Strago and Relm (-11 pts), Commander's Sphere (-11 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

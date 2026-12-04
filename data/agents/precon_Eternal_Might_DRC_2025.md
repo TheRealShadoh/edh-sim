@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,11 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 6 wins in 36 games (17%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 63 wins in 189 games (33%)
 - Forge engine: 0 wins in 2 games (0%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Hashaton, Scarab's Fist (+28 pts), Dreadhorde Invasion (+24 pts), Gravecrawler (+4 pts), Rhet-Tomb Mystic (+4 pts)
-- Worst cards (fast model): Damn (-29 pts), Lazotep Chancellor (-28 pts), Wizened Mentor (-14 pts), Despark (-11 pts), Swords to Plowshares (-8 pts)
+- Most impactful cards (fast model): Wayward Servant (+21 pts), Maskwood Nexus (+17 pts), Dreadhorde Invasion (+15 pts), Champion of Wits (+15 pts), God-Eternal Oketra (+14 pts)
+- Worst cards (fast model): Liliana, Death's Majesty (-32 pts), Arcane Signet (-20 pts), Damn (-17 pts), Never // Return (-24 pts), Orzhov Signet (-18 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 8 wins in 41 games (20%)
-- Most impactful cards (fast model): Fervent Charge (+31 pts), Marshal's Anthem (+31 pts), Wear // Tear (+26 pts), Ruthless Radrat (+24 pts), Impassioned Orator (+18 pts)
-- Worst cards (fast model): Survivor's Med Kit (-47 pts), Skullclamp (-24 pts), Powder Ganger (-22 pts), Gary Clone (-19 pts), Anguished Unmaking (-15 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 92 wins in 218 games (42%)
+- Most impactful cards (fast model): Heroic Reinforcements (+21 pts), Legate Lanius, Caesar's Ace (+22 pts), Kellogg, Dangerous Mind (+14 pts), Entrapment Maneuver (+17 pts), Wear // Tear (+15 pts)
+- Worst cards (fast model): Vault 75: Middle School (-42 pts), Hour of Reckoning (-56 pts), Lethal Scheme (-26 pts), Vault 11: Voter's Dilemma (-33 pts), Martial Coup (-30 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

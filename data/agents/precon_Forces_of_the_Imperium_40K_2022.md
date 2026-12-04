@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 9 wins in 28 games (32%)
-- Most impactful cards (fast model): Defenders of Humanity (+34 pts), Commissar Severina Raine (+24 pts), Skullclamp (+16 pts), Space Marine Scout (+7 pts)
-- Worst cards (fast model): Talisman of Progress (-37 pts), Collective Effort (-33 pts), Inquisitorial Rosette (-16 pts), Bastion Protector (-11 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 65 wins in 183 games (36%)
+- Most impactful cards (fast model): Company Commander (+22 pts), Talisman of Dominance (+18 pts), Marneus Calgar (+21 pts), Commissar Severina Raine (+17 pts), Vanguard Suppressor (+18 pts)
+- Worst cards (fast model): Talisman of Progress (-28 pts), Exterminatus (-39 pts), Inquisitor Eisenhorn (-17 pts), Utter End (-17 pts), Talisman of Hierarchy (-16 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

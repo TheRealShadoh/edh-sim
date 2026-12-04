@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 33 games (9%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 33 wins in 200 games (16%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Bone Sabres (+33 pts), Shadow in the Warp (+29 pts), New Horizons (+14 pts), Zoanthrope (+14 pts), Ravener (+11 pts)
-- Worst cards (fast model): Winged Hive Tyrant (-17 pts), Old One Eye (-17 pts), Malanthrope (-17 pts), Genestealer Locus (-16 pts), Bred for the Hunt (-16 pts)
+- Most impactful cards (fast model): Aetherize (+19 pts), Abundance (+19 pts), Trygon Prime (+14 pts), Tyranid Invasion (+10 pts), Bone Sabres (+6 pts)
+- Worst cards (fast model): Toxicrene (-20 pts), Rampant Growth (-19 pts), Tyrant Guard (-18 pts), Termagant Swarm (-15 pts), Nexos (-15 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

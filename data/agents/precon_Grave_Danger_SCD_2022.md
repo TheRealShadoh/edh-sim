@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 35 games (3%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 30 wins in 187 games (16%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Army of the Damned (+3 pts), Undead Augur (+2 pts), Curse of Disturbance (+1 pts)
-- Worst cards (fast model): Dimir Signet (-13 pts), Sol Ring (-13 pts), Lazotep Reaver (-13 pts), Grimoire of the Dead (-13 pts)
+- Most impactful cards (fast model): Loyal Subordinate (+19 pts), Syphon Flesh (+22 pts), Liliana, Untouched by Death (+16 pts), Lotleth Giant (+16 pts), Army of the Damned (+13 pts)
+- Worst cards (fast model): Josu Vess, Lich Knight (-22 pts), Sinister Sabotage (-18 pts), Fleshbag Marauder (-17 pts), Lazotep Reaver (-15 pts), Scourge of Nel Toth (-18 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

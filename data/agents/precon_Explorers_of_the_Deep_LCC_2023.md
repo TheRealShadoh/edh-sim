@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 6 wins in 26 games (23%)
-- Most impactful cards (fast model): Thieving Skydiver (+24 pts), Simic Ascendancy (+17 pts), Kiora's Follower (+17 pts)
-- Worst cards (fast model): Bygone Marvels (-30 pts), Emperor Mihail II (-17 pts), Topography Tracker (-12 pts), Swiftfoot Boots (-12 pts), Benthic Biomancer (-12 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 81 wins in 180 games (45%)
+- Most impactful cards (fast model): Vorel of the Hull Clade (+15 pts), Commit // Memory (+16 pts), Coralhelm Commander (+11 pts), Nicanzil, Current Conductor (+9 pts), Benthic Biomancer (+9 pts)
+- Worst cards (fast model): Sage of Fables (-18 pts), Merfolk Cave-Diver (-17 pts), Metallic Mimic (-14 pts), Merfolk Mistbinder (-13 pts), Merrow Reejerey (-11 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

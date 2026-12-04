@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 4 as an opponent
-- Fast model: 0 wins in 20 games (0%)
+- Runs: 0 as the tested deck, 5 as an opponent
+- Fast model: 30 wins in 173 games (17%)
 - Forge engine: 0 wins in 1 games (0%)
 - AI pilot: 2 wins in 2 games (100%)
+- Most impactful cards (fast model): Challenger Troll (+23 pts), Ghalta, Primal Hunger (+17 pts), Elemental Bond (+16 pts), Arachnogenesis (+9 pts), Rhonas the Indomitable (+9 pts)
+- Worst cards (fast model): Carnage Tyrant (-19 pts), Fyndhorn Elves (-16 pts), Thrashing Brontodon (-12 pts), Regal Imperiosaur (-13 pts), Swiftfoot Boots (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

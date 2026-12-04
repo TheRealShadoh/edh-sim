@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 33 games (6%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 62 wins in 206 games (30%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Ensign Harry Kim, Operations (+18 pts), Mind Stone (+18 pts), Reg Barclay, Fidgety Fantasist (+18 pts), Sol Ring (+18 pts), Talisman of Creativity (+18 pts)
-- Worst cards (fast model): Abrade (-16 pts), Swords to Plowshares (-16 pts), Thrill of Possibility (-15 pts), Promise of Loyalty (-15 pts), Ambassador K'Ehleyr (-15 pts)
+- Most impactful cards (fast model): Sol Ring (+19 pts), Arcane Signet (+18 pts), Geordi La Forge, Innovator (+15 pts), Tuvok, Chief Tactical Officer (+14 pts), Unification (+16 pts)
+- Worst cards (fast model): Dr. Pulaski, Cynical Clinician (-19 pts), Supreme Verdict (-23 pts), Vic Fontaine, One Night Only (-14 pts), Chain Reaction (-17 pts), Cryptic Command (-16 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

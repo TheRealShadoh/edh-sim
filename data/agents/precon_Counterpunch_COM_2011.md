@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 39 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 6 wins in 199 games (3%)
+- Most impactful cards (fast model): Chorus of the Conclave (+13 pts), Mortify (+7 pts), Golgari Guildmage (+7 pts), Selesnya Evangel (+6 pts), Storm Herd (+8 pts)
+- Worst cards (fast model): Fists of Ironwood (-6 pts), Orzhov Signet (-5 pts), Fertilid (-5 pts), Selesnya Signet (-5 pts), Oblivion Ring (-5 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

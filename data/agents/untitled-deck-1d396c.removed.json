@@ -274,5 +274,23 @@
   "why": "failed the rules check: Strategy specifies buffing the follow-up creature, not Goreclaw.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing combo threats like Derevi over dealing damage to safe opponents.",
+  "why": "failed the rules check: Unconditional rule; removal priority depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Champion of Dusan on Goreclaw to maximize its combat impact rather than on already lethal threats.",
+  "why": "failed the rules check: Target choice depends on board state, not absolute.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Crash of Rhino Beetles is a primary win condition; protect it from removal and ensure it attacks.",
+  "why": "failed the rules check: Strategy names Ghalta and Brontodon as primary win conditions.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 33 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 27 wins in 195 games (14%)
+- Most impactful cards (fast model): Marvo, Deep Operative (+32 pts), Approach of the Second Sun (+10 pts), Aminatou, the Fateshifter (+10 pts), Ethersworn Sphinx (+14 pts), Vesuvan Drifter (+10 pts)
+- Worst cards (fast model): Sensei's Divining Top (-11 pts), Swift Reconfiguration (-11 pts), Commander's Sphere (-9 pts), Space Beleren (-8 pts), Extinction Event (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

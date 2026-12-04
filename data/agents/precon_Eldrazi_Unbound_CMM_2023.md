@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 33 games (3%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 29 wins in 180 games (16%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Abstruse Archaic (+16 pts), All Is Dust (+16 pts), Omarthis, Ghostfire Initiate (+16 pts), Thran Dynamo (+16 pts), Ornithopter of Paradise (+15 pts)
-- Worst cards (fast model): Soul of New Phyrexia (-1 pts), Titan's Presence (0 pts), Stonecoil Serpent (0 pts), Everflowing Chalice (0 pts)
+- Most impactful cards (fast model): Flayer of Loyalties (+37 pts), Phyrexian Triniform (+28 pts), It That Betrays (+22 pts), Ancient Stone Idol (+16 pts), Rise of the Eldrazi (+18 pts)
+- Worst cards (fast model): Warping Wail (-19 pts), Mirage Mirror (-16 pts), All Is Dust (-18 pts), Steel Hellkite (-13 pts), Geode Golem (-10 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

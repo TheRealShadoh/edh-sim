@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 7 wins in 32 games (22%)
-- Most impactful cards (fast model): Mutated Cultist (+22 pts), Bismuth Mindrender (+6 pts), Eldrazi Displacer (+6 pts), Azlask, the Swelling Scourge (+5 pts)
-- Worst cards (fast model): Glaring Fleshraker (-11 pts), Arcane Signet (-12 pts), Herald's Horn (-8 pts), Warping Wail (-4 pts), Titans' Vanguard (-4 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 38 wins in 167 games (23%)
+- Most impactful cards (fast model): Morophon, the Boundless (+25 pts), Return of the Wildspeaker (+22 pts), Sol Ring (+17 pts), Ulamog's Crusher (+13 pts), Hedron Archive (+15 pts)
+- Worst cards (fast model): Suffer the Past (-19 pts), Selective Obliteration (-19 pts), All Is Dust (-21 pts), Angelic Aberration (-19 pts), Ancient Stirrings (-13 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

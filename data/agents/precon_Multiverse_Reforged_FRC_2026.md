@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 42 games (5%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 43 wins in 174 games (25%)
 - Forge engine: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Sunfall (+22 pts), Overlord of the Mistmoors (+19 pts), Darksteel Angel (+15 pts), Arcane Signet (+9 pts), Niv-Mizzet, Ghost Counsel (+7 pts)
-- Worst cards (fast model): Talisman of Progress (-11 pts), Serra's Emissary (-11 pts), Talisman of Indulgence (-10 pts), Talisman of Dominance (-10 pts), Proteus Staff (-10 pts)
+- Most impactful cards (fast model): Lingering Souls (+25 pts), Niv-Mizzet, Ghost Counsel (+24 pts), Memnarch, the Warden (+17 pts), Overlord of the Mistmoors (+13 pts), Shark Typhoon (+12 pts)
+- Worst cards (fast model): Talisman of Progress (-20 pts), Jhoira, Weatherlight Corsair (-20 pts), Talisman of Dominance (-17 pts), Izzet Signet (-15 pts), Dimir Signet (-13 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

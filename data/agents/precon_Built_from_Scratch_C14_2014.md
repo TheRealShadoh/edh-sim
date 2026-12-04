@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 38 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 21 wins in 196 games (11%)
+- Most impactful cards (fast model): Beetleback Chief (+12 pts), Flametongue Kavu (+10 pts), Ingot Chewer (+10 pts), Caged Sun (+10 pts), Myr Retriever (+8 pts)
+- Worst cards (fast model): Magmaquake (-14 pts), Bottle Gnomes (-8 pts), Incite Rebellion (-8 pts), Steel Hellkite (-8 pts), Swiftfoot Boots (-6 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

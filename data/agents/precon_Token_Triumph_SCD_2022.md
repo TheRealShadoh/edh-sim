@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 14 wins in 38 games (37%)
-- Most impactful cards (fast model): Reclamation Sage (+15 pts), Ajani, Caller of the Pride (+16 pts), Dictate of Heliod (+16 pts), Overrun (+16 pts), Path to Exile (+9 pts)
-- Worst cards (fast model): Jaspera Sentinel (-36 pts), Curse of Bounty (-36 pts), Farhaven Elf (-32 pts), Avacyn's Pilgrim (-32 pts), Sylvan Reclamation (-16 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 96 wins in 186 games (52%)
+- Most impactful cards (fast model): Trostani Discordant (+32 pts), Dictate of Heliod (+31 pts), Sol Ring (+25 pts), Rootborn Defenses (+30 pts), Commander's Insignia (+22 pts)
+- Worst cards (fast model): Hornet Nest (-22 pts), March of the Multitudes (-22 pts), Conclave Tribunal (-22 pts), Selesnya Evangel (-16 pts), Leafkin Druid (-18 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

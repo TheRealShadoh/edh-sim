@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 1 wins in 35 games (3%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 10 wins in 204 games (5%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Beast Within (+5 pts), Benefactor's Draught (+5 pts), Selvala, Explorer Returned (+5 pts), Hushwing Gryff (+3 pts), Minds Aglow (+2 pts)
-- Worst cards (fast model): Evolutionary Escalation (-12 pts), Kodama's Reach (-12 pts), Arcane Denial (-12 pts), Temple Bell (-11 pts), Cultivate (-11 pts)
+- Most impactful cards (fast model): Prismatic Geoscope (+26 pts), Zedruu the Greathearted (+14 pts), Gwafa Hazid, Profiteer (+12 pts), Psychosis Crawler (+15 pts), Lurking Predators (+9 pts)
+- Worst cards (fast model): Temple Bell (-10 pts), Ghostly Prison (-9 pts), Beast Within (-8 pts), Arcane Denial (-9 pts), Reverse the Sands (-11 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

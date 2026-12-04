@@ -460,5 +460,83 @@
   "why": "failed the rules check: Describes a board wipe conflicting with accumulation strategy",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always have a sacrifice outlet like Hardened Tactician ready before casting Marneus Calgar.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Marneus Calgar's Chapter Master ability creates tokens that must be sacrificed to trigger card draw engines.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 108 (char 107)",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Do not cast Doomsday Confluence if you cannot remove the primary threat or finish the game immediately.",
+  "why": "could not be checked: Expecting ',' delimiter: line 1 column 108 (char 107)",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Avoid casting Martial Coup before turn 6 due to its high mana cost and low token count.",
+  "why": "failed the rules check: Misstates scaling effect; contradicts token-flood strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing lifegain threats like Blood Artist over ramping when your life total is critical.",
+  "why": "failed the rules check: Names unverified card; contradicts aggressive ramp priority.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Hardened Tactician to sacrifice tokens for card draw only when you have enough board presence to survive.",
+  "why": "failed the rules check: Adds false restriction to ability; contradicts core strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Edgar Markov over building your own board state.",
+  "why": "failed the rules check: Contradicts ramp strategy; situational advice not a universal rule.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice outlets like Denethor are less effective if you cannot kill the opponent first.",
+  "why": "failed the rules check: Denethor provides value regardless of win condition; too restrictive.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Hop to It to generate tokens for Marneus draw, but only if you can attack immediately.",
+  "why": "failed the rules check: \"Only if\" restricts core strategy; casting timing depends on board.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Hardened Tactician for card advantage only if you cannot attack or block effectively.",
+  "why": "failed the rules check: Contradicts strategy which sacrifices tokens for draw before attacking.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Buff Marneus Calgar with Rosie Cotton to maximize both combat damage and draw triggers.",
+  "why": "failed the rules check: Rules text for Rosie Cotton not provided; cannot verify claim.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always check opponent life totals before attacking to ensure you are targeting the player who can win.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Idol of Oblivion creates a 10/10 token that can win the game instantly if activated before combat.",
+  "why": "failed the rules check: Creating a token does not win the game instantly.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

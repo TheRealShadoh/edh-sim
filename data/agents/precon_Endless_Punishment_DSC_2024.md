@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 37 games (8%)
-- Most impactful cards (fast model): Syr Konrad, the Grim (+29 pts), Mayhem Devil (+18 pts), Massacre Wurm (+15 pts), The Lord of Pain (+12 pts), Sign in Blood (+10 pts)
-- Worst cards (fast model): Sol Ring (-14 pts), Suspended Sentence (-4 pts), Lightning Greaves (-4 pts), Rampaging Ferocidon (-3 pts), Enchanter's Bane (-1 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 49 wins in 217 games (23%)
+- Most impactful cards (fast model): Kardur, Doomscourge (+19 pts), Spiked Corridor // Torture Pit (+17 pts), Fate Unraveler (+12 pts), Grab the Prize (+12 pts), Brash Taunter (+11 pts)
+- Worst cards (fast model): Decree of Pain (-32 pts), Suspended Sentence (-19 pts), Sol Ring (-18 pts), Bedevil (-18 pts), Basilisk Collar (-16 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

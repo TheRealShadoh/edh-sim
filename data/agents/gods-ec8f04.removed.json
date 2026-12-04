@@ -730,5 +730,71 @@
   "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Rings of Brighthearth with Basalt Monolith for infinite mana before attacking.",
+  "why": "failed the rules check: Rings copies non-mana abilities; Monolith tap is mana, so it won't copy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Esika must be on the battlefield before tapping legendary creatures for mana to avoid losing life from Mana Vault.",
+  "why": "failed the rules check: Vigilance doesn't prevent tapping for mana or Mana Vault damage.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The World Tree + Purphoros combo is a faster win condition than building a generic mana engine.",
+  "why": "failed the rules check: Directly contradicts owner's explicit strategy to prioritize the mana engine first.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Path to the World Tree should prioritize finding lands or Gods over artifacts like Prismatic Bridge.",
+  "why": "failed the rules check: Path to the World Tree only searches for basic lands, not Gods.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack with all legends when they have vigilance to maximize damage output.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Basalt Monolith requires Rings of Brighthearth to create infinite mana; hold it if you lack the ring.",
+  "why": "failed the rules check: Monolith loops infinitely on its own; does not require Rings.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never destroy your own mana sources like Darksteel Ingot with Artifact Mutation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Rings of Brighthearth copies non-mana abilities, so it must target a monolith's untap trigger.",
+  "why": "failed the rules check: Rings copies activated abilities, does not target them.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Rings of Brighthearth copies activated abilities, allowing infinite mana with Basalt Monolith if you have the mana to start.",
+  "why": "failed the rules check: Rings copies the untap ability; untapping an already untapped artifact does not generate mana.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Esika as soon as you have mana to enable legendary mana abilities.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Basalt Monolith on turn 3 over playing lands.",
+  "why": "failed the rules check: Contradicts strategy goal of turn 2 engine.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 9 wins in 36 games (25%)
-- Most impactful cards (fast model): Aetherstorm Roc (+36 pts), Professional Face-Breaker (+28 pts), Era of Innovation (+21 pts), Hourglass of the Lost (+20 pts), Grenzo, Havoc Raiser (+12 pts)
-- Worst cards (fast model): Wayfarer's Bauble (-47 pts), Solar Transformer (-31 pts), Confiscation Coup (-29 pts), Solemn Simulacrum (-16 pts), Aurora Shifter (-16 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 43 wins in 176 games (24%)
+- Most impactful cards (fast model): Aethersquall Ancient (+20 pts), Sphinx of the Revelation (+21 pts), Brudiclad, Telchor Engineer (+13 pts), Aether Refinery (+14 pts), Razorfield Ripper (+10 pts)
+- Worst cards (fast model): Wayfarer's Bauble (-23 pts), Austere Command (-39 pts), Decoction Module (-22 pts), Amped Raptor (-17 pts), Roil Cartographer (-18 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

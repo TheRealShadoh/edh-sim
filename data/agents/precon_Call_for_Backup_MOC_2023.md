@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 24 games (12%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 35 wins in 188 games (19%)
+- Most impactful cards (fast model): Alharu, Solemn Ritualist (+22 pts), Krenko, Tin Street Kingpin (+22 pts), Commander's Sphere (+18 pts), Armorcraft Judge (+17 pts), Good-Fortune Unicorn (+17 pts)
+- Worst cards (fast model): Fractured Powerstone (-16 pts), Forgotten Ancient (-13 pts), Inscription of Abundance (-11 pts), Conclave Sledge-Captain (-12 pts), Hindervines (-10 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

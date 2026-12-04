@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 0 wins in 31 games (0%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 26 wins in 194 games (13%)
 - Forge engine: 0 wins in 3 games (0%)
+- Most impactful cards (fast model): Crush Contraband (+14 pts), Emeria Shepherd (+15 pts), Retreat to Emeria (+13 pts), Rampaging Baloths (+11 pts), Abzan Falconer (+11 pts)
+- Worst cards (fast model): Armorcraft Judge (-19 pts), Together Forever (-20 pts), Fertilid (-17 pts), The Mending of Dominaria (-15 pts), Beanstalk Giant (-15 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

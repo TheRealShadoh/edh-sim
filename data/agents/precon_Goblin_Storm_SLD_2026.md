@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,12 +23,12 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 132 as an opponent
-- Fast model: 6 wins in 38 games (16%)
+- Runs: 0 as the tested deck, 133 as an opponent
+- Fast model: 50 wins in 193 games (26%)
 - AI pilot: 43 wins in 651 games (7%)
 - Most impactful cards (real games): Haze of Rage (+20 pts), Goblin Chieftain (+6 pts), Howlsquad Heavy (+6 pts), Spreading Insurrection (+9 pts), Renegade Tactics (+6 pts)
 - Worst cards (real games): Gempalm Incinerator (-5 pts), Battle Hymn (-5 pts), Sol Ring (-5 pts), Boggart Shenanigans (-5 pts), Quest for the Goblin Lord (-5 pts)
-- Most impactful cards (fast model): Rundvelt Hordemaster (+40 pts), Witch's Mark (+32 pts), Skirk Prospector (+17 pts), Impulsive Pilferer (+16 pts), Sol Ring (+16 pts)
-- Worst cards (fast model): Goblin Matron (-33 pts), Haze of Rage (-32 pts), Roaming Throne (-23 pts), Conspicuous Snoop (-23 pts), Skullclamp (-18 pts)
+- Most impactful cards (fast model): Goblin Chieftain (+25 pts), Pashalik Mons (+26 pts), Throne of Eldraine (+31 pts), Redcap Gutter-Dweller (+27 pts), Goblin Bushwhacker (+19 pts)
+- Worst cards (fast model): Sazacap's Brew (-16 pts), Boggart Shenanigans (-17 pts), Impact Tremors (-13 pts), Storm-Kiln Artist (-13 pts), Goblin Matron (-14 pts)
 
-_Updated 2026-11-29 22:29._
+_Updated 2026-12-03 08:05._

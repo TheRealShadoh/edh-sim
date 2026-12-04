@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 27 games (11%)
-- Most impactful cards (fast model): Zulaport Cutthroat (+36 pts), Bonehoard (+28 pts), Dimir Signet (+18 pts), Lazav, Dimir Mastermind (+18 pts), Ogre Slumlord (+18 pts)
-- Worst cards (fast model): Endless Obedience (-19 pts), Marang River Prowler (-7 pts), Consuming Aberration (-7 pts), Merfolk Windrobber (-5 pts), Scytheclaw (-2 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 23 wins in 175 games (13%)
+- Most impactful cards (fast model): Latchkey Faerie (+23 pts), Ogre Slumlord (+17 pts), Sepulchral Primordial (+13 pts), Notorious Throng (+10 pts), Spinal Embrace (+11 pts)
+- Worst cards (fast model): Obelisk of Urd (-14 pts), Fact or Fiction (-12 pts), Marang River Prowler (-11 pts), Silumgar's Command (-12 pts), Whispersteel Dagger (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -27,11 +27,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 1 as the tested deck, 3 as an opponent
-- Fast model: 0 wins in 22 games (0%)
-- Forge engine: 13 wins in 24 games (54%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 10 wins in 183 games (5%)
 - AI pilot: 0 wins in 2 games (0%)
-- Most impactful cards (real games): Solidarity of Heroes (+36 pts), Spitting Image (+25 pts), Thrummingbird (+24 pts), Juniper Order Ranger (+18 pts), Sublime Exhalation (+8 pts)
-- Worst cards (real games): Sylvan Reclamation (-18 pts), Bred for the Hunt (-16 pts), Darksteel Ingot (-8 pts), Astral Cornucopia (-8 pts)
+- Most impactful cards (fast model): Ghave, Guru of Spores (+14 pts), Elite Scaleguard (+10 pts), Disdainful Stroke (+8 pts), Kalonian Hydra (+9 pts), Champion of Lambholt (+8 pts)
+- Worst cards (fast model): Grip of Phyresis (-12 pts), Bane of the Living (-12 pts), Corpsejack Menace (-8 pts), Deepglow Skate (-8 pts), Cathars' Crusade (-8 pts)
 
-_Updated 2026-11-28 03:49._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 31 games (10%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 24 wins in 167 games (14%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Explore (+18 pts), Abzan Charm (+5 pts), Beast Within (+5 pts), Growth Spiral (+5 pts), Hero of Precinct One (+5 pts)
-- Worst cards (fast model): Kodama's Reach (-13 pts), Solemn Simulacrum (-11 pts), Baleful Strix (-11 pts), Coiling Oracle (-7 pts), Atla Palani, Nest Tender (-2 pts)
+- Most impactful cards (fast model): Two-Headed Hellkite (+26 pts), Rienne, Angel of Rebirth (+18 pts), Search for Tomorrow (+13 pts), Maelstrom Nexus (+12 pts), Fallaji Wayfarer (+11 pts)
+- Worst cards (fast model): Iridian Maelstrom (-22 pts), Time Wipe (-19 pts), Radiant Flames (-15 pts), Sylvan Reclamation (-9 pts), Arcane Signet (-7 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

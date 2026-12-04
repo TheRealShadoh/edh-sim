@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,11 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 9 wins in 28 games (32%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 91 wins in 190 games (48%)
 - Forge engine: 0 wins in 1 games (0%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Bastion of Remembrance (+35 pts), Idol of Oblivion (+35 pts), Lightning Greaves (+24 pts), Infantry Shield (+11 pts), Abrade (+5 pts)
-- Worst cards (fast model): Chittering Witch (-18 pts), Bitter Triumph (-11 pts), Tempt with Vengeance (-6 pts), Skullclamp (-5 pts), Arcane Signet (-6 pts)
+- Most impactful cards (fast model): Legion Loyalty (+28 pts), Bone Devourer (+20 pts), Sun Titan (+20 pts), Thalisse, Reverent Medium (+16 pts), Zurgo Stormrender (+28 pts)
+- Worst cards (fast model): Lightning Greaves (-21 pts), Loyal Apprentice (-18 pts), Twilight Drover (-15 pts), Infantry Shield (-15 pts), Sol Ring (-13 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

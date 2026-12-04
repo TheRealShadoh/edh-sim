@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 34 games (6%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 67 wins in 211 games (32%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Sun Titan (+16 pts), Thunderclap Wyvern (+14 pts)
-- Worst cards (fast model): Flickerwisp (-17 pts), Angel of Finality (-17 pts), Mistmeadow Witch (-16 pts), Sol Ring (-5 pts), Sea Gate Oracle (-4 pts)
+- Most impactful cards (fast model): Sun Titan (+32 pts), Ghostly Flicker (+21 pts), Marshal's Anthem (+25 pts), Angel of Finality (+19 pts), Mist Raven (+25 pts)
+- Worst cards (fast model): Cleansing Nova (-32 pts), Vega, the Watcher (-24 pts), Behold the Multiverse (-25 pts), Cloudgoat Ranger (-19 pts), Replicating Ring (-19 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

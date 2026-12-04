@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 39 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 20 wins in 179 games (11%)
+- Most impactful cards (fast model): Noxious Assault (+35 pts), Venomous Brutalizer (+23 pts), Plague Myr (+13 pts), Caress of Phyrexia (+18 pts), Contaminant Grafter (+10 pts)
+- Worst cards (fast model): Phyrexian Rebirth (-21 pts), Swords to Plowshares (-13 pts), Myr Convert (-13 pts), Fumigate (-11 pts), Putrefy (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

@@ -808,5 +808,221 @@
   "why": "failed the rules check: Clavile\u00f1o grants tokens on death, not counters via Blade.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Casting Champion of Dusk costs life; only cast it when your life total is safe.",
+  "why": "failed the rules check: Misstates rules; losing life is an ETB effect, not a casting cost.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Bloodghast has haste but cannot block; use it for attacks, not defense.",
+  "why": "failed the rules check: Haste is conditional on opponent life, not unconditional as stated.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief to a vampire that will die soon to double counter gains.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize sacrificing tokens to Blood Artist before attacking to maximize life gain.",
+  "why": "failed the rules check: Conflicts with aggressive attack priority; timing depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Patron of the Vein's enter trigger to remove key threats while buffing your board.",
+  "why": "failed the rules check: Enter trigger only destroys targets; it does not buff the board.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always mulligan hands lacking two mana rocks to ensure Turn 1 ramp as per strategy.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip Blade of the Bloodchief before attacking to maximize the +1/+1 counter engine efficiency.",
+  "why": "failed the rules check: Rules text lacks timing claims; board state dictates optimal equipment timing.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Derevi's Walking Ballista combo over generic aristocrat triggers to survive.",
+  "why": "failed the rules check: Unverifiable against provided rules; contradicts vampire-focused strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never activate Voldaren Estate if your life total is 1 or less.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize blocking lethal damage over growing Bartolom\u00e9 del Presidio when under attack.",
+  "why": "failed the rules check: Contradicts aggressive strategy by prioritizing defense over growth.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Blade of the Bloodchief on blockers to generate counters safely during combat.",
+  "why": "failed the rules check: Equipping to blockers contradicts aggressive strategy and lacks support.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always equip Swiftfoot Boots to Clavile\u00f1o before attacking to prevent removal from stopping your token generation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Master of Dark Rites is a vital mana rock; do not sacrifice it early unless you have immediate card advantage value.",
+  "why": "failed the rules check: It sacrifices another creature, not itself; calling it a mana rock is inaccurate.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never pass turn 2 without playing a mana rock or token generator if your hand allows it.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Mavren Fein, Dusk Apostle over equipping Heirloom Blade to build board presence faster.",
+  "why": "failed the rules check: Conflicts with equipping focus and makes unsupported comparative claim.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice tokens for Yahenni's indestructible only when facing immediate lethal damage, not as a routine step.",
+  "why": "failed the rules check: Overly restricts commander usage against aggressive combat strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove Static Orb early to protect your commander's trigger.",
+  "why": "failed the rules check: Names Static Orb, which is not in the provided rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Carmen to bounce blockers before attacking into Lathiel.",
+  "why": "failed the rules check: Carmen returns cards from graveyard, it does not bounce blockers.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize life gain when facing aggressive decks like Lathiel.",
+  "why": "failed the rules check: Contradicts aggressive strategy; names card not in provided rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking opponents who are closer to lethal, not the player with the most life.",
+  "why": "failed the rules check: Too generic; right play depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove Lathiel's life gain sources early; her infinite loop is unblockable and unstoppable once established.",
+  "why": "failed the rules check: Lathiel rules not provided; cannot verify interaction.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking with the full swarm over casting additional permanents when lethal is possible.",
+  "why": "failed the rules check: Situational priority rule; right play depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice creatures for Indulgent Aristocrat only if it enables a lethal attack or prevents immediate loss.",
+  "why": "failed the rules check: Contradicts strategy to sacrifice for growth; uses restrictive only.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Wayfarer's Bauble to ramp early rather than protecting the commander with Kindred Boon late game.",
+  "why": "failed the rules check: Prioritizes ramp over commander safety, contradicting strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove Easter's Apex Altisaur or Vandalblast source before committing to a long attack sequence.",
+  "why": "failed the rules check: Rules text for named cards not provided.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never sacrifice Commander's Sphere for a card if you need mana to cast your commander or key removal.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack only when you can close out the game; otherwise, preserve life against recursive decks like Bombadil.",
+  "why": "failed the rules check: Contradicts owner's explicit aggressive attack strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Indulgent Aristocrat's sacrifice ability early to ramp counters and draw cards with Viscera Seer.",
+  "why": "failed the rules check: Viscera Seer scrys, it does not draw cards per its rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing board wipes like Crippling Fear to protect your vampire tribal strategy.",
+  "why": "failed the rules check: Cannot remove resolved board wipes; mechanically incorrect advice.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never cast Clavile\u00f1o without a plan to attack immediately or protect it from removal like Damnation.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never keep an opening hand without two mana rocks for Clavile\u00f1o's turn 4 play.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always equip Blade of the Bloodchief to Clavile\u00f1o to maximize counter growth.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice creatures before casting Master of Dark Rites to ensure mana availability.",
+  "why": "failed the rules check: Misstates rules; sacrifice is activation cost, not a pre-cast requirement.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the opponent with the most lethal potential rather than the one closest to death.",
+  "why": "failed the rules check: Unconditional combat axiom unrelated to specific cards or strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Etchings of the Chosen's sacrifice outlet for value, not just as a temporary protection spell.",
+  "why": "failed the rules check: Etchings only grants indestructible; it does not generate value.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Pact of the Serpent immediately if it removes a key threat and draws a card.",
+  "why": "failed the rules check: Pact targets players, not threats, and timing depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

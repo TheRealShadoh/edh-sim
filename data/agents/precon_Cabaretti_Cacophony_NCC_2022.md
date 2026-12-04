@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 8 wins in 35 games (23%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 59 wins in 172 games (34%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Cabaretti Charm (+40 pts), Wood Elves (+19 pts), Indulge // Excess (+10 pts), Fellwar Stone (+1 pts)
-- Worst cards (fast model): Aura Mutation (-37 pts), Sakura-Tribe Elder (-20 pts), Master of Ceremonies (-16 pts), Path to Exile (-13 pts), Sylvan Offering (-5 pts)
+- Most impactful cards (fast model): Beastmaster Ascension (+44 pts), Phabine, Boss's Confidant (+35 pts), Cabaretti Charm (+24 pts), Thunderfoot Baloth (+21 pts), Beast Within (+19 pts)
+- Worst cards (fast model): Fell the Mighty (-38 pts), Felidar Retreat (-21 pts), Killer Service (-18 pts), Aura Mutation (-18 pts), Boss's Chauffeur (-17 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

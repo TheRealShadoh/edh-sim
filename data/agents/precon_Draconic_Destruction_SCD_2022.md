@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 4 wins in 38 games (11%)
-- Most impactful cards (fast model): Blossoming Defense (+18 pts), Swiftfoot Boots (+18 pts), Thunderbreak Regent (+18 pts), Atarka Monument (+15 pts), Unleash Fury (+15 pts)
-- Worst cards (fast model): Steel Hellkite (-16 pts), Dragon Tempest (-16 pts), Harbinger of the Hunt (-15 pts), Clan Defiance (-15 pts), Primal Might (-15 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 77 wins in 197 games (39%)
+- Most impactful cards (fast model): Dragon Mage (+30 pts), Shamanic Revelation (+26 pts), Atarka, World Render (+26 pts), Rapacious Dragon (+14 pts), Provoke the Trolls (+15 pts)
+- Worst cards (fast model): Harbinger of the Hunt (-31 pts), Steel Hellkite (-26 pts), Clan Defiance (-16 pts), Cultivate (-16 pts), Chain Reaction (-18 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

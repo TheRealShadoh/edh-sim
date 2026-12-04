@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 36 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 2 wins in 185 games (1%)
+- Most impactful cards (fast model): Wild Growth (+4 pts), Argentum Armor (+4 pts), Curse of Verbosity (+4 pts), Fey Steed (+3 pts), Robe of Stars (+3 pts)
+- Worst cards (fast model): Ride the Avalanche (-3 pts), Serum Visions (-3 pts), Brainstorm (-3 pts), Eel Umbra (-3 pts), Winged Boots (-3 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

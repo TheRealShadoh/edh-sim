@@ -133,16 +133,18 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Blanchwood Armor on your largest trample creature to maximize lethal damage output in combat.
 - Use Gift of the Viper on tapped creatures only if you have a way to untap them or attack again, as it does not grant haste.
 - Prioritize Garruk's Uprising early to trigger card draw if you have a 4+ power creature.
+- Goreclaw's attack trigger buffs other 4+ power creatures, so include more large threats to maximize its value.
+- Rampaging Brontodon scales with land count; ensure you have enough lands before attacking to maximize damage output.
 
 ## Track record
 
-- Runs: 3 as the tested deck, 14 as an opponent
-- Fast model: 8357 wins in 120000 games (7%)
+- Runs: 3 as the tested deck, 16 as an opponent
+- Fast model: 8382 wins in 120166 games (7%)
 - Forge engine: 20 wins in 120 games (17%)
-- AI pilot: 13 wins in 40 games (32%)
-- Most impactful cards (real games): Bramble Wurm (+19 pts), Giant Ankheg (+14 pts), Harmonize (+13 pts), Ambush Wolf (+12 pts), Loyal Guardian (+12 pts)
-- Worst cards (real games): Dawn's Light Archer (-17 pts), Snakeskin Veil (-15 pts), Elemental Bond (-11 pts), Harvest Season (-11 pts), Lavaspur Boots (-8 pts)
+- AI pilot: 15 wins in 42 games (36%)
+- Most impactful cards (real games): Bramble Wurm (+18 pts), Giant Ankheg (+16 pts), Harmonize (+12 pts), Tajuru Pathwarden (+11 pts), Gaea's Anthem (+10 pts)
+- Worst cards (real games): Dawn's Light Archer (-15 pts), Snakeskin Veil (-15 pts), Harvest Season (-12 pts), Lavaspur Boots (-9 pts), Elemental Bond (-9 pts)
 - Most impactful cards (fast model): Ghalta, Primal Hunger (+22 pts), Predatory Rampage (+9 pts), Copper Host Crusher (+8 pts), Giant Ankheg (+8 pts), Bramble Wurm (+6 pts)
 - Worst cards (fast model): Steel Hellkite (-7 pts), Get a Leg Up (-4 pts), Lavaspur Boots (-4 pts), Gift of the Viper (-4 pts), Pick Your Poison (-4 pts)
 
-_Updated 2026-12-03 02:57._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 22 games (14%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 28 wins in 168 games (17%)
 - Forge engine: 1 wins in 2 games (50%)
-- Worst cards (fast model): Ajani's Pridemate (-33 pts)
+- Most impactful cards (fast model): Grand Crescendo (+25 pts), Nykthos Paragon (+16 pts), Cleric Class (+13 pts), Resplendent Angel (+14 pts), Vorinclex, Voice of Hunger (+23 pts)
+- Worst cards (fast model): Excavation Technique (-22 pts), Song of the Worldsoul (-18 pts), Growing Ranks (-15 pts), Congregate (-17 pts), Sol Ring (-15 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 24 games (4%)
-- Most impactful cards (fast model): Grand Abolisher (+1 pts), Silverblade Paladin (+1 pts)
-- Worst cards (fast model): Skyhunter Skirmisher (-18 pts), Loxodon Warhammer (-18 pts), Marshal's Anthem (-3 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 33 wins in 173 games (19%)
+- Most impactful cards (fast model): Commander's Sphere (+20 pts), Mentor of the Meek (+19 pts), Sol Ring (+18 pts), Loxodon Warhammer (+18 pts), Marshal's Anthem (+17 pts)
+- Worst cards (fast model): Deploy to the Front (-17 pts), Adarkar Valkyrie (-17 pts), Geist-Honored Monk (-14 pts), Grand Abolisher (-9 pts), Celestial Crusader (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

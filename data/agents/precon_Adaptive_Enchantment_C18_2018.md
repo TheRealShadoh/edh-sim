@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 32 games (3%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 27 wins in 170 games (16%)
 - Forge engine: 1 wins in 2 games (50%)
-- Most impactful cards (fast model): Dismantling Blow (+14 pts), Finest Hour (+14 pts), Unflinching Courage (+14 pts), Aura Gnarlid (+13 pts)
-- Worst cards (fast model): Eel Umbra (-1 pts)
+- Most impactful cards (fast model): Hydra Omnivore (+25 pts), Whitewater Naiads (+14 pts), Eidolon of Blossoms (+11 pts), Myth Unbound (+12 pts), Octopus Umbra (+10 pts)
+- Worst cards (fast model): Bant Charm (-15 pts), Tuvasa the Sunlit (-15 pts), Eel Umbra (-12 pts), Ever-Watching Threshold (-13 pts), Ground Seal (-10 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

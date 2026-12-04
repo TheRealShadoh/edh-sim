@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 3 wins in 36 games (8%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 58 wins in 182 games (32%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): The Ur-Dragon (+14 pts), Curse of Verbosity (+12 pts), Fractured Identity (+2 pts), Intet, the Dreamer (+2 pts), Monastery Siege (+2 pts)
-- Worst cards (fast model): Crux of Fate (-15 pts), Dragonspeaker Shaman (-14 pts), Nihil Spellbomb (-5 pts), Curse of Bounty (-4 pts), Dragon Tempest (-1 pts)
+- Most impactful cards (fast model): Scalelord Reckoner (+24 pts), The Ur-Dragon (+18 pts), Kindred Discovery (+28 pts), Crucible of Fire (+16 pts), Scourge of Valkas (+14 pts)
+- Worst cards (fast model): Crux of Fate (-24 pts), Rain of Thorns (-33 pts), Steel Hellkite (-27 pts), Nihil Spellbomb (-19 pts), Earthquake (-18 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

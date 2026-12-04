@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 39 games (3%)
-- Most impactful cards (fast model): Behemoth Sledge (+16 pts), Brotherhood Outcast (+15 pts), Grim Reaper's Sprint (+15 pts), Moira Brown, Guide Author (+15 pts), Inventory Management (+13 pts)
-- Worst cards (fast model): Silver Shroud Costume (-1 pts), Well Rested (-1 pts), Vault 101: Birthday Party (-1 pts), Sticky Fingers (-1 pts), Junk Jet (0 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 31 wins in 200 games (16%)
+- Most impactful cards (fast model): Explorer's Scope (+14 pts), Super Mutant Scavenger (+17 pts), Wild Growth (+14 pts), Crimson Caravaneer (+12 pts), Duchess, Wayward Tavernkeep (+12 pts)
+- Worst cards (fast model): Blasphemous Act (-22 pts), Bighorner Rancher (-17 pts), Silver Shroud Costume (-8 pts), Idolized (-9 pts), Junk Jet (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

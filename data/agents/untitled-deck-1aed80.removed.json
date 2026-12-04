@@ -550,5 +550,77 @@
   "why": "failed the rules check: Crib Swap exiles creatures; it is removal, not disruption.",
   "kind": "check",
   "when": "2026-12-02"
+ },
+ {
+  "lesson": "Use Baron Bertram Graywater's sacrifice ability to draw cards whenever you have a Blood token available.",
+  "why": "failed the rules check: Misstates card condition and conflicts with counter-focused strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Edgar Markov before other Vampires to maximize token generation via eminence.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always block with your largest creatures to preserve life total against aggressive decks.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice Baron Bertram Graywater early to draw cards and fuel Anje's Blood tokens.",
+  "why": "failed the rules check: Cannot sacrifice itself to activate its own ability.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Indulgent Aristocrat cannot target itself; always sacrifice a different creature to pump your swarm.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Anowon, the Ruin Sage disrupts opponents and should be kept on the board longer than sacrificed for counters.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Captivating Vampire is best used on high-value opponent threats to gain control rather than stealing your own Derevi.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking with all creatures to pressure opponents and fuel draw engines.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Edgar Markov by turn 4 to trigger eminence and generate tokens.",
+  "why": "failed the rules check: Eminence triggers on casting other Vampires, not Edgar himself.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Edgar Markov as early as possible to maximize token generation from eminence.",
+  "why": "failed the rules check: Conflicts with ramp priority and is too absolute.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use sacrifice outlets like Lord of Lineage primarily for combat damage or aristocrat triggers, not just card draw.",
+  "why": "failed the rules check: Mischaracterizes Lord of Lineage and contradicts strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the player with the most immediate win condition over the one with the lowest life total.",
+  "why": "failed the rules check: Board-dependent advice presented as an unconditional rule.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

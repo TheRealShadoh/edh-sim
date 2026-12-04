@@ -6,17 +6,15 @@ reads this file before every game.
 - Follow the deck owner's stated strategy before generic "good stuff" plays.
 - Ramp and card draw early; hold nothing that advances the plan when the mana is there.
 
-- Prioritize deck owner's strategy over generic value plays.
-- Ramp and draw early; play mana sources immediately to enable key threats.
-- Defend life against explosive combos before building engines or advancing your plan.
-- Spend interaction on immediate threats, single-turn players, or protecting your combos.
-- Prioritize lethal damage and immediate wins when ahead in the game.
-- Verify blockers, board wipes, and lethal totals before committing your board.
-- Focus combat damage on the most threatening opponent to maximize pressure.
-- Equip equipment immediately; protect key combo pieces with cheap removal or counters.
-- Mulligan land-heavy hands only when acceleration is critical for your deck.
-- Do not attack into anthem effects if it risks lethal damage to you.
-- Use commander triggers to untap your own resources first for immediate action.
-- Value ongoing utility permanents over temporary gains or short-term spikes.
-- Never attack a player with Aven Mindcensor if you have other targets with more cards in library.
-- Protect your commander early; losing her ends the engine and removes your primary win condition.
+- Follow deck owner’s strategy before generic “good stuff” plays.
+- Prioritize establishing your primary win engine over random threats.
+- Ramp and draw early; hold nothing advancing your plan when mana allows.
+- Defeat aggressive opponents early; never ignore their board state while building combos.
+- Remove opponent combos first, favoring free spells over combat or disruption.
+- Calculate exact lethal damage; never pass turns with a win ready
+- Always ensure you have a sacrifice outlet before committing to an engine that generates tokens.
+- Aggressive opponents like Goreclaw require early interaction or faster win conditions than slow combo decks typically provide.
+- Having infinite mana is useless if you do not have a legal target or card to spend it on.
+- Prioritize winning the game over establishing board control when victory is within reach.
+- Mana acceleration is more valuable than land drops in ramp decks.
+- Defensive spells are useless if you cannot generate enough resources to win.

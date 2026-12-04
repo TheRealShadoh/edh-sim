@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,11 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 2 wins in 31 games (6%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 47 wins in 185 games (25%)
 - Forge engine: 0 wins in 1 games (0%)
 - AI pilot: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Professor Hojo (+17 pts), SOLDIER Military Program (+17 pts), Armory Automaton (+14 pts), Dispatch (+14 pts), Hero's Blade (+14 pts)
-- Worst cards (fast model): Helitrooper (-18 pts), Ultimate Magic: Meteor (-17 pts), Cloud's Limit Break (-17 pts), Yuffie, Materia Hunter (-17 pts), Cid, Freeflier Pilot (-6 pts)
+- Most impactful cards (fast model): Bastion Protector (+29 pts), Unfinished Business (+21 pts), Furious Rise (+21 pts), Zack Fair (+16 pts), Lightning Greaves (+16 pts)
+- Worst cards (fast model): Austere Command (-33 pts), Cloud's Limit Break (-25 pts), Ultimate Magic: Meteor (-27 pts), Summoning Materia (-17 pts), Clever Concealment (-17 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

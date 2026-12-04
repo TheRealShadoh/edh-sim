@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,9 +24,8 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 32 games (3%)
-- AI pilot: 1 wins in 5 games (20%)
-- Most impactful cards (fast model): Ancient Excavation (+17 pts), Bloodbraid Elf (+17 pts), Chromatic Lantern (+17 pts), Far Wanderings (+17 pts), Worm Harvest (+17 pts)
-- Worst cards (fast model): Fellwar Stone (-1 pts), Past in Flames (-1 pts), Satyr Wayfinder (-1 pts), Cruel Entertainment (-1 pts), Whims of the Fates (0 pts)
+- Fast model: 33 wins in 189 games (17%)
+- Most impactful cards (fast model): Aeon Chronicler (+24 pts), Dragon Mage (+26 pts), Wheel of Fate (+18 pts), Grave Upheaval (+22 pts), Glint-Eye Nephilim (+19 pts)
+- Worst cards (fast model): Evacuation (-22 pts), Commander's Sphere (-20 pts), Wall of Blossoms (-15 pts), Whims of the Fates (-14 pts), Ghastly Conscription (-14 pts)
 
-_Updated 2026-11-28 03:02._
+_Updated 2026-12-03 08:05._

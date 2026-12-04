@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,9 +24,8 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 4 wins in 31 games (13%)
-- AI pilot: 1 wins in 5 games (20%)
-- Most impactful cards (fast model): Josu Vess, Lich Knight (+25 pts), Knight Exemplar (+25 pts), Worthy Knight (+21 pts), Xerex Strobe-Knight (+17 pts), Wintermoor Commander (+9 pts)
-- Worst cards (fast model): Path to Exile (-26 pts), Promise of Loyalty (-26 pts), Herald's Horn (-16 pts), Despark (-11 pts), Aryel, Knight of Windgrace (-11 pts)
+- Fast model: 103 wins in 188 games (55%)
+- Most impactful cards (fast model): Adeline, Resplendent Cathar (+28 pts), Sidar Jabari of Zhalfir (+37 pts), Hero of Bladehold (+10 pts), Knights' Charge (+9 pts), Midnight Reaper (+9 pts)
+- Worst cards (fast model): Promise of Loyalty (-33 pts), Swords to Plowshares (-21 pts), Conjurer's Mantle (-18 pts), Time Wipe (-31 pts), Distant Melody (-27 pts)
 
-_Updated 2026-11-28 03:18._
+_Updated 2026-12-03 08:05._

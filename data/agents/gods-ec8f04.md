@@ -24,22 +24,6 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Lessons learned
 
-- Cast Tergrid early for menace and board control.
-- Cast The Prismatic Bridge as soon as you have mana to lock in the engine.
-- Use Domri Rade's +1 ability for card draw before casting high‑cost spells.
-- Play Basalt Monolith early to secure a two‑artifact engine.
-- cast your engine pieces (Vault/Monolith) before any high‑cost spells.
-- cast Maja, Bretagard Protector early; its landfall token creation fuels the engine
-- use The Prismatic Bridge only after you have a legendary creature to benefit
-- play Rings of Brighthearth early; it lets you copy any mana artifact ability
-- play Rings of Brighthearth early to copy Basalt Monolith's untap ability
-- activate Basalt Monolith before combat to use its mana for attacks or spells
-- Tap Basalt Monolith and pay {3} each turn to keep the engine running
-- protect the engine with Jorn, God of Winter's untap ability
-- play Birgi early to create mana and boost legendary creatures
-- use Rings of Brighthearth to copy untap abilities for infinite mana
-- cast Esika as soon as the engine is online to grant vigilance
-- play Mana Vault or Monolith by turn 2 to secure early mana
 - use Glittering Frost only on a land you control to avoid extra mana loss
 - activate monoliths and pay untap costs before using them for mana
 - copy Basalt Monolith with Rings of Brighthearth for infinite mana
@@ -135,16 +119,26 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Esika, God of the Tree is essential for this deck's mana engine; prioritize casting it over other Gods like Reidane or Nylea.
 - Install Esika as soon as possible to enable legendary mana and vigilance for your engine.
 - Svella is a draw spell, not a replacement for Esika in the early game mana strategy.
+- Cast Esika immediately upon reaching mana to enable legendary mana abilities.
+- Prioritize protecting the mana engine over early board presence.
+- Esika must be cast early to grant vigilance and mana abilities to legendary creatures for the engine.
+- Prioritize establishing the mana engine with artifacts before playing Gods.
+- Use Phenax to mill opponents, not yourself, to advance the game plan.
+- Prioritize finding Basalt Monolith or Mana Vault over casting Gods in the early game.
+- Esika requires a mana engine to be effective; do not cast her without untap sources.
+- Basalt Monolith requires {3} to untap; do not leave it tapped without a way to pay.
+- Esika, God of the Tree must be on the battlefield for its static ability to grant mana taps to other Gods.
+- Use Tezzeret to find Rings of Brighthearth, not Tamiyo.
 
 ## Track record
 
-- Runs: 47 as the tested deck, 104 as an opponent
-- Fast model: 7468 wins in 60000 games (12%)
+- Runs: 47 as the tested deck, 107 as an opponent
+- Fast model: 7504 wins in 60166 games (12%)
 - Forge engine: 42 wins in 160 games (26%)
-- AI pilot: 89 wins in 717 games (12%)
-- Most impactful cards (real games): Nicol Bolas, Planeswalker (+25 pts), The Scarab God (+16 pts), Iroas, God of Victory (+12 pts), Keranos, God of Storms (+10 pts), Kaya the Inexorable (+10 pts)
-- Worst cards (real games): Mana Vault (-14 pts), The Ringhart Crest (-17 pts), Glittering Frost (-13 pts), Artifact Mutation (-13 pts), Tergrid's Lantern (-19 pts)
+- AI pilot: 89 wins in 724 games (12%)
+- Most impactful cards (real games): Nicol Bolas, Planeswalker (+24 pts), The Scarab God (+16 pts), Iroas, God of Victory (+13 pts), Keranos, God of Storms (+10 pts), Kaya the Inexorable (+11 pts)
+- Worst cards (real games): Mana Vault (-14 pts), The Ringhart Crest (-16 pts), Glittering Frost (-12 pts), Artifact Mutation (-13 pts), Tergrid's Lantern (-19 pts)
 - Most impactful cards (fast model): Maja, Bretagard Protector (+21 pts), Hansk, Slayer Zealot (+11 pts), The Scarab God (+9 pts), Tymna the Weaver (+9 pts), Gregor, Shrewd Magistrate (+8 pts)
-- Worst cards (fast model): Rings of Brighthearth (-6 pts), Damnation (-9 pts), Plasm Capture (-7 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
+- Worst cards (fast model): Damnation (-9 pts), Plasm Capture (-7 pts), Rings of Brighthearth (-6 pts), Arcane Signet (-6 pts), Chromatic Lantern (-6 pts)
 
-_Updated 2026-12-03 02:57._
+_Updated 2026-12-03 08:05._

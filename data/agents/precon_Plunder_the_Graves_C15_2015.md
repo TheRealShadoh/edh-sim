@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 22 games (5%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 16 wins in 214 games (7%)
 - Forge engine: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Champion of Stray Souls (+18 pts), Great Oak Guardian (+19 pts), Pathbreaker Ibex (+19 pts), Caller of the Pack (+17 pts), Mycoloth (+12 pts)
+- Worst cards (fast model): Sakura-Tribe Elder (-12 pts), Mulch (-9 pts), Diabolic Servitude (-11 pts), Bloodspore Thrinax (-12 pts), Putrefy (-9 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

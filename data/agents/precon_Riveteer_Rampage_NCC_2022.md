@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 29 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 8 wins in 167 games (5%)
+- Most impactful cards (fast model): Protection Racket (+20 pts), Warstorm Surge (+13 pts), Indrik Stomphowler (+12 pts), Garruk's Uprising (+10 pts), Glittering Stockpile (+9 pts)
+- Worst cards (fast model): Overgrown Battlement (-12 pts), Deathbringer Regent (-14 pts), Evolutionary Leap (-11 pts), Rampant Growth (-8 pts), Painful Truths (-7 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,10 +24,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 4 wins in 26 games (15%)
+- Fast model: 28 wins in 171 games (16%)
 - Forge engine: 0 wins in 1 games (0%)
-- AI pilot: 1 wins in 5 games (20%)
-- Most impactful cards (fast model): Sol Ring (+27 pts), Generous Gift (+23 pts), Transcendent Envoy (+19 pts), Warbriar Blessing (+16 pts), Bear Umbra (+9 pts)
-- Worst cards (fast model): Ethereal Armor (-27 pts), Paradise Druid (-11 pts), Swords to Plowshares (-9 pts), Siona, Captain of the Pyleas (-9 pts), Mantle of the Ancients (-9 pts)
+- Most impactful cards (fast model): Ox Drover (+37 pts), Setessan Champion (+31 pts), Syr Armont, the Redeemer (+23 pts), Sage's Reverie (+32 pts), Tanglespan Lookout (+19 pts)
+- Worst cards (fast model): Austere Command (-22 pts), Knickknack Ouphe (-14 pts), Sylvan Ranger (-12 pts), Utopia Sprawl (-10 pts), Angelic Destiny (-8 pts)
 
-_Updated 2026-11-28 02:34._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 33 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 27 wins in 180 games (15%)
+- Most impactful cards (fast model): Victory's Envoy (+18 pts), Bastion Protector (+14 pts), Kessig Cagebreakers (+12 pts), Dearly Departed (+11 pts), Avacyn's Pilgrim (+9 pts)
+- Worst cards (fast model): Swords to Plowshares (-19 pts), Somberwald Sage (-19 pts), Somberwald Beastmaster (-21 pts), Beast Within (-15 pts), Angel of Glory's Rise (-19 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

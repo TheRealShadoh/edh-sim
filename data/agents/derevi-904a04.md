@@ -71,10 +71,10 @@ _None set._
 
 ## Plan
 
-Assemble a mana engine using Derevi's triggers to generate infinite or ample mana, then convert it into lethal damage via Walking Ballista or Finale of Devastation while deploying asymmetric locks to buy time and protect the combo.
+Assemble a mana engine to cast Walking Ballista or Finale of Devastation for lethal, using asymmetric prison effects and parity breakers to buy time without disrupting your combo.
 - Win cards: Walking Ballista, Finale of Devastation, Collector Ouphe, Grand Abolisher, Static Orb, Trinisphere, Winter Orb, Root Maze, Stasis, Muddle the Mixture, Silence, Teferi, Time Raveler
 - Key pieces: Derevi, Empyrial Tactician, Devoted Druid, Swift Reconfiguration, Freed from the Real, Bloom Tender, Faeburrow Elder, Sanctum Weaver, Aven Mindcensor, Birds of Paradise, Delighted Halfling, Esper Sentinel, Faerie Mastermind, Lavinia, Azorius Renegade, Noble Hierarch, Recruiter of the Guard, Scryb Ranger, Seedborn Muse, Spellseeker, Thalia, Heretic Cathar, Sol Ring, Wizard's Staff, Back to Basics, Deafening Silence, Mystic Remora, Nature's Will, Opposition, Rhystic Study, Sterling Grove, Sylvan Library, Utopia Sprawl, Wild Growth, Wilderness Reclamation, Chain of Vapor, Enlightened Tutor, Green Sun's Zenith, Idyllic Tutor, Ponder, Preordain, Wargate
-- Enablers: Arcane Signet, The Queen of Dale, Ranger-Captain of Eos, Archon of Emeria
+- Enablers: Lotus Petal, Arcane Signet, Mox Amber, Ranger-Captain of Eos, Archon of Emeria
 
 _Read from the strategy by the linked AI on 2026-12-03._
 
@@ -103,9 +103,12 @@ _Read from the strategy by the linked AI on 2026-12-03._
 
 ## Track record
 
-- Runs: 10 as the tested deck, 0 as an opponent
-- AI pilot: 1 wins in 50 games (2%)
-- Most impactful cards (real games): Enlightened Tutor (+13 pts), Wild Growth (+13 pts), Walking Ballista (+12 pts), Lotus Petal (+11 pts), Devoted Druid (+11 pts)
-- Worst cards (real games): Freed from the Real (0 pts), Bloom Tender (0 pts), Birds of Paradise (0 pts), Recruiter of the Guard (0 pts), Ponder (0 pts)
+- Runs: 16 as the tested deck, 1 as an opponent
+- Fast model: 44 wins in 124 games (35%)
+- AI pilot: 1 wins in 77 games (1%)
+- Most impactful cards (real games): Carpet of Flowers (+14 pts), Sterling Grove (+14 pts), Swift Reconfiguration (+10 pts), Enlightened Tutor (+9 pts), Swan Song (+9 pts)
+- Worst cards (real games): Bloom Tender (0 pts), Recruiter of the Guard (0 pts), Freed from the Real (0 pts), Birds of Paradise (0 pts), Ponder (0 pts)
+- Most impactful cards (fast model): Faerie Mastermind (+28 pts), Rhystic Study (+31 pts), Wargate (+30 pts), Esper Sentinel (+29 pts), Teferi, Time Raveler (+22 pts)
+- Worst cards (fast model): Nature's Claim (-26 pts), Carpet of Flowers (-23 pts), The Queen of Dale (-20 pts), Thalia, Heretic Cathar (-20 pts), Seedborn Muse (-24 pts)
 
-_Updated 2026-12-03 02:57._
+_Updated 2026-12-03 08:05._

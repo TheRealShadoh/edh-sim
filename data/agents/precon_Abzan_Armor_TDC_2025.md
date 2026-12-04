@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,11 +24,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 5 wins in 37 games (14%)
-- Forge engine: 4 wins in 25 games (16%)
-- Most impactful cards (real games): Weathered Sentinels (+32 pts)
-- Worst cards (real games): Swords to Plowshares (-18 pts), Crashing Drawbridge (-5 pts), Indulging Patrician (-2 pts)
-- Most impactful cards (fast model): Walking Bulwark (+27 pts), Reunion of the House (+26 pts), Staff of Compleation (+22 pts), Welcoming Vampire (+18 pts), Indulging Patrician (+15 pts)
-- Worst cards (fast model): Anguished Unmaking (-33 pts), Slaughter the Strong (-32 pts), Wall of Blossoms (-24 pts), Wall of Roots (-21 pts), Wall of Limbs (-20 pts)
+- Fast model: 46 wins in 193 games (24%)
+- Forge engine: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Orzhov Signet (+14 pts), Sidar Kondo of Jamuraa (+13 pts), Zetalpa, Primal Dawn (+15 pts), Arbor Adherent (+13 pts), Walking Bulwark (+12 pts)
+- Worst cards (fast model): Towering Titan (-16 pts), Expel the Interlopers (-16 pts), Wall of Roots (-12 pts), Infernal Grasp (-11 pts), Tip the Scales (-10 pts)
 
-_Updated 2026-11-28 03:49._
+_Updated 2026-12-03 08:05._

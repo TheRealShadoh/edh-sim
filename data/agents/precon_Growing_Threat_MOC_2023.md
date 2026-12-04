@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 25 games (4%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 22 wins in 177 games (12%)
 - Forge engine: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Angel of the Ruins (+36 pts), Hedron Archive (+16 pts), Psychosis Crawler (+15 pts), Shimmer Myr (+15 pts), Myr Battlesphere (+18 pts)
+- Worst cards (fast model): Burnished Hart (-17 pts), Scytheclaw (-11 pts), Meteor Golem (-12 pts), Talisman of Hierarchy (-10 pts), Bloodline Pretender (-11 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

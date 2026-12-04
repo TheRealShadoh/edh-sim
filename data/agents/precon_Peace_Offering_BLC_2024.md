@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 22 games (14%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 53 wins in 179 games (30%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Rites of Flourishing (+26 pts), Coiling Oracle (+6 pts), Jolly Gerbils (+6 pts), Broken Wings (+3 pts), Fellwar Stone (+3 pts)
-- Worst cards (fast model): Sol Ring (-18 pts), Farseek (-16 pts), Wear Down (-13 pts), Spore Frog (-13 pts), Martial Impetus (-13 pts)
+- Most impactful cards (fast model): Chasm Skulker (+23 pts), Psychosis Crawler (+20 pts), Simic Ascendancy (+16 pts), Realm-Cloaked Giant (+19 pts), Mr. Foxglove (+15 pts)
+- Worst cards (fast model): Promise of Loyalty (-23 pts), Rites of Flourishing (-17 pts), Spore Frog (-16 pts), Long River's Pull (-17 pts), Perch Protection (-28 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

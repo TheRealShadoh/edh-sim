@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 29 games (10%)
-- Most impactful cards (fast model): Dirgur Focusmage (+14 pts)
-- Worst cards (fast model): Determined Iteration (-17 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 38 wins in 189 games (20%)
+- Most impactful cards (fast model): Furygale Flocking (+35 pts), Storm-Kiln Artist (+24 pts), Manaform Hellkite (+19 pts), Leitmotif Composer (+16 pts), Arcane Denial (+13 pts)
+- Worst cards (fast model): Reality Shift (-21 pts), Prismari Pianist (-20 pts), Rootha, Mercurial Artist (-16 pts), Brazen Borrower (-15 pts), Chain Reaction (-19 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

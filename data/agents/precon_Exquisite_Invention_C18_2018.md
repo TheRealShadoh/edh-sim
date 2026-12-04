@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 5 wins in 37 games (14%)
-- Most impactful cards (fast model): Thirst for Knowledge (+30 pts), Unwinding Clock (+24 pts), Darksteel Juggernaut (+19 pts), Loyal Drake (+19 pts), Tawnos, Urza's Apprentice (+19 pts)
-- Worst cards (fast model): Aether Gale (-37 pts), Treasure Nabber (-22 pts), Izzet Signet (-20 pts), Echo Storm (-20 pts), Into the Roil (-16 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 45 wins in 180 games (25%)
+- Most impactful cards (fast model): Blinkmoth Urn (+23 pts), Chief of the Foundry (+18 pts), Psychosis Crawler (+17 pts), Hellkite Igniter (+18 pts), Etherium Sculptor (+14 pts)
+- Worst cards (fast model): Aether Gale (-23 pts), Echo Storm (-19 pts), Magmaquake (-24 pts), Izzet Signet (-17 pts), Mirrorworks (-16 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

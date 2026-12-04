@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 32 games (3%)
-- Most impactful cards (fast model): Mizzix's Mastery (+5 pts), Talrand, Sky Summoner (+5 pts), Veyran, Voice of Duality (+5 pts), Arcane Bombardment (+4 pts), Electrostatic Field (+4 pts)
-- Worst cards (fast model): Arcane Signet (-12 pts), Leyline Dowser (-12 pts), Kaza, Roil Chaser (-12 pts), Third Path Iconoclast (-12 pts), Izzet Signet (-12 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 37 wins in 182 games (20%)
+- Most impactful cards (fast model): Dig Through Time (+23 pts), Pyretic Charge (+20 pts), Galvanic Iteration (+13 pts), Shark Typhoon (+13 pts), Serum Visions (+11 pts)
+- Worst cards (fast model): Expressive Iteration (-12 pts), Ponder (-11 pts), Chaos Warp (-10 pts), Arcane Bombardment (-11 pts), Arcane Signet (-9 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

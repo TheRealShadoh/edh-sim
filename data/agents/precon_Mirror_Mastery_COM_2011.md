@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 42 games (5%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 19 wins in 183 games (10%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Vow of Lightning (+14 pts), Armillary Sphere (+4 pts), Death by Dragons (+4 pts), Edric, Spymaster of Trest (+4 pts), Ruination (+4 pts)
-- Worst cards (fast model): Spell Crumple (-12 pts), Prophetic Prism (-12 pts), Hull Breach (-12 pts), Firespout (-12 pts), Disaster Radius (-12 pts)
+- Most impactful cards (fast model): Garruk Wildspeaker (+30 pts), Simic Sky Swallower (+24 pts), Chartooth Cougar (+22 pts), Deadwood Treefolk (+17 pts), Intet, the Dreamer (+18 pts)
+- Worst cards (fast model): Izzet Signet (-16 pts), Tribute to the Wild (-13 pts), Disaster Radius (-14 pts), Spell Crumple (-11 pts), Savage Twister (-10 pts)
 
-_Updated 2026-11-27 23:19._
+_Updated 2026-12-03 08:05._

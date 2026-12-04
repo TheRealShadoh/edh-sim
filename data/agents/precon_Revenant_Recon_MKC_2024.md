@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 37 games (3%)
-- Most impactful cards (fast model): Ephara's Dispersal (+16 pts), Price of Fame (+16 pts), Necromancy (+15 pts), Pile On (+15 pts), Sinister Starfish (+13 pts)
-- Worst cards (fast model): Reanimate (0 pts), Whispering Snitch (0 pts), Thoughtbound Phantasm (0 pts), Otherworldly Gaze (0 pts), Mission Briefing (0 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 34 wins in 195 games (17%)
+- Most impactful cards (fast model): Overseer of the Damned (+37 pts), Disinformation Campaign (+28 pts), Grave Titan (+16 pts), Shriekmaw (+23 pts), Ravenous Chupacabra (+16 pts)
+- Worst cards (fast model): Toxic Deluge (-21 pts), Mission Briefing (-16 pts), Thoughtbound Phantasm (-11 pts), Lazav, the Multifarious (-12 pts), Talisman of Dominance (-13 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 0 wins in 37 games (0%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 27 wins in 188 games (14%)
 - Forge engine: 1 wins in 3 games (33%)
+- Most impactful cards (fast model): Greven, Predator Captain (+17 pts), Soul of Innistrad (+20 pts), Grave Scrabbler (+9 pts), Magus of the Wheel (+11 pts), Bone Miser (+5 pts)
+- Worst cards (fast model): Curse of Fool's Wisdom (-21 pts), Chaos Warp (-17 pts), Ob Nixilis Reignited (-21 pts), Nightmare Unmaking (-14 pts), Rakdos Locket (-16 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 4 wins in 35 games (11%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 54 wins in 196 games (28%)
 - Forge engine: 1 wins in 2 games (50%)
-- Most impactful cards (fast model): Digsite Engineer (+3 pts)
-- Worst cards (fast model): Azorius Signet (-32 pts), Orzhov Signet (-21 pts), Dimir Signet (-8 pts), Sol Ring (-6 pts), Sanwell, Avenger Ace (-6 pts)
+- Most impactful cards (fast model): Tempered Steel (+28 pts), Ethersworn Adjudicator (+31 pts), Master of Etherium (+24 pts), Sharding Sphinx (+26 pts), Thopter Shop (+20 pts)
+- Worst cards (fast model): Phyrexian Rebirth (-35 pts), Sol Ring (-16 pts), Steel Overseer (-16 pts), Noxious Gearhulk (-16 pts), Wire Surgeons (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

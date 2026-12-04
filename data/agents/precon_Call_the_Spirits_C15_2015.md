@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 24 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 46 wins in 164 games (28%)
+- Most impactful cards (fast model): Phyrexian Arena (+19 pts), Banshee of the Dread Choir (+15 pts), Ancient Craving (+21 pts), Shielded by Faith (+17 pts), Silent Sentinel (+17 pts)
+- Worst cards (fast model): Oreskos Explorer (-16 pts), Vow of Duty (-16 pts), Teysa, Envoy of Ghosts (-17 pts), Sol Ring (-13 pts), Grasp of Fate (-14 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

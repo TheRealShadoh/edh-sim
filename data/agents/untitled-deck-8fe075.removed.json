@@ -646,5 +646,143 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Apply pressure with tokens early rather than waiting for Tom Bombadil to become a threat.",
+  "why": "failed the rules check: Contradicts strategy to drop Tom Bombadil with four counters.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Remove opponent's key permanents like The Immortal Sun before they can lock the game.",
+  "why": "failed the rules check: Names unprovided card; contradicts proactive strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Tom Bombadil as soon as lore counters are sufficient, even if it means skipping other plays.",
+  "why": "failed the rules check: Too absolute; skipping plays ignores dynamic board states in Commander.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Font of Fertility is a land search engine, not a ramp spell; activate it only when you need a specific basic land type or have no lands left to play.",
+  "why": "failed the rules check: Mischaracterizes the card as non-ramp and restricts activation against strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Rise of the Witch-king to clear your own board for a graveyard recuriter or to remove a single massive threat, not as a general tempo play.",
+  "why": "failed the rules check: Incorrectly claims it removes a single threat; it forces all creatures to sacrifice.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking with Tom Bombadil once he has hexproof to pressure opponents.",
+  "why": "failed the rules check: Conflicts with ramp priority and Saga setup focus.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Do not ignore low life totals; survival is more important than ramping when at 1 life.",
+  "why": "failed the rules check: Too generic; not tied to deck strategy or mechanics.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Binding the Old Gods to remove opponent threats that are about to win or deal lethal damage.",
+  "why": "failed the rules check: Sagas resolve automatically; you cannot target threats on demand.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Satsuki, the Living Lore every turn to add lore counters to all Sagas, speeding up Tom Bombadil's hexproof.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Tom Bombadil as soon as you have four lore counters to secure your board presence and enable token attacks.",
+  "why": "failed the rules check: Tom Bombadil grants hexproof and indestructible, not token generation.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Michiko's Reign of Truth to buff your own attackers or kill opponent threats, never to buff opponents.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Summon: Shiva deals damage; use its ability to remove key creatures like Galactus instead of tapping irrelevant targets.",
+  "why": "failed the rules check: Contradicts rules text; Shiva taps and stuns, not deals damage.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Galactus and Xenagos with removal spells over attempting to counter Atla Palani's triggers.",
+  "why": "failed the rules check: No rules text provided; board-dependent priority outside settled strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Satsuki adds lore counters to all Sagas, accelerating Tom Bombadil's hexproof trigger.",
+  "why": "failed the rules check: Tom Bombadil's hexproof is a static ability, not a trigger.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Tom Bombadil immediately when four lore counters exist to secure your board.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Do not use Michiko's Reign of Truth on opponent creatures unless they are lethal threats.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking with tokens over buffing enemy creatures with Michiko's trigger.",
+  "why": "could not be checked: HTTPConnectionPool(host='192.168.1.253', port=11434): Read timed out. (read time",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Rise of the Witch-king requires sacrificing a creature to return a permanent; do not cast it empty-handed.",
+  "why": "failed the rules check: Sacrifice is a resolution effect, not a casting cost or requirement.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking active opponents to close out games rather than attacking defeated players.",
+  "why": "failed the rules check: Generic advice; attacking defeated players is sometimes necessary in Commander.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use O'aka, Traveling Merchant early to dig for key Saga cards or removal.",
+  "why": "failed the rules check: O'aka draws a random card, it does not search for specific cards.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Ensure Tom Bombadil has sufficient lore counters before committing to an attack to maintain hexproof.",
+  "why": "failed the rules check: Hexproof prevents targeting, not blocking or combat damage during attacks.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Showdown of the Skalds to exile threats instead of attacking with Angel of the Ruins to preserve board presence.",
+  "why": "failed the rules check: Showdown exiles library cards, not battlefield threats.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Protect Tom Bombadil from removal by ensuring it has hexproof and indestructible before committing to attacks.",
+  "why": "failed the rules check: Hexproof/indestructible are conditional static abilities, not timed actions.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

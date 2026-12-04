@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 35 games (6%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 48 wins in 198 games (24%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Krosan Grip (+16 pts), Mystic Snake (+16 pts), Simic Keyrune (+13 pts), Desert Twister (+11 pts), Rapid Hybridization (+11 pts)
-- Worst cards (fast model): Wistful Selkie (-16 pts), Stingerfling Spider (-16 pts), Chameleon Colossus (-16 pts), Overrun (-3 pts), Lorescale Coatl (-3 pts)
+- Most impactful cards (fast model): Beastmaster Ascension (+34 pts), Eternal Witness (+30 pts), Arbor Colossus (+20 pts), Cold-Eyed Selkie (+18 pts), Arachnogenesis (+12 pts)
+- Worst cards (fast model): Snakeform (-21 pts), Swiftfoot Boots (-12 pts), Krosan Grip (-13 pts), Day of the Dragons (-13 pts), Thought Vessel (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

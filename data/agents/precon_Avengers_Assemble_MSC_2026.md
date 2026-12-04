@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 43 wins in 323 games (13%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 64 wins in 495 games (13%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Bastion Protector (+12 pts), Photon, Mighty Marvel (+10 pts), Ant-Man, Elusive Avenger (+7 pts), Vision, Synthezoid Avenger (+6 pts), War Machine, Avenging Arsenal (+7 pts)
-- Worst cards (fast model): Avenge (-17 pts), Dismantling Wave (-17 pts), Arcane Denial (-12 pts), Avengers Quinjet (-11 pts), Scarlet Witch, Chaotic Avenger (-11 pts)
+- Most impactful cards (fast model): Bastion Protector (+10 pts), Kindred Discovery (+10 pts), Photon, Mighty Marvel (+9 pts), Black Widow, Agile Avenger (+7 pts), War Machine, Avenging Arsenal (+8 pts)
+- Worst cards (fast model): Avenge (-15 pts), Dismantling Wave (-14 pts), Arcane Denial (-10 pts), Methods of the Mighty (-9 pts), Avengers Quinjet (-7 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

@@ -138,8 +138,8 @@ _Read from the strategy by the linked AI on 2026-11-30._
 
 ## Track record
 
-- Runs: 4 as the tested deck, 9 as an opponent
-- Fast model: 32734 wins in 100000 games (33%)
+- Runs: 4 as the tested deck, 10 as an opponent
+- Fast model: 32794 wins in 100153 games (33%)
 - Forge engine: 36 wins in 120 games (30%)
 - AI pilot: 9 wins in 25 games (36%)
 - Most impactful cards (real games): On Wings of Gold (+33 pts), Return (+30 pts), Grave Titan (+22 pts), Talisman of Dominance (+19 pts), Death Baron (+17 pts)
@@ -147,4 +147,4 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Most impactful cards (fast model): The Scarab God (+20 pts), Grave Titan (+16 pts), Temmet, Naktamun's Will (+16 pts), Sen Triplets (+19 pts), Lord of the Void (+20 pts)
 - Worst cards (fast model): Liliana, Death's Majesty (-19 pts), Dusk // Dawn (-18 pts), Burnished Hart (-10 pts), Commander's Sphere (-7 pts), Gravecrawler (-6 pts)
 
-_Updated 2026-12-03 01:50._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 37 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 15 wins in 174 games (9%)
+- Most impactful cards (fast model): Qasali Slingers (+14 pts), Seht's Tiger (+8 pts), Jedit Ojanen of Efrava (+9 pts), Leonin Shikari (+7 pts), Wing Shards (+8 pts)
+- Worst cards (fast model): Curse of Bounty (-16 pts), Hero's Blade (-10 pts), Hungry Lynx (-9 pts), Relic Crush (-9 pts), Swiftfoot Boots (-9 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

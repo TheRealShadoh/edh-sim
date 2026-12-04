@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 0 wins in 32 games (0%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 40 wins in 197 games (20%)
 - Forge engine: 2 wins in 2 games (100%)
+- Most impactful cards (fast model): Bastion of Remembrance (+14 pts), Champions from Beyond (+15 pts), Exsanguinate (+12 pts), Tome of Legends (+11 pts), Coveted Jewel (+18 pts)
+- Worst cards (fast model): Lethal Scheme (-17 pts), Crux of Fate (-16 pts), Final Judgment (-19 pts), Vindicate (-12 pts), Cleansing Nova (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

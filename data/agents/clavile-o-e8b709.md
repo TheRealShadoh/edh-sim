@@ -123,16 +123,25 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Keep Order of Sacred Dusk alive for its flying and lifelink rather than sacrificing it early.
 - Target the opponent closest to lethal with your full board to end the game faster.
 - Use Viscera Seer or Bartolomé del Presidio to sacrifice tokens safely for counters and scry before committing your commander to combat.
+- Swiftfoot Boots protects from removal but does not prevent combat damage.
+- Viscera Seer provides scry but dies immediately; use it only when you can afford the loss or need the scry effect.
+- Use sacrifice outlets like Viscera Seer to trigger Cordial Vampire's counters before they die in combat.
+- Prioritize attacking the player with the lowest life total who can still be killed, not just the one closest to death if they are already dead.
+- Use Pact of the Serpent on the opponent with the most Vampire cards in play to maximize its effect.
+- Prioritize removing Derevi, Empyrial Tactician over Archon of Emeria with Patron of the Vein to stop combo engines.
+- Equip Blade of the Bloodchief before attacking to maximize counter gain from death triggers.
+- Use Wayfarer's Bauble to find lands that enable attacks, not just for mana ramp when you have no threats.
+- Prioritize killing the player over planeswalkers if the player is closer to lethal.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 12 as an opponent
-- Fast model: 26347 wins in 40000 games (66%)
+- Runs: 2 as the tested deck, 16 as an opponent
+- Fast model: 26429 wins in 40150 games (66%)
 - Forge engine: 11 wins in 40 games (28%)
-- AI pilot: 20 wins in 55 games (36%)
-- Most impactful cards (real games): Crossway Troublemakers (+34 pts), Nighthawk Scavenger (+27 pts), Cordial Vampire (+25 pts), Cruel Celebrant (+26 pts), Yahenni, Undying Partisan (+21 pts)
-- Worst cards (real games): Wayfarer's Bauble (-25 pts), Promise of Aclazotz (-25 pts), Viscera Seer (-29 pts), Bartolomé del Presidio (-22 pts), Sorin, Lord of Innistrad (-20 pts)
+- AI pilot: 22 wins in 70 games (31%)
+- Most impactful cards (real games): Crossway Troublemakers (+31 pts), Cordial Vampire (+28 pts), Olivia's Wrath (+22 pts), Nighthawk Scavenger (+20 pts), Blade of the Bloodchief (+18 pts)
+- Worst cards (real games): Bartolomé del Presidio (-22 pts), Promise of Aclazotz (-22 pts), Wayfarer's Bauble (-19 pts), Viscera Seer (-20 pts), Martyr of Dusk (-15 pts)
 - Most impactful cards (fast model): Sorin, Lord of Innistrad (+12 pts), Clavileño, First of the Blessed (+51 pts), Bartolomé del Presidio (+9 pts), Cordial Vampire (+8 pts), Bloodghast (+8 pts)
-- Worst cards (fast model): Austere Command (-29 pts), Heirloom Blade (-6 pts), Viscera Seer (-6 pts), Promise of Aclazotz (-5 pts), Talisman of Hierarchy (-5 pts)
+- Worst cards (fast model): Austere Command (-29 pts), Heirloom Blade (-6 pts), Viscera Seer (-6 pts), Promise of Aclazotz (-6 pts), Talisman of Hierarchy (-5 pts)
 
-_Updated 2026-12-03 01:03._
+_Updated 2026-12-03 08:05._

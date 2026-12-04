@@ -1,49 +1,5 @@
 [
  {
-  "lesson": "Apply Swift Reconfiguration to Devoted Druid before using its mana loop.",
-  "when": "2026-12-01 22:22"
- },
- {
-  "lesson": "Search for Freed from the Real before casting any protective enchantments.",
-  "when": "2026-12-01 22:48"
- },
- {
-  "lesson": "Use Derevi's trigger to untap Bloom Tender before starting the mana loop.",
-  "when": "2026-12-01 22:48"
- },
- {
-  "lesson": "Use Derevi's command\u2011zone entry when it is cheaper than casting, even if you have mana.",
-  "when": "2026-12-01 23:18"
- },
- {
-  "lesson": "Play a lock piece before Bloom Tender to protect early mana development.",
-  "when": "2026-12-01 23:18"
- },
- {
-  "lesson": "Use Wild Growth on a land early to boost green mana from your lands.",
-  "when": "2026-12-01 23:30"
- },
- {
-  "lesson": "Play Seedborn Muse only after you have a stable mana engine; otherwise keep the loop active.",
-  "when": "2026-12-01 23:34"
- },
- {
-  "lesson": "Use Archon of Emeria only after you have enough mana to cast a finisher, not as a defensive stopgap.",
-  "when": "2026-12-01 23:34"
- },
- {
-  "lesson": "Equip Wizard's Staff to Derevi before using any Derevi triggers to double their effect.",
-  "when": "2026-12-01 23:51"
- },
- {
-  "lesson": "Use Derevi's command\u2011zone ability only when the {1}{G}{W}{U} cost is cheaper than casting normally.",
-  "when": "2026-12-01 23:51"
- },
- {
-  "lesson": "Untap your mana creatures (e.g., Bloom Tender, Faeburrow Elder) before combat to maximize Derevi trigger value.",
-  "when": "2026-12-01 23:51"
- },
- {
   "lesson": "Play Derevi early; its triggers are essential for the combo.",
   "when": "2026-12-02 00:10"
  },
@@ -798,5 +754,49 @@
  {
   "lesson": "Wargate puts permanents onto the battlefield; Walking Ballista enters with zero counters and dies unless X mana was paid to cast it.",
   "when": "2026-12-03 03:22"
+ },
+ {
+  "lesson": "Prioritize finding Bloom Tender or Faeburrow Elder over locking pieces when holding Freed from the Real.",
+  "when": "2026-12-03 03:32"
+ },
+ {
+  "lesson": "Prioritize assembling the Bloom Tender loop over casting locks like Trinisphere until lethal is reachable.",
+  "when": "2026-12-03 03:41"
+ },
+ {
+  "lesson": "Use Derevi triggers to untap Bloom Tender for the Freed from the Real loop, not just for tap effects.",
+  "when": "2026-12-03 03:41"
+ },
+ {
+  "lesson": "Use Derevi's trigger to untap mana sources first; tapping opponents is a last resort.",
+  "when": "2026-12-03 03:46"
+ },
+ {
+  "lesson": "Prioritize Freed from the Real over other tutors once Bloom Tender is out to enable the infinite mana loop immediately.",
+  "when": "2026-12-03 04:30"
+ },
+ {
+  "lesson": "Deploy locks like Root Maze only when you have excess mana after advancing the combo, not before.",
+  "when": "2026-12-03 04:30"
+ },
+ {
+  "lesson": "Prioritize casting Freed from the Real on Bloom Tender over playing locks like Deafening Silence.",
+  "when": "2026-12-03 04:52"
+ },
+ {
+  "lesson": "Prioritize untapping your own mana sources over tapping opponents' permanents when assembling a combo.",
+  "when": "2026-12-03 05:23"
+ },
+ {
+  "lesson": "Use Derevi triggers to enable your engine before using them for disruption once the win condition is close.",
+  "when": "2026-12-03 05:23"
+ },
+ {
+  "lesson": "Tutor for Freed from the Real before Walking Ballista to enable the Bloom Tender loop.",
+  "when": "2026-12-03 05:37"
+ },
+ {
+  "lesson": "Cast Walking Ballista with X counters and attack for lethal before passing turn if you have the mana.",
+  "when": "2026-12-03 06:25"
  }
 ]

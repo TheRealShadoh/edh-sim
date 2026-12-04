@@ -508,5 +508,77 @@
   "why": "failed the rules check: Lathiel triggers on any life gained that turn, not just yours.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Equip Behemoth Sledge to creatures with trample to ensure damage reaches players even if blocked.",
+  "why": "failed the rules check: Sledge grants trample; equipping to creatures that already have it is inefficient.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Distribute Lathiel's counters to creatures that can attack immediately to maximize the end-step impact.",
+  "why": "failed the rules check: Lathiel triggers in the end step, when attacking is impossible.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Life total is the primary resource; prioritize survival over card draw when under heavy attack.",
+  "why": "failed the rules check: Contradicts strategy; prioritizes survival over tempo and draw.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the player with the most threats over low-life opponents.",
+  "why": "failed the rules check: Poor heuristic; life total usually dictates attack priority in Commander.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the active player with removal capabilities over the lowest life total to prevent board wipes.",
+  "why": "failed the rules check: General combat advice contradicts the deck's survival-focused strategy.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Trelasarra's scry ability to find key counters or removal before committing to a full attack.",
+  "why": "failed the rules check: Scry triggers on life gain; it cannot be activated on demand.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Stocking the Pantry triggers on counter placement, so distribute counters via Lathiel to draw cards immediately.",
+  "why": "failed the rules check: Drawing requires paying {2} and removing a counter, not immediate.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Nykthos Paragon as early as possible to amplify all life gain triggers for massive counter distribution.",
+  "why": "failed the rules check: Misstates ability; doesn't amplify triggers, only adds counters once per turn.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing mana locks like Trinisphere with Righteous Confluence if they prevent casting your win condition.",
+  "why": "failed the rules check: Trinisphere is an artifact; RC only targets enchantments, not artifacts.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Gwaihir's flying buff trigger targets an attacking creature, so target one that can block or survive to maximize value.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Scavenging Ooze to exile graveyard threats like Radiant Destiny to protect your board and life total from combo finishes.",
+  "why": "failed the rules check: no verdict",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always attack opponents with immediate threats to stabilize your life total before going wide.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

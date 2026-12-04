@@ -135,16 +135,17 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Use Sol Ring early to ensure you can cast your commander by turn 4.
 - Prioritize ramp and land drops over late-game threats like Doomsday Confluence early on.
 - Kinbinding creates a token at the beginning of combat, buffing it for that turn's attack.
+- Prioritize winning the game over drawing cards when lethal damage is available.
 
 ## Track record
 
-- Runs: 4 as the tested deck, 11 as an opponent
-- Fast model: 35053 wins in 80000 games (44%)
+- Runs: 4 as the tested deck, 13 as an opponent
+- Fast model: 35112 wins in 80166 games (44%)
 - Forge engine: 21 wins in 80 games (26%)
-- AI pilot: 14 wins in 45 games (31%)
-- Most impactful cards (real games): For the Emperor! (+26 pts), Emrakul's Messenger (+15 pts), Migratory Route (+16 pts), Mortify (+14 pts), Perplexing Test (+14 pts)
-- Worst cards (real games): Valor in Akros (-19 pts), Pull from Tomorrow (-18 pts), Welcoming Vampire (-16 pts), Mischievous Mystic (-15 pts), Tolls of War (-14 pts)
-- Most impactful cards (fast model): Marneus Calgar (+26 pts), For the Emperor! (+24 pts), Goldnight Commander (+20 pts), Commander's Insignia (+20 pts), Valor in Akros (+20 pts)
+- AI pilot: 15 wins in 50 games (30%)
+- Most impactful cards (real games): For the Emperor! (+29 pts), Emrakul's Messenger (+16 pts), Migratory Route (+17 pts), Hardened Tactician (+15 pts), Mortify (+15 pts)
+- Worst cards (real games): Welcoming Vampire (-18 pts), Valor in Akros (-18 pts), Mischievous Mystic (-15 pts), Pull from Tomorrow (-17 pts), Hop to It (-14 pts)
+- Most impactful cards (fast model): Marneus Calgar (+26 pts), For the Emperor! (+24 pts), Goldnight Commander (+20 pts), Commander's Insignia (+20 pts), Valor in Akros (+19 pts)
 - Worst cards (fast model): Martial Coup (-23 pts), Burnished Hart (-11 pts), Negate (-9 pts), Hot Dog Cart (-8 pts), Worn Powerstone (-9 pts)
 
-_Updated 2026-12-03 01:03._
+_Updated 2026-12-03 08:05._

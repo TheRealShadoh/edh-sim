@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 7 wins in 36 games (19%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 82 wins in 192 games (43%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Marshal's Anthem (+34 pts), Elvish Rejuvenator (+14 pts), Yuma, Proud Protector (+12 pts), Crawling Sensation (+10 pts), Eccentric Farmer (+9 pts)
-- Worst cards (fast model): Springbloom Druid (-30 pts), Bovine Intervention (-28 pts), Winding Way (-26 pts), Sand Scout (-24 pts), Genesis Hydra (-14 pts)
+- Most impactful cards (fast model): Omnath, Locus of Rage (+40 pts), Avenger of Zendikar (+30 pts), Nesting Dragon (+26 pts), The Mending of Dominaria (+20 pts), Ramunap Excavator (+14 pts)
+- Worst cards (fast model): Springbloom Druid (-24 pts), Chromatic Lantern (-22 pts), Descend upon the Sinful (-27 pts), Bovine Intervention (-18 pts), Kirri, Talented Sprout (-16 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

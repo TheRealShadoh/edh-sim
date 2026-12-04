@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 5 wins in 32 games (16%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 51 wins in 183 games (28%)
 - Forge engine: 1 wins in 3 games (33%)
-- Most impactful cards (fast model): Dazzling Angel (+25 pts), Marble Diamond (+19 pts), Youthful Valkyrie (+8 pts), Bishop of Wings (+4 pts), Emeria Shepherd (+4 pts)
-- Worst cards (fast model): Wojek Investigator (-25 pts), Sephara, Sky's Blade (-25 pts), Swords to Plowshares (-14 pts), Segovian Angel (-14 pts), Commander's Sphere (-14 pts)
+- Most impactful cards (fast model): Righteous Valkyrie (+22 pts), Fateful Absence (+19 pts), Exemplar of Light (+13 pts), Swiftfoot Boots (+12 pts), Grasp of Fate (+12 pts)
+- Worst cards (fast model): Cleansing Nova (-40 pts), Sunblast Angel (-24 pts), Austere Command (-26 pts), Day of Judgment (-25 pts), Patchwork Banner (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

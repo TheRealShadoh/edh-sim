@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 4 wins in 28 games (14%)
-- Most impactful cards (fast model): Kothophed, Soul Hoarder (+38 pts), Mortify (+16 pts), Arcane Signet (+5 pts)
-- Worst cards (fast model): Captain Lannery Storm (-18 pts), The Reaver Cleaver (-3 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 52 wins in 176 games (30%)
+- Most impactful cards (fast model): Jazal Goldmane (+23 pts), The Circle of Loyalty (+18 pts), Neheb, Dreadhorde Champion (+19 pts), Moira, Urborg Haunt (+14 pts), Arvad the Cursed (+16 pts)
+- Worst cards (fast model): Urza's Ruinous Blast (-21 pts), Blackblade Reforged (-16 pts), Faithless Looting (-15 pts), Zetalpa, Primal Dawn (-17 pts), Hero's Downfall (-15 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

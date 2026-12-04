@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 36 games (3%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 11 wins in 190 games (6%)
 - Forge engine: 1 wins in 2 games (50%)
-- Most impactful cards (fast model): Mortify (+16 pts), Mother of Runes (+16 pts)
-- Worst cards (fast model): Path to Exile (0 pts)
+- Most impactful cards (fast model): Angelic Arbiter (+24 pts), Bladewing the Risen (+21 pts), Archangel of Strife (+18 pts), Malfegor (+18 pts), Sol Ring (+11 pts)
+- Worst cards (fast model): Evincar's Justice (-10 pts), Soul Snare (-7 pts), Darksteel Ingot (-9 pts), Comet Storm (-9 pts), Syphon Mind (-9 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

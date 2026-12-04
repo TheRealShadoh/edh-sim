@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 29 games (3%)
-- Most impactful cards (fast model): Arcane Signet (+1 pts), Canoptek Tomb Sentinel (+1 pts), Mind Stone (+1 pts), Skorpekh Lord (+1 pts), Wayfarer's Bauble (+1 pts)
-- Worst cards (fast model): Resurrection Orb (-16 pts), Go for the Throat (-16 pts), Cranial Plating (-16 pts), Anrakyr the Traveller (-1 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 31 wins in 202 games (15%)
+- Most impactful cards (fast model): Shard of the Nightbringer (+43 pts), Gilded Lotus (+29 pts), Hexmark Destroyer (+16 pts), Plasmancer (+14 pts), Tomb Blade (+15 pts)
+- Worst cards (fast model): Skorpekh Destroyer (-12 pts), Resurrection Orb (-10 pts), Darkness (-10 pts), Triarch Stalker (-10 pts), Cranial Plating (-9 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

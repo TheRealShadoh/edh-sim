@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 7 wins in 33 games (21%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 61 wins in 184 games (33%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Thought Vessel (+38 pts), Pull from Tomorrow (+32 pts), Nettlecyst (+28 pts), Foundry Inspector (+29 pts), Mind's Eye (+29 pts)
-- Worst cards (fast model): Launch Mishap (-25 pts), Propaganda (-23 pts), Hedron Archive (-21 pts), Memory Guardian (-16 pts), Aether Spellbomb (-14 pts)
+- Most impactful cards (fast model): Shimmer Dragon (+25 pts), Master of Etherium (+21 pts), Thoughtcast (+20 pts), Thought Monitor (+21 pts), Psychosis Crawler (+16 pts)
+- Worst cards (fast model): Steel Hellkite (-48 pts), Launch Mishap (-23 pts), All Is Dust (-41 pts), Nevinyrral's Disk (-29 pts), Memory Guardian (-15 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

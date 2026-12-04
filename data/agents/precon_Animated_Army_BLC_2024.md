@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 28 games (11%)
-- Most impactful cards (fast model): Sol Ring (+35 pts), Starstorm (+35 pts), Warstorm Surge (+18 pts)
-- Worst cards (fast model): Trailtracker Scout (-18 pts), Thought Vessel (-18 pts), Primeval Bounty (-18 pts), Farseek (-7 pts), Domri, Anarch of Bolas (-2 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 37 wins in 163 games (23%)
+- Most impactful cards (fast model): Wildsear, Scouring Maw (+15 pts), Domri, Anarch of Bolas (+13 pts), Bootleggers' Stash (+18 pts), Spine of Ish Sah (+13 pts), Big Score (+14 pts)
+- Worst cards (fast model): Starstorm (-17 pts), Lotus Cobra (-12 pts), Outpost Siege (-12 pts), Blasphemous Act (-20 pts), Thran Dynamo (-10 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

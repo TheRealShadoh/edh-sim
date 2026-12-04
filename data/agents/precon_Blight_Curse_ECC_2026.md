@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,9 +24,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 4 as an opponent
-- Fast model: 1120 wins in 20334 games (6%)
+- Fast model: 81 wins in 497 games (16%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Ferrafor, Young Yew (+19 pts), Hoarder's Greed (+13 pts), Archfiend of Ifnir (+9 pts), Harmonize (+12 pts), Grave Titan (+8 pts)
-- Worst cards (fast model): Chain Reaction (-7 pts), Commander's Sphere (-4 pts), Contagion Clasp (-3 pts), Blowfly Infestation (-3 pts), Infernal Grasp (-3 pts)
+- Most impactful cards (fast model): Ferrafor, Young Yew (+19 pts), Glissa Sunslayer (+11 pts), Chimil, the Inner Sun (+13 pts), Hoarder's Greed (+14 pts), Tree of Perdition (+10 pts)
+- Worst cards (fast model): Chain Reaction (-11 pts), Oft-Nabbed Goat (-8 pts), Contagion Clasp (-5 pts), Necroskitter (-5 pts), Dread Tiller (-5 pts)
 
-_Updated 2026-11-28 03:54._
+_Updated 2026-12-03 08:05._

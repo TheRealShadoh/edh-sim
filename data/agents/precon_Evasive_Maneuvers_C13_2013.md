@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 23 games (4%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 19 wins in 186 games (10%)
+- Most impactful cards (fast model): Stonecloaker (+19 pts), Lu Xun, Scholar General (+19 pts), Pilgrim's Eye (+20 pts), Conjurer's Closet (+12 pts), Karmic Guide (+14 pts)
+- Worst cards (fast model): Darksteel Ingot (-14 pts), Curse of Predation (-13 pts), Mistmeadow Witch (-10 pts), Curse of Inertia (-10 pts), Thousand-Year Elixir (-9 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

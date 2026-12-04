@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 7 wins in 36 games (19%)
-- Most impactful cards (fast model): Éowyn, Shieldmaiden (+21 pts), Banishing Light (+11 pts), Swords to Plowshares (+11 pts)
-- Worst cards (fast model): Weathered Wayfarer (-13 pts), Prince Imrahil the Fair (-13 pts), Forth Eorlingas! (-13 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 100 wins in 206 games (49%)
+- Most impactful cards (fast model): Éowyn, Shieldmaiden (+36 pts), Aragorn, King of Gondor (+18 pts), Bastion Protector (+17 pts), Lossarnach Captain (+15 pts), Éomer, King of Rohan (+14 pts)
+- Worst cards (fast model): Earthquake (-39 pts), Selfless Squire (-20 pts), Thought Vessel (-15 pts), Herald's Horn (-17 pts), Unbreakable Formation (-17 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

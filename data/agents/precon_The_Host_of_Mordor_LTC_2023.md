@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 0 wins in 38 games (0%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 30 wins in 184 games (16%)
 - AI pilot: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Notion Thief (+22 pts), Wake the Dragon (+17 pts), Fact or Fiction (+11 pts), The Balrog of Moria (+8 pts), Forbidden Alchemy (+7 pts)
+- Worst cards (fast model): Extract from Darkness (-12 pts), Languish (-13 pts), Thrill of Possibility (-12 pts), Sol Ring (-9 pts), Boon of the Wish-Giver (-16 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

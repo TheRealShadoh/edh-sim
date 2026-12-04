@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -15,7 +15,12 @@ Jeskai Spellslinger Synergy
 
 ## Plan
 
-_Filled in after the first run with a strategy._
+Cast multiple spells per turn to trigger Shiko and Narset's copy ability, overwhelming opponents with copied powerful spells and token generators.
+- Win cards: Rite of Replication, Storm-Kiln Artist
+- Key pieces: Shiko and Narset, Unified, Elsha, Threefold Master, Baral's Expertise
+- Enablers: Tempest Technique, Velomachus Lorehold, Haughty Djinn, Goblin Electromancer, Lier, Disciple of the Drowned, Archmage Emeritus, Voracious Bibliophile, Caldera Pyremaw, Manaform Hellkite, Young Pyromancer, Guttersnipe, Veyran, Voice of Duality, Third Path Iconoclast, Aligned Heart, Whirlwind of Thought, Transforming Flourish, Narset's Reversal, Expansion // Explosion, Big Score, Expressive Iteration
+
+_Read from the strategy by the linked AI on 2026-12-03._
 
 ## Lessons learned
 
@@ -23,9 +28,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 40 games (2%)
-- Most impactful cards (fast model): Aligned Heart (+14 pts), Azorius Signet (+14 pts), Caldera Pyremaw (+14 pts), Shiny Impetus (+14 pts), Sol Ring (+14 pts)
-- Worst cards (fast model): Adaptive Training Post (-1 pts), Transforming Flourish (-1 pts), Compulsive Research (-1 pts), Ghostly Prison (0 pts), Electrodominance (0 pts)
+- Runs: 1 as the tested deck, 1 as an opponent
+- Fast model: 2988 wins in 10040 games (30%)
+- Most impactful cards (fast model): Will of the Jeskai (+15 pts), Magma Opus (+17 pts), Storm-Kiln Artist (+10 pts), Mangara, the Diplomat (+12 pts), Velomachus Lorehold (+11 pts)
+- Worst cards (fast model): Dismantling Wave (-18 pts), Time Wipe (-19 pts), Vanquish the Horde (-18 pts), Transcendent Dragon (-10 pts), Sublime Epiphany (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

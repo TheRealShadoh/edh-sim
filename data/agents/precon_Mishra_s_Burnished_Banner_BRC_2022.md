@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 35 games (3%)
-- Most impactful cards (fast model): Audacious Reshapers (+16 pts), Brudiclad, Telchor Engineer (+16 pts), Faithless Looting (+16 pts), Rakdos Signet (+16 pts), Chaos Warp (+15 pts)
-- Worst cards (fast model): Feed the Swarm (-1 pts), Lithoform Engine (0 pts), Arcane Signet (0 pts), Wayfarer's Bauble (0 pts), Mind Stone (0 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 35 wins in 182 games (19%)
+- Most impactful cards (fast model): Thirst for Knowledge (+29 pts), Strionic Resonator (+23 pts), Metalwork Colossus (+46 pts), Trading Post (+16 pts), Blast-Furnace Hellkite (+19 pts)
+- Worst cards (fast model): Feed the Swarm (-14 pts), Wondrous Crucible (-15 pts), Servo Schematic (-12 pts), Blasphemous Act (-19 pts), Emry, Lurker of the Loch (-12 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

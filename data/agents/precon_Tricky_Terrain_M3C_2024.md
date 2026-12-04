@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 18 games (6%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 7 wins in 162 games (4%)
 - AI pilot: 0 wins in 1 games (0%)
+- Most impactful cards (fast model): Finale of Revelation (+12 pts), Apex Devastator (+10 pts), Propaganda (+9 pts), Elvish Rejuvenator (+8 pts), Growth Spiral (+7 pts)
+- Worst cards (fast model): Oblivion Stone (-10 pts), Fog Bank (-7 pts), Satyr Wayfinder (-5 pts), Harmonize (-5 pts), Chromatic Lantern (-5 pts)
 
-_Updated 2026-11-27 23:19._
+_Updated 2026-12-03 08:05._

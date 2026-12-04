@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 42 games (2%)
-- Most impactful cards (fast model): Dread Summons (+16 pts), Centaur Vinecrasher (+14 pts), Sol Ring (+12 pts), Diabolic Servitude (+0 pts), Golgari Signet (+0 pts)
-- Worst cards (fast model): Bloodspore Thrinax (-1 pts), Sever the Bloodline (0 pts), Primal Growth (0 pts), Phyrexian Rager (0 pts), Lotleth Troll (0 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 23 wins in 191 games (12%)
+- Most impactful cards (fast model): Phyrexian Plaguelord (+17 pts), Jarad, Golgari Lich Lord (+14 pts), Great Oak Guardian (+23 pts), Butcher of Malakir (+26 pts), Mazirek, Kraul Death Priest (+21 pts)
+- Worst cards (fast model): Wall of Blossoms (-16 pts), Grisly Salvage (-10 pts), Bloodspore Thrinax (-11 pts), Golgari Signet (-9 pts), Skullclamp (-9 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 30 games (3%)
-- Most impactful cards (fast model): Crown of Doom (+1 pts), Cyclonic Rift (+1 pts), Dulcet Sirens (+1 pts), Fog Bank (+1 pts), Steel Hellkite (+1 pts)
-- Worst cards (fast model): Unstable Obelisk (-16 pts), Stitcher Geralf (-16 pts), Fool's Demise (-16 pts), Exclude (-2 pts), Everflowing Chalice (-2 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 5 wins in 184 games (3%)
+- Most impactful cards (fast model): Shaper Parasite (+7 pts), Azure Mage (+7 pts), Frost Titan (+6 pts), Breaching Leviathan (+5 pts), Crown of Doom (+5 pts)
+- Worst cards (fast model): Stitcher Geralf (-7 pts), Phyrexian Ingester (-6 pts), Domineering Will (-4 pts), Lorthos, the Tidemaker (-4 pts), Everflowing Chalice (-4 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

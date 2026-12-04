@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 1 wins in 38 games (3%)
-- Most impactful cards (fast model): Krosan Warchief (+16 pts), Rakeclaw Gargantuan (+16 pts), Restore (+16 pts), Witch Hunt (+16 pts), Behemoth Sledge (+14 pts)
-- Worst cards (fast model): Street Spasm (0 pts), Where Ancients Tread (0 pts), Wrath of God (0 pts), Swiftfoot Boots (0 pts), Slice and Dice (0 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 23 wins in 216 games (11%)
+- Most impactful cards (fast model): Ravenous Baloth (+19 pts), Drumhunter (+17 pts), Warstorm Surge (+11 pts), Slice in Twain (+9 pts), Harmonize (+9 pts)
+- Worst cards (fast model): Street Spasm (-12 pts), Wrath of God (-11 pts), Swiftfoot Boots (-11 pts), Savage Twister (-11 pts), Hull Breach (-10 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

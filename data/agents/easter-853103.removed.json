@@ -574,5 +574,161 @@
   "why": "failed the check: an always/never rule; the right play depends on the board",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always sacrifice an Egg immediately after creating one with Maskwood Nexus to trigger Atla.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Urabrask the Hidden early to enable immediate sacrifice of Egg tokens for Atla triggers.",
+  "why": "failed the rules check: Sacrifice does not require haste; creatures can be sacrificed immediately anyway.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never pass a turn with enough mana to cast your commander when the strategy relies on her ability.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Urabrask the Hidden provides haste, allowing you to sacrifice eggs and attack in the same turn they are created.",
+  "why": "failed the rules check: Defender prevents Eggs from attacking, regardless of haste.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never cast Verdant Sun's Avatar if your life total is below 10 and opponents have open mana for removal.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Path to Exile on Derevi, Empyrial Tactician immediately to stop her from stealing your key lands like Kessig Wolf Run.",
+  "why": "failed the rules check: Derevi's rules text is missing; cannot verify she steals lands.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Atla Palani requires sacrifice outlets; do not cast large creatures that clog the board if you cannot sacrifice them for value.",
+  "why": "failed the rules check: Strategy encourages casting large creatures regardless of sacrifice utility.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Ravenous Tyrannosaurus before activating Atla to Devour all creatures for maximum power.",
+  "why": "failed the rules check: Devour triggers on entry, not via Atla; sacrifices eggs needed for combos.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Urabrask's haste to attack immediately; do not save attackers for sacrifice if they will die anyway.",
+  "why": "failed the rules check: Contradicts core strategy of sacrificing creatures for Atla Palani's flip ability.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize flipping large threats like Galactus over Primal Surge when the board is ready to kill.",
+  "why": "failed the rules check: Primal Surge is the stated win condition; Galactus exiles permanents and attacks wrong targets.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize attacking the player with the lowest life total to close the game faster when Purphoros is active.",
+  "why": "failed the rules check: Generic combat tip; Purphoros damages all opponents equally.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Ensure you have enough mana to activate Zacama's abilities if needed to remove indestructible blockers before attacking.",
+  "why": "failed the rules check: Damage cannot destroy indestructible creatures; lesson misstates card interaction.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Cast Atla Palani immediately when you have mana; do not play ramp spells if it delays her entry.",
+  "why": "failed the rules check: Absolute rule ignores board state; violates constraint 3.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Goblin Bombardment is a win condition only after Atla creates eggs; casting it earlier is wasted mana.",
+  "why": "failed the rules check: Uses absolute 'only'; right play depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always keep a hand with Ashnod's Altar or Maskwood Nexus to enable the Atla engine.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Lathiel over irrelevant tokens to stop her card advantage.",
+  "why": "failed the rules check: Fails constraint 3; board-dependent advice.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Galactus to disrupt key combo pieces, not minor threats like Faeburrow Elder.",
+  "why": "failed the rules check: Fails constraint 1 & 3; missing rules and board-dependent.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Focus Galactus targets on creatures that enable the opponent's win condition.",
+  "why": "failed the rules check: Fails constraint 3; board-dependent strategy, not a rule.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always activate Atla Palani before spending mana on spells or ramp.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Sacrifice Eggs immediately upon creation to trigger flips and gain value.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Always use Command Beacon to retrieve Atla Palani before playing any other spells.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize casting Urabrask the Hidden over artifacts like Shuttlecraft Galileo for immediate haste.",
+  "why": "failed the rules check: Prioritizing Urabrask over ramp/eggs contradicts strategy and depends on board state.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Do not activate Mirror Entity unless you have a way to sacrifice creatures and trigger Atla.",
+  "why": "failed the rules check: ME has other uses; restricting it to sacrifice combos ignores deck flexibility.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Never activate Command Beacon unless you have a specific, immediate need for your commander in hand.",
+  "why": "failed the check: an always/never rule; the right play depends on the board",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Tooth and Nail is critical for fetching Ashnod's Altar and Maskwood Nexus together to enable the engine.",
+  "why": "failed the rules check: Tooth and Nail only fetches creatures, not artifacts like Ashnod's Altar or Maskwood Nexus.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize finding basic lands over card draw when mana is insufficient to cast Atla Palani.",
+  "why": "failed the rules check: Prioritizing basics over ramp delays finding key pieces and hurts the deck's game plan.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

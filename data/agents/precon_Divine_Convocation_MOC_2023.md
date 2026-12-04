@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 2 wins in 36 games (6%)
-- Most impactful cards (fast model): Artistic Refusal (+15 pts), Duergar Hedge-Mage (+15 pts), Wildfire Awakener (+15 pts), Arcane Signet (+9 pts), Fractured Powerstone (+9 pts)
-- Worst cards (fast model): Conclave Tribunal (-16 pts), Goblin Instigator (-15 pts), Stoke the Flames (-15 pts), Secure the Wastes (-15 pts), Devouring Light (-15 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 49 wins in 204 games (24%)
+- Most impactful cards (fast model): Flight of Equenauts (+32 pts), Flockchaser Phantom (+16 pts), Nadir Kraken (+14 pts), Fallowsage (+15 pts), The Locust God (+12 pts)
+- Worst cards (fast model): Stoke the Flames (-26 pts), Meeting of Minds (-26 pts), Hour of Reckoning (-19 pts), Cloud of Faeries (-15 pts), Conclave Tribunal (-14 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

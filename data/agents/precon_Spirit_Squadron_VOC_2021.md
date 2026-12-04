@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 4 wins in 40 games (10%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 27 wins in 167 games (16%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Benevolent Offering (+37 pts), Drogskol Reinforcements (+21 pts), Mirror Entity (+21 pts), Shacklegeist (+21 pts), Sky Diamond (+16 pts)
-- Worst cards (fast model): Rhoda, Geist Avenger (-16 pts), Promise of Bunrei (-16 pts), Storm of Souls (-16 pts), Donal, Herald of Wings (-16 pts), Arcane Signet (-9 pts)
+- Most impactful cards (fast model): Hallowed Spiritkeeper (+16 pts), Haunted Library (+13 pts), Midnight Clock (+13 pts), Azorius Locket (+13 pts), Drogskol Captain (+11 pts)
+- Worst cards (fast model): Fell the Mighty (-31 pts), Storm of Souls (-20 pts), Kirtar's Wrath (-22 pts), Flood of Tears (-20 pts), Kami of the Crescent Moon (-17 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

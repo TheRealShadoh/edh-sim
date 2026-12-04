@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 7 wins in 30 games (23%)
-- Most impactful cards (fast model): Elenda, the Dusk Rose (+14 pts), Village Rites (+16 pts), Heirloom Blade (+10 pts), Mavren Fein, Dusk Apostle (+10 pts), Swords to Plowshares (+10 pts)
-- Worst cards (fast model): Carmen, Cruel Skymarcher (-38 pts), Kindred Boon (-35 pts), Olivia's Wrath (-18 pts), Indulgent Aristocrat (-18 pts), Charismatic Conqueror (-6 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 110 wins in 175 games (63%)
+- Most impactful cards (fast model): Bloodtracker (+15 pts), Oathsworn Vampire (+14 pts), Village Rites (+14 pts), Arcane Signet (+13 pts), Legion Lieutenant (+9 pts)
+- Worst cards (fast model): Etchings of the Chosen (-30 pts), Talisman of Hierarchy (-24 pts), Kindred Boon (-24 pts), Nighthawk Scavenger (-14 pts), Carmen, Cruel Skymarcher (-15 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

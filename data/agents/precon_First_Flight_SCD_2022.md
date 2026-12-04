@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 24 games (12%)
-- Most impactful cards (fast model): Crush Contraband (+19 pts), Swords to Plowshares (+19 pts), Rally of Wings (+9 pts)
-- Worst cards (fast model): Gideon Jura (-19 pts), Warden of Evos Isle (-3 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 31 wins in 178 games (17%)
+- Most impactful cards (fast model): Cloudblazer (+37 pts), Bident of Thassa (+21 pts), Staggering Insight (+13 pts), Jubilant Skybonder (+14 pts), Diluvian Primordial (+15 pts)
+- Worst cards (fast model): Thought Vessel (-15 pts), Counterspell (-12 pts), Negate (-12 pts), Thunderclap Wyvern (-10 pts), Sky Diamond (-8 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

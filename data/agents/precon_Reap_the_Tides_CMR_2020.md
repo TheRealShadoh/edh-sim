@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 32 games (9%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 67 wins in 200 games (34%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Avenger of Zendikar (+14 pts), Nezahal, Primal Tide (+14 pts), Scourge of Fleets (+14 pts), Search for Tomorrow (+14 pts), Growth Spiral (+11 pts)
-- Worst cards (fast model): Stumpsquall Hydra (-17 pts), Fact or Fiction (-17 pts), Khalni Heart Expedition (-17 pts), Harmonize (-17 pts), Cultivate (-5 pts)
+- Most impactful cards (fast model): Shipbreaker Kraken (+19 pts), Fathom Mage (+18 pts), Terastodon (+17 pts), Spitting Image (+15 pts), Verdant Sun's Avatar (+15 pts)
+- Worst cards (fast model): Arcane Denial (-30 pts), Whelming Wave (-25 pts), Stumpsquall Hydra (-23 pts), Slinn Voda, the Rising Deep (-20 pts), Sol Ring (-15 pts)
 
-_Updated 2026-11-27 23:19._
+_Updated 2026-12-03 08:05._

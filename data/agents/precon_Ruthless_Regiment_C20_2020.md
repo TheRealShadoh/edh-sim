@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -24,9 +24,8 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 ## Track record
 
 - Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 9 wins in 34 games (26%)
-- AI pilot: 1 wins in 5 games (20%)
-- Most impactful cards (fast model): Riders of Gavony (+40 pts), Alesha, Who Smiles at Death (+40 pts), Fumiko the Lowblood (+33 pts), Banisher Priest (+27 pts), Bonder's Ornament (+25 pts)
-- Worst cards (fast model): Citywide Bust (-35 pts), Titan Hunter (-24 pts), Shiny Impetus (-20 pts), Crackling Doom (-20 pts), Verge Rangers (-17 pts)
+- Fast model: 58 wins in 196 games (30%)
+- Most impactful cards (fast model): Thraben Doomsayer (+32 pts), Zulaport Cutthroat (+18 pts), Bonder's Ornament (+18 pts), Trynn, Champion of Freedom (+20 pts), Bastion of Remembrance (+14 pts)
+- Worst cards (fast model): Cleansing Nova (-46 pts), Vigilante Justice (-25 pts), Magus of the Disk (-25 pts), Verge Rangers (-18 pts), Shiny Impetus (-19 pts)
 
-_Updated 2026-11-28 02:09._
+_Updated 2026-12-03 08:05._

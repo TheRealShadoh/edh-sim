@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 3 wins in 27 games (11%)
-- Most impactful cards (fast model): Zulaport Cutthroat (+14 pts)
-- Worst cards (fast model): Frontline Medic (-20 pts), Maskwood Nexus (-18 pts), Malakir Blood-Priest (-3 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 34 wins in 170 games (20%)
+- Most impactful cards (fast model): Eight-and-a-Half-Tails (+21 pts), Jazal Goldmane (+23 pts), Squad Commander (+19 pts), Dire Fleet Ravager (+19 pts), Butcher of Malakir (+15 pts)
+- Worst cards (fast model): Mikaeus, the Lunarch (-17 pts), Valiant Changeling (-17 pts), Solemn Recruit (-14 pts), Talisman of Hierarchy (-13 pts), Gonti, Lord of Luxury (-13 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

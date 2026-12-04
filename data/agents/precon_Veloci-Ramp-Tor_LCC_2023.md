@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 4 wins in 48 games (8%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 40 wins in 188 games (21%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Descendants' Path (+8 pts), Otepec Huntmaster (+2 pts), Raging Swordtooth (+2 pts), Ripjaw Raptor (+2 pts)
-- Worst cards (fast model): Farseek (-13 pts), Sol Ring (-1 pts), Kinjalli's Sunwing (-1 pts), Ixalli's Lorekeeper (-1 pts)
+- Most impactful cards (fast model): Regal Behemoth (+22 pts), Zacama, Primal Calamity (+22 pts), Bronzebeak Foragers (+20 pts), Return of the Wildspeaker (+24 pts), Verdant Sun's Avatar (+14 pts)
+- Worst cards (fast model): Wakening Sun's Avatar (-31 pts), Raging Swordtooth (-24 pts), Dinosaur Egg (-22 pts), Savage Stomp (-19 pts), Migration Path (-17 pts)
 
-_Updated 2026-11-27 23:19._
+_Updated 2026-12-03 08:05._

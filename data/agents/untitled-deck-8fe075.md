@@ -130,16 +130,22 @@ _Read from the strategy by the linked AI on 2026-11-30._
 - Satsuki's ability adds lore counters to Sagas, enabling Tom Bombadil's hexproof and indestructible abilities.
 - Tom Bombadil is immune to removal while four or more lore counters are among your Sagas.
 - Prioritize ramping with Tangled Florahedron over fetching lands if mana is tight for key spells.
+- Use Michiko's Reign of Truth to buff your own creatures, not opponents'.
+- Prioritize ramp lands like Bountiful Landscape and Abundant Growth early to ensure you can cast Sagas and Satsuki by turn 2.
+- Use Rise of the Witch-king to remove threats and potentially recur key permanents from the graveyard.
+- Tom Bombadil is indestructible with four lore counters, making it a safe attacker against most removal.
+- Scholar of New Horizons can search for basic lands even if opponents control more lands, aiding ramp.
+- Prioritize casting Sagas over attacking with Saga creatures to maximize lore counter accumulation for Tom Bombadil.
 
 ## Track record
 
-- Runs: 2 as the tested deck, 13 as an opponent
-- Fast model: 990 wins in 20000 games (5%)
+- Runs: 2 as the tested deck, 16 as an opponent
+- Fast model: 1013 wins in 20138 games (5%)
 - Forge engine: 9 wins in 80 games (11%)
-- AI pilot: 15 wins in 59 games (25%)
-- Most impactful cards (real games): Ghostly Dancers (+28 pts), Summon: Anima (+17 pts), Summon: Shiva (+17 pts), Summon: Good King Mog XII (+13 pts), The Weatherseed Treaty (+12 pts)
-- Worst cards (real games): Jukai Naturalist (-24 pts), Rise of the Witch-king (-18 pts), Restricted Office // Lecture Hall (-24 pts), Restricted Office (-16 pts), The Eldest Reborn (-10 pts)
-- Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+7 pts), Angel of the Ruins (+11 pts), Summon: Good King Mog XII (+5 pts)
-- Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), The Binding of the Titans (-2 pts), Arcane Signet (-2 pts), Vault 75: Middle School (-3 pts)
+- AI pilot: 20 wins in 69 games (29%)
+- Most impactful cards (real games): Summon: Anima (+19 pts), Summon: Shiva (+17 pts), Ghostly Dancers (+22 pts), Doomwake Giant (+19 pts), Summon: Good King Mog XII (+14 pts)
+- Worst cards (real games): Lecture Hall (-36 pts), Jukai Naturalist (-17 pts), Restricted Office // Lecture Hall (-25 pts), Rise of the Witch-king (-13 pts), Font of Fertility (-13 pts)
+- Most impactful cards (fast model): Revival of the Ancestors (+9 pts), Summon: Kujata (+9 pts), Ghostly Dancers (+8 pts), Angel of the Ruins (+12 pts), Summon: Good King Mog XII (+5 pts)
+- Worst cards (fast model): What Must Be Done (-5 pts), The Elder Dragon War (-4 pts), Arcane Signet (-3 pts), The Binding of the Titans (-2 pts), Vault 75: Middle School (-3 pts)
 
-_Updated 2026-12-02 19:37._
+_Updated 2026-12-03 08:05._

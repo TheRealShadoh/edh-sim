@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 2 wins in 42 games (5%)
-- Most impactful cards (fast model): Faithless Looting (+17 pts), Hoard-Smelter Dragon (+17 pts), Incite Rebellion (+17 pts), Pilgrim's Eye (+14 pts), Junk Diver (+12 pts)
-- Worst cards (fast model): Magmaquake (-15 pts), Mycosynth Wellspring (-15 pts), Trading Post (-14 pts), Cathodion (-14 pts), Chaos Warp (-6 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 8 wins in 201 games (4%)
+- Most impactful cards (fast model): Commander's Sphere (+6 pts), Hoard-Smelter Dragon (+6 pts), Incite Rebellion (+4 pts), Steel Hellkite (+4 pts), Impact Resonance (+3 pts)
+- Worst cards (fast model): Magmaquake (-8 pts), Ruby Medallion (-7 pts), Cathodion (-6 pts), Chaos Warp (-5 pts), Daretti, Scrap Savant (-5 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

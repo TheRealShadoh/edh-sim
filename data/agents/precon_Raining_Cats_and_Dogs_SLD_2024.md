@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 5 wins in 33 games (15%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 55 wins in 197 games (28%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Cast Out (+20 pts)
-- Worst cards (fast model): Skullclamp (-15 pts), Impact Tremors (-15 pts)
+- Most impactful cards (fast model): Beastmaster Ascension (+51 pts), Kitt Kanto, Mayhem Diva (+24 pts), Return of the Wildspeaker (+32 pts), Jetmir, Nexus of Revels (+26 pts), Hungry Lynx (+21 pts)
+- Worst cards (fast model): Qasali Slingers (-18 pts), Yoshimaru, Ever Faithful (-12 pts), Path to Exile (-12 pts), Pack Leader (-12 pts), Impact Tremors (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

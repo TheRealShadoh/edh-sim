@@ -790,5 +790,77 @@
   "why": "failed the rules check: \"Must\" is absolute, ignoring board state and the deck's ramp strategy.",
   "kind": "check",
   "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize removing Lathiel, the Bounteous Dawn early to prevent her from gaining too much life.",
+  "why": "failed the rules check: Lathiel not listed in provided rules text.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Urza, Chief Artificer to copy The Borg Queen for double triggers when attacking.",
+  "why": "failed the rules check: Urza creates tokens, does not copy permanents.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Avoid attacking with all creatures when one lethal attack is sufficient to eliminate a threat.",
+  "why": "failed the rules check: Conflicts with core strategy to go wide and trigger Queen.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize targeting opponents closest to winning combos rather than those already defeated.",
+  "why": "failed the rules check: Generic advice unrelated to deck mechanics or assimilation plan.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Jurati's trigger on the largest Construct token to maximize board growth efficiency.",
+  "why": "failed the rules check: Misstates rules; targets any artifact token, not just Constructs.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "The Borg Queen's assimilation target should prioritize cards with immediate board impact like Angel of the Ruins over raw power.",
+  "why": "failed the rules check: Assimilation is random; you cannot target specific cards.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Conquest Mission generates tokens that survive board wipes, making it a resilient engine piece for this artifact-heavy deck.",
+  "why": "failed the rules check: Tokens die to board wipes like all other creatures.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Attack with all creatures to maximize assimilation triggers and pressure opponents simultaneously.",
+  "why": "failed the rules check: Contradicts strategy warning against overextension into board wipes.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Use Bitter Triumph on key combo pieces like Bloom Tender before they can resolve their lethal threats.",
+  "why": "failed the rules check: Bloom Tender searches for lands; it does not resolve lethal threats.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Prioritize ramp artifacts like Sol Ring to cast The Borg Queen by turn 6.",
+  "why": "failed the check: says what an existing lesson already says",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Protect The Borg Queen with Swiftfoot Boots or Disallow to prevent her from being removed.",
+  "why": "failed the rules check: Disallow only counters spells/abilities, not permanent removal.",
+  "kind": "check",
+  "when": "2026-12-03"
+ },
+ {
+  "lesson": "Ramp aggressively with Sol Ring and Everflowing Chalice to cast The Borg Queen by turn 3-4.",
+  "why": "failed the rules check: Unrealistic timing for a seven-drop with listed ramp package.",
+  "kind": "check",
+  "when": "2026-12-03"
  }
 ]

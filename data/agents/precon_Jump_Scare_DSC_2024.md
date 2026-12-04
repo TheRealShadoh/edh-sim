@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,8 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 26 games (4%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 31 wins in 198 games (16%)
 - Forge engine: 1 wins in 2 games (50%)
+- Most impactful cards (fast model): Worldspine Wurm (+40 pts), Deathmist Raptor (+23 pts), Tatyova, Benthic Druid (+19 pts), Overwhelming Stampede (+16 pts), Greater Tanuki (+15 pts)
+- Worst cards (fast model): Primordial Mist (-18 pts), Biomass Mutation (-15 pts), Giggling Skitterspike (-17 pts), Arixmethes, Slumbering Isle (-12 pts), Curator Beastie (-13 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

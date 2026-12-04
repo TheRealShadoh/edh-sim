@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 42 games (5%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 28 wins in 199 games (14%)
 - Forge engine: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Cleaving Sliver (+18 pts), Brood Sliver (+3 pts), Crystalline Sliver (+3 pts), Distant Melody (+3 pts), Pillar of Origins (+3 pts)
-- Worst cards (fast model): Galerider Sliver (-13 pts), Fellwar Stone (-13 pts), Three Visits (-13 pts), Shifting Sliver (-13 pts), Regal Sliver (-13 pts)
+- Most impactful cards (fast model): Megantic Sliver (+36 pts), Capricious Sliver (+13 pts), For the Ancestors (+12 pts), Sinew Sliver (+9 pts), Synapse Sliver (+9 pts)
+- Worst cards (fast model): Two-Headed Sliver (-16 pts), Harsh Mercy (-14 pts), Galerider Sliver (-13 pts), Bonesplitter Sliver (-15 pts), Fellwar Stone (-12 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

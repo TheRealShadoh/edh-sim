@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 3 wins in 37 games (8%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 14 wins in 199 games (7%)
 - Forge engine: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Mind Stone (+34 pts), Ninja of the Deep Hours (+34 pts), High Priest of Penance (+26 pts), Ponder (+17 pts), Cloudform (+18 pts)
-- Worst cards (fast model): Magus of the Balance (-16 pts), Return to Dust (-14 pts), Brainstorm (-14 pts), Lightform (-4 pts), Aethermage's Touch (-4 pts)
+- Most impactful cards (fast model): Aminatou's Augury (+11 pts), Serra Avatar (+9 pts), Loyal Subordinate (+8 pts), Duskmantle Seer (+8 pts), Army of the Damned (+10 pts)
+- Worst cards (fast model): Brainstorm (-8 pts), Crib Swap (-9 pts), Devastation Tide (-8 pts), Return to Dust (-8 pts), Enigma Sphinx (-8 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

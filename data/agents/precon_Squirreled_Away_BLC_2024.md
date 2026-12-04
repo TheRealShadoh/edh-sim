@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 9 wins in 31 games (29%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 77 wins in 179 games (43%)
 - Forge engine: 0 wins in 2 games (0%)
-- Most impactful cards (fast model): Skullclamp (+38 pts), Sol Ring (+21 pts), Maelstrom Pulse (+16 pts)
-- Worst cards (fast model): Chittering Witch (-13 pts), Arcane Signet (-13 pts), Tear Asunder (-4 pts)
+- Most impactful cards (fast model): Zulaport Cutthroat (+24 pts), End-Raze Forerunners (+33 pts), Putrefy (+25 pts), Beastmaster Ascension (+23 pts), Windgrace's Judgment (+23 pts)
+- Worst cards (fast model): Chittering Witch (-23 pts), Sword of the Squeak (-21 pts), Tireless Provisioner (-19 pts), Binding the Old Gods (-20 pts), Arcane Signet (-13 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

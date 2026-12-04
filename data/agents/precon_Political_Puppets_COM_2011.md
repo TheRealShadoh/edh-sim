@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,7 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 0 wins in 37 games (0%)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 14 wins in 193 games (7%)
+- Most impactful cards (fast model): Death by Dragons (+17 pts), Dominus of Fealty (+11 pts), Nin, the Pain Artist (+9 pts), Howling Mine (+7 pts), Numot, the Devastator (+9 pts)
+- Worst cards (fast model): Flusterstorm (-13 pts), Darksteel Ingot (-12 pts), Sol Ring (-8 pts), Chaos Warp (-8 pts), Goblin Cadets (-7 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

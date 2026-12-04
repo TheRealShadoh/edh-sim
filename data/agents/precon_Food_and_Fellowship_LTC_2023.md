@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,9 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 1 as an opponent
-- Fast model: 5 wins in 29 games (17%)
-- Most impactful cards (fast model): Birds of Paradise (+24 pts), Landroval, Horizon Witness (+21 pts), Lobelia, Defender of Bag End (+21 pts), Revive the Shire (+21 pts), Essence Warden (+9 pts)
-- Worst cards (fast model): Shire Shirriff (-18 pts), Sol Ring (-14 pts), Rapacious Guest (-14 pts), Bilbo, Birthday Celebrant (-11 pts), Rosie Cotton of South Lane (-8 pts)
+- Runs: 0 as the tested deck, 2 as an opponent
+- Fast model: 61 wins in 191 games (32%)
+- Most impactful cards (fast model): Eagles of the North (+35 pts), Mentor of the Meek (+29 pts), Pippin, Warden of Isengard (+17 pts), Mortify (+15 pts), Sanguine Bond (+19 pts)
+- Worst cards (fast model): Crypt Incursion (-19 pts), Fell the Mighty (-28 pts), Dusk // Dawn (-25 pts), Sol Ring (-15 pts), Fumigate (-24 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

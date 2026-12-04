@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 1 wins in 21 games (5%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 53 wins in 178 games (30%)
 - AI pilot: 0 wins in 2 games (0%)
-- Worst cards (fast model): Dragonspeaker Shaman (-1 pts)
+- Most impactful cards (fast model): Dragonborn Champion (+28 pts), Return of the Wildspeaker (+31 pts), Klauth, Unrivaled Ancient (+25 pts), Skyline Despot (+18 pts), Atarka, World Render (+16 pts)
+- Worst cards (fast model): Scourge of Valkas (-20 pts), Magmaquake (-28 pts), Dragonspeaker Shaman (-23 pts), Earth-Cult Elemental (-27 pts), Rile (-13 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

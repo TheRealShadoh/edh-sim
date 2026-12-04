@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 2 wins in 34 games (6%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 21 wins in 187 games (11%)
 - Forge engine: 0 wins in 4 games (0%)
-- Most impactful cards (fast model): Ryan Sinclair (+10 pts), The Flux (+8 pts), Preordain (+7 pts)
-- Worst cards (fast model): Psychic Paper (-17 pts), Beast Within (-17 pts), Carpet of Flowers (-16 pts), Sisterhood of Karn (-4 pts), Graham O'Brien (-2 pts)
+- Most impactful cards (fast model): Frost Fair Lure Fish (+32 pts), Cursed Mirror (+21 pts), Decaying Time Loop (+27 pts), Last Night Together (+16 pts), Truth or Consequences (+23 pts)
+- Worst cards (fast model): Carpet of Flowers (-22 pts), River Song (-14 pts), Talisman of Curiosity (-16 pts), Into the Time Vortex (-26 pts), TARDIS (-14 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

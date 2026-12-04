@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,9 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 0 wins in 41 games (0%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 16 wins in 197 games (8%)
 - Forge engine: 0 wins in 2 games (0%)
 - AI pilot: 1 wins in 2 games (50%)
+- Most impactful cards (fast model): Kalonian Hydra (+12 pts), Scavenging Ooze (+11 pts), Atraxa, Praetors' Voice (+6 pts), Abzan Falconer (+6 pts), Astral Cornucopia (+6 pts)
+- Worst cards (fast model): Spitting Image (-11 pts), Tezzeret's Gambit (-10 pts), Darksteel Ingot (-10 pts), Cathars' Crusade (-8 pts), Ghave, Guru of Spores (-7 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._

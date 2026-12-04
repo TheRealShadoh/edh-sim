@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,10 +23,10 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 2 as an opponent
-- Fast model: 6 wins in 29 games (21%)
+- Runs: 0 as the tested deck, 3 as an opponent
+- Fast model: 73 wins in 176 games (41%)
 - Forge engine: 1 wins in 1 games (100%)
-- Most impactful cards (fast model): Vengeful Ancestor (+35 pts), Dragonlord's Servant (+28 pts), Sol Ring (+28 pts), Talisman of Creativity (+12 pts), Zenith Festival (+12 pts)
-- Worst cards (fast model): Dragon Tempest (-22 pts), Kodama's Reach (-17 pts), Arcane Signet (-10 pts), Territorial Hellkite (-7 pts), Rapid Hybridization (-4 pts)
+- Most impactful cards (fast model): Thundermane Dragon (+15 pts), Migration Path (+19 pts), Elemental Bond (+15 pts), Thunderbreak Regent (+13 pts), Glorybringer (+12 pts)
+- Worst cards (fast model): Steel Hellkite (-37 pts), Dragon Tempest (-25 pts), Storm's Wrath (-23 pts), Farseek (-19 pts), Rapid Hybridization (-14 pts)
 
-_Updated 2026-11-27 23:09._
+_Updated 2026-12-03 08:05._

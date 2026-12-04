@@ -3,7 +3,7 @@
 This file is the deck's memory. Strategy, Theme and Lessons learned are yours to edit; the app
 rewrites Plan and Track record after each run.
 
-_The strategy and theme below were written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
+_The strategy below was written automatically from the decklist by the linked AI on 2026-11-27. Edit them freely._
 
 ## Strategy
 
@@ -23,11 +23,11 @@ _Nothing yet. Reviews of AI-pilot games add lessons here._
 
 ## Track record
 
-- Runs: 0 as the tested deck, 3 as an opponent
-- Fast model: 3 wins in 29 games (10%)
+- Runs: 0 as the tested deck, 4 as an opponent
+- Fast model: 41 wins in 194 games (21%)
 - Forge engine: 0 wins in 1 games (0%)
 - AI pilot: 0 wins in 1 games (0%)
-- Most impactful cards (fast model): Green Slime (+27 pts), Grumgully, the Generous (+17 pts), Embereth Shieldbreaker (+12 pts)
-- Worst cards (fast model): Sol Ring (-17 pts), Mizzium Mortars (-17 pts), Cultivate (-17 pts), Beast Within (-2 pts)
+- Most impactful cards (fast model): Return of the Wildspeaker (+59 pts), End-Raze Forerunners (+39 pts), Light Up the Stage (+19 pts), Battle Mammoth (+25 pts), Ezuri's Predation (+20 pts)
+- Worst cards (fast model): Xenagos, the Reveler (-26 pts), Beanstalk Giant (-33 pts), Volcanic Torrent (-21 pts), Natural Reclamation (-15 pts), Arasta of the Endless Web (-13 pts)
 
-_Updated 2026-11-27 23:23._
+_Updated 2026-12-03 08:05._
